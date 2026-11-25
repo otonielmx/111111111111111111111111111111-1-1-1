@@ -17,9 +17,9 @@ Organismo público descentralizado del municipio de Guanajuato. Domicilio: Av. J
 Personas que aparecen:
 | Rol | Persona | Fuente |
 |---|---|---|
-| Director General (2025-2026) | Andrés Balderas Torres | contrato 2025 y nota Correo may-2026 |
-| Presidente del Consejo Directivo (2025) | Eduardo Aboites Arredondo (nombrado 29-ene-2025) | contrato 2025 |
-| Secretaria del Consejo | Gemma Lourdes Trejo Gavia | contrato 2025 |
+| Director General (2025-2026) | Juan Andrés Balderas Torres (el contrato dice "Andrés") | contrato 2025, nota Correo may-2026, agente |
+| Presidente del Consejo Directivo (ene-2025 a abr-2026) | Eduardo Aboites Arredondo (nombrado 29-ene-2025). **Ya no preside**; el Consejo cambió el 1-may-2026 (ver sección 9). | contrato 2025 |
+| Secretaria del Consejo (2025) | Gemma Lourdes Trejo Gavia (otra fuente pone "Emma"; sin verificar) | contrato 2025 |
 | Director de Finanzas y Administración | Julio Ortiz Vázquez | memorando 097/2025 |
 | Director (2019) | José Lara Lona | POPLab 2019 [PRENSA] |
 | Presidente del Consejo (2019) | Juan Sebastián Ávila Victoria | POPLab 2019 [PRENSA] |
@@ -55,7 +55,7 @@ Personas que aparecen:
 ## 4. Lo que no cuadra
 | # | Hallazgo | Por qué importa | Confianza |
 |---|---|---|---|
-| 1 | **RFC del contratista vs. fecha de constitución.** El contrato da RFC `IIC160615…` (fecha de alta 15-jun-2016, iniciales "IIC") pero dice que MORAV se constituyó por escritura del 5-mar-2019. Las iniciales tampoco corresponden a "MORAV". | Puede ser cambio de razón social, error de captura o que el RFC sea de otra empresa. Se resuelve con constancia de situación fiscal y el acta constitutiva. | [OFICIAL] el dato; la causa es desconocida |
+| 1 | **RFC del contratista.** El contrato 2025-02 da un RFC (`IIC160615…`) que no es de MORAV. **Resuelto en la sección 9:** pertenece a otra contratista del SIMAPAG (ALX); el de MORAV es `MCB190305TP6`, que sí coincide con su escritura. Lo más probable es error de captura o de plantilla. | Error en un documento público. Falta confirmar con facturas y constancia fiscal. | [OFICIAL] el dato; causa probable, no confirmada |
 | 2 | **Auditoría 2023 solo vio ingresos.** Que no haya hallazgos de proveedores no limpia las compras. | Corrijo lo que dije antes: no hay auditoría leída que revise el gasto reciente. | [OFICIAL] |
 | 3 | **Cartera vencida y cálculo de cobro sin solventar** a la vez que el SIMAPAG pidió, y perdió, la reconsideración. | Si cobra mal y no cobra lo vencido, se explica parte de la falta de dinero. | [OFICIAL] |
 | 4 | **Medidores.** El director dijo (may-2026) que un medidor vencido "registra menos" y que ahora se mide "lo justo". Solo se han cambiado 5,000 de 50,000. | Implica subfacturación histórica en el 90 % restante y choca con las quejas de sobrecobro. La ASEG ya observó el cálculo del cobro. | [PRENSA] |
@@ -115,3 +115,76 @@ A otras instancias:
 - Periódico Correo, recibos y medidores: https://periodicocorreo.com.mx/guanajuato/2026/may/11/simapag-atribuye-aumento-en-recibos-de-agua-a-fugas-en-casas-156560.html
 - Periódico AM, tarifa 2026: https://www.am.com.mx/guanajuato-capital/2025/09/28/aumentara-4-el-recibo-de-agua-en-guanajuato-capital-en-2026-753392.html
 - TLAMA (Drive del usuario): sin menciones al SIMAPAG. Los documentos "SAPAL" son de León, no de Irapuato.
+
+---
+
+## 9. Auditoría propia: resultados de los 3 frentes (25-nov-2026)
+Tres agentes revisaron por separado contratos, finanzas y conflictos de interés. Sus datos son de fuentes públicas, con las mismas etiquetas de arriba. Ninguno pudo abrir simapag.gob.mx (el dominio no resuelve desde este entorno).
+
+### 9.1 Contratos y proveedores
+| Contrato | Contratista | Monto c/IVA | Procedimiento | Firma |
+|---|---|---|---|---|
+| 2024-30 Santa Teresa 2ª etapa | Jorge Enrique Flores Gámez | $7,998,314.56 | Adjudicación directa, anticipo 50 % | 29-nov-2024 |
+| 2024-31 Alcantarillado Yerbabuena | Movimientos Industriales de la Construcción | $8,496,437.18 | Adjudicación directa, anticipo 30 % | 29-nov-2024 |
+| 2025-02 Presa de Mata | MORAV Construcciones del Bajío | $3,798,291.36 | Adjudicación directa | 1-sep-2025 |
+| 2025-10 Drenaje Puentecillas | Ingenio e Innovación de la Construcción ALX | $5,339,518.76 | Licitación simplificada | 23-sep-2025 |
+| 2025-14 Santa Teresa | JR Construcciones, Movimientos y Terracería | $6,999,024.33 | Adjudicación directa | 30-sep-2025 |
+
+- Total $32,631,586.19. Adjudicación directa: 4 de 5 contratos (80 %), $27.29 M (83.6 %) [CÁLCULO]. La muestra no es exhaustiva. No se hallaron contratos de 2023 ni de 2026.
+- Licitaciones públicas nacionales 2024 publicadas en el DOF: OP-01-2024 (3 obras PROAGUA, 9-may) y OP-02-2024 (2 obras PROSANEAR, 12-nov). No se encontraron fallos ni ganadores.
+- **RFC (hallazgo #1):** el `IIC1606157V3` del contrato 2025-02 es el de ALX (contrato 2025-10). El de MORAV es `MCB190305TP6` (05-mar-2019), igual a su escritura y a su registro PUC-4545-2019. No hay evidencia de otra razón social. Probable error de captura. ALX declara escritura de 2020 con RFC y padrón de 2016, detalle menor a aclarar.
+
+**Banderas (confianza):**
+1. Montos sobre el tope de adjudicación directa (media). El tope 2024 para municipios de más de 100 mil habitantes sería de $3,313,302.05 para directa y $5,963,943.68 para licitación simplificada [PRENSA/Congreso]. Los contratos 2024-30, 2024-31 y 2025-14 lo superan incluso sin IVA. Explicaciones posibles: excepción del art. 46 fracc. III, topes por "acción", programas estatales. No se leyó el dictamen de adjudicación.
+2. Dos adjudicaciones el mismo día (29-nov-2024) con plazo al 31-dic y anticipo alto (media). Puede ser presupuesto por ejercer.
+3. Presa de Mata queda al 98.8 % del tope sin IVA si el de 2025 fue igual al de 2024 (baja). Es una inferencia. No hay varios contratos pegados al tope.
+4. Pista sin verificar (baja a media): un expresidente del Consejo (hasta ene-2025) declaró en 2021 a MORAV como "cliente principal". El administrador de MORAV comparte ambos apellidos. **El parentesco no está verificado.**
+5. El plazo de Presa de Mata pasó al 17-dic-2025 por entrega tardía del anticipo [OFICIAL, convenio].
+
+**SAT 69-B e inhabilitados:** no concluyente. Consultar a mano los RFC `MCB190305TP6`, `IIC1606157V3`, `FOGJ9402231K5`, `MIC930311AQ8` y `JCM180606471`.
+
+### 9.2 Finanzas y cobros
+- ASEG por año: solo se pudo leer la de 2023. No se localizaron auditorías específicas de 2021, 2022, 2024 ni 2025, así que **no se puede decir que las observaciones se repitan**. El dictamen 2023 habla de seguimiento de ejercicios anteriores, que no se encontraron.
+- Ingresos 2027: $333,778,406.43 (agua $229.1 M, alcantarillado $43.2 M, tratamiento $35.4 M, reúso $31,200, incorporaciones $7.22 M, otros $6.76 M). **Transferencias municipales presupuestadas: $0** [OFICIAL, iniciativa]. Los $7.26 M "otros" del apartado 2 son sobre todo incorporaciones, que dependen de desarrollos nuevos.
+- 2022 [OFICIAL, informe del Comisario]: ingresos pronosticados $233.5 M. Cartera vencida al 28-feb-2022 $23.9 M (2,991 cuentas) más rezagos $25.3 M, total $49.2 M. Efectivo e inversiones $103.0 M y remanentes $45.5 M, "números negros".
+- 2025 [PRENSA]: la cartera empezó en $25.5 M y se recuperó $2.5 M (≈10 %). Cierra en ≈$23 M.
+- Pérdidas: eficiencia física 62 %, comercial 79 %, global declarada 45 %. 62 % × 79 % = 49 % [CÁLCULO], no 45 %: inconsistencia o definición distinta. Pérdidas ≈37 % [PRENSA, mar-2024].
+- Tomas: "poco más de 50 mil" domésticas, más comerciales sin cifra. Medidores: 5,000 renovados, meta de 4,000 al año, faltarían ≈11 años [CÁLCULO].
+- Tomas cobradas sin drenaje: 1,400 (AM), 1,600 (Zona Franca) y "2,000 cuentas" (titular AM). Costo $2.5 M al año.
+- Estimaciones [CÁLCULO]: ≈$6,299 por toma al año (≈$525 al mes, techo porque hay más tomas); toda la cartera ≈7 % del ingreso anual; el descuento por drenaje = 0.75 % del ingreso. Un recibo de $7,000 es ≈13 veces el promedio mensual, y un alza de 3 % o 4 % no lo explica. Caso San Luisito: de $350 a más de $700 con "mismo consumo" [PRENSA, AM, ago-2026].
+- **Explicaciones plausibles de la falta de dinero:**
+  1. Pérdida estructural de ingreso: 37 % de pérdidas, medidores que "registran menos", cartera con 10 % de recuperación (media-alta).
+  2. Caja gastada o comprometida: de $103 M en efectivo (2022) a falta de liquidez hoy; hay que ver en qué se fue (media).
+  3. Gasto que crece más que las tarifas, sin datos de egresos (baja).
+- **No encontrado:** deuda y pasivos, adeudos con CFE y CONAGUA, micromedición, subsidio histórico y egresos 2023-2026.
+- Banderas: cartera nominal casi igual en 2022 y 2026 (media, las definiciones pueden diferir); cobro indebido de drenaje por años sin devolución conocida (alta); facturación histórica poco confiable por medidores viejos (media); eficiencia global 45 % vs. 49 % (media); informes de 2022 con contratos de 2011 a 2017 en 0 % de avance (baja-media).
+
+### 9.3 Conflictos de interés y caso 2019
+- **Dictamen clave 321 del Congreso** (4-jun-2019, unanimidad) [OFICIAL]: 10 observaciones, ninguna solventada, y 1 recomendación no atendida. No se promovió comprobación fiscal. Vista a la ASEG para responsabilidades, a la Contraloría Municipal, al Comité de Adquisiciones y a la SFIA.
+- **Cifras de 2019 cotejadas:** observado $5,589,703 menos solventado $61,320 = $5,528,383. Eso explica la diferencia de unos $60 mil de la sección 5. La observación 8 es $356,600 bruto y $295,280 neto. Las observaciones al SIMAPAG son seis (005 a 010), no cinco, y la 004 es del municipio. Los $800,000 de feb-2019 siguen apareciendo solo en POPLab.
+- **No se encontró** desenlace posterior: ni sanciones, devoluciones, resolución del TJA ni denuncia penal. POPLab (2024) menciona un proceso penal sin detalle ni fuente [SIN VERIFICAR].
+- Litigios [PRENSA]: ene-2020, primera instancia absuelve a dos de los denunciantes de la demanda por daño moral (costas al demandante); feb-2024, otra sentencia condena al dueño de TV Guanajuato a pagar $500 mil a un tercero por daño moral; may-2024, sentencia de primera instancia contra la cablera Telecom por $111,298,566.62 (apelable).
+- **TV Guanajuato:** casi seguro es el mismo medio y dueño del caso 2019 [SIN VERIFICAR, redes]. Según La Jornada y el TEEG, su dueño fue candidato de Morena a la alcaldía en 2024 y perdió. Sus publicaciones contra el SIMAPAG **no son evidencia independiente**. No se hallaron contratos recientes a ese medio; se pide por PNT.
+- **Consejo Directivo desde el 1-may-2026** [PRENSA: AM, Zona Franca]: presidente Manuel Ludovico Mata Vega, secretaria Patricia Sánchez Stevenson, más otros ocho integrantes. Los vínculos familiares y políticos que se les atribuyen son alegaciones de prensa y una persona los niega. No se halló vínculo entre consejeros y proveedores.
+
+## 10. Cuadro final: qué se sostiene
+| Afirmación | Estado |
+|---|---|
+| El SIMAPAG tiene deficiencias de cobro y control interno (ASEG 2023) | **Sostenida** [OFICIAL] |
+| El caso 2019 dejó 10 observaciones sin solventar | **Sostenida** [OFICIAL, dictamen 321] |
+| Hubo corrupción en 2019 o ahora | **No probada.** Las observaciones no son sentencia |
+| El RFC de MORAV es sospechoso | **Descartada** como sospecha; queda como error de captura |
+| Adjudicaciones directas sobre el tope | **Por verificar** (explicaciones legales posibles) |
+| Parentesco consejero-MORAV | **Sin verificar** |
+| Cobro indebido de drenaje | **Sostenida** [PRENSA con cifra del propio SIMAPAG] |
+| Subfacturación por medidores viejos | **Admitida por el director** [PRENSA] |
+| "Tarifazos de hasta 600 %" | **Sin verificar** (redes, fuente con posible sesgo) |
+| Falta de dinero por mala recaudación | **Plausible**, falta deuda, egresos y estados financieros |
+
+## 11. Siguiente paso
+La lista de la sección 7 sigue vigente y se agregan:
+- Dictámenes de adjudicación directa y sus topes legales (contratos 2024-30, 2024-31 y 2025-14).
+- Fallos de las licitaciones OP-01-2024 y OP-02-2024.
+- Declaraciones de intereses de consejeros y directivos, y consulta al padrón de contratistas.
+- Desenlace de la vista a la ASEG, la Contraloría y el TJA del dictamen 321.
+- Estados financieros 2023-2026, cartera por antigüedad y pagos a CFE y CONAGUA.
