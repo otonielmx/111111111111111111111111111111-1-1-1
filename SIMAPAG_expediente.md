@@ -188,3 +188,39 @@ La lista de la sección 7 sigue vigente y se agregan:
 - Declaraciones de intereses de consejeros y directivos, y consulta al padrón de contratistas.
 - Desenlace de la vista a la ASEG, la Contraloría y el TJA del dictamen 321.
 - Estados financieros 2023-2026, cartera por antigüedad y pagos a CFE y CONAGUA.
+
+---
+
+## 12. Descarte de solicitudes (30-nov-2026)
+Se buscó primero qué ya es público para no pedirlo por PNT. **Limitación:** simapag.gob.mx no abre desde este entorno. "Publicado" significa que la página o el archivo aparece en resultados de búsqueda con su título. No se leyó el contenido ni se comprobó que esté completo. Hay que descargarlo y revisarlo antes de dar por descartada la solicitud.
+
+| Lo que íbamos a pedir | ¿Ya es público? | Dónde | Decisión |
+|---|---|---|---|
+| Padrón de proveedores y contratistas | Sí, por año (2021 a 2026) | simapag.gob.mx, obligación XXXII; municipio: /ova_doc/padron-de-proveedores-y-contratistas/ | **Descartar**; descargar y cruzar |
+| Contratos 2022-2026 | Sí, parcial | simapag.gob.mx, obligaciones XXVII y XXVIII (contratos 2026-01, 2026-12 y 2026-13 aparecen); guanajuatocapital.gob.mx/archivos/.../Inversiones | **Descartar** salvo huecos (2023 y 2024 por confirmar) |
+| Actas de apertura y fallos (licitaciones) | Sí, "Obras 3er trimestre 2026" con actas | simapag.gob.mx, XXVIII | **Descartar** para 2026; confirmar OP-01-2024 y OP-02-2024 |
+| Acta de entrega-recepción de obras | Sí, p. ej. contrato 2025-10 | guanajuatocapital.gob.mx/archivos/2025/Inversiones | **Descartar**; falta la del 2025-02 |
+| Estados financieros, estado analítico de la deuda y pasivos | Sí, hasta el 1er trimestre 2025 por lo menos | simapag.gob.mx, Contabilidad gubernamental, y obligación VII | **Descartar** hasta ese corte; pedir 2025 y 2026 si no están |
+| Dictaminación de estados financieros | Sí (2021 a 2026) | simapag.gob.mx, obligación XXV | **Descartar** |
+| Informes trimestrales y del Consejo | Sí | simapag.gob.mx, obligación XXIX | **Descartar** |
+| Auditoría ASEG 2023 | Sí, el dictamen completo; el informe en informes.aseg.gob.mx | congresogto.gob.mx (exp. 82/LXVI-IRASEG) | **Descartar**; anexos solo si faltan |
+| Cuántas tomas pagan drenaje sin tenerlo, monto, justificación y devolución | **Ya lo pidió el Congreso** (punto de acuerdo 25-jun-2026, Morena, incisos a a m). Sin resultado conocido | congreso-gto.s3.amazonaws.com (ELD 405/LXVI-PPA) | **No duplicar.** Pedir la respuesta del SIMAPAG al exhorto y su estado |
+| Desenlace del caso 2019 | No encontrado | Contraloría Municipal / ASEG | **Mantener** |
+| Cartera vencida por antigüedad, padrón de tomas con y sin medidor | No encontrado | — | **Mantener** |
+| Dictámenes de adjudicación directa y topes aplicados (2024-30, 2024-31, 2025-14) | No encontrado | — | **Mantener**; revisar antes la obligación XXVIII |
+| Estimaciones, fianzas y CFDI del contrato 2025-02 | No encontrado | — | **Mantener** |
+| Declaraciones de intereses de consejeros | Parcial (municipio publica algunas, p. ej. 2021) | guanajuatocapital.gob.mx/files/art26/fracXII | **Verificar** las del Consejo vigente antes de pedir |
+| Pagos a CFE y CONAGUA, egresos 2023-2026, informes del Comisario | No encontrado | — | **Mantener** |
+| Auditorías ASEG 2021-2022, 2024-2025 al SIMAPAG | No encontrado | — | **Mantener** como pregunta a la ASEG |
+
+**Respuestas a solicitudes anteriores:** en tu correo solo hay 15 acuses de registro de la PNT (ninguna respuesta ni prórroga) sobre estos folios. Los acuses no traen el texto, así que no sé qué contienen las 4 solicitudes a "Guanajuato capital". Conviene revisarlas en la PNT (Mi historial, Mis solicitudes) para no repetirlas.
+
+**Pista nueva sin leer:** el Congreso aprobó un exhorto para investigar "hechos ocurridos en instalaciones del SIMAPAG" (publicación en X del Congreso, sin fecha ni detalle). Tampoco se sabe de qué se trata.
+
+**Solicitudes que sí quedan** (reducidas de 9 a 6):
+1. Respuesta y estado del exhorto del Congreso sobre drenaje (punto de acuerdo 25-jun-2026).
+2. Cartera vencida por antigüedad y padrón de tomas (con y sin medidor), 2022-2026.
+3. Dictámenes de adjudicación directa y topes aplicados en 2024-30, 2024-31 y 2025-14, con estimaciones, fianzas y recepción del 2025-02 (solo lo que no esté en XXVII y XXVIII).
+4. Estados financieros 2025-2026, pagos a CFE y CONAGUA, egresos e informes del Comisario.
+5. Desenlace del dictamen 321 (2019) ante Contraloría y ASEG.
+6. Auditorías de la ASEG al SIMAPAG de 2021, 2022, 2024 y 2025 y su atención.
