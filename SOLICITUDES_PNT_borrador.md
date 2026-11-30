@@ -53,7 +53,16 @@ Sujeto obligado: "GUA - Guanajuato capital". Pide que la turne a la Contraloría
 > 2. Los montos recuperados, reintegrados o determinados como daño patrimonial, si los hay.
 > 3. Las declaraciones de intereses y patrimoniales vigentes de los integrantes del Consejo Directivo del SIMAPAG (periodo mayo de 2026) y de su Director General.
 > 4. Las contrataciones de publicidad y comunicación social del Municipio y del SIMAPAG de 2023 a 2026, con proveedor, monto y fecha.
+> 5. El oficio o acuerdo por el que el Ayuntamiento dio o dará cumplimiento al exhorto del Congreso del 26 de noviembre de 2026 (boletín 10990) sobre el evento del 19 de noviembre de 2026 en instalaciones del SIMAPAG: fecha de recepción, autoridad investigadora a la que se dio vista, número de expediente y estado.
 > Formato: electrónico, versión pública.
+
+## Solicitud 5b: uso de instalaciones (SIMAPAG)
+> Con fundamento en el artículo 6º constitucional y la legislación de transparencia aplicable, solicito, respecto del evento del 19 de noviembre de 2026 en las oficinas del SIMAPAG:
+> 1. La autorización, solicitud o registro del uso de las instalaciones para ese evento, y quién la otorgó.
+> 2. La bitácora o registro de acceso a las instalaciones de ese día y el horario de atención al público.
+> 3. El comunicado, oficio o informe interno que el SIMAPAG emitió sobre el evento, incluido el que sustenta que fue organizado por particulares y sin recursos públicos.
+> 4. Si hubo gasto del SIMAPAG asociado (consumibles, limpieza, seguridad, energía) y su monto.
+> Formato: electrónico.
 
 ## Solicitud 6: auditorías (ASEG)
 Sujeto obligado: Auditoría Superior del Estado de Guanajuato.

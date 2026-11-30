@@ -224,3 +224,33 @@ Se buscó primero qué ya es público para no pedirlo por PNT. **Limitación:** 
 4. Estados financieros 2025-2026, pagos a CFE y CONAGUA, egresos e informes del Comisario.
 5. Desenlace del dictamen 321 (2019) ante Contraloría y ASEG.
 6. Auditorías de la ASEG al SIMAPAG de 2021, 2022, 2024 y 2025 y su atención.
+
+---
+
+## 13. Exhorto del Congreso sobre el evento del 19-nov-2026 (30-nov-2026)
+**Qué es:** no es un asunto de dinero ni de contratos. Es un asunto de conducta y uso de instalaciones públicas.
+
+**Hechos reportados**
+- El 19-nov-2026 hubo una celebración de cumpleaños del presidente del Consejo Directivo, Manuel Ludovico Mata Vega, en oficinas del SIMAPAG destinadas a la operación y a la atención ciudadana. [OFICIAL: boletín 10990 del Congreso, 26-nov-2026]
+- Según la diputada que lo promovió, el SIMAPAG informó que el festejo lo organizaron **particulares** y que **no se usaron recursos públicos**. Esa versión no está verificada. [OFICIAL: boletín, que la cita]
+- Reporte de prensa: "decenas de personas" entraron, con música y baile, y "al parecer" se consumieron bebidas alcohólicas. [PRENSA: Expresa TV, 28-nov-2026] No se ha confirmado.
+
+**Qué hizo el Congreso** [OFICIAL: boletín 10990]
+- La diputada Miriam Reyes Carmona (Morena) pidió exhortar al Ayuntamiento a **destituir** a Mata Vega.
+- El pleno aprobó por **unanimidad** la urgente y obvia resolución. Con la modificación del coordinador del PAN, Jorge Espadas Galván, el exhorto quedó así: el Ayuntamiento de Guanajuato debe **dar vista a la autoridad investigadora competente** sobre el evento, para que haga las diligencias, y que se investigue y, en su caso, se sancione.
+- Se quitó la destitución. Espadas Galván argumentó que el Congreso no es órgano de control interno ni autoridad jurisdiccional y que la competencia disciplinaria del organismo municipal debe respetarse.
+
+**Lo que no se sabe**
+- Si el Ayuntamiento dio la vista, a qué órgano y con qué resultado. Un exhorto no obliga.
+- Si hubo autorización de uso de las instalaciones, quién asistió, quién pagó y si se afectó la atención al público.
+- Si hay relación con las observaciones de control interno de la ASEG (2023: supervisión 0/20).
+
+**Cómo se conecta con lo demás**
+- Mata Vega preside el Consejo desde el 1-may-2026. Es el órgano que contrata obra y aprueba el presupuesto, así que su conducta y la de su Consejo importan para el control. No hay evidencia de que el evento tenga relación con contratos o gasto.
+- Es un asunto político: lo promovió Morena y el PAN lo acompañó cambiando el alcance. El Consejo fue nombrado por una administración panista. Úsalo con cuidado: es un hecho de interés público, no prueba de irregularidad financiera.
+- Las críticas de redes y del medio ligado al caso 2019 sobre este evento hay que leerlas con el sesgo identificado en la sección 9.3.
+
+**Fuentes**
+- Congreso del Estado de Guanajuato, boletín 10990 (26-nov-2026): https://www.congresogto.gob.mx/comunicados/12237
+- Expresa TV (28-nov-2026): https://expresatv.com.mx/estado/2026/diputados-piden-investigar-festejo-del-presidente-del-simapag/
+- Otras notas, solo en búsqueda sin abrir: Noticias Radio Irapuato (27-nov), Platino News, Reporte Bajío, Nuestras Noticias Bajío.
