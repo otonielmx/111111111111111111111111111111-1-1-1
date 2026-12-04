@@ -384,7 +384,10 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
   - **Estado en TLAMA:** por confirmar con el servidor. Si no está en `tendencias` o `atencion`, se sugiere agregarlo ahí.
 
 ### Kathleen M. Carley, la profesora que nos asesoró
-> Supuse que «su profesora» es la directora de tesis de McCulloh, Kathleen M. Carley. Si fue otra persona, dime el nombre y lo cambio.
+> **Cómo fue la asesoría:**
+> - Le compartimos el proyecto por correo, sin esperar respuesta.
+> - Ella contestó y nos asesoró por esa vía.
+> - Fue un intercambio informal por correo; no hay convenio ni nombramiento.
 - **Quién es:**
   - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
   - Dirige el centro CASOS (Computational Analysis of Social and Organizational Systems) y el centro IDeaS (Informed Democracy and Social-cybersecurity).
@@ -395,9 +398,10 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
   - Los módulos de grupos de Facebook, bots, olas y difusión corresponden a la ciberseguridad social.
   - Su asesoría le da al método un respaldo académico verificable.
 - **Cómo presentarlo en la IACC:**
-  - «TLAMA adapta métodos de análisis dinámico de redes (McCulloh y Carley, Carnegie Mellon) a la vigilancia del dinero público y de los medios en México, con la asesoría de la Dra. Kathleen M. Carley.»
-  - Antes de usar su nombre en público o en los correos, confirma con ella que está de acuerdo en aparecer como asesora.
-
+  - «TLAMA adapta métodos de análisis dinámico de redes (McCulloh y Carley, Carnegie Mellon) a la vigilancia del dinero público y de los medios en México. Compartimos el proyecto con la Dra. Kathleen M. Carley y recibimos su retroalimentación por correo.»
+  - Es más preciso decir «retroalimentación» o «comentarios» que «asesora oficial». Un experto puede preguntarle a ella directamente, y conviene que la descripción coincida con lo que ella diría.
+  - Lleva impreso el correo de su respuesta, por si alguien lo pide.
+  - Antes de usar su nombre en público, en el sitio o en los correos, escríbele para pedirle permiso de mencionarla y agradecerle.
 ---
 
 ## 7. Fórmulas
