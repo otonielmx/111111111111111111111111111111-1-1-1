@@ -373,6 +373,7 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
   - *Social Network Analysis with Applications* (Wiley, 2013, con Helen Armstrong y Anthony Johnson). Es un manual que enseña redes con álgebra de matrices, paso a paso y con ejercicios.
   - *Social Network Change Detection* (con Kathleen M. Carley, Carnegie Mellon, 2008).
   - Su tesis doctoral en Carnegie Mellon, *Detecting Changes in a Dynamic Social Network*.
+- **Cómo lo conocí:** terminé su curso *Social Network Analysis* de la Universidad Johns Hopkins en Coursera. El certificado me llegó el 12 de marzo de 2026, después de 843 minutos de estudio en 18 días y 3 tareas. Coursera me recomendó seguir con su curso *Online Influence and Persuasion*, de la misma especialización *Social Media Analytics*.
 - **Por qué nos inspira:**
   1. **Redes enseñadas con álgebra, para quien no es matemático.** Nuestra Academy sigue esa ruta: matriz × vector, matriz de adyacencia, centralidades, densidad y difusión.
   2. **Detectar cuándo cambia una red.** Cuándo se forma una campaña coordinada o cuándo un actor nuevo empieza a mover la conversación. Es justo lo que buscamos en medios, pauta y contratos: no solo «quién está conectado», sino «desde cuándo cambió algo».
@@ -393,7 +394,13 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 > - Nos expresó su deseo de que el método se pueda aplicar en América Latina.
 > - Fue un intercambio informal por correo; no hay convenio ni nombramiento.
 >
-> **Por completar:** qué recomendó exactamente y qué cambiamos por cada recomendación, con el formato «Recomendó X → lo aplicamos en el módulo o la página Y el día Z».
+> **Lo que nos escribió (extracto textual de su correo):**
+>
+> > «[PEGAR AQUÍ EL EXTRACTO TEXTUAL DEL CORREO DE LA DRA. CARLEY, EN SU IDIOMA ORIGINAL]»
+> >
+> > — Dra. Kathleen M. Carley, correo del [FECHA]
+>
+> **Lo que aplicamos:** «Recomendó X → lo aplicamos en el módulo o la página Y el día Z».
 - **Quién es:**
   - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
   - Dirige el centro CASOS (Computational Analysis of Social and Organizational Systems) y el centro IDeaS (Informed Democracy and Social-cybersecurity).
