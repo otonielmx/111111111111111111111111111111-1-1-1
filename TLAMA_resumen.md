@@ -402,6 +402,7 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
   - Es más preciso decir «retroalimentación» o «comentarios» que «asesora oficial». Un experto puede preguntarle a ella directamente, y conviene que la descripción coincida con lo que ella diría.
   - Lleva impreso el correo de su respuesta, por si alguien lo pide.
   - Antes de usar su nombre en público, en el sitio o en los correos, escríbele para pedirle permiso de mencionarla y agradecerle.
+
 ---
 
 ## 7. Fórmulas
