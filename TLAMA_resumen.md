@@ -157,6 +157,7 @@ Hay además **Aviso de privacidad** (/privacidad) y **Términos** (/terminos). E
   - Ejercicios para resolver, no de opción múltiple.
   - Datos distintos para cada persona.
   - Hay que mostrar el procedimiento.
+  - Cada prueba lleva la declaración «No lo hizo una IA».
 - **Regla de oro:** "Los números te dan la pista, no la sentencia. Antes de publicar, siempre verificas."
 - **Etapa 2 (borrador):**
   - Recorrido por el portal: muro, alertas, buzón y reportes.
@@ -421,7 +422,8 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 >
 > **Lo que aplicamos de inmediato:**
 > - Recomendó dividir las notas por tema → lo aplicamos en [módulo o página, por anotar] el [fecha, por anotar]. Ahora la difusión (Markov), las olas (puntuación z) y las centralidades se calculan por tema y no sobre todo junto.
-> - Su pregunta sobre la IA → [por anotar qué hicimos: por ejemplo, medir notas escritas con IA o copias de boletín].
+> - Su pregunta sobre la IA → **rechazamos que una IA haga el trabajo que se evalúa.** En todas las pruebas de la TLAMA Academy, cada respuesta lleva la declaración «No lo hizo una IA». Se refuerza con lo que ya teníamos contra trampas: práctica supervisada que registra si sales de la pestaña, ejercicios para resolver (no de opción múltiple), datos distintos para cada persona y la obligación de mostrar el procedimiento.
+  - Para ser exactos ante un experto: sí usamos IA como herramienta, para transcribir radio y TV, para la asistente Otito y para clasificar alertas. Lo que rechazamos es que una IA sustituya el razonamiento de la persona en las pruebas, o que escriba una conclusión sin verificación humana.
 > - Su invitación a mandarle una descripción de los datos → [por anotar si ya se la enviamos].
 - **Quién es:**
   - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
