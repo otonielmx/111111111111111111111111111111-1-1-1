@@ -394,13 +394,35 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 > - Nos expresó su deseo de que el método se pueda aplicar en América Latina.
 > - Fue un intercambio informal por correo; no hay convenio ni nombramiento.
 >
-> **Lo que nos escribió (extracto textual de su correo):**
+> **Lo que nos escribió (extracto textual de su correo, en inglés original):**
 >
-> > «[PEGAR AQUÍ EL EXTRACTO TEXTUAL DEL CORREO DE LA DRA. CARLEY, EN SU IDIOMA ORIGINAL]»
+> > "Sure I would be happy to see a description of the data - just keep communicating to me.
 > >
-> > — Dra. Kathleen M. Carley, correo del [FECHA]
+> > Yes in many countries we see that there are one or two dominant social media outlets used - usually due to cost and then social externalities, so your observation on Mexico are consistent with what we have seen.
+> >
+> > I would also consider dividing stories by topic and you may find different patterns by topic - e.g. sports coverage often looks different than disaster or politics. Also I would expect that increasingly your reporters are relying on AI LLMs to help write stories and collect information - correct?"
+> >
+> > — Dra. Kathleen M. Carley, correo de un domingo [fecha exacta por anotar]
 >
-> **Lo que aplicamos:** «Recomendó X → lo aplicamos en el módulo o la página Y el día Z».
+> **Traducción:**
+>
+> > «Con gusto vería una descripción de los datos; solo sigan comunicándose conmigo.
+> >
+> > Sí, en muchos países vemos que se usan una o dos redes sociales dominantes, por lo general por costo y luego por externalidades sociales, así que su observación sobre México es consistente con lo que hemos visto.
+> >
+> > También consideraría dividir las notas por tema; pueden encontrar patrones distintos según el tema. Por ejemplo, la cobertura deportiva suele verse distinta a la de desastres o la de política. Además, esperaría que sus reporteros dependan cada vez más de modelos de IA (LLM) para ayudarse a escribir notas y reunir información, ¿correcto?»
+>
+> **Qué nos dijo, en tres puntos:**
+> 1. **Validó nuestro hallazgo:** en México dominan una o dos redes sociales, igual que en muchos países, por costo y por efecto de red.
+> 2. **Recomendó analizar por tema:** deportes, desastres y política se difunden de forma distinta.
+> 3. **Nos planteó una pregunta de investigación:** cuánto usan ya los reporteros la IA para escribir y reunir información.
+>
+> Además, abrió la puerta: nos pidió una descripción de los datos y que sigamos en comunicación.
+>
+> **Lo que aplicamos de inmediato:**
+> - Recomendó dividir las notas por tema → lo aplicamos en [módulo o página, por anotar] el [fecha, por anotar]. Ahora la difusión (Markov), las olas (puntuación z) y las centralidades se calculan por tema y no sobre todo junto.
+> - Su pregunta sobre la IA → [por anotar qué hicimos: por ejemplo, medir notas escritas con IA o copias de boletín].
+> - Su invitación a mandarle una descripción de los datos → [por anotar si ya se la enviamos].
 - **Quién es:**
   - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
   - Dirige el centro CASOS (Computational Analysis of Social and Organizational Systems) y el centro IDeaS (Informed Democracy and Social-cybersecurity).
