@@ -296,7 +296,7 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
 | `profeco_buro.json` | 14 MB | Quejas | Buró Comercial de PROFECO | Por corrida |
 | `denue_empresas.json` | 4 MB | Giro, tamaño y ubicación | API del DENUE/INEGI | Por corrida |
 | `documentos_forense.json` | 87 MB | Metadatos y autoría de los PDF | Los PDF del gasto | Por corrida |
-| `riesgos.json` + resúmenes | 42 + 26 MB | Puntos de revisión | Calculados (ver 6.3) | Diario |
+| `riesgos.json` + resúmenes | 42 + 26 MB | Puntos de revisión | Calculados (ver 7.3) | Diario |
 | `arboles_grafo.json` | 74 MB | Grafo persona–empresa–ente | Todo lo anterior + nómina y directorio (fr. VII y VIII) + casos curados | Por corrida |
 | `arboles_k2.json` | — | Intermediarios (k = 2) | Calculado del grafo | Por corrida |
 | `linea_editorial.json` | 5 MB | Temas y actores por redactor desde 2018 | API de WordPress y RSS | Diario |
@@ -335,7 +335,7 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
    - Tipos: mismo nombre, misma grafía, dos apellidos, apellido paterno y apellido cruzado.
    - Con apellidos comunes, la pista solo queda si además coincide el municipio o el ente.
    - Los parentescos por matrimonio solo entran en los casos curados y verificados por Dirección.
-8. **Intermediarios:** se calculan con k-betweenness (k = 2) y se guardan en `arboles_k2.json` (fórmula en 6.1).
+8. **Intermediarios:** se calculan con k-betweenness (k = 2) y se guardan en `arboles_k2.json` (fórmula en 7.1).
 9. **Medios y pauta:**
    - La fr. XXIII-B dice quién cobra pauta.
    - `radio_vivo` coteja cada spot con la pauta y los contratos.
@@ -363,11 +363,48 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
 
 ---
 
-## 6. Fórmulas
+## 6. Inspiración y asesoría académica
 
-Primero lo que TLAMA ya calcula (está en el código o en la Academy). Después, en 6.4, indicadores estándar que **todavía no están** y conviene sumar.
+### Ian McCulloh
+- **Quién es:** científico de redes sociales estadounidense. Fue oficial del Ejército de EE. UU. y fundó el Network Science Center de la Academia Militar de West Point. Hoy da clases en Johns Hopkins (programa Engineering for Professionals) y trabaja en análisis de redes e influencia.
+- **Obra clave:**
+  - *Social Network Analysis with Applications* (Wiley, 2013, con Helen Armstrong y Anthony Johnson). Es un manual que enseña redes con álgebra de matrices, paso a paso y con ejercicios.
+  - *Social Network Change Detection* (con Kathleen M. Carley, Carnegie Mellon, 2008).
+  - Su tesis doctoral en Carnegie Mellon, *Detecting Changes in a Dynamic Social Network*.
+- **Por qué inspira a TLAMA:**
+  1. **Redes enseñadas con álgebra, para quien no es matemático.** La TLAMA Academy sigue esa ruta: matriz × vector, matriz de adyacencia, centralidades, densidad y difusión.
+  2. **Detectar cuándo cambia una red.** Cuándo se forma una campaña coordinada o cuándo un actor nuevo empieza a mover la conversación. Es justo lo que TLAMA busca en medios, pauta y contratos: no solo «quién está conectado», sino «desde cuándo cambió algo».
+  3. **De la seguridad al bien público.** Su trabajo nació para entender redes de influencia y desinformación; TLAMA lo aplica a la vigilancia ciudadana del dinero público y de los medios.
+- **Su fórmula de detección de cambio** (CUSUM sobre una medida de la red, por ejemplo la densidad o la centralidad de un actor, medida cada día o cada semana):
+  - Se convierte cada medición a puntuación z: zₜ = (xₜ − μ₀) / σ₀, donde μ₀ y σ₀ son el promedio y la desviación del periodo «normal».
+  - Se acumula la desviación: Cₜ = máx(0, Cₜ₋₁ + zₜ − k). Por lo común k ≈ 0.5, el umbral que ignora el ruido.
+  - **Alarma** cuando Cₜ > h. Por lo común h ≈ 4 a 5.
+  - El momento del cambio es el último t en que Cₜ valía 0.
+  - **Por qué es mejor que la regla «z > 3» sola:** detecta cambios pequeños pero sostenidos, como una campaña que crece poco a poco, y no solo picos de un día.
+  - **Estado en TLAMA:** por confirmar con el servidor. Si no está en `tendencias` o `atencion`, se sugiere agregarlo ahí.
 
-### 6.1 Redes (módulos `graph`, `advanced` y `kbetweenness`, y Etapa 1 de la Academy)
+### Kathleen M. Carley, la profesora que nos asesoró
+> Supuse que «su profesora» es la directora de tesis de McCulloh, Kathleen M. Carley. Si fue otra persona, dime el nombre y lo cambio.
+- **Quién es:**
+  - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
+  - Dirige el centro CASOS (Computational Analysis of Social and Organizational Systems) y el centro IDeaS (Informed Democracy and Social-cybersecurity).
+  - Es una de las fundadoras del análisis dinámico de redes y de la «ciberseguridad social».
+- **Qué hace:** combina ciencia de redes, aprendizaje automático, lingüística computacional y modelos de agentes para estudiar la desinformación, los bots, las campañas coordinadas y el diseño de organizaciones. Su grupo creó ORA, una herramienta de análisis de redes dinámicas y meta-redes (persona–organización–recurso–tarea), y modelos para detectar bots.
+- **Por qué importa para TLAMA:**
+  - El grafo de Árboles (persona–empresa–ente, con aristas de distinto tipo) es en esencia una **meta-red** al estilo Carley.
+  - Los módulos de grupos de Facebook, bots, olas y difusión corresponden a la ciberseguridad social.
+  - Su asesoría le da al método un respaldo académico verificable.
+- **Cómo presentarlo en la IACC:**
+  - «TLAMA adapta métodos de análisis dinámico de redes (McCulloh y Carley, Carnegie Mellon) a la vigilancia del dinero público y de los medios en México, con la asesoría de la Dra. Kathleen M. Carley.»
+  - Antes de usar su nombre en público o en los correos, confirma con ella que está de acuerdo en aparecer como asesora.
+
+---
+
+## 7. Fórmulas
+
+Primero lo que TLAMA ya calcula (está en el código o en la Academy). Después, en 7.4, indicadores estándar que **todavía no están** y conviene sumar.
+
+### 7.1 Redes (módulos `graph`, `advanced` y `kbetweenness`, y Etapa 1 de la Academy)
 
 **Matriz de adyacencia.** Para *n* nodos, A es una tabla de n × n:
 - A[i][j] = 1 si *i* menciona a *j*, le contrata o lo representa; si no, 0.
@@ -405,7 +442,7 @@ Primero lo que TLAMA ya calcula (está en el código o en la Academy). Después,
 - Camarillas: grupos donde todos están ligados con todos.
 - Agujero estructural: un nodo que es el único puente entre dos grupos (alta intermediación con baja densidad local).
 
-### 6.2 Difusión y anticipación (módulos `diffusion` y `calibrate`, y clase 4)
+### 7.2 Difusión y anticipación (módulos `diffusion` y `calibrate`, y clase 4)
 
 **Cadena de Markov.** Estados: X, Facebook, radio, TV, prensa, etc.
 - Matriz de transición: P[i][j] = (veces que un tema pasó de i a j) / (veces que salió de i). Cada fila suma 1.
@@ -414,7 +451,7 @@ Primero lo que TLAMA ya calcula (está en el código o en la Academy). Después,
 - Estado estable: π = π · P, que dice a dónde «acaba» llegando un tema.
 - `calibrate`, por su nombre, debe estimar P con el historial de `alertas.jsonl`. **Falta confirmarlo en el código.**
 
-### 6.3 Anomalías y riesgo
+### 7.3 Anomalías y riesgo
 
 **Rareza (puntuación z):** z = (x − μ) / σ.
 - μ = promedio, σ = desviación estándar.
@@ -431,7 +468,7 @@ Primero lo que TLAMA ya calcula (está en el código o en la Academy). Después,
 - Costo por unidad = monto del contrato / unidades atendidas. Ejemplo: INESI → ≈ $6,000–6,750 por niño. Esta cuenta tumbó el «304 veces».
 - Cobertura documental = contratos citados que sí están publicados / contratos citados. Ejemplo: SIMAPAG, con 24 facturas sin su contrato.
 
-### 6.4 Indicadores estándar que conviene sumar (sugeridos, aún no están en TLAMA)
+### 7.4 Indicadores estándar que conviene sumar (sugeridos, aún no están en TLAMA)
 Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la IACC:
 - **% adjudicación directa** por ente = monto adjudicado directo / monto total.
 - **Licitante único** = licitaciones con una sola oferta / licitaciones.
@@ -443,7 +480,7 @@ Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la
 
 ---
 
-## 7. Proceso de punta a punta
+## 8. Proceso de punta a punta
 
 **A. Radio (24 h):**
 1. `tlama-radio` graba 27 emisoras en segmentos.
@@ -474,7 +511,7 @@ Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la
 **D. Investigación → nota:**
 1. **Pregunta:** un caso del tablero de riesgos, una alerta o un aporte del Foro.
 2. **Cruce de 10 pasos** (4.2): grafo, k = 2 e intermediarios.
-3. **Cuentas** (sección 6): proporciones y puntuación z.
+3. **Cuentas** (sección 7): proporciones y puntuación z.
 4. **Clasificación** de cada dato en V / NV / I, con su fuente.
 5. **Hueco de información:** se pide por la PNT y se espera la respuesta.
 6. **Borrador** con hechos, inconsistencias y preguntas, nunca con conclusiones penales.
@@ -491,7 +528,7 @@ Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la
 
 ---
 
-## 8. Qué funciona, qué falla y qué depende de ti
+## 9. Qué funciona, qué falla y qué depende de ti
 
 **Funciona:**
 - Radio 24 h con alertas verificadas: 10 o más al día.
@@ -531,7 +568,7 @@ Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la
 
 ---
 
-## 9. Consejos (con franqueza, antes de enseñárselo a expertos de la IACC)
+## 10. Consejos (con franqueza, antes de enseñárselo a expertos de la IACC)
 
 **Lo más fuerte de TLAMA:**
 - Radio y TV locales transcritas al minuto, con alerta por WhatsApp. Casi nadie lo tiene.
@@ -575,7 +612,7 @@ Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la
 - Sigue sin mostrar datos de particulares.
 
 **Consejos sobre las fórmulas:**
-- Publica la tabla de reglas R1–R13 y los indicadores de 6.4. Es lo que más credibilidad da ante OCCRP y C4ADS.
+- Publica la tabla de reglas R1–R13 y los indicadores de 7.4. Es lo que más credibilidad da ante OCCRP y C4ADS.
 - Presenta el SIPOT como la fuente, no CompraNet ni la ASF.
 
 **Para la reunión de hoy y mañana:**
