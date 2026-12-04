@@ -387,7 +387,11 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
 > **Cómo fue la asesoría:**
 > - Le compartimos el proyecto por correo, sin esperar respuesta.
 > - Ella contestó y nos asesoró por esa vía.
+> - Aplicamos sus recomendaciones de inmediato.
+> - Nos expresó su deseo de que el método se pueda aplicar en América Latina.
 > - Fue un intercambio informal por correo; no hay convenio ni nombramiento.
+>
+> **Falta anotar** qué recomendó exactamente y qué cambió en TLAMA por cada recomendación. Un experto lo va a preguntar. Ejemplo de formato: «Recomendó X → lo aplicamos en el módulo o la página Y el día Z».
 - **Quién es:**
   - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
   - Dirige el centro CASOS (Computational Analysis of Social and Organizational Systems) y el centro IDeaS (Informed Democracy and Social-cybersecurity).
@@ -398,7 +402,7 @@ Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de dic
   - Los módulos de grupos de Facebook, bots, olas y difusión corresponden a la ciberseguridad social.
   - Su asesoría le da al método un respaldo académico verificable.
 - **Cómo presentarlo en la IACC:**
-  - «TLAMA adapta métodos de análisis dinámico de redes (McCulloh y Carley, Carnegie Mellon) a la vigilancia del dinero público y de los medios en México. Compartimos el proyecto con la Dra. Kathleen M. Carley y recibimos su retroalimentación por correo.»
+  - «TLAMA adapta métodos de análisis dinámico de redes (McCulloh y Carley, Carnegie Mellon) a la vigilancia del dinero público y de los medios en México. Compartimos el proyecto con la Dra. Kathleen M. Carley, recibimos su retroalimentación por correo y aplicamos sus recomendaciones de inmediato. Ella expresó su deseo de que el método pueda aplicarse en América Latina, y por eso venimos a la IACC: a buscar aliados en otros países.»
   - Es más preciso decir «retroalimentación» o «comentarios» que «asesora oficial». Un experto puede preguntarle a ella directamente, y conviene que la descripción coincida con lo que ella diría.
   - Lleva impreso el correo de su respuesta, por si alguien lo pide.
   - Antes de usar su nombre en público, en el sitio o en los correos, escríbele para pedirle permiso de mencionarla y agradecerle.
