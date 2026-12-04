@@ -421,9 +421,10 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 > Además, abrió la puerta: nos pidió una descripción de los datos y que sigamos en comunicación.
 >
 > **Lo que aplicamos de inmediato:**
-> - Recomendó dividir las notas por tema → lo aplicamos en [módulo o página, por anotar] el [fecha, por anotar]. Ahora la difusión (Markov), las olas (puntuación z) y las centralidades se calculan por tema y no sobre todo junto.
+> - Recomendó dividir las notas por tema → lo aplicamos en [módulo o página, por anotar] el [fecha, por anotar].
 > - Su pregunta sobre la IA → **rechazamos que una IA haga lo que se evalúa.** Toda prueba lleva «No lo hizo una IA». Usamos IA como herramienta (transcripción, Otito), nunca para razonar ni concluir por la persona.
-- Su invitación a mandarle una descripción de los datos → [por anotar si ya se la enviamos].
+> - Su invitación a mandarle una descripción de los datos → [por anotar si ya se la enviamos].
+
 - **Quién es:**
   - Profesora de Ciencias de la Computación en Carnegie Mellon (Software and Societal Systems Department).
   - Dirige el centro CASOS (Computational Analysis of Social and Organizational Systems) y el centro IDeaS (Informed Democracy and Social-cybersecurity).
