@@ -5,9 +5,7 @@ Corte: 4 de diciembre de 2026. Versión del sitio: 2.1.0.
 Fuentes:
 - Lo que hoy se ve en tlama.app: inicio, módulos, cómo funciona, seguridad, confidencialidad, foro, academia y las notas 103 y 107.
 - Los archivos del repositorio: el expediente SIMAPAG y los borradores de solicitudes a la PNT.
-- Los nombres de servicios y archivos del servidor que aparecieron en sesiones anteriores.
-
-Falta el inventario interno detallado (cada base de datos, tamaños, frecuencia de actualización y el método de cruce paso a paso). Se lo pedí a la sesión "TLAMA servidor" y lo agrego en la parte 4 cuando responda.
+- El inventario interno de la sesión «TLAMA servidor» (4-dic, 17:30, solo lectura, sin llaves ni contraseñas): `D:\TLAMA\trabajo\COORDINACION\INVENTARIO_TLAMA.md`.
 
 ---
 
@@ -175,59 +173,365 @@ Muro, alertas, buzón, reportes, mapa completo con capas reales, fichas, predicc
 
 ---
 
-## 3. Lo que corre en el servidor (según sesiones anteriores)
+## 3. El servidor por dentro
 
-| Pieza | Qué es |
-|---|---|
-| `tlama-portal` | El sitio y el portal de clientes. |
-| `tlama-alertas` | Motor de alertas: WhatsApp "TLAMA Avisos". Envía la plantilla `tlama_timbre_alerta` fuera de la ventana de 24 h y guarda en `alertas_en_cola` de `destinatarios.json` lo que no puede salir. |
-| `tlama-radio` | Captura y transcripción de radio y TV. Base: `/srv/tlama/radio_datos/radio_vivo.sqlite` (hora, emisora, texto). |
-| `tlama-sandbox` y `tlama-opensandbox` | Entornos de trabajo y pruebas. |
-| Visor | Herramienta interna (`/srv/tlama/visor`). |
-| Cola de trabajo | `/srv/tlama/datos/cola` (y `_hechas`), `estado.json`, `obrero.log` y `radio_mega_manifiesto.tsv` (lista maestra de emisoras). |
-| Coordinación | `/srv/tlama/pc/trabajo/COORDINACION/BUZON.md`: tareas entre sesiones y la bitácora del servidor. |
-| Correo | contacto@tlama.app en Zoho, hoy bloqueado por límite de envío. |
+Servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Estado al 4 de diciembre, 17:30, según el inventario de solo lectura de la sesión del servidor. No incluye ninguna llave ni contraseña.
 
-**Tareas programadas de la PC:** están suspendidas mientras la PC está apagada.
-- Red de corresponsales.
-- Notas diarias.
-- Fanpage.
-- SEO diario y SEO de notas viejas.
-- Comentarios.
-- Envíos a grupos de Facebook.
-- Rastreador de programas.
-- Columna invitada.
+### 3.1 Servicios siempre encendidos
+| Servicio | Qué hace | Estado 4-dic |
+|---|---|---|
+| `tlama-portal` | El sitio tlama.app (`sitio/servidor.py`) | Arriba. `generar()` rehace el tablero cada 30 s y ocupa ~1 núcleo. Tras un reinicio, el tablero tarda ~25 min. |
+| `tlama-radio` | Graba 27 emisoras, transcribe, detecta menciones y spots, y coteja con la pauta | Arriba, con ~4–5 núcleos. En horario de noticieros no alcanza a transcribir todo. |
+| `tlama-alertas` | Feeds y sitemaps de medios, palabras clave, tono, olas y tareas diarias | Arriba. El envío automático está apagado: las alertas las verifica y manda la sesión «Alertas WhatsApp». |
+| `tlama-sandbox` / `tlama-opensandbox` | Pruebas aisladas antes de producción | Arriba (solo local). |
+| `tlama-syncthing` | Sincroniza `/srv/tlama/pc` con `D:\TLAMA` de la PC | Arriba. |
+| `tlama-claude-rc` | Remote Control de las sesiones de Claude | Arriba. |
+
+### 3.2 Servicios pausados
+- `tlama-tv-captura`, `tv-diferido` y `av`: TV 24 h, transcripción diferida y capturas para el muro. Los pausaste el 1-dic (orden W03): primero radio, luego medios digitales.
+
+### 3.3 Tareas periódicas
+- **Operación:**
+  - `tlama-cola` ejecuta las órdenes de `trabajo/_servidor/ordenes/`. Prefijos: S = servidor, W = Alertas, M = Matriz.
+  - `tlama-obrero` descarga de portales públicos.
+  - `tlama-vigia` revisa, repara y avisa.
+  - `tlama-estado` genera el parte de estado.
+  - `tlama-guardian-disco` y `tlama-tamanos-disco` vigilan el disco.
+- **Medios:**
+  - `tlama-notas-web` y `notas-web-recolectar` traen notas digitales.
+  - `tlama-radio-madrugada` retranscribe lo que se saltó de día.
+  - `tlama-radio-unidades` corta la radio en programa o comercial.
+- **Respaldo a MEGA:**
+  - `tlama-radio-mega` sube el audio de más de 36 h, lo verifica y libera disco.
+  - `tlama-tv-mega` sube los clips de TV.
+  - `tlama-crudo-mega` sube los documentos crudos.
+  - `tlama-respaldo` y `tlama-respaldos-mega` hacen el respaldo diario, con 14 días de historial.
+- **Apagado:** `tlama-r2`. Ya no se respalda en Cloudflare R2; borrar lo que queda allá es tu decisión #14.
+
+### 3.4 Motor (`engine/tlama_engine`), módulo por módulo
+- **Radio y TV:**
+  - `radio_vivo`: graba en segmentos, transcribe sin parar a SQLite, detecta spots de entes y funcionarios, y los coteja con la pauta y los contratos.
+  - `tv_vivo`, `tv_unidades`, `radio_unidades`, `monitor_av` y `programacion`: captura, corte por programa o comercial, y ventanas por cliente.
+- **Alertas:**
+  - `alertas`: palabras clave, tono del titular, copias de boletín, olas y tareas diarias.
+  - `notificar`: decide la urgencia y envía por SMTP, WhatsApp (Twilio, Cloud API o CallMeBot) o webhook. Arranca en modo «simulado».
+  - `notificaciones`: avisos de la cola por Telegram, CallMeBot y SMTP.
+- **Redes y relaciones:**
+  - `arboles`: grafo persona–empresa–ente.
+  - `arboles_sipot`: normaliza los Excel del SIPOT a JSONL.
+  - `kbetweenness`: intermediación con caminos de hasta 2 saltos.
+  - `socios`, `red_proveedores` y `domicilios`: representantes, redes y domicilios compartidos. Las personas físicas nunca se muestran.
+- **Riesgo y legal:**
+  - `riesgos_publicos`: reglas objetivas de riesgo.
+  - `cobertura_riesgos`: qué publicaron los medios de cada caso de riesgo alto.
+  - `legal_cruce`: cruce de sanciones con el S3 de la PDN, el SAT, el INE y el TEEG.
+  - `legal_monitor`: sigue lo publicado sobre un expediente o un nombre.
+  - `listas_sat`: cruce por RFC contra las listas 69, 69-B y 69-B Bis.
+- **Empresas:** `denue` (INEGI), `profeco` y `marcas_impi`.
+- **Pauta:** `pauta_pnt`, `pauta_banners`, `pauta_monitoreos` y `anunciantes`.
+- **Documentos:**
+  - `forense_pdf`: autoría y metadatos de los PDF.
+  - `ocr_contratos`, `notarios_motor` y `afianzadoras_motor`: OCR de contratos, actos notariales y fianzas.
+  - `testigos`, `volumen_testigo`, `conciliacion` y `precios`: fotos testigo, volúmenes y precios.
+- **Medios y actores:**
+  - `linea_editorial`: temas por redactor desde 2018.
+  - `muletillas`, `notas_web`, `medios_universo` y `nacionales_gto`.
+  - `legisladores`, `congreso_gto` y `congreso_servidores`.
+  - `declaraciones_3de3`, `perfil_publico` y `perfil_persona`.
+- **Matemática:**
+  - `graph`, `advanced`, `diffusion` y `calibrate`: centralidades, Markov y difusión.
+  - `agenda`, `tendencias`, `atencion` y `emision`: anticipación.
+- **Otras capas:**
+  - `bardas`, `bardas_padron`, `banners_historial`, `espacios_publicitarios`, `grupos_facebook` y `dominios_web`.
+  - `descarga_masiva`, `agentes_*` y `pntrampas_estrategias`: extracción masiva y manejo de los bloqueos de la PNT.
+
+### 3.5 Las 70 páginas internas de tlama.app
+- **Monitoreo de medios:**
+  - medios, medios_web, directorio_medios, mi-monitoreo y mi-perfil;
+  - señales en vivo, senales-muro, muro y muro-tv-preview;
+  - avisos, alcance-notas, muletillas, comunicacion (pauta oficial), espacios y metadatos;
+  - conductas y perfil-publico de funcionarios;
+  - autoridades, diputados-locales, legisladores y portada.
+- **Contratos y riesgos:**
+  - riesgos, tarifas_riesgos, reservados, afianzadoras, notarios y marcas;
+  - pntrampas y solicitudes-pnt;
+  - informe (solo Dirección) y compartidos (con contraseña);
+  - rea, carpeta y documentos.
+- **Legal:**
+  - legal (expedientes, cruce nacional, padrón INE y TEEG);
+  - privacidad, términos y confidencialidad;
+  - convenio con e.firma, firmas, verificar y seguridad.
+- **Foro:** foro, foro-crear (con aportes anónimos), editor, revisión, encuestas y contacto.
+- **Cuentas:**
+  - index (tablero), cuentas, mi-cuenta, mi-ambito y recuperar;
+  - planes, modulos y creditos;
+  - pendientes, estado-sistema y cola;
+  - tlamacoin («Próximamente»).
+- **TlamaLEAKS:** archivo público de colecciones verificadas, con su editor.
+- **Academia:** academia, libreria, como-funciona, autoevaluacion e inventario-caracter (coaching, solo Dirección).
+- **Mapa:** mapa de capas, arboles (solo Dirección) y red («Mi red»).
+- **Otito:** no tiene página propia. Es un widget dentro de las páginas (rutas `/api/otito`, `/api/otito/buscar` y `/api/otito/historial`).
+- **App móvil:** hecha con Capacitor para iOS, Android y Huawei. Espera las cuentas de desarrollador.
 
 ---
 
 ## 4. Bases de datos y cómo cruzamos
 
-> El detalle interno (cada base, tamaño, frecuencia y paso a paso) está pendiente de la respuesta de la sesión "TLAMA servidor". Lo de abajo sale de las notas publicadas y del expediente SIMAPAG.
+### 4.1 Bases de datos (en `/srv/tlama/datos`, salvo que se indique otra ruta)
+| Base | Tamaño | Qué es | Fuente | Actualización |
+|---|---|---|---|---|
+| `crudo/` | 82 GB (+45 GB en MEGA) | Documentos originales | Portales de entes y SIPOT | Cada 3 h |
+| `radio_datos/radio_vivo.sqlite` | 563 MB | Segmentos, transcripciones y detecciones | 27 emisoras | Continuo |
+| `radio/programas/` | ~15 GB | Audio, ficha y transcripción por programa | Radio | Continuo; lo de más de 36 h pasa a MEGA |
+| `tv_datos/` | 12 GB | Grabaciones y `tv_vivo.sqlite` | TV | Pausado |
+| `notas_firmas.sqlite` | 524 MB | Notas digitales y firmas | Sitios de medios | Diario |
+| `contratos_publicos.json` | ~204–214 MB | Contratos | SIPOT fr. XXVIII (CompraNet aparte, en el grafo) | Por carga |
+| `concesiones.json` | ~288–301 MB | Concesiones, convenios y permisos | SIPOT fr. XXVII (no del IFT) | Por carga |
+| `padron_contratistas.json` | 111 MB | Padrón de proveedores | SIPOT fr. XXXII | Por carga |
+| `pauta_pnt.json` | 8 MB | Pauta oficial y quién factura | SIPOT fr. XXIII-B | Por carga |
+| `programas_sociales.json` | 5 MB | Programas (solo conteos) | SIPOT fr. XV-A y XV-B | Por carga |
+| `auditorias.json` | 4 MB | Resultados de auditorías | SIPOT fr. XXIV (sin cruce con ASF o ASEG) | Por carga |
+| `legisladores.json` | 85 MB | Diputados y senadores | SITL, Senado y DOF | Por corrida |
+| `marcas_impi.json` | 10 MB | Marcas | MARCia del IMPI | Diario |
+| `profeco_buro.json` | 14 MB | Quejas | Buró Comercial de PROFECO | Por corrida |
+| `denue_empresas.json` | 4 MB | Giro, tamaño y ubicación | API del DENUE/INEGI | Por corrida |
+| `documentos_forense.json` | 87 MB | Metadatos y autoría de los PDF | Los PDF del gasto | Por corrida |
+| `riesgos.json` + resúmenes | 42 + 26 MB | Puntos de revisión | Calculados (ver 6.3) | Diario |
+| `arboles_grafo.json` | 74 MB | Grafo persona–empresa–ente | Todo lo anterior + nómina y directorio (fr. VII y VIII) + casos curados | Por corrida |
+| `arboles_k2.json` | — | Intermediarios (k = 2) | Calculado del grafo | Por corrida |
+| `linea_editorial.json` | 5 MB | Temas y actores por redactor desde 2018 | API de WordPress y RSS | Diario |
+| `alertas.jsonl` / `notificaciones.jsonl` | 213 / 181 MB | Historial de alertas y avisos | Motor | Continuo |
+| `estado.json` | 46 MB | Estado del motor de alertas | — | Continuo |
+| Manifiestos `*_mega_manifiesto.tsv` | — | Qué se subió a MEGA y a qué ruta | — | En cada vuelta |
+| Respaldos | ~17 GB/día | Servidor + PC | MEGA, 14 días | Diario |
 
-**Fuentes públicas que usan las investigaciones:**
-- Contratos: CompraNet / ComprasMX, portales de transparencia municipales (transparencialeon.gob.mx), SIPOT y la Plataforma Nacional de Transparencia.
-- Nóminas y honorarios del Congreso de Guanajuato, y gastos de representación.
-- Actas de cabildo y de consejos (votaciones y recusaciones).
-- Dictámenes de auditoría: ASEG, auditores externos e ISSEG, incluso versiones viejas en web.archive.org.
-- RFC y fecha de constitución de empresas; DOF; normatividad estatal y municipal.
-- Prensa, como POPLab, Periódico AM y Arnoldo Cuéllar.
-- Publicaciones públicas en Facebook; Plataforma Digital Guanajuato (S5).
+**Otras fuentes:**
+- Listas del SAT (69, 69-B y 69-B Bis): el código está listo, pero nunca se ha corrido completo.
+- S3 de la PDN, INE y TEEG: entran por `legal_cruce`.
+- PNT: se consulta por solicitudes. De la serie SOL-PF van 145 de 385 enviadas.
 
-**El cruce, en la práctica:**
-1. **Persona ↔ cargo ↔ fechas:** cuándo fue síndico, diputado o consejero.
-2. **Empresa ↔ dueños o socios ↔ parientes:** RFC, fecha de alta y apellidos.
-3. **Empresa ↔ contratos:** monto, fecha, tipo de procedimiento (adjudicación directa o licitación) y número de competidores.
-4. **Contrato ↔ decisión:** quién votó o aprobó, y si se recusó.
-5. **Línea de tiempo:** se buscan contratos firmados antes de que exista la empresa, cambios de reglas o ampliaciones sin nueva licitación.
-6. **Precio ↔ referencia de mercado:** sobreprecio.
-7. **Medios ↔ pauta:** quién paga a qué medio. Eso se cruza con lo que dice el medio, sacado de radio, TV y notas.
-8. **Red:** un grafo de personas, empresas, cargos y medios para ver quién conecta a quién. Es lo que enseña la Academy.
+**Corrección importante:** contratos y auditorías salen del SIPOT, no de CompraNet ni de la ASF. Las concesiones tampoco vienen del IFT. Hay que decirlo así cuando se presente.
 
-**Etiquetas de confianza** (las usa el expediente SIMAPAG y conviene usarlas en todo): **[OFICIAL]**, **[PRENSA]**, **[SIN VERIFICAR]** y **[CÁLCULO]**, con la advertencia "nada de esto prueba corrupción".
+### 4.2 Cómo cruzamos: los 10 pasos reales
+1. **Carga y limpieza:**
+   - Formatos del SIPOT por fracción: XXVIII contratos, XXXII padrón, XXVII concesiones, XXIII-B pauta, XXIV auditorías, VII y VIII directorio y nómina.
+   - Cada folio cuenta una sola vez aunque se repita en varios trimestres.
+   - Se unifican los entes duplicados: 318 quedan en 235.
+2. **Reglas de riesgo objetivas:** cada hallazgo es un «punto de revisión» con su fuente. Nunca se afirma corrupción.
+3. **RFC exacto como llave firme (V):**
+   - Se cruza contra el SAT, el S3 de la PDN y el padrón.
+   - Un nombre completo igual es solo «posible homónimo» (NV).
+   - Los nombres de dos palabras no se cruzan.
+4. **Razón social normalizada** con la misma función `clave()` para IMPI, PROFECO y DENUE, solo con personas morales. Si solo coincide el nombre comercial o una persona física, queda NV y no es hallazgo.
+5. **Socios y domicilios:** del padrón XXXII salen tres cruces:
+   - una persona que representa a dos o más proveedores;
+   - empresas con el mismo domicilio fiscal (de personas físicas solo se guarda un hash);
+   - representantes que coinciden con una autoridad, un periodista o un proveedor.
+6. **Grafo de Árboles:**
+   - Nodos: persona, empresa y ente.
+   - Aristas: cargo, contrato, padrón, representa, notario, cotitular de marca, coaparición y casos curados.
+   - Cada arista lleva su certeza: **D** documento, **N** nota, **F** dicho de Dirección, **I** inferencia o **P** pista.
+7. **Apellidos = pista, nunca parentesco:**
+   - Tipos: mismo nombre, misma grafía, dos apellidos, apellido paterno y apellido cruzado.
+   - Con apellidos comunes, la pista solo queda si además coincide el municipio o el ente.
+   - Los parentescos por matrimonio solo entran en los casos curados y verificados por Dirección.
+8. **Intermediarios:** se calculan con k-betweenness (k = 2) y se guardan en `arboles_k2.json` (fórmula en 6.1).
+9. **Medios y pauta:**
+   - La fr. XXIII-B dice quién cobra pauta.
+   - `radio_vivo` coteja cada spot con la pauta y los contratos.
+   - `cobertura_riesgos` busca quién publicó sobre cada proveedor de riesgo alto.
+   - `forense_pdf` marca cuando el autor del PDF oficial es el propio proveedor, o cuando un mismo autor aparece en varios entes.
+10. **Verificación:**
+    - Todo lleva etiqueta **V** (verificado), **NV** (no verificado) o **I** (inferencia), y su fuente.
+    - No se guardan RFC ni domicilios de personas físicas.
+    - Lo que falta se pide por la PNT.
+
+**Etiquetas públicas** (como en el expediente SIMAPAG): [OFICIAL], [PRENSA], [SIN VERIFICAR] y [CÁLCULO], con la advertencia «nada de esto prueba corrupción». Equivalen a V / N / NV / cálculo.
 
 ---
 
-## 5. Consejos (con franqueza, antes de enseñárselo a expertos de la IACC)
+## 5. Casos en curso (indicios, no conclusiones)
+
+| Caso | Qué hay con fuente | Qué NO está probado |
+|---|---|---|
+| **Abugaber / INESI** (IMSS, guarderías) | Contratos de Operadora Poliforum ($14.5 M, entes de León) y del Festival del Globo (SECTUR, $11.14 M). Licitación IMSS LA-50-GYR-050GYR027-N-167-2025: mínimo $17.55 M y máximo $43.88 M sin IVA. | No hay PDF primario del contrato IMSS, solo una transcripción. La línea de tiempo (consejero 2021, acuerdo del 25-abr-2023, empresa 3 días después) no tiene documento. No hay prueba de parentesco ni el acta del Consejo. **La cifra de «304 veces más cara» no se sostiene:** salen unos $6,000–6,750 por niño. Las solicitudes PNT no se han enviado. |
+| **Yulma Rocha / MC** | En el 1T-2026, MC publicó a quién pagó solo el 46 % de lo facturado ($1.21 M de $2.61 M). En el 1T-2025 no publicó a ningún proveedor. Personal de su oficina legislativa entró a la nómina del partido en 2026. | Ningún documento lleva su firma y no hay prueba de que el dinero regresara a ella. Como diputada (2021–2024, $2.59 M auditados) no tuvo observaciones. |
+| **Ramos Sotomayor** (Morena, Distrito 12) | Comprobó $1,296,938.52; el 50.7 % fue a honorarios de una sola persona. La propaganda subió tras anunciar su aspiración. Faltan comprobantes por $79–92 mil en los anexos. | No hay «tickets editados». El título de la nota 101 ya se corrigió. |
+| **Sánchez Castellanos** | Presidente del CCE León (2017) y representante del CCE en el comité técnico de FIDESSEG (acta del 31-oct-2019). Una columna lo menciona para MC León. | No tiene expediente propio, solo aristas en el grafo. |
+| **Feria de León** | El ente Feria tiene 4 alertas y Explora 16. Hay 782 registros en otros entes (94 contrapartes; 442 sin documentar) y adjudicaciones directas firmadas por el director general. | El posible vínculo familiar se basa en redes sociales y toca a particulares: **no se publica**. |
+| **SIMAPAG** | Muestra de 518 archivos con 57 contratos de comunicación por $4.86 M (2021–2026). Ninguno cita procedimiento de contratación. Falta 2023 y hay 24 facturas que citan contratos no publicados. Un prestador del Plan de Medios 2026 también es proveedor de MC. | Es una muestra, no el universo. El portal no responde desde el 24-nov. |
+
+---
+
+## 6. Fórmulas
+
+Primero lo que TLAMA ya calcula (está en el código o en la Academy). Después, en 6.4, indicadores estándar que **todavía no están** y conviene sumar.
+
+### 6.1 Redes (módulos `graph`, `advanced` y `kbetweenness`, y Etapa 1 de la Academy)
+
+**Matriz de adyacencia.** Para *n* nodos, A es una tabla de n × n:
+- A[i][j] = 1 si *i* menciona a *j*, le contrata o lo representa; si no, 0.
+- La diagonal es 0.
+- En una red con peso, A[i][j] = número de veces o monto.
+- En una red no dirigida, A[i][j] = A[j][i].
+
+**Producto matriz × vector** (Etapa 0): (A·x)[i] = Σⱼ A[i][j] · x[j]. Ejemplo: si x = «quién ya habló del tema», A·x cuenta a cuántos que ya hablaron está conectado cada nodo.
+
+**Grado:**
+- Grado de salida de i = Σⱼ A[i][j] (suma de su fila): a cuántos menciona o contrata.
+- Grado de entrada de i = Σⱼ A[j][i] (suma de su columna): cuántos lo mencionan.
+- Grado normalizado = grado / (n − 1), entre 0 y 1.
+
+**Intermediación (betweenness):** C_B(v) = Σ σ_st(v) / σ_st, sumando sobre todos los pares s ≠ v ≠ t.
+- σ_st = número de caminos más cortos entre s y t.
+- σ_st(v) = cuántos de esos caminos pasan por v.
+- Alto = puente o intermediario.
+
+**k-betweenness con k = 2 (lo que usa TLAMA):** solo cuenta caminos de 2 saltos, s → v → t, cuando s y t no tienen liga directa.
+- Fórmula: C₂(v) = Σ 1 / (A²)[s][t], sumando sobre los pares s < t que cumplen A[s][t] = 0 y A[s][v] = A[v][t] = 1.
+- (A²)[s][t] = Σ_v A[s][v]·A[v][t] = número de vecinos que comparten s y t.
+- Lectura: si un funcionario y una empresa solo se conectan a través de una persona, esa persona suma 1 completo. Si hay 4 intermediarios posibles, cada uno suma ¼.
+- Por qué k = 2: es barato de calcular en un grafo grande y captura justo el patrón «prestanombres» o «gestor».
+
+**Cercanía (closeness):** C_C(v) = (n − 1) / Σ_u d(v, u), donde d es la distancia en saltos. Alto = llega rápido a todos.
+
+**Vector propio (eigenvector):** se busca x que cumpla A·x = λ·x con el λ más grande.
+- Se calcula con iteración de potencia: x ← A·x / ‖A·x‖, repetido hasta que no cambia.
+- Alto = está conectado con otros nodos importantes.
+
+**Estructura:**
+- Densidad: D = E / (n(n − 1)/2) en red no dirigida, o D = E / (n(n − 1)) en red dirigida, donde E es el número de aristas.
+- Componentes: grupos que se alcanzan entre sí.
+- Camarillas: grupos donde todos están ligados con todos.
+- Agujero estructural: un nodo que es el único puente entre dos grupos (alta intermediación con baja densidad local).
+
+### 6.2 Difusión y anticipación (módulos `diffusion` y `calibrate`, y clase 4)
+
+**Cadena de Markov.** Estados: X, Facebook, radio, TV, prensa, etc.
+- Matriz de transición: P[i][j] = (veces que un tema pasó de i a j) / (veces que salió de i). Cada fila suma 1.
+- Estado de mañana = estado de hoy × P, es decir p(t+1) = p(t) · P.
+- A k días: p(t+k) = p(t) · Pᵏ.
+- Estado estable: π = π · P, que dice a dónde «acaba» llegando un tema.
+- `calibrate`, por su nombre, debe estimar P con el historial de `alertas.jsonl`. **Falta confirmarlo en el código.**
+
+### 6.3 Anomalías y riesgo
+
+**Rareza (puntuación z):** z = (x − μ) / σ.
+- μ = promedio, σ = desviación estándar.
+- **|z| > 3 = anómalo.** Si la distribución fuera normal, ocurriría menos de 3 veces en 1,000.
+- Se usa para olas de menciones, picos de pauta y montos atípicos.
+
+**Puntos de revisión** (`riesgos_publicos`): son reglas objetivas de sí o no, cada una con su fuente.
+- La única que el inventario nombra es la **R13**, el cruce del SAT.
+- El texto exacto de las demás está en el código y conviene copiarlo a una tabla pública, al estilo «R1 … R13: condición y fuente».
+
+**Proporciones que ya usan los casos:**
+- % publicado = proveedor identificado / total facturado. Ejemplo: MC 1T-2026 → 1.21 / 2.61 = 46 %.
+- Concentración en una persona = monto a esa persona / total. Ejemplo: Ramos Sotomayor → 50.7 %.
+- Costo por unidad = monto del contrato / unidades atendidas. Ejemplo: INESI → ≈ $6,000–6,750 por niño. Esta cuenta tumbó el «304 veces».
+- Cobertura documental = contratos citados que sí están publicados / contratos citados. Ejemplo: SIMAPAG, con 24 facturas sin su contrato.
+
+### 6.4 Indicadores estándar que conviene sumar (sugeridos, aún no están en TLAMA)
+Son los que usan OCCRP, Opentender y el IMCO, y darían credibilidad frente a la IACC:
+- **% adjudicación directa** por ente = monto adjudicado directo / monto total.
+- **Licitante único** = licitaciones con una sola oferta / licitaciones.
+- **Concentración (HHI)** = Σ (participación de cada proveedor en %)². Arriba de 2,500 es mercado muy concentrado.
+- **Sobreprecio** = (precio pagado − mediana de referencia) / mediana de referencia.
+- **Empresa recién creada** = días entre la constitución y el primer contrato. Menos de 365 es señal.
+- **Fraccionamiento:** varios contratos al mismo proveedor, en pocos días, cada uno justo debajo del monto que obliga a licitar.
+- **Índice de bandera roja** = Σ (peso de cada regla × 1 si se cumple). Los pesos se publican y se dice que es un índice de revisión, no de culpa.
+
+---
+
+## 7. Proceso de punta a punta
+
+**A. Radio (24 h):**
+1. `tlama-radio` graba 27 emisoras en segmentos.
+2. Transcribe a `radio_vivo.sqlite`.
+3. Detecta menciones de clientes, funcionarios y entes, y los spots oficiales.
+4. Coteja cada spot con la pauta (fr. XXIII-B) y los contratos.
+5. Genera la alerta.
+6. La sesión «Alertas WhatsApp» la verifica a mano.
+7. Sale por «TLAMA Avisos» (Bird). Fuera de la ventana de 24 h, solo como plantilla.
+8. En la noche: `radio-madrugada` retranscribe lo que se saltó, `radio-unidades` corta en programa o comercial, y a las 2 am sale el reporte de comerciales.
+9. Lo de más de 36 h se sube a MEGA y se libera el disco.
+
+**B. Medios digitales:**
+1. `tlama-alertas` lee los feeds y sitemaps.
+2. Aplica palabras clave, tono del titular, detección de copias de boletín y olas (puntuación z).
+3. Guarda en `alertas.jsonl`.
+4. `notificar` decide la urgencia.
+5. Las alertas se verifican y se envían. Hoy el envío automático está apagado.
+
+**C. Datos públicos y riesgo:**
+1. `tlama-obrero` descarga de los portales a `crudo/` cada 3 h.
+2. Se normaliza el SIPOT por fracción (paso 1 del cruce).
+3. `riesgos_publicos` aplica las reglas y genera `riesgos.json`.
+4. `cobertura_riesgos` mira qué dijeron los medios.
+5. Todo se publica en la página riesgos del portal.
+6. El crudo sube a MEGA.
+
+**D. Investigación → nota:**
+1. **Pregunta:** un caso del tablero de riesgos, una alerta o un aporte del Foro.
+2. **Cruce de 10 pasos** (4.2): grafo, k = 2 e intermediarios.
+3. **Cuentas** (sección 6): proporciones y puntuación z.
+4. **Clasificación** de cada dato en V / NV / I, con su fuente.
+5. **Hueco de información:** se pide por la PNT y se espera la respuesta.
+6. **Borrador** con hechos, inconsistencias y preguntas, nunca con conclusiones penales.
+7. **Derecho de réplica** a la persona señalada.
+8. **Revisión legal.**
+9. **Publicar** en el Foro o en TlamaLEAKS.
+10. **Corregir en público** si algo falla (como ya se hizo con la nota 101).
+
+**E. Operación y respaldo:**
+- La cola recibe órdenes (S, W, M) y las ejecuta.
+- `vigia` revisa, repara y avisa.
+- Los guardianes del disco pausan las descargas si quedan menos de 25–40 GB.
+- Respaldo diario a MEGA con 14 días de historial.
+
+---
+
+## 8. Qué funciona, qué falla y qué depende de ti
+
+**Funciona:**
+- Radio 24 h con alertas verificadas: 10 o más al día.
+- Todo se respalda en MEGA con verificación: 45 GB de crudo, 1,500 audios y respaldos diarios. El aviso de «fallido» era un detalle del script y ya se corrigió.
+- El disco está estable, con ~77 GB libres.
+- La coordinación entre sesiones funciona.
+- El bloqueo de Zoho no lo causó el servidor.
+
+**Falla o limita:**
+- **CPU:** la radio no alcanza en horario de noticieros. Toca menos emisoras o más servidor (#17/#18).
+- **Reinicios:** las actualizaciones automáticas reinician todo (dos veces el 3-dic). El arreglo S26 espera tu «sí» (#24).
+- **WhatsApp:** si no contestas en 24 h, las alertas se quedan en cola (#27). La sesión de Alertas cayó el 3-dic, de 19:22 a 06:05.
+- **Llaves y lectura:**
+  - La llave de Firecrawl del servidor no es válida, y eso frena la parte del Senado.
+  - Patentscope responde 403.
+  - La PNT bloquea la lectura automatizada.
+- **Pendientes técnicos:**
+  - Las listas del SAT nunca se han corrido completas.
+  - La e.firma no valida la cadena del SAT ni la revocación (OCSP).
+  - Faltan Turnstile y clamav en el Foro, y la regla CSP `img-src` en /comunicacion.
+  - El tablero tarda ~25 min en volver tras un reinicio.
+  - La app móvil no compila por falta de memoria.
+- **Regresión:** un despliegue borró la liga compartida de Ramos Sotomayor y la casilla de llave de /avisos.
+
+**Decisiones tuyas pendientes:**
+- #14 R2.
+- #17/#18 radio.
+- #22 pista Lohengrin.
+- #24 S26.
+- #25 Zoho.
+- #27 tocar «Ver».
+- #10 enlace del informe de riesgos de León, **que vence el 8-dic**.
+- #6/#7 Amazon y AdSense.
+- Cuentas de desarrollador de la app.
+- Correo a GNI.
+- SOL-PF: faltan 240 solicitudes y dependen de que entres a la PNT.
+
+---
+
+## 9. Consejos (con franqueza, antes de enseñárselo a expertos de la IACC)
 
 **Lo más fuerte de TLAMA:**
 - Radio y TV locales transcritas al minuto, con alerta por WhatsApp. Casi nadie lo tiene.
@@ -262,6 +566,17 @@ Muro, alertas, buzón, reportes, mapa completo con capas reales, fichas, predicc
 7. **Hay dos lemas de cobertura distintos:** "cobertura estatal completa" frente a "hoy: todo Guanajuato". Unifícalos.
 
 8. **Correo:** contacto@tlama.app aparece en todo el sitio y hoy no envía. Pon un aviso temporal o mueve los correos automáticos a ZeptoMail o Bird.
+
+**Consejos de la sesión del servidor:**
+- Decide la capacidad de la radio antes de sumar medios digitales.
+- Aplica S26.
+- Usa no-reply@ para el correo automático y deja contacto@ solo para personas.
+- Pasa cada caso por V/NV y por revisión legal antes de publicarlo.
+- Sigue sin mostrar datos de particulares.
+
+**Consejos sobre las fórmulas:**
+- Publica la tabla de reglas R1–R13 y los indicadores de 6.4. Es lo que más credibilidad da ante OCCRP y C4ADS.
+- Presenta el SIPOT como la fuente, no CompraNet ni la ASF.
 
 **Para la reunión de hoy y mañana:**
 - **Enseña primero:** radio y TV en vivo, el mapa y la Academy. Después, SIMAPAG como ejemplo de método.
