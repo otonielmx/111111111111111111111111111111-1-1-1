@@ -444,7 +444,7 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 
 ## 7. Fórmulas
 
-Primero, lo que ya calculamos (en nuestro código o en la Academy). Después, en 7.4, indicadores estándar que **todavía no tenemos** y vamos a sumar.
+Nuestro motor incluye 25 métodos de redes y estadística: desde la intermediación k = 2 y la difusión de Markov hasta los procesos de Hawkes y la detección de cambio (CUSUM). Aquí explico, primero, los que usamos en el día a día (en nuestro código o en la Academy). Después, en 7.4, indicadores estándar que **todavía no tenemos** y vamos a sumar.
 
 ### 7.1 Redes (módulos `graph`, `advanced` y `kbetweenness`, y Etapa 1 de la Academy)
 
