@@ -403,7 +403,7 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 > >
 > > I would also consider dividing stories by topic and you may find different patterns by topic - e.g. sports coverage often looks different than disaster or politics. Also I would expect that increasingly your reporters are relying on AI LLMs to help write stories and collect information - correct?"
 > >
-> > — Dra. Kathleen M. Carley, correo de un domingo [fecha exacta por anotar]
+> > — Dra. Kathleen M. Carley, correo del domingo 15 de noviembre de 2026
 >
 > **Traducción:**
 >
@@ -421,6 +421,7 @@ Tenemos un servidor Vultr de 8 núcleos, 16 GB de RAM y 281 GB de disco. Este es
 > Además, abrió la puerta: nos pidió una descripción de los datos y que sigamos en comunicación.
 >
 > **Lo que aplicamos de inmediato:**
+> - Sugirió la intermediación a dos pasos (k = 2) → la aplicamos en `kbetweenness.py`, `red.html` y `arboles.html`. Funciona desde el 30 de noviembre de 2026 (`arboles_k2.json`).
 > - Recomendó dividir las notas por tema → lo aplicamos en [módulo o página, por anotar] el [fecha, por anotar].
 > - Su pregunta sobre la IA → **rechazamos que una IA haga lo que se evalúa.** Toda prueba lleva «No lo hizo una IA». Usamos IA como herramienta (transcripción, Otito), nunca para razonar ni concluir por la persona.
 > - Su invitación a mandarle una descripción de los datos → [por anotar si ya se la enviamos].
