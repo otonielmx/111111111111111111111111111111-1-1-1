@@ -175,6 +175,104 @@ Compras federales: 8 registros de "transporte de gas natural", todos de CENAGAS 
 
 Costo reportado por el agente: unos 300 créditos de Firecrawl (estimado), 243 de ellos en dos PDF de CFEnergía.
 
+## 5 sexies. Mapa de socios (reporte de agente, con 3 datos verificados por mí)
+| Entidad | Relación y activo | Porcentaje y periodo | Confianza |
+|---|---|---|---|
+| TC Energy Corp. (Canadá) | Matriz. En México: TC Energía Mexicana | — | [OFICIAL: informe anual 2025 ante la SEC] |
+| **TGNH** (Transportadora de Gas Natural de la Huasteca) | Dueña de Tamazunchale, Tula–Villa de Reyes, Tuxpan–Tula y Puerta al Sureste | **TC Energy 86.99 %, CFE 13.01 %** desde el 2T-2024. Máximo 15 % y cerca de 35 % en 2055 | [OFICIAL: informe anual 2025] |
+| Infraestructura Marina del Golfo | Gasoducto Sur de Texas–Tuxpan, 770 km, operado por TC | TC 60 %, IEnova (Sempra) 40 % | [OFICIAL] |
+| Energía Occidente de México | Gasoducto Guadalajara–Manzanillo, 313 km | 100 % TC. **Vendido a filiales de ESENTIA Energy Development por 400 millones de dólares**; anuncio del 21-sep-2026, cierre previsto en el 1er semestre de 2027 | [OFICIAL, **verificado**: comunicado de TC Energy] |
+| TransCanada del Bajío | Ducto Salamanca–Aguascalientes | TransCanada 95 %, Corporación GUTSA 5 % (permiso de 1998) | [PRENSA, leída] |
+| Energía Mayakan | Gasoducto de Yucatán | TransCanada y GUTSA ganaron la licitación (1998) | [PRENSA] |
+| **GDF International** (Gaz de France, hoy Engie) | Comprador en 2000 | 67.5 % de Mayakan, **100 % de TransCanada del Bajío**, 50 % de TransNatural y 100 % de TransCanada International (México). Unos 150 millones de dólares por el paquete; efectos al 30-sep-2000 | [PRENSA, **verificado**: NGI, 28-nov-2000] |
+| Bonatti | Constructor de Tuxpan–Tula | — | [SIN VERIFICAR] |
+| Jacobs | Ingeniería de compresión y medición de Tuxpan–Tula (2016) | — | [SIN VERIFICAR] |
+| Allseas | Tendido marino de Puerta al Sureste (2022-2025) | — | [SIN VERIFICAR] |
+| Sindicato de 10 bancos | Crédito de 1,560 millones de dólares a Infraestructura Marina del Golfo (2022) | — | [SIN VERIFICAR] |
+
+**Dato que cambia la lectura de Guanajuato:** cuando TransCanada vendió TransCanada del Bajío en noviembre de 2000, el ducto estaba **en construcción** y se esperaba que operara en el primer semestre de 2001. TransCanada obtuvo el permiso de Salamanca–Aguascalientes pero, según esa nota, no llegó a operarlo. [PRENSA, verificado]
+
+**Personas con cargo documentado**
+- François Poirier: encargado de México de mayo de 2019 a septiembre de 2020; director general de TC Energy desde enero de 2021. [OFICIAL]
+- Jennifer Pierce: al frente de TC Energía México desde mayo de 2021, según nota de 2023. No se confirmó si sigue.
+- Leonardo Robles Castillo: apoderado de TGNH en el aviso del DOF de julio de 2025 y vocero en Milenio en noviembre de 2026. [OFICIAL y PRENSA]
+- Manuel Bartlett: director de la CFE; cuestionó los contratos en 2019, renegoció y anunció la alianza de 2022. [PRENSA]
+- No se identificó a los funcionarios que firmaron los contratos de 2012 a 2016.
+
+**Corporación GUTSA:** Proceso la vincula a Juan Diego Gutiérrez Cortina y reporta cuestionamientos y observaciones de la ASF en la Terminal 2 del aeropuerto de la Ciudad de México; Expansión reporta una inhabilitación de Gutsa Infraestructura. **No se halló vínculo de esas controversias con los ductos de TransCanada**, ni qué pasó con su 5 %. [PRENSA]
+
+## 5 septies. Temas de posible irregularidad
+Regla de lectura: nada de lo siguiente acredita corrupción. Se separa en lo que observó una auditoría, lo que alguien señaló y lo que no tiene desenlace conocido. No se encontró sanción firme ni sentencia contra TC Energy en México.
+
+**A. Observaciones de la Auditoría Superior de la Federación** [OFICIAL según el agente; no las leí yo]
+1. **Auditoría 492-DE, cuenta 2016.** En Tamazunchale–El Sauz la CFE reconoció 242 días de fuerza mayor por hallazgos arqueológicos y pagó 33.2 millones de pesos (2014). En 2016 no se usó el 63.2 % de la capacidad: de 1,729.6 millones pagados, 452.2 millones fueron "costo hundido". 10 recomendaciones y una promoción de responsabilidad administrativa. Sin dato de solventación.
+2. **Auditoría 510-DE, cuenta 2018.** Pagos fijos de la CFE en 2018, en millones de pesos: Tamazunchale–El Sauz 2,098.1; Naranjos–Tamazunchale 1,029.1; **Tula–Villa de Reyes 871.1; Tuxpan–Tula 499.4**; Sur de Texas 18.5. Los tres últimos se pagaron bajo caso fortuito, es decir, **sin que el ducto operara**. La CFE no sustentó el origen de la fuerza mayor en 10 de 19 eventos; ese universo incluye a otras empresas, no solo a TC. La ASF concluyó que la CFE cumplió salvo lo observado.
+3. **Auditoría 502-DE, desempeño 2018.** Documentó fuerza mayor en ductos en construcción por demoras de permisos y del INAH. 19 recomendaciones y solicitud de intervención del órgano interno de control por 4 irregularidades; no está verificado que sean de TC.
+4. **Cuentas 2019 y 2020** (sección 5 quater): depósitos de la CFE en un juzgado civil por 882.5 y 1,026.6 millones de pesos.
+
+**Lectura conjunta [CÁLCULO e interpretación mía]:** Tula–Villa de Reyes debía operar en enero de 2018. En 2018 la CFE pagó 871.1 millones por él sin recibir gas; en 2019 y 2020 dejó de pagar a la empresa y depositó los montos en un juzgado, mientras disputaba los contratos. Eso explica la aparente contradicción anotada en el Estado de México. Falta confirmar con las auditorías a quién se entregó finalmente ese dinero tras la renegociación.
+
+**B. Señalamientos**
+5. **Pagos sin flujo de gas (2019).** Bartlett dijo que la CFE pagó 5,000 millones de pesos a Carso, IEnova y TransCanada sin recibir gas. TransCanada respondió que son previsiones del contrato por fuerza mayor, no multas ni subsidios. [PRENSA]
+6. **Renegociación de agosto de 2019.** El gobierno anunció un ahorro de 4,500 millones de dólares con tres empresas, a cambio de más volumen o plazos más largos. [PRENSA]
+7. **Alianza de 2022.** Consolidó los contratos hasta 2055 y terminó los arbitrajes; se reportó que los contratos nuevos eliminan el arbitraje. No se halló una crítica técnica de fondo; Proceso la describe dentro de un historial "polémico". [PRENSA]
+8. **Sur de Texas, 2021.** Proceso reporta que el gobierno amenazó con revocar la autorización por incumplimiento de cláusulas y que hubo acuerdo. [PRENSA]
+9. **Puerta al Sureste.** CEMDA, Greenpeace y otras organizaciones pidieron en 2022 rechazar el impacto ambiental por presentarse fragmentado y por el riesgo a arrecifes. En 2026 la empresa sostuvo que cumple y que el amparo es infundado. Sin resolución final. [PRENSA]
+10. **Fiscal.** Liquidaciones del SAT de 2014 a 2017 por unos 490 millones de dólares y un acuerdo en abril de 2022. [SIN VERIFICAR]
+
+**C. Adjudicación de los contratos**
+| Ducto | Propuestas | Oferta ganadora | Confianza |
+|---|---|---|---|
+| Tuxpan–Tula (2015) | 5 | 297.2 millones de dólares, 33 % bajo el presupuesto | [PRENSA] |
+| **Tula–Villa de Reyes (abr-2016)** | **3: TransCanada y Enagás válidas; IEnova descalificada** por inconsistencia entre su parte técnica y económica | **336.8 millones de dólares** (valor presente de los cargos de 25 años), 69 % bajo el presupuesto | [PRENSA, **verificado**: El Financiero, 8-abr-2016] |
+| Sur de Texas–Tuxpan (2016) | Una propuesta viable (IEnova–TransCanada); otra versión dice dos participantes | 2,111 millones de dólares | [SIN VERIFICAR] |
+| Tamazunchale–El Sauz (2012) | Sin dato | Licitación LPI-SCPIF-003/11 | [OFICIAL: ASF] |
+
+Dos puntos a revisar, sin conclusión: una oferta 69 % por debajo del presupuesto es inusualmente baja, y en Sur de Texas el descalificado de Tula–Villa de Reyes aparece como socio del ganador en una licitación con una sola propuesta viable.
+
+**D. No encontrado**
+Exfuncionarios que pasaran a la empresa; sanciones de ASEA, COFECE, CNDH, Función Pública o Fiscalía; sentencia contra TC en México. Las búsquedas no fueron exhaustivas.
+
+**No atribuir a TC:** el laudo de unos 85 millones de dólares contra la CFE por el Ramal Tula es de la empresa **ATCO**, no de TC Energy.
+
+## 5 octies. Auditoría cruzada de los tres reportes (22-dic-2026)
+**Verificado por mí leyendo la fuente (5 datos):** permiso G/19897/TRA/2017 y sus seis tramos (DOF); permiso de 1998 a TransCanada del Bajío (NGI); venta a GDF en 2000 (NGI); venta de Guadalajara–Manzanillo a ESENTIA (TC Energy); licitación de Tula–Villa de Reyes (El Financiero). Los cinco coincidieron con lo reportado.
+
+**Contradicciones resueltas**
+- Estados que cruza Tula–Villa de Reyes: el comunicado de la CFE de 2016, citado por El Financiero, dice Hidalgo, Querétaro, **Guanajuato** y San Luis Potosí. Se suma el Estado de México (Jilotepec) según CFEnergía. La ficha de Proyectos México que solo nombra dos estados está incompleta.
+- Monto del contrato: 336.8 millones de dólares es el valor presente de la oferta. Las otras cifras (554 millones y 1,119 millones) corresponden a otros conceptos sin cotejar.
+- Participación de la CFE: lo oficial y vigente es 13.01 %. El "35 %" es la proyección a 2055 y el "49 %" lo dijo Bartlett sobre el ducto nuevo. Corrige la sección 4.
+- Permiso G/160/TRA/2004: es del sistema Tamazunchale, no de estos ductos.
+
+**Contradicciones abiertas**
+- San Sebastián de Juárez: ejido de Jilotepec o comunidad de Nopala. Una búsqueda no lo aclaró.
+- Municipio del cobro por la licencia en Hidalgo: Nopala o Atotonilco de Tula.
+- Tramo Sur terminado o detenido: el informe anual 2025 de TC Energy dice que sigue sin fecha.
+
+**Límites**
+- Las cifras de la ASF y de la SEC vienen de los agentes, que revisaron pasajes y no los documentos completos.
+- Guanajuato sigue sin lista de municipios ni conflictos documentados. Ninguno de los tres agentes tenía ese estado asignado.
+- Compras federales y Registro Agrario Nacional no devolvieron datos útiles por consulta automática.
+- Costo estimado por los agentes en Firecrawl: unos 590 créditos entre Hidalgo y Estado de México; el tercero no lo reportó.
+
+**Fuentes de las secciones 5 sexies y 5 septies**
+- TC Energy, informe anual 2025: https://www.sec.gov/Archives/edgar/data/99070/000123238426000015/trp-12312025xmda.htm
+- TC Energy, venta Guadalajara–Manzanillo: https://www.tcenergy.com/announcements/2026/2026-09-21-tc-energy-announces-sale-of-guadalajara-manzanillo-pipeline/
+- NGI, venta a GDF (28-nov-2000): https://www.naturalgasintel.com/transcanada-sells-four-mexican-assets-to-gdf/
+- El Financiero, licitación Tula–Villa de Reyes (8-abr-2016): https://www.elfinanciero.com.mx/economia/transcanada-gana-gasoducto-tula-villa-de-reyes/
+- El Financiero, licitación Tuxpan–Tula: https://www.elfinanciero.com.mx/economia/filial-de-transcanada-gana-licitacion-de-gasoducto-tuxpan-tula/
+- ASF 492-DE (2016): https://www.asf.gob.mx/Trans/Informes/IR2016ii/Documentos/Auditorias/2016_0492_a.pdf
+- ASF 502-DE (2018): https://www.asf.gob.mx/Trans/Informes/IR2018b/Documentos/Auditorias/2018_0502_a.pdf
+- ASF 510-DE (2018): https://www.asf.gob.mx/trans/informes/ir2018c/Documentos/Auditorias/2018_0510_a.pdf
+- TransCanada sobre los pagos (2019): https://lopezdoriga.com/economia-y-finanzas/pagos-de-cfe-son-previsiones-no-multas-ni-subsidios-transcanada/
+- Expansión, renegociación (27-ago-2019): https://obras.expansion.mx/infraestructura/2019/08/27/el-conflicto-por-gasoductos-ya-tiene-acuerdo-el-gobierno-ahorrara-4-500-mdd
+- Proceso, Puerta al Sureste (28-sep-2022): https://www.proceso.com.mx/reportajes/2022/9/28/la-puerta-del-sureste-se-abre-tc-energia-294194.html
+- Proceso, GUTSA (2007): https://www.proceso.com.mx/nacional/2007/8/12/gutsa-la-favorita-transexenal-48827.html
+- Expansión, Gutsa Infraestructura (2015): https://obras.expansion.mx/construccion/2015/04/17/la-sct-otorga-licitacion-a-hijos-de-contratista-inhabilitado
+- CFE, alianza estratégica: https://www.cfe.gob.mx/finanzas/eventos-relevantes-y-otros-indicadores/Eventos%20Relevantes%20Nuevos/La%20CFE%20realiza%20una%20Alianza%20Estrategica%20con%20las%20Empresas%20TC%20Energia%20y%20Newfortress%20Energy%20Corporation.PDF
+- CEMDA (2022): https://cemda.org.mx/proyecto-de-gasoducto-frente-a-veracruz-y-tabasco-pone-en-riesgo-el-corredor-arrecifal-del-suroeste-del-golfo-de-mexico/
+- Reuters vía Investing, laudo de ATCO: https://www.investing.com/news/stock-market-news/exclusivemexicos-cfe-ordered-to-pay-canada-firm-85-million-in-arbitration-case-2904331
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
