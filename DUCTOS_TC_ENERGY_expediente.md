@@ -8,7 +8,7 @@ Etiquetas de confianza (las mismas del expediente SIMAPAG):
 
 Nada de esto prueba una irregularidad. Es el mapa de quién es quién y qué falta verificar.
 
-**Duda abierta sobre el encargo:** el mensaje decía "HC, ENERGY, TRANSCANADA". Se tomó como **TC Energy**, que es el nombre actual de TransCanada (en México, TC Energía). No se encontró ninguna empresa "HC Energy" ligada a ductos en México. Si es otra empresa, hay que corregir este expediente.
+**Alcance:** este expediente trata de TransCanada, hoy TC Energy (en México, TC Energía). "HC Energy" es otra empresa y va en una investigación aparte.
 
 ---
 
@@ -61,11 +61,27 @@ Fuente principal: ficha de Global Energy Monitor, leída completa, que cita info
 | Distribución por ducto G/19958/DIS/2017 | Gas Natural de Pénjamo | Pénjamo | [SIN VERIFICAR] |
 | Villa de Reyes–Aguascalientes–Guadalajara | Fermaca | Las fuentes lo ubican en San Luis Potosí, Aguascalientes y Jalisco, no en Guanajuato | [SIN VERIFICAR] |
 
-**Pista nueva (22-dic-2026):** una nota de Natural Gas Intelligence, sin fecha visible, dice que **"TransCanada del Bajío"** obtuvo un permiso para construir y operar un ducto de **Salamanca, Guanajuato, a la ciudad de Aguascalientes**. Sería un ducto de TransCanada en Guanajuato anterior al de 2016 y podría ser el origen de "Gasoductos del Bajío". No se leyó la nota ni se confirmó la relación. [SIN VERIFICAR] Fuente: https://www.naturalgasintel.com/?p=258443
-
-**"HC Energy":** el usuario confirmó que es una empresa distinta de TC Energy. Tres búsquedas más con el nombre tal cual no la ubicaron en México. La más parecida es Hokchi Energy, S.A. de C.V., que es petrolera de exploración en el Golfo y no de ductos. Sigue pendiente.
+**"HC Energy":** es una investigación aparte, según indicó el usuario. Este expediente solo trata de TransCanada / TC Energy.
 
 No se revisaron todavía los ductos de Pemex (poliductos y oleoductos hacia la refinería de Salamanca).
+
+## 5 bis. Primer ducto de TransCanada en Guanajuato: TransCanada del Bajío (1998)
+Fuente leída completa: Natural Gas Intelligence, 21-oct-1998. [SECUNDARIA, prensa especializada]
+- La CRE otorgó a **TransCanada del Bajío** un permiso para construir y operar un sistema de transporte de gas de **Salamanca, Guanajuato, a la ciudad de Aguascalientes**.
+- Socios: TransCanada Pipelines Ltd. 95 % y **Corporación GUTSA** (México) 5 %.
+- Red de 126 millas (unos 203 km [CÁLCULO]) de tubería de 12 y 16 pulgadas, con capacidad de 90 millones de pies cúbicos diarios.
+- Inversión anunciada: 56.4 millones de dólares en los primeros cinco años.
+- La misma nota dice que TransCanada y GUTSA ganaron también el gasoducto de Ciudad Pemex, Tabasco, a la península de Yucatán (440 millas, 276 millones de dólares).
+- **Después:** TransCanada vendió cuatro activos mexicanos a GDF, entre ellos el 100 % de TransCanada del Bajío. GDF es hoy Engie, que opera "Gasoductos del Bajío". No tengo el año ni el precio de la venta. [SIN VERIFICAR: resumen de búsqueda]
+
+**Qué significa:** TransCanada tiene dos etapas en Guanajuato. La primera es el ducto Salamanca–Aguascalientes de 1998, que ya no es suyo. La segunda es el ramal El Sauz–Salamanca, en operación desde 2023. El "Gasoductos del Bajío" de la tabla anterior sería el mismo sistema de 1998 con otro dueño.
+
+## 5 ter. Pistas sobre el permiso y el trazo actual
+- La convocatoria de temporada abierta de TGNH (septiembre de 2022) describe el sistema como **Tuxpan–Villa de Reyes, con los ramales Chile Frío y Salamanca**. No la leí. [SIN VERIFICAR] https://www.gob.mx/cms/uploads/attachment/file/759061/Convocatoria_de_Temporada_Abierta_septiembre_2022.pdf
+- Un aviso del DOF menciona el permiso **G/160/TRA/2004** de TGNH y su modificación para un ducto ligado al suministro de centrales de la CFE. No está confirmado que cubra Tula–Villa de Reyes. [SIN VERIFICAR] https://dof.gob.mx/nota_detalle_popup.php?codigo=2120565 y https://dof.gob.mx/nota_detalle_popup.php?codigo=5743567
+- Proyectos México da una inversión estimada de 10,692.2 millones de pesos y fin de contrato en 2043. [SIN VERIFICAR]
+- No apareció la manifestación de impacto ambiental. Sigue sin lista de municipios de Guanajuato.
+- Global: en septiembre de 2026 se reportó que TC Energy vende el gasoducto Guadalajara–Manzanillo por 560 millones de dólares. [SIN VERIFICAR] https://www.bnnbloomberg.ca/markets/oil/2026/09/22/tc-energy-selling-guadalajara-manzanillo-pipeline-for-560-million
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
@@ -74,7 +90,8 @@ No se revisaron todavía los ductos de Pemex (poliductos y oleoductos hacia la r
 4. **Derecho de vía en Guanajuato:** contratos de servidumbre, pagos a ejidos y licencias municipales de uso de suelo y construcción.
 5. **Suspensión del INAH de 2018:** sitios, municipios y condiciones de reanudación.
 6. **Estado del tramo Sur en 2026** (último informe trimestral de TC Energy).
-7. Aclarar si "HC Energy" es una empresa distinta.
+7. Año y precio de la venta de TransCanada del Bajío a GDF, y qué pasó con su permiso.
+8. Leer la convocatoria de temporada abierta de TGNH (2022) y las notas del DOF del permiso G/160/TRA/2004.
 
 ## 7. Fuentes
 - Global Energy Monitor, Tula–Villa de Reyes: https://www.gem.wiki/Tula-Villa_de_Reyes_Gas_Pipeline
@@ -84,6 +101,8 @@ No se revisaron todavía los ductos de Pemex (poliductos y oleoductos hacia la r
 - Proyectos México, ficha 768: https://www.proyectosmexico.gob.mx/proyecto_inversion/768-cfe-gasoducto-tula-villa-de-reyes/
 - Global Energy Monitor, Tamazunchale: https://www.gem.wiki/Tamazunchale_Gas_Pipeline
 - Global Energy Monitor, Los Ramones: https://www.gem.wiki/Gasoducto_Los_Ramones
+- Natural Gas Intelligence, 21-oct-1998, permiso a TransCanada del Bajío: https://www.naturalgasintel.com/news/transcanada-wins-mexican-pipeline-bid/
+- Natural Gas Intelligence, venta de activos a GDF (sin leer): https://www.naturalgasintel.com/transcanada-sells-four-mexican-assets-to-gdf/
 - CNDH, recomendación 169/2023: https://hist.cndh.org.mx/sites/default/files/documentos/2023-09/REC_2023_169.pdf
 - Greenpeace México: https://www.greenpeace.org/mexico/informacion-prensa/54189/comunidades-de-mexico-y-canada-piden-evaluacion-externa-de-impactos-a-tc-energy/
 
