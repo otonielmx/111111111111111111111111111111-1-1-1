@@ -83,6 +83,52 @@ Fuente leída completa: Natural Gas Intelligence, 21-oct-1998. [SECUNDARIA, pren
 - No apareció la manifestación de impacto ambiental. Sigue sin lista de municipios de Guanajuato.
 - Global: en septiembre de 2026 se reportó que TC Energy vende el gasoducto Guadalajara–Manzanillo por 560 millones de dólares. [SIN VERIFICAR] https://www.bnnbloomberg.ca/markets/oil/2026/09/22/tc-energy-selling-guadalajara-manzanillo-pipeline-for-560-million
 
+## 5 quater. Estado de México (reporte de agente, 22-dic-2026)
+Lo que sigue viene de un agente de investigación. Yo verifiqué un solo dato: el aviso del DOF del permiso. El resto está como lo reportó, con sus etiquetas.
+
+**Hallazgo central:** el único municipio mexiquense confirmado en el trazo de Tula–Villa de Reyes es **Jilotepec**, y el ejido en conflicto es **San Sebastián de Juárez**. Lo de 2021 fue una **suspensión** de la obra para ese ejido, no una sentencia de fondo.
+
+**Cronología**
+- 30-sep-2016: la ASEA aprueba el impacto ambiental (resolutivo 13HI2016G0024, no leído: el archivo supera 50 MB). [OFICIAL, citado por CFEnergía]
+- 20-feb-2017: la SENER, oficio 117.-DGISOS.100/2017, da por cumplida la evaluación de impacto social y determina que **no procede consulta previa**. [OFICIAL]
+- 14-dic-2017: CFEnergía reconoce fuerza mayor; la ASF lista como causa la demora de la autorización del INAH. [OFICIAL]
+- Abr-2018: el ejido firma contrato de servidumbre, según la magistrada que votó en contra de suspender. [PRENSA]
+- 2019: la CFE deposita 882.5 millones de pesos (Tula–Villa de Reyes y Tuxpan–Tula juntos) en el Juzgado 14 de Distrito Civil. [OFICIAL: ASF, cuenta 2019]
+- Ene-2020: avance de obra de 91.8 %. [OFICIAL]
+- 2020: depósito de 1,026.6 millones de pesos por Tula–Villa de Reyes en el mismo juzgado. [OFICIAL: ASF, cuenta 2020]
+- 14-jul-2021: el Comisariado de San Sebastián de Juárez presenta amparo. [PRENSA]
+- 23-ago-2021: el Segundo Tribunal Colegiado Administrativo de Toluca suspende la obra solo para ese ejido hasta resolver el fondo. Dos magistrados a favor y una en contra. [PRENSA]
+- Jun-2023: TC Energy dice que se trabaja en culminar el ducto. [OFICIAL, boletín CFE]
+
+**Posiciones**
+- Ejido: alega falta de consulta, de evaluación social y de autorización ambiental; impugna la licencia de construcción y el artículo 120 de la Ley de Hidrocarburos. [PRENSA]
+- Magistrada disidente: el ejido pretende desconocer un contrato de servidumbre vigente. [PRENSA]
+- No se hallaron declaraciones del gobierno estatal, alcaldes o diputados, ni notas de bloqueos, accidentes o pagos a ejidatarios en Jilotepec.
+
+**Lo que no cuadra o falta**
+- El ejido alega que no hubo evaluación social; existe una resolución de la SENER de 2017 para todo el proyecto. Eso no resuelve si se cumplió con ese ejido.
+- La ASF recoge que la CFE no paga por proyectos detenidos y a la vez reporta depósitos judiciales por este ducto. **Pendiente para el apartado de posibles irregularidades.**
+- Longitud: 420 km frente a 280 km en una parte del documento de CFEnergía.
+- Faltan: número de expediente del amparo, sentencia de fondo y estado actual.
+- Tuxpan–Tula en el Estado de México: solo lo afirma una columna de 2018 de un asesor de comunidades opositoras. Sin confirmar.
+
+**Permiso de transporte (verificado por mí en el DOF, 29-jul-2025)** [OFICIAL]
+TGNH es titular del permiso **G/19897/TRA/2017**. Sus tarifas se publican por seis segmentos: Naranjos–Tamazunchale, Tamazunchale–El Sauz, Tuxpan–Tula, **Tula–Villa de Reyes**, Tuxpan–Coatzacoalcos y Coatzacoalcos–Dos Bocas. Es decir, un solo permiso cubre todo el sistema, incluido Puerta al Sureste. Firma como apoderado Leonardo Robles Castillo. La pista del permiso G/160/TRA/2004 de la sección 5 ter queda como antecedente por confirmar. https://sidof.segob.gob.mx/notas/docFuente/5768086
+
+**Minería de datos: resultado**
+Compras federales: 0 registros. Registro Agrario Nacional (padrón de núcleos agrarios): no respondió o bloqueó la consulta automática. Sentencias del Consejo de la Judicatura: no localizadas. Boletines de la SENER: 11 títulos de 2012 a 2018, sin leer.
+
+**Documentos primarios localizados**
+- SENER, resolutivo de impacto social: https://transparencia.energia.gob.mx/transparencia_focalizada/archivos/EV_IMP_SOCIAL/Proyecto_Tula_Villa_de_Reyes_Resolutivo_Testado_opt.pdf
+- CFEnergía, documento sobre conflictos del ducto (nov-2021; aclara que no es postura institucional): https://www.cfenergia.com/wp-content/uploads/2023/04/Conflictos-econo%CC%81micos-ambientales-sociales-y-culturales-entorno-al-Gasoducto-Tula-Villa-de-Reyes-.pdf
+- ASF, cuenta 2019: https://asf.gob.mx/Trans/Informes/IR2019c/Documentos/Auditorias/2019_0441_a.pdf
+- ASF, cuenta 2020: https://asf.gob.mx/Trans/Informes/IR2020c/Documentos/Auditorias/2020_0476_a.pdf
+- Resolutivo ambiental: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf
+- TC Energy, informe 2022 ante la SEC: https://www.sec.gov/Archives/edgar/data/1232384/000123238423000021/trp-12312022xmda.htm
+- Prensa leída completa: https://pulsenewsmexico.com/2021/10/25/550-million-gas-pipeline-halted-by-federal-court/ y https://www.debate.com.mx/estadodemexico/Suspende-juez-obras-del-gasoducto-Tula-Villa-de-Reyes-en-Jilotepec-pese-a-amparo-20211024-0027.html (las notas de Debate y Punto por Punto salen de la misma base de Reforma: cuentan como una fuente).
+
+Costo reportado por el agente: unos 290 créditos de Firecrawl (estimado), sobre todo por PDF largos.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
