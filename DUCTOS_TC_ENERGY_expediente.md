@@ -286,6 +286,28 @@ Descargué los cinco informes del sitio oficial, los guardé en `evidencia/asf/`
 - La auditoría 510 describe Tula–Villa de Reyes como "Hidalgo y San Luis Potosí, 295 km". Es otra fuente oficial que omite a Guanajuato y Querétaro y da una longitud distinta a los 420 km.
 - Sigue sin leerse la auditoría 502-DE completa (108 páginas).
 
+## 5 decies. Guanajuato: municipios del trazo y consulta indígena (lectura directa, 22-dic-2026)
+Fuentes: documento de CFEnergía sobre Tula–Villa de Reyes (nov-2021, 140 páginas, texto nativo) y resolutivo de la SENER, oficio 117.-DGISOS.100/2017 (18 páginas escaneadas, leído con OCR). Ambos en `evidencia/` con huella SHA-256.
+
+**Municipios, según CFEnergía (pp. 18 y 30)** [OFICIAL; el documento aclara que no es postura institucional]
+- **Gasoducto principal en Guanajuato: San José Iturbide, San Luis de la Paz y San Diego de la Unión.**
+- **Ramal Salamanca en Guanajuato: Apaseo el Alto, Apaseo el Grande, Celaya, Santa Cruz de Juventino Rosas, Villagrán y Salamanca.**
+- Querétaro: San Juan del Río, Pedro Escobedo, El Marqués y Querétaro (principal); Huimilpan y Corregidora (ramal).
+- Hidalgo: Tula de Allende, Nopala de Villagrán y Huichapan. Estado de México: Jilotepec. San Luis Potosí: Santa María del Río y Villa de Reyes.
+- Todo el sistema requiere 1,666 hectáreas. El Ramal Salamanca lleva 2 estaciones de medición, 4 válvulas de seccionamiento y 2 trampas de diablo.
+
+**Guanajuato es el estado con más localidades en el área de influencia** [OFICIAL: SENER, considerando 5]
+De 782 localidades (743 rurales y 39 urbanas): Guanajuato 47.5 %, Querétaro 35 %, Hidalgo 11 %, San Luis Potosí 5.2 % y Estado de México 0.4 %. La localidad más cercana al ducto está a unos 20 metros de su eje: La Bajada de Chihuahuita, Celaya, con 15 habitantes.
+
+**Consulta indígena: lo que dice el propio oficio** [OFICIAL: SENER, numerales 13 y 14]
+- Numeral 13: "se identificaron un total de 174 localidades con presencia de población indígena", una rural y una urbana dentro del área núcleo.
+- Mismo numeral: la Dirección General "corroboró que el área de influencia del Proyecto, no se empalma con ninguna de las dos Regiones Indígenas más cercanas", la Otomí de Hidalgo y Querétaro y la Mazahua Otomí.
+- Numeral 14: "se determina la No procedencia de la consulta previa".
+- **Punto a investigar, sin conclusión:** la SENER reconoce 174 localidades con población indígena y aun así descarta la consulta porque el trazo no cruza "regiones indígenas". El criterio usado fue la región, no la localidad. Es justo lo que alega el ejido de Jilotepec. Falta saber si algún tribunal se pronunció sobre ese criterio.
+- Resolutivo segundo: tiene por cumplida la evaluación de impacto social. Contiene un error de redacción: dice que el ducto llega a "Villa de Reyes en el estado de San Luis Potosí, en el estado de Tamaulipas". Firma Rodolfo Salazar Gil, director general de Impacto Social y Ocupación Superficial.
+
+**Pendiente de este mismo documento:** el texto de CFEnergía no menciona a San Sebastián de Juárez; la duda entre Jilotepec y Nopala sigue abierta. Falta leer sus capítulos sobre conflictos en Guanajuato y Querétaro.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
