@@ -273,6 +273,19 @@ Exfuncionarios que pasaran a la empresa; sanciones de ASEA, COFECE, CNDH, Funci�
 - CEMDA (2022): https://cemda.org.mx/proyecto-de-gasoducto-frente-a-veracruz-y-tabasco-pone-en-riesgo-el-corredor-arrecifal-del-suroeste-del-golfo-de-mexico/
 - Reuters vía Investing, laudo de ATCO: https://www.investing.com/news/stock-market-news/exclusivemexicos-cfe-ordered-to-pay-canada-firm-85-million-in-arbitration-case-2904331
 
+## 5 nonies. Verificación directa de las auditorías de la ASF (22-dic-2026)
+Descargué los cinco informes del sitio oficial, los guardé en `evidencia/asf/` con su huella SHA-256 (bitácora en `evidencia/CADENA_DE_CUSTODIA.md`) y busqué cada cifra en el texto. **Todas las cifras de la sección 5 septies coinciden con el documento.** Cita textual y página:
+
+- **Cuenta 2019, auditoría 441, p. 18:** "De 2 gasoductos (Tuxpan - Tula y Tula Villa de Reyes), la CFE pagó 882,451.3 miles de pesos al Juzgado Decimocuarto de Distrito en Materia Civil, el cual, como medida cautelar, los tiene en resguardo como garantía hasta la conclusión del proceso de renegociación con el Transportista."
+- **Cuenta 2020, auditoría 476, p. 22:** "Los pagos del gasoducto Tula-Villa de Reyes por 1,026,610.1 miles de pesos se realizaron en el Juzgado Décimo Cuarto de Distrito en Materia Civil, por encontrarse en medidas cautelares, no obstante que se encuentra en caso fortuito o de fuerza mayor."
+- **Cuenta 2018, auditoría 510:** pagos de 871,130.0 miles de pesos por Tula–Villa de Reyes (avance 82.37 %, "Caso Fortuito") y 499,366.3 miles por Tuxpan–Tula (86.98 %, "Caso Fortuito"). P. 29: "De los 19 eventos, CFE y/o CFEnergía no comprobaron en 10, que el origen y la autorización de los casos fortuitos o de fuerza mayor, fueran por el retraso en la…". En 14 eventos tampoco evidenciaron cómo se calcularon los días. Los 19 eventos son de nueve gasoductos de varias empresas.
+- **Cuenta 2016, auditoría 492:** 242 días de fuerza mayor por vestigios arqueológicos y pago de 33,152.7 miles de pesos; capacidad sin utilizar de 63.2 %; de 1,729,602.4 miles pagados, 452,167.1 miles corresponden a capacidad no usada. Además: "la CFE no acreditó documentalmente si el transportista está dando servicio a la central **Salamanca Fase I**, cuya fecha de inicio de operación era en 2013". **Es la primera observación oficial que toca a Guanajuato.**
+
+**Correcciones que salen de la lectura directa**
+- Los depósitos en el juzgado fueron una **medida cautelar** durante la renegociación. Eso resuelve la aparente contradicción: la CFE no pagó a la empresa, depositó en garantía.
+- La auditoría 510 describe Tula–Villa de Reyes como "Hidalgo y San Luis Potosí, 295 km". Es otra fuente oficial que omite a Guanajuato y Querétaro y da una longitud distinta a los 420 km.
+- Sigue sin leerse la auditoría 502-DE completa (108 páginas).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
