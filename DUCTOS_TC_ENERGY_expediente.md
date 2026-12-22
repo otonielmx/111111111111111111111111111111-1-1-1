@@ -129,6 +129,52 @@ Compras federales: 0 registros. Registro Agrario Nacional (padrón de núcleos a
 
 Costo reportado por el agente: unos 290 créditos de Firecrawl (estimado), sobre todo por PDF largos.
 
+## 5 quinquies. Hidalgo (reporte de agente, 22-dic-2026)
+Viene de un agente de investigación; no verifiqué sus fuentes una por una. Dos ductos de la filial TGNH: **Tuxpan–Tula** (adjudicado nov-2015) y **Tula–Villa de Reyes** (abr-2016).
+
+**Municipios y comunidades**
+- Tula–Villa de Reyes: Tula de Allende, Nopala de Villagrán y Huichapan. [OFICIAL: documento de CFEnergía, 2021] En Tula: Xitejé de la Reforma, Xitejé de Zapata, San Francisco Bojay, Iturbe y la colonia 16 de Enero.
+- Tuxpan–Tula: sin lista oficial. Aparecen Tenango de Doria (Santa Mónica, San Nicolás, Peña Blanca) y Atitalaquia (ejido San Jerónimo Tlamaco, Cardonal, El Gavillero). [PRENSA]
+
+**Cronología**
+- 20-nov-2016: autoconsulta en Santa Mónica (Tenango de Doria); 400 pobladores no consienten el paso. [PRENSA]
+- Feb-2018: comunidades de Nopala piden obra social a cambio; el alcalde refiere un amparo de la empresa contra el municipio. [PRENSA: Criterio Hidalgo]
+- Ago-2018: un comisionado de la CRE dice que un municipio pide por la licencia 100 veces el precio original. [PRENSA: Forbes]
+- 7-ago-2018: contrato de servidumbre con ejidatarios de Tula; un Tribunal Unitario Agrario niega validarlo; TGNH gana después el amparo 416/2019 (17-jul-2019). [PRENSA]
+- Nov-2018: TGNH suspende obras y habla de peticiones que "rayan en la extorsión" y de costos municipales. [PRENSA: Expansión]
+- 22-nov-2018: el gobernador Omar Fayad ubica el conflicto en Atotonilco de Tula y sugiere desviar el trazo. No se halló respuesta del alcalde aludido. [PRENSA]
+- May-2019: TransCanada denuncia por extorsión a dos autoridades auxiliares de la comunidad de Iturbe (Tula). **Desenlace no hallado.** Los nombres están en la fuente; no se repiten aquí porque no hay resolución conocida. [PRENSA]
+- 10-may-2019: suspensión a favor del ejido San Jerónimo Tlamaco (Atitalaquia), amparo 199/2019, Juzgado Primero de Distrito en Hidalgo. Relacionados: amparo 1203/2017 (contra la CRE) y queja 185/2018. [PRENSA y documento de CFEnergía]
+- 14-ago-2019 (reportado): un juez señala que TGNH no acreditó pago suficiente de la servidumbre en Atitalaquia (proceso civil 161/2018). [PRENSA]
+- May-2023: el gobierno estatal dice que tres ejidos de Tula no permiten el paso del Tuxpan–Tula. [PRENSA]
+- 4T-2023 y 1T-2025: TC Energy deja de capitalizar costos del ducto Tula y del tramo sur de Villa de Reyes. [OFICIAL: informe anual 2025 ante la SEC]
+- Ene-2025: el freno se atribuye a la colonia 16 de Enero, por temor a explosiones ligadas al robo de combustible. [PRENSA]
+- May-2026: Tula–Villa de Reyes entra al plan de gasoductos, sin fecha de operación. Nov-2026: la empresa (Leonardo Robles) dice haber invertido más de 16 mil millones de pesos en Hidalgo y querer concluir ambos ductos. [PRENSA: Milenio, 10-nov-2026]
+
+**Lo que no cuadra**
+- **Cruce entre agentes:** "San Sebastián de Juárez" aparece como ejido de Jilotepec, Estado de México (amparo de 2021) y como comunidad de Nopala, Hidalgo (2018). Puede ser el mismo núcleo en la zona limítrofe o dos lugares distintos. **Sin resolver; es lo primero que hay que aclarar.**
+- Municipio que pidió el cobro alto por la licencia: Nopala (Forbes) o Atotonilco de Tula (gobernador).
+- Causa del freno: la CFE habla de vestigios arqueológicos, consultas y oposición; la empresa, de demandas sociales y cobros municipales.
+- Un supuesto cobro de 92 millones de pesos en Nopala no se pudo leer (la página dio error). [SIN VERIFICAR]
+- El permiso G/160/TRA/2004 es del sistema Naranjos–Tamazunchale–El Sauz, no de estos dos ductos. Corrige la pista de la sección 5 ter.
+- No se hallaron accidentes atribuidos a estos ductos, ni recomendaciones de la CNDH, ni pagos documentados por derecho de vía.
+
+**Minería de datos: resultado**
+Compras federales: 8 registros de "transporte de gas natural", todos de CENAGAS y ajenos a TransCanada; las licitaciones de la CFE de 2015-2016 no aparecen en ese portal. Registro Agrario Nacional: no respondió. CFEnergía cita datos del RAN de 2020: Tenango de Doria tiene 5 núcleos agrarios y 1,317.5 ha ejidales.
+
+**Fuentes principales** (lista completa en el reporte del agente)
+- Forbes, 3-ago-2018: https://forbes.com.mx/gasoducto-de-transcanada-detenido-por-municipio-de-hidalgo/
+- Expansión, 22-nov-2018: https://expansion.mx/empresas/2018/11/22/transcanada-afirma-que-solo-detuvo-el-gasoducto-en-hidalgo
+- Newsweek Hidalgo, 22-nov-2018: https://nwnoticias.com/2018/11/22/pide-fayad-senalar-a-responsables-de-extorsion-tras-suspension-de-obra
+- Grieta (reproduce La Silla Rota y AM), 2019: https://www.grieta.org.mx/index.php/2019/08/29/en-hidalgo-dos-gasoductos-parados-por-conflictos-sociales/ y https://www.grieta.org.mx/index.php/2019/09/08/inicia-ejido-de-atitalaquia-amparos-contra-transcanada-hidalgo/
+- La Silla Rota, 11-ago-2022: https://lasillarota.com/hidalgo/2022/8/11/reactivan-gasoducto-de-transcanada-al-que-se-oponian-indigenas-de-hidalgo-303426.html
+- Milenio, 10-nov-2026: https://www.milenio.com/comunidad/tc-energia-invierte-16-mil-mdp-gasoductos
+- CFEnergía, Tuxpan–Tula (2021): https://www.cfenergia.com/wp-content/uploads/2023/04/Conflictos-economicos-ambientales-sociales-y-culturales-en-torno-al-Gasoducto-Tuxpan-Tula-.pdf
+- TC Energy, informe anual 2025: https://www.sec.gov/Archives/edgar/data/1232384/000123238426000015/trp-12312025xmda.htm
+- DOF, permiso G/160/TRA/2004: https://dof.gob.mx/nota_detalle_popup.php?codigo=2120565
+
+Costo reportado por el agente: unos 300 créditos de Firecrawl (estimado), 243 de ellos en dos PDF de CFEnergía.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
