@@ -61,6 +61,10 @@ Fuente principal: ficha de Global Energy Monitor, leída completa, que cita info
 | Distribución por ducto G/19958/DIS/2017 | Gas Natural de Pénjamo | Pénjamo | [SIN VERIFICAR] |
 | Villa de Reyes–Aguascalientes–Guadalajara | Fermaca | Las fuentes lo ubican en San Luis Potosí, Aguascalientes y Jalisco, no en Guanajuato | [SIN VERIFICAR] |
 
+**Pista nueva (22-dic-2026):** una nota de Natural Gas Intelligence, sin fecha visible, dice que **"TransCanada del Bajío"** obtuvo un permiso para construir y operar un ducto de **Salamanca, Guanajuato, a la ciudad de Aguascalientes**. Sería un ducto de TransCanada en Guanajuato anterior al de 2016 y podría ser el origen de "Gasoductos del Bajío". No se leyó la nota ni se confirmó la relación. [SIN VERIFICAR] Fuente: https://www.naturalgasintel.com/?p=258443
+
+**"HC Energy":** el usuario confirmó que es una empresa distinta de TC Energy. Tres búsquedas más con el nombre tal cual no la ubicaron en México. La más parecida es Hokchi Energy, S.A. de C.V., que es petrolera de exploración en el Golfo y no de ductos. Sigue pendiente.
+
 No se revisaron todavía los ductos de Pemex (poliductos y oleoductos hacia la refinería de Salamanca).
 
 ## 6. Lo que falta
