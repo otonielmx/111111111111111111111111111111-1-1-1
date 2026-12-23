@@ -1161,6 +1161,21 @@ Verificado, y la nota es más clara de lo que yo había escrito.
 
 **Cómo obtener el ejido sin solicitud de transparencia:** lista de acuerdos y estrados del tribunal de Celaya (publican expediente y poblado); el extracto que la ley obliga a publicar en un periódico local y en lugares visibles del ejido (entre el 27-nov-2025 y enero de 2026); y el folio del ejido en el Registro Agrario, donde la servidumbre debe quedar anotada.
 
+## 5 duotricies. Villagrán y Juventino Rosas, segunda pasada (reporte de agente, 23-dic-2026; sin cotejar por mí; incompleto)
+Informe completo en `evidencia/municipios_gto/villagran_jrosas_informe.md`. **Quedó incompleto:** el servicio de extracción se quedó sin créditos; faltan por leer las actas 147, 149, 165, 166, 168, 172, 177 y 180 de Juventino Rosas.
+
+**Juventino Rosas**
+- No se localizó constancia de que se entregaran los once convenios notariados en el plazo de seis meses. Las actas 71 a 99 (ene-sep 2018) no están publicadas. Ninguna acta posterior revisada menciona el ducto.
+- Ingresos y donativos 2017-2018: totales sin nombre de pagador; donaciones en cero o "ND". No permiten saber qué pagó la empresa.
+
+**Villagrán**
+- [PRENSA, solo extracto] El Sol del Bajío, 3-may-2018: cambio de uso de suelo aprobado 7 a 2; "cerca de once a 13 kilómetros" en el municipio.
+- No se localizó el acta, ni quiénes votaron en contra, montos o condiciones.
+
+**Ambos**
+- [OFICIAL según el agente] Oficio ASEA/UGI/DGGTA/1054/2016 (30-sep-2016): autoriza el impacto ambiental del Ramal Salamanca (24", 112.861 km) e incluye a los dos municipios; obliga a presentarles el resumen del estudio de riesgo. No consta que se hiciera. Modificación 1302/2016 (25-nov-2016). Textos en `evidencia/municipios_gto/`.
+- No localizados: ejidos por nombre, protestas, juicios agrarios o incidentes atribuibles.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
