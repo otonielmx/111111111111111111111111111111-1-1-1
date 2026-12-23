@@ -1562,6 +1562,18 @@ Informe: `evidencia/guanajuato/Contrato_TUVR_tarifa_oferta_informe_2.md`.
 - **Quién opera los vehículos donados en San Luis de la Paz:** no consta. El inventario municipal al 31-dic-2021 los lista como bienes muebles del municipio (códigos 1300712 y 1900314), sin columna de área ni resguardante. No se halló contrato de concesión de recolección ni comodato de la ambulancia en lo revisado; eso no prueba que no existan.
 - **Celaya, tercera pasada** (agente, sin cotejar; `evidencia/municipios_gto/celaya_conflicto_informe_3.md`): transparencia.celaya.gob.mx y www.cjf.gob.mx no abrieron (falla de conexión y certificado vencido; no se desactivó la verificación). En 1,780 archivos de obligaciones de www.celaya.gob.mx, casi todos de 2021 en adelante, no hay mención del ducto por búsqueda de términos. Pistas [SIN VERIFICAR] de extractos: amparo 1602/2019 en un edicto del Diario Oficial del 5-abr-2021; amparos 1009/2023 y 5/2017; juicio agrario 339/2019. El agente borró 11 descargas con datos personales de beneficiarios.
 
+## 5 quinsexagies. Aseguradoras, afianzadoras y garantías (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Informe: `evidencia/guanajuato/aseguradoras_afianzadoras_informe.md`.
+
+- **Resultado:** ningún documento leído en la fuente nombra a una aseguradora, afianzadora o banco emisor de la transportadora para este ducto.
+- **Garantías exigidas, sin emisor conocido:** carta de crédito standby a favor de la CFE (monto no publicado; la del Tula–Villa de Reyes se entregó en tiempo según la auditoría 2018-0510) [OFICIAL]; seguros de obra, todo riesgo y responsabilidad civil (cláusula 28 del contrato); seguro de riesgo ambiental y garantía ante la agencia ambiental. Sin montos.
+- **Depósitos al Fondo Forestal Mexicano** (no son fianzas): $177,326.39 y $111,124.31.
+- **Garantes nombrados** [EMPRESA]: en el ducto marino Sur de Texas–Tuxpan, IEnova y TC Energy otorgaron garantía y carta de crédito, sin nombrar banco (parte de TC: 78 millones de dólares canadienses a 2025). La matriz garantiza una línea de crédito de 5,000 millones de pesos de su filial mexicana, sin nombrar bancos. TC Energy tiene una aseguradora cautiva, sin nombre ni póliza ligada a México.
+- **Celaya** [PRENSA]: el municipio pedía póliza de fianza de responsabilidad civil.
+- **Pistas [SIN VERIFICAR], solo de extractos:** póliza 58842 a nombre de la transportadora (servidor de la agencia ambiental); fianza 1055-08140-8 (El Marqués); fianza 2186559, no confirmada como de la transportadora.
+- **No atribuir al ducto:** un crédito de Bancomext corresponde a otro gasoducto; Dorama, AXA y Comercial América aparecen por un desarrollador inmobiliario de Corregidora.
+- **No localizado:** banco de la carta de crédito, aseguradoras, afianzadoras, reaseguradoras, sumas aseguradas, vigencias, fianzas de contratistas, reclamaciones, ejecución de garantías ni prenda sobre el ducto.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
