@@ -1321,6 +1321,26 @@ Informe en `evidencia/municipios_gto/contaminacion_agua_suelo_informe.md`.
 
 **No atribuir:** el pozo 7 de Salamanca con hidrocarburos (Correo, 2024) se vincula en la nota a ductos de Pemex; los manantiales de Puebla e Hidalgo son de otro ducto de la empresa (Tuxpan–Tula).
 
+## 5 duoquadragies. San Luis de la Paz: oficio ASEA 1494/18 con la lista de predios forestales (leído por mí, 23-dic-2026)
+**Fuente** [OFICIAL]: oficio ASEA/UGI/DGGPI/1494/18, bitácora 09/DSA0025/04/18, 24-jul-2018, 122 páginas. Autoriza el cambio de uso de suelo forestal en 4.4241 hectáreas para la "Sección 3-2, Gasoducto Tula-Villa de Reyes". http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf (servidor de transparencia de la agencia). Texto extraído por Firecrawl en `evidencia/guanajuato/ASEA_1494-18_cambio_uso_suelo_Seccion3-2_SanLuisDeLaPaz_texto.md`; cotejar contra el PDF.
+
+- **Qué lista:** diez anuencias de poseedores o propietarios, predio por predio, con superficie y los papeles que acreditan el derecho. Los nombres de las personas están testados.
+- **Localidades nombradas:** Comunidad del Pozo, Espinas Blancas, Pozos, San Rafael de Piedra Parada y San Rafael de la Curva.
+- **Cómo se acreditó la posesión en la mayoría:** constancia del delegado municipal de la comunidad, certificado de no inscripción del Registro Público y fe de hechos notarial en la que testigos declaran sobre la posesión. Es decir, predios sin título inscrito.
+- **Notario de las fes de hechos:** Javier Adolfo López Márquez, Notaría 3 de San Luis de la Paz; partidas 16,166 a 16,169 (21-dic-2017) y 16,187, 16,188 y 16,190 (9-ene-2018). Dar fe de un acto no implica señalamiento alguno.
+- **Sobre los contratos:** "la empresa promovente ha adquirido el derecho de uso mediante contrato, por lo que el propietario obtendrá ingresos por tal motivo"; "Se solicitará el derecho de paso a los propietarios de todas las parcelas y predios… y se llegará a un acuerdo sobre el debido pago". No da montos ni adjunta los contratos.
+- **Compensación ambiental:** depósito al Fondo Forestal Mexicano de $177,326.39 (ciento setenta y siete mil trescientos veintiséis pesos 39/100), notificado el 13-jul-2018.
+- **Apoderados:** Verónica Muñiz García (poder en escritura 21,643 del 11-ene-2018, Notaría 238 del Distrito Federal) y Héctor Soberano de la Rosa.
+- **Coordenadas:** el oficio trae coordenadas de los polígonos autorizados, sin tachar; sirven para la capa de mapa.
+- **Para la lista de contratos del ramal:** este tipo de oficio (uno por sección con terreno forestal) es la fuente oficial más cercana a una lista de predios. Faltan por localizar los de las demás secciones.
+
+## 5 terquadragies. CONAGUA (reporte de agente)
+Informe en `evidencia/municipios_gto/agua_conagua_informe.md`.
+- No se obtuvo ningún título, permiso de descarga, permiso de zona federal ni sanción a nombre de la empresa. **No es concluyente:** el registro de concesiones y el sistema de información del agua rechazan el acceso automatizado ("Access denied"), así que no se hizo ninguna consulta por titular.
+- Comunicados de CONAGUA en gob.mx con "gasoducto": cero resultados.
+- [PRENSA, Correo 18-ene-2021] Celaya: faltaba "la autorización de la Comisión Nacional del Agua para trabajar sobre algunos cruces". No consta si se dio después.
+- Dos ediciones del Diario Oficial que nombrarían a la empresa (16-ago-2023 y 22-abr-2020) quedaron sin abrir.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
