@@ -1708,6 +1708,17 @@ Informe: `evidencia/guanajuato/subsidiarias_informe.md`. Nada de lo hallado acre
 - **Dato descartado por mí:** un contrato de 2007 que solo salía en un sitio secundario que después mostró verificación contra bots; no se usa.
 - **Pendiente de más valor:** folleto bursátil de Esentia (nombra a TC Energía Mexicana) y textos de los contratos colectivos; ambos sitios bloqueados.
 
+### Tarea 20. Trayectorias de funcionarios (reporte de agente; sin cotejar por mí)
+Varias trayectorias descansan en extractos y en coincidencia de nombre y municipio; el informe marca cada caso.
+- **Ninguno localizado** como contratista, proveedor, notario, gestor o empleado de la transportadora o del sector energético. Búsqueda limitada: no se revisaron padrones de proveedores ni listas de notarios.
+- **Antonio Arredondo (Salamanca):** después subsecretario estatal de Desarrollo Social; renunció en may-2020 ante observaciones de la auditoría estatal sobre su alcaldía, no sobre el ducto; dio su versión.
+- **César Prieto (Salamanca):** dirigió una escuela de ingeniería (2009-2021); seguía de alcalde en sep-2026.
+- **Roberto C. Terán** (regidor de San Luis de la Paz): después diputado local. **Cinthia Teniente** (regidora de Villagrán): después presidenta municipal (solo extractos).
+- **Genaro Martín Zúñiga Soto:** buscó diputación federal en 2021 y compitió de nuevo en 2024. **Cindy Arvizu:** compitió en 2024.
+- **Octavio Licea:** director de Desarrollo Agropecuario en Apaseo el Grande (2025).
+- La mayoría de secretarios, directores y regidores: "sin registro posterior localizado".
+- **Faltan en el directorio** dos secretarios de ayuntamiento: Javier Girón Arzate (Apaseo el Alto) y José Miguel Fuertes Serrato (Salamanca, lectura por OCR).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
