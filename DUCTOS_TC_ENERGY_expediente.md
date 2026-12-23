@@ -1802,6 +1802,21 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - **Misión de Chichimecas** [CÁLCULO con las capas del repositorio]: sus núcleos agrarios quedan a 6,379 y 6,831 m del trazo. No equivale a todos los asentamientos ni al análisis oficial.
 - Sin revisar: comisión nacional de derechos humanos (bloqueada). No se halló uso de fuerza pública ligado a la obra en Guanajuato (búsqueda no exhaustiva).
 
+### Tarea 07. Operación, riesgos e incidentes (reporte de agente; sin cotejar por mí)
+- **El atlas estatal de riesgos (capa de protección civil de 2021) incluye el ducto y nombra a la transportadora:** ramal Apaseo el Alto–Salamanca (81 km) y tramo norte San José Iturbide–San Diego de la Unión (91 km), ambos con intensidad "Muy alto".
+- [CÁLCULO] 128 puntos de exposición: Celaya 31, San José Iturbide 25, Apaseo el Grande 17, San Luis de la Paz 16, Villagrán 12, Juventino Rosas 12, Salamanca 9, Apaseo el Alto 6.
+- **Discrepancia:** el atlas pone 36 pulgadas al ramal; el resolutivo ambiental dice 24.
+- Empresa: tramo norte en operación comercial en el 3T-2022; ramal terminado mecánicamente en el 2T-2022 y en operación en el 3T-2023, para generación eléctrica en Guanajuato. Sin día exacto ni central nombrada.
+- Obligaciones (simulacros, plan de emergencias, señalamientos): **sin constancia de cumplimiento localizada.**
+- No apareció incidente de 2019-2026 atribuido a este ducto; no prueba que no los haya.
+
+### Tarea 18. Hemeroteca del ramal sur, 2015-2026 (reporte de agente; todo [PRENSA], sin cotejar por mí)
+- **Apaseo el Grande:** el municipio pidió un adelanto de participaciones de 10 millones de pesos para pagar una sentencia por un ducto de gas natural (17-dic-2025 y 20-abr-2026). **No atribuirlo a este ducto:** la demanda sería de hace unos 15 años, antes del contrato de 2016; solo un medio nombra a TransCanada y no como cita del alcalde. Falta el acta y la sentencia.
+- **Juventino Rosas:** camión de bomberos donado por la empresa, "un millón y medio de pesos" (20-jul-2018).
+- **Apaseo el Grande:** 300 sillas de ruedas de la empresa, anunciadas por el alcalde José Luis Oliveros (3-dic-2021).
+- **Villagrán:** el regidor Eduardo Alanis votó en contra porque no tenía a la vista el dictamen técnico (2-may-2018).
+- Sin notas localizadas: 2015, 2016, 2020, 2022 y 2024. Cobertura débil en varios medios: la ausencia no prueba nada.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
