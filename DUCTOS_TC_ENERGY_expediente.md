@@ -2212,6 +2212,15 @@ Informe y tablas: `evidencia/gto_tareas/35_caidos_subdominios_trampas.md` y `evi
 - No se hallaron condiciones ambientales municipales para Villagrán.
 - Las descargas traen datos personales de particulares: no se copian al repositorio.
 
+### Tarea 08. Ingresos municipales por el ducto: leyes de ingresos 2016-2026 (reporte de agente; sin cotejar por mí)
+Tabla por municipio y año: `evidencia/gto_tareas/08_ingresos_municipales.md`. La mayoría de las cifras son OCR: ver la página antes de citar.
+- Sección de obra pública de 99 leyes municipio-año: **ninguna cuota nombra gasoductos o ductos de gas.**
+- Cuotas genéricas 2016-2026 (la ley no dice que apliquen a este ducto): Apaseo el Alto, instalaciones en vía pública, $1.38 a $2.05 por metro; Apaseo el Grande, redes subterráneas, $8.77 a $12.98 por metro; Celaya, canalizaciones, $1.67 a $2.39 por metro por día; San José Iturbide, excavación para instalaciones especiales, $1.79 a $2.63 por m³; Salamanca, estudio de uso de vía pública, $3.56 a $5.09 por m²; San Luis de la Paz, conexión de servicios incluido gas, $134.47 a $198.91 por permiso.
+- Villagrán, Juventino Rosas y San Diego de la Unión: sin cuota de ductos localizada.
+- **Pagos:** en los documentos de ingresos abiertos (Villagrán, Juventino Rosas, San José Iturbide) nada a nombre de la transportadora, solo totales sin pagador. En los otros seis no se abrieron estados de ingresos.
+- Predial: ningún documento dice que el ducto pague o esté exento. La regla de Celaya 2023 sobre derecho de vía habla de ductos de Pemex.
+- Discrepancia: Juventino Rosas 2020 tiene dos cifras de derechos recaudados que no coinciden.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
