@@ -1662,6 +1662,15 @@ Informes completos en `evidencia/gto_tareas/`.
 - **Sin acta con comparecencia** en lo obtenido: Celaya, Salamanca, San Diego de la Unión y San Luis de la Paz.
 - **Sin abrir (bloqueados):** páginas de tres empresas gestoras de tierras que salieron en búsqueda (bladvisers, dalandservices, valegal); no hay dato de que trabajaran en este ducto.
 
+### Tarea 17. Cumplimiento ambiental (reporte de agente; sin cotejar por mí)
+- **Corrección:** el oficio 1302/2016 subió la reforestación exigida de 79.89 a 120.689 hectáreas (todo el proyecto, sin desglose por estado) y exigió autorización forestal previa para 180.231 hectáreas.
+- **Exigido por el resolutivo 1054/2016:** informes anuales por dos años, fianza, seguro ambiental y resumen de riesgo a los municipios. **No se localizó constancia de ninguno.** No prueba que no existan.
+- **Cumplido con constancia oficial:** solo dos depósitos al Fondo Forestal en 2018, ligados a San Luis de la Paz ($177,326.39 y $111,124.31; el segundo compartido con San Luis Potosí). Pagar no prueba reforestar.
+- **Versión de la empresa:** su informe de 2025 dice que en 2024 no pudo iniciar la reforestación fuera del derecho de vía en algunos proyectos de México, sin nombrarlos; el de 2026 reporta más de 780,000 de 1.3 millones de plantas, sumando tres ductos.
+- **Sin localizar:** sanciones, clausuras, inspecciones y permisos de la comisión del agua.
+- **Duda clave:** la autorización daba 16 meses para construir y la obra duró años; no se halló la ampliación de vigencia. No afirmar que se construyó sin vigencia.
+- **Sin abrir:** procuraduría ambiental estatal, sitios ambientales del estado y www.asea.gob.mx.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
