@@ -145,6 +145,14 @@ Notarios: las actas no nombran a ninguno.
 
 Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Comunidad Agraria Santa María del Río): Enrique Javier Olvera Villaseñor, titular de la Notaría 21 de Querétaro (escritura 39696, 23-nov-2016, servidumbre); Daniel Cholula Guasco, titular de la Notaría 2 de San Juan del Río (escritura 34840, 20-jul-2017, convenio modificatorio); Armando Gálvez Pérez Aragón, titular de la Notaría 103 de la Ciudad de México (instrumento 104521, 16-ago-2004, constitución de la sociedad). Dar fe de un acto no implica señalamiento alguno.
 
+### 4.1 bis San José Iturbide (lectura directa del Acta 35, 27-jul-2022)
+
+| Nombre | Cargo en la fecha | Qué hizo | Fuente | Tipo |
+|---|---|---|---|---|
+| Cindy Abril Arvizu Hernández | Presidenta municipal | Pidió autorización para recibir donaciones de la empresa; dijo que era un donativo de la administración anterior que no se entregó | Acta 35 | [OFICIAL] |
+| María Emilia Verenice Rico Merlo | Regidora | Preguntó si el donativo era por el permiso de paso; votó a favor | Acta 35 | [OFICIAL] |
+| Jesús Omar Jaime Valencia | Secretario del Ayuntamiento | Condujo la sesión y tomó la votación | Acta 35 | [OFICIAL] |
+
 ### 4.2 Resto de Guanajuato
 Sin personas con nombre. Cargos en la lista final.
 

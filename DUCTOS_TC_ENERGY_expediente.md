@@ -1176,6 +1176,27 @@ Informe completo en `evidencia/municipios_gto/villagran_jrosas_informe.md`. **Qu
 - [OFICIAL según el agente] Oficio ASEA/UGI/DGGTA/1054/2016 (30-sep-2016): autoriza el impacto ambiental del Ramal Salamanca (24", 112.861 km) e incluye a los dos municipios; obliga a presentarles el resumen del estudio de riesgo. No consta que se hiciera. Modificación 1302/2016 (25-nov-2016). Textos en `evidencia/municipios_gto/`.
 - No localizados: ejidos por nombre, protestas, juicios agrarios o incidentes atribuibles.
 
+## 5 tertricies. San José Iturbide: el cabildo autorizó recibir donaciones de la empresa (acta leída por mí, 23-dic-2026)
+**Fuente:** Acta 35, sesión ordinaria del 27-jul-2022, Ayuntamiento 2021-2024, punto 4 [OFICIAL-leído; texto en `evidencia/municipios_gto/SanJoseIturbide_Acta_35_2022-07-27_texto.md`, sha256 cb8994408a1a8bc5cf7846e05240718b1c119a8162f2aad7a9f853ef82ea550f]. URL: https://sji.gob.mx/wp-content/uploads/2022/11/ACTA-NO.-35-27-jul-22-Ordinaria.pdf
+
+- **Qué se pidió:** por oficio PM/446/Julio/2022, la presidenta municipal solicitó que "se le faculte y autorice a recibir las donaciones o beneficios directos" de Transportadora de Gas Natural de la Huasteca, "toda vez que algunas comunidades… se encuentra dentro del área de influencia" del gasoducto.
+- **Aclaración de la presidenta municipal, Cindy Abril Arvizu Hernández:** el donativo lo recibe el Ayuntamiento, no ella como persona, y "ya está destinado y etiquetado para diferentes comunidades".
+- **Pregunta de la regidora María Emilia Verenice Rico Merlo:** "¿este donativo es por el permiso que solicitó la Empresa en la administración pasada pasar los gaseoductos?"
+- **Respuesta de la presidenta:** "Es correcto, sí, la empresa de hecho refiere que es un donativo de la administración anterior, que no se llevó a cabo y que no se ejecutó y que no se entregó a estas comunidades, entonces se solicitan las comunidades nuevamente y se requiere hacer el donativo y tiene que ser a través del Ayuntamiento."
+- **Votación:** aprobado por unanimidad, en votación económica.
+
+**Lo que el acta no dice:** monto, bienes, comunidades beneficiadas, condiciones, ni si el donativo se entregó. El permiso de la administración anterior no se ha localizado.
+
+**Por qué importa:** es el único documento oficial del expediente en que una autoridad municipal vincula, con sus palabras, un donativo de la empresa con el permiso de paso. Es lo que dijo la presidenta municipal en sesión; no prueba un intercambio ni un pago. Falta la versión de la empresa.
+
+**Otros datos del agente (sin cotejar por mí):** boletín estatal del 5-nov-2021 sobre la donación de un camión de 3,050,000 pesos a la Secretaría de Seguridad estatal, no al municipio. Sin hallazgos de ejidos, juicios, prensa local ni registros contables del donativo. Informe en `evidencia/municipios_gto/san_jose_iturbide_informe.md`.
+
+## 5 quatertricies. San Diego de la Unión (reporte de agente, sin cotejar por mí; incompleto)
+- El oficio ASEA/UGI/DGGTA/1054/2016 (30-sep-2016) obliga a la empresa a presentar al municipio un resumen del estudio de riesgo con radios de afectación (condicionante 5 b, pág. 85). No se localizó constancia de entrega.
+- Sin acta de cabildo, permiso, derechos, donativo, juicio, protesta ni nota de prensa que ligue al municipio con la empresa. La gaceta municipal declara 128 documentos de actas y acuerdos que no se abrieron.
+- No atribuir a este ducto: un uso de suelo para Los Ramones II y una fuga en La Granja sin operador identificado, vistos solo en resumen de buscador.
+- Informe en `evidencia/municipios_gto/san_diego_union_informe.md`.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
