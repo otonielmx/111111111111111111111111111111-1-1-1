@@ -1285,6 +1285,42 @@ Cadena de custodia, huellas y texto en `evidencia/mia/`. Versión pública de 68
 - **Ejidos** [observación mía]: el estudio no trae lista de ejidos, núcleos agrarios, propietarios ni número de predios. Las palabras "tenencia", "indemnización" y "arrendamiento" no aparecen; "ejidatarios" solo aparece al hablar de residuos vegetales (p. 121). No describe consulta a comunidades.
 - **Consecuencia:** el estudio no resuelve qué ejidos cruza el ramal. La vía que queda son las coordenadas que la ASEA sí publicó en sus oficios 1054/2016 y 1302/2016 (ya usadas en `mapas/`).
 
+## 5 quadragies. Apaseo el Grande: la lista de contratos de servidumbre (acta original leída por mí en imagen, 23-dic-2026)
+**Fuente:** Acta 51, 17-may-2017, folios 0319-0320 (asunto general A). PDF de 36 páginas, SHA-256 `2526e7c1263a83c4053048f96ed3f536e628c2ceec3f794c2b54fb5781829678`, https://apaseoelgrande.gob.mx/wp-content/transparencia/XVIII/2015-2018/2017/ACTA_No._051_ORD%2817-MAY-17%29.pdf. Imágenes de las páginas 33 a 36 en `evidencia/apaseo_el_grande/`. La transcripción automática anterior tenía texto repetido por error; esto la sustituye.
+
+- **Dónde está la lista** [OFICIAL]: en el dictamen CDUyOET/11/05/2017 de la Comisión de Desarrollo Urbano y Ordenamiento Ecológico Territorial, "del cual se anexa copia al apéndice del acta". El apéndice no viene en el PDF publicado. La lista no está en línea.
+- **Qué se dijo de ella** [OFICIAL, regidor Octavio Licea Rojas]: "dentro del dictamen se incluyen un listado de propietarios que cuentan con los contratos de servidumbre voluntaria sin embargo falta precisar la continuación de la trayectoria de dicho gasoducto puesto que solo así se conocerá la lista completa puesto que los técnicos de la empresa tienen tres modificaciones al proyecto".
+- **Contratos que no coinciden** [OFICIAL, mismo regidor]: pidió las coordenadas del kilómetro 58+000 al 63+000 "señalando las propiedades ejidales o privadas que son afectadas puesto que los contratos que se presentan no corresponden a los cadenamientos que señala el dictamen". También dijo que les mandaron "copias no legibles de donde va el proyecto".
+- **Cómo entró el punto** [OFICIAL]: se votó en asuntos generales, no como punto listado del orden del día.
+- **Lo ya asentado:** factibilidad condicionada 7 a 3; primera condición, "escritura de propiedad o documento que compruebe la posesión de los inmuebles (liberación de los derechos de vía)".
+- **Lectura:** en mayo de 2017 la empresa ya había firmado servidumbres voluntarias en el municipio, antes de la factibilidad municipal. El acta no da número de contratos, nombres ni montos.
+- **Dónde más puede estar:** apéndice del libro de actas (Secretaría del Ayuntamiento), expediente de la Dirección de Desarrollo Urbano, y el Registro Agrario o el Registro Público si se inscribieron.
+
+## 5 unquadragies. Contaminación de agua y suelo (reporte de agente; páginas del estudio cotejadas por mí)
+Informe en `evidencia/municipios_gto/contaminacion_agua_suelo_informe.md`.
+
+**Agua:** no se localizó reporte, sanción ni resolución que atribuya a este ducto contaminación de pozos, arroyos, canales o acuíferos. No es prueba de que no ocurriera: los sitios de CONAGUA (registro de concesiones), la comisión estatal del agua, la procuraduría ambiental estatal y los organismos de Celaya y Salamanca no abrieron por la red.
+
+**Suelo:**
+- [PRENSA, fuente única, Zona Franca 27-may-2018] San Luis de la Paz: campesinos señalaron parcelas destrozadas y milpas derribadas; los trabajadores dijeron tener permisos.
+- [PRENSA, Zona Franca 15-mar-2019] Una funcionaria municipal dijo que la obra no se daría por terminada sin "toda la reparación ecológica". Sin constancia de cumplimiento.
+
+**Riesgos advertidos:**
+- [OFICIAL] Apaseo el Grande: escrito de los usuarios del pozo de riego de Jocoqui, omitido en el dictamen (ver sección anterior).
+- [PRENSA, Correo 18-ene-2021] Celaya: un director municipal dijo que no había incidentes y que faltaban permisos de CONAGUA para algunos cruces.
+
+**Lo que el propio estudio ambiental admite** [EMPRESA, cotejado por mí en el OCR]
+- p. 109: el agua de prueba se tomaría "de sistemas de abastecimiento de las poblaciones aledañas, sistemas de irrigación o proveedores autorizados y/o en su caso de fuentes naturales". Volumen para prueba hidrostática: 236,907.112 (unidad ilegible en el OCR).
+- p. 583: el agua de las pruebas "podrá ser sobre el suelo desnudo, lo que contribuirá a la afectación de las características químicas del suelo".
+- p. 588: esa agua "podrá ser descargada a los cauces de ríos y arroyos"; y en los cruces "existe el riesgo de contaminación del agua con el material que será utilizado para el lastrado".
+- p. 639: las fuentes de agua y los puntos de descarga quedaron por definir.
+
+**Condiciones de la ASEA** [OFICIAL según el agente]: subprogramas de agua y suelo, informes anuales por dos años y facultad de suspender la obra. No se localizaron esos informes.
+
+**Cruces con canales de riego** [conteo automático del agente sobre el oficio 1302/2016; verificar]: Salamanca 54, Celaya 23, Juventino Rosas 19, San Luis de la Paz 12 más 27 arroyos.
+
+**No atribuir:** el pozo 7 de Salamanca con hidrocarburos (Correo, 2024) se vincula en la nota a ductos de Pemex; los manantiales de Puebla e Hidalgo son de otro ducto de la empresa (Tuxpan–Tula).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
