@@ -124,6 +124,26 @@ Los textos OCR pueden contener errores de grafía.
 No se localizó ninguna persona con nombre en los documentos leídos.
 
 ## 4. Guanajuato
+
+### 4.1 Santa Cruz de Juventino Rosas (añadido por lectura directa de las actas 51, 62, 63 y 64 de 2017)
+
+| Nombre | Cargo en la fecha | Qué hizo (fecha) | Fuente | Tipo |
+|---|---|---|---|---|
+| Serafín Prieto Álvarez | Presidente municipal | Dijo que los acuerdos de terrenos fueron con cada ejidatario y ante notario (29-sep-2017); propuso el plazo de seis meses para los once convenios restantes (30-oct-2017) | Actas 62 y 64 | [OFICIAL] |
+| Beatriz Landeros Guerrero | Síndica municipal | Pidió revisar contratos y convenios con particulares y el ejido (31-may-2017) | Acta 51 | [OFICIAL] |
+| Epifanio Hernández Vera | Regidor | Pidió la superficie afectada y revisar convenios (31-may-2017); propuso autorizar hasta tener el 100% de convenios notariados (29-sep-2017) | Actas 51 y 62 | [OFICIAL] |
+| María de los Ángeles Ariza Grangeno | Regidora | Reiteró revisar los contratos (31-may-2017); dijo que el resarcimiento ambiental no era proporcional (29-sep-2017) | Actas 51 y 62 | [OFICIAL] |
+| Verónica Labrada Andrade | Regidora | Dijo que lo convenido con ejidatarios no fue suficiente y pidió rehabilitar caminos rurales (29-sep-2017) | Acta 62 | [OFICIAL] |
+| Adán José Luis Ramírez Buenavista, Santa Pantoja Lugo, Lucio Mendoza Vázquez, Carlos Enrique Acosta, Nelly Ávila León | Regidores | Asistentes a las sesiones; las actas registran votaciones unánimes sin voto nominal | Actas 51, 62, 63, 64 | [OFICIAL] |
+| Gonzalo Téllez Quintero | Secretario del Ayuntamiento | Dio fe de las actas | Actas 62 y 63 | [OFICIAL] |
+| Adriana Flores Medina | Coordinadora de Desarrollo Urbano | Presentó el oficio DU-AH/017-053 con la solicitud de cambio de uso de suelo; dijo que estaba desde 2016 (31-may-2017) | Acta 51 | [OFICIAL] |
+| Dante Bueno | Coordinador de Permisos (empresa) | Expuso ante el cabildo (30-oct-2017) | Acta 64 | [OFICIAL] |
+| Javier Duarte | Gerente de Construcción (empresa) | Expuso ante el cabildo (30-oct-2017) | Acta 64 | [OFICIAL] |
+| Lucia Becerra | Gestora de Permisos (empresa) | Expuso ante el cabildo (30-oct-2017) | Acta 64 | [OFICIAL] |
+
+Notarios: las actas no nombran a ninguno.
+
+### 4.2 Resto de Guanajuato
 Sin personas con nombre. Cargos en la lista final.
 
 ## 5. Hidalgo, Estado de México, San Luis Potosí, Puebla, Veracruz

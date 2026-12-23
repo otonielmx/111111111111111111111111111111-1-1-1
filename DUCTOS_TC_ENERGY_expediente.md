@@ -975,10 +975,10 @@ Costo reportado por el agente: unos 2,500 créditos de Firecrawl (estimado).
 - El acta de la sesión con la votación.
 
 ## 5 quinvicies. Ramal Salamanca en Guanajuato, a fondo (reporte de agente, 23-dic-2026; sin cotejar por mí)
-**Hallazgo principal: el cabildo de Juventino Rosas negó por unanimidad el cambio de uso de suelo el 29-sep-2017 (Acta 62) y lo aprobó por unanimidad 18 días después, el 17-oct-2017 (Acta 63), sin que el acta asiente qué cambió.**
+**Hallazgo principal (corregido por mí tras leer las actas, ver sección 5 octovicies): el cabildo de Juventino Rosas negó por unanimidad el cambio de uso de suelo el 29-sep-2017 (Acta 62); el 17-oct-2017 (Acta 63) solo aprobó volver a tratarlo, y lo aprobó el 30-oct-2017 (Acta 64), tras una exposición de la empresa y con once convenios aún sin notariar.**
 - **Acta 51** (31-may-2017, punto 5): cambio de uso de suelo para 17,164.48 m de ducto; quedó pendiente, con petición de revisar los contratos con particulares y el ejido.
 - **Acta 62** (29-sep-2017, punto 5, pp. 3-4): no autorización por unanimidad (9 integrantes). Una regidora señaló que el acuerdo con ejidatarios no bastaba, pidió rehabilitar caminos rurales y cuestionó la compensación ambiental. El presidente municipal dijo que los convenios eran personales con cada ejidatario y ante notario. Se propuso condicionar la autorización a tener el 100% de los convenios notariados.
-- **Acta 63** (17-oct-2017, punto 8): aprobado por unanimidad a petición de la comisión de Desarrollo Urbano. No asienta montos, condiciones ni donativos.
+- **Acta 63** (17-oct-2017, punto 8): se aprobó por unanimidad **volver a tratar** el asunto, a petición de la comisión de Desarrollo Urbano. No es la aprobación del cambio de uso de suelo.
 
 **Corrección a una premisa del expediente:** la observación de la auditoría federal 2016-0492 sobre "Salamanca Fase I" corresponde al contrato del ramal Tamazunchale–El Sauz, no a este ramal.
 
@@ -1040,6 +1040,61 @@ Costo reportado por el agente: unos 2,500 créditos de Firecrawl (estimado).
 **Pistas del trazo:** Plancarte sí figura como ejido de Celaya en el catálogo del INEGI de 1996. San Rafael de la Curva, La Onza y San Cayetano (San Luis de la Paz) no figuran como ejidos en esa lista; la prensa las llama comunidades.
 
 **Para cerrar hace falta:** las inscripciones a favor de la empresa en la delegación Guanajuato del Registro Agrario, la relación de expedientes del tribunal agrario de Celaya, y la manifestación de impacto ambiental, que trae la tenencia de la tierra y pesa más de 50 MB.
+
+## 5 octovicies. Juventino Rosas: las cuatro actas y los notarios (leídas completas por mí, 23-dic-2026)
+**Fuente:** actas de cabildo 51, 62, 63 y 64 del Ayuntamiento 2015-2018 de Santa Cruz de Juventino Rosas, en el portal municipal [OFICIAL-leído; texto extraído por OCR en `evidencia/juventino_rosas/`]. Revisé además las actas 52, 60, 61 y 65 a 70 (jun a dic-2017): ninguna menciona el ducto.
+
+**Sobre los notarios: ninguna acta nombra al notario, ni el número o la ciudad de la notaría.** Solo hay tres menciones genéricas:
+- Acta 62: el presidente municipal dijo que el acuerdo sobre los terrenos "fue de forma personal con cada ejidatario y pasados ante la fe de un notario público".
+- Acta 62: un regidor propuso "que se autorice hasta tener el 100% de los convenios notariados".
+- Acta 64: los representantes de la empresa dijeron que faltaban "once convenios… por pasar ante la fe del notario público", por "cuestiones legales que están por subsanarse, tales como que el poseedor no cuenta con el documento que acredite la propiedad, sólo tiene la posesión".
+
+Dos búsquedas en la web no arrojaron ninguna fuente que identifique a ese notario. Notarías que sí constan en otros documentos de la empresa, **sin relación acreditada con Juventino Rosas**: la 37 de Querétaro (servidumbre de 2025 validada por el tribunal agrario de Celaya, copia sin cotejar), la 238 de la Ciudad de México (poderes de la empresa) y la 103 de la Ciudad de México (constitución de la sociedad, 2004).
+
+**Dónde consta el nombre:** en el apéndice de las actas 51 y 64 (la documentación "revisada ampliamente" se ordenó agregar ahí), en el expediente de Desarrollo Urbano (oficio DU-AH/017-053), en el Registro Agrario y en el Registro Público de la Propiedad de Guanajuato, donde se inscriben las servidumbres.
+
+**Secuencia corregida**
+| Acta | Fecha | Qué pasó | Votación |
+|---|---|---|---|
+| 51, punto 5 | 31-may-2017 | Desarrollo Urbano presenta el cambio de uso de suelo de agrícola a industrial para 17,164.48 m de ducto; dice que la solicitud está desde 2016. Síndica y dos regidores piden revisar contratos y convenios con particulares y con el ejido, y la superficie afectada | Pendiente, 8 presentes |
+| 62, punto 5 | 29-sep-2017 | Una regidora considera que lo convenido con ejidatarios no fue suficiente y pide que la empresa rehabilite caminos rurales; se menciona el riesgo por tomas clandestinas en ductos de Pemex; otra regidora dice que la compensación ambiental no es proporcional | **No autorización, unanimidad, 9 presentes** |
+| 63, punto 8 | 17-oct-2017 | La comisión de Desarrollo Urbano pide **volver a tratar** el asunto | Unanimidad (solo para reabrirlo) |
+| 64, punto 10 | 30-oct-2017 | La comisión expone que la reapertura fue "previa la solicitud de la Empresa". Tres representantes de la empresa (coordinador de permisos, gerente de construcción y gestora de permisos) exponen ante el cabildo. El presidente municipal propone un plazo de seis meses para entregar los once convenios restantes | **Aprobado por unanimidad, 8 presentes** |
+
+**Lo que cambia respecto de lo escrito antes**
+- La aprobación fue el **30-oct-2017**, 31 días después de la negativa, no el 17-oct-2017.
+- Se aprobó **sin** cumplir la condición propuesta un mes antes (100% de convenios notariados): faltaban once, y se dio un plazo de seis meses, que vencía hacia mayo de 2018.
+- La empresa reconoció ante el cabildo que parte de los ocupantes eran posesionarios sin título. Coincide con lo que la prensa reportó en San Luis de la Paz en 2018 (posesionarios sin pago).
+- Compromisos asentados: reforestar un área equivalente a la deforestada, condicionada a cinco años de sobrevivencia (en mayo se había dicho diez árboles de más de metro y medio por cada uno talado); supervisión física mensual del ducto.
+- **Las actas no asientan** derechos cobrados, donativos, rehabilitación de caminos ni qué documentación nueva motivó el cambio de voto.
+
+**Falta:** el apéndice de las actas con los convenios; constancia de que los once convenios se entregaron en el plazo; la licencia y el recibo de derechos.
+
+Huellas de los textos guardados:
+```
+81eb0fbd267efc908883e2703a78a7eecee09d1ee7e9060bd215c4d286abdc5f  evidencia/juventino_rosas/JuventinoRosas_Acta_51_2017_texto.md
+ee215bcb0c702794b941366d9639fd73b358d42ef75b0cd24c4b8a939a9b6910  evidencia/juventino_rosas/JuventinoRosas_Acta_62_2017_texto.md
+d995310ef2bbeb4892bf3b9edcc2d6e0d12b0eb1e5ed0527858c91369a5f2d39  evidencia/juventino_rosas/JuventinoRosas_Acta_63_2017_texto.md
+dba5f322399739b709d7f8718691bc101292ba2a203882ff707f58a07ed7fd0d  evidencia/juventino_rosas/JuventinoRosas_Acta_64_2017_texto.md
+```
+
+## 5 novovicies. La observación completa de la auditoría federal sobre "Salamanca Fase I" (leída por mí)
+**Fuente:** ASF, auditoría 16-6-90TVV-02-0492 (492-DE), Cuenta Pública 2016, "Gasoductos para el Servicio de Transporte de Gas Natural", resultado 8, pp. 12-13 [OFICIAL-leído; PDF en `evidencia/asf/ASF_2016_0492_a.pdf`].
+
+**No trata del ramal Salamanca de Tula–Villa de Reyes.** Es el resultado 8, "Inicio del servicio de transporte del gasoducto ramal Tamazunchale–El Sauz", contrato SE-CPSTGN-001/2012, con capacidad reservada de 630.0 MMpcd. La auditoría no nombra al transportista; el permiso de ese sistema (G/160/TRA/2004) figura a nombre de la misma filial, Transportadora de Gas Natural de la Huasteca (sección 5 duodecies).
+
+**Texto de la observación**
+> "Conforme a lo establecido contractualmente, las centrales a las que se les suministrará gas natural, a partir de la fecha de inicio del servicio de transporte serían: CCC Tula (En operación), Repotenciación El Sauz (2012), Salamanca Fase I (2013), Valle de México II (2017), Valle de México III (2018), Salamanca (2020), Jorge Luque (2020), Central Tula (2021), Central II Tula (2023) y Central III Tula (2024); sin embargo, la CFE no acreditó documentalmente si el transportista está dando servicio a la central Salamanca Fase I, cuya fecha de inicio de operación era en 2013, o, en su caso, si suministró a otras centrales."
+
+**Lo que la rodea**
+- **Retraso:** inicio programado el 9-mar-2014. En junio de 2013 el transportista avisó de vestigios arqueológicos; la CFE reconoció caso fortuito por 242 días, fijó nuevo inicio el 6-nov-2014 y pagó cargo fijo de abril a octubre de 2014 por 33,152.7 miles de pesos.
+- **Uso:** en 2016 se entregó en promedio 8,576,680.0 GJ al mes de 23,334,192.0 reservados: 36.8% usado y **63.2% sin utilizar** al tercer año.
+- **Respuesta de la CFE (23-nov-2017):** solo se licitó Valle de México II; los otros seis proyectos "no están considerados en la planeación de la CFE". La auditoría dice que no lo acreditó documentalmente y que la observación persiste.
+- **Conclusión de la auditoría:** la CFE "no asegura la utilización de la totalidad del gasoducto… continuará con el pago del CFC, el cual no le generará valor económico ni rentabilidad".
+- **Acción:** recomendación 16-6-90TVV-02-0492-01-005, para que la CFE defina a qué centrales dará servicio o cómo usará toda la capacidad. Es una recomendación, no un pliego ni una promoción de responsabilidad.
+- **Dinero:** de 1,729,602.4 miles de pesos pagados en 2016 por ese gasoducto, la auditoría clasifica 452,167.1 miles como "costo hundido" (capacidad pagada y no usada).
+
+**Por qué importa aquí:** la misma lista de centrales incluye "Salamanca (2020)", una central que en 2017 la CFE decía no tener en su planeación. El ramal Salamanca de Tula–Villa de Reyes se contrató para llevar gas a Salamanca, entró en operación comercial en 3T-2023 y la central de ciclo combinado arrancó en feb-2025 (sección 5 quinvicies). Son dos gasoductos distintos con destino a la misma zona; ningún documento leído explica cómo se reparte el suministro entre ambos.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
