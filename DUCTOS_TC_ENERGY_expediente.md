@@ -1392,6 +1392,20 @@ Informe del agente: `evidencia/municipios_gto/salamanca_informe_3.md`.
 - **¿Es el mismo recurso que el de 2017?** No se puede establecer: coinciden la cifra aproximada y la zona; difieren el año, el destino y la contraparte.
 - **Ejidos de Salamanca:** ningún documento localizado que los ligue al ducto (búsqueda de términos; sin revisar registro agrario ni tribunales).
 
+## 5 novoquadragies. San José Iturbide: autorización de 2018, maquinaria donada y "contrato de confidencialidad" (pasajes leídos por mí en la transcripción, 23-dic-2026)
+Transcripciones por reconocimiento óptico en `evidencia/municipios_gto/SJI_acta005_2018-11-13_OCR.md`, `SJI_acta046_2019-08-08_OCR.md` y `SJI_acta047_2019-08-22_OCR.md`; el agente dice haber cotejado las tres contra la imagen. Informe: `san_jose_iturbide_informe_3.md`. PDF en https://sji.gob.mx/wp-content/uploads/2022/04/ACTA-NO.-5-ORD.pdf (y -46-, -47-).
+
+- **Acta 5, 13-nov-2018, punto 4** [OFICIAL]: el cabildo autoriza al presidente municipal Genaro Martín Zúñiga Soto a recibir "cualquier proyecto de inversión social que efectúe la persona moral Transportadora de Gas Natural de la Huasteca, S. de R.L. de C.V." y a "celebrar convenios y/o contratos", "toda vez que el Municipio se encuentra dentro del área de influencia del proyecto". Ocho votos a favor; en contra la regidora Teresa Rocío González Maldonado.
+- **Acta 46, 8-ago-2019, asuntos generales** [OFICIAL]: el regidor Bernardino Montes Buenrostro pide al presidente municipal "que presente evidencia del inventario de la Maquinaria donada por la Empresa Transcanada a principios de éste año al Municipio".
+- **Acta 47, 22-ago-2019, punto 16 a)** [OFICIAL]: la regidora Anabel Gutiérrez Ibarra pide "información respecto al estatus de la donación de asfalto por parte de la Empresa Transcanada". El alcalde "responde que lo que se refiere a la Empresa Transcanada, se firmó un contrato de confidencialidad con ellos, por lo que no se puede otorgar ninguna información al respecto, que por su parte puede mostrar el convenio, pero no puede entregar copias".
+- **Lo que no consta:** monto, lista de maquinaria, cantidad de asfalto, comunidades, alta en inventario ni entrega. Tampoco el permiso, uso de suelo o licencia del ducto.
+- **Relación con el Acta 35 de 2022** (donativo "de la administración anterior que no se ejecutó"): no se sabe si es la misma aportación. No presentarlo como contradicción.
+- **Cobertura** (agente): 351 de 352 actas publicadas; 2018-2021 completa (1 a 163); posteriores a jul-2022 sin mención por búsqueda de términos; todo 2015-2018 sin publicar.
+- **Falta:** el convenio, el contrato de confidencialidad, el alta de la maquinaria y la versión de la empresa.
+
+## 5 quinquagies. Revisión de las actas de los Apaseos que hablan de donaciones sin nombrar al ducto (partes 2 y 3 de 3)
+Detalle en `donativos_revision_parte2.md` y `donativos_revision_parte3.md` (agentes; 283 pasajes de 80 actas). Ninguno liga un donativo con el ducto o la empresa. Leídos por mí en el acta: Apaseo el Alto 27-sep-2017 ("ya se hizo la donación del predio y están trabajando en el estudio de Impacto Ambiental": se refiere a una planta industrial junto a San Juan del Llanito) y 30-ene-2017 ("la donación de una camioneta nueva para el alimentario, es más de medio millón": el acta no dice quién la donó). Parte 1 pendiente.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
