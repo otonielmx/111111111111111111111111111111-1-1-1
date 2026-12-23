@@ -1671,6 +1671,14 @@ Informes completos en `evidencia/gto_tareas/`.
 - **Duda clave:** la autorización daba 16 meses para construir y la obra duró años; no se halló la ampliación de vigencia. No afirmar que se construyó sin vigencia.
 - **Sin abrir:** procuraduría ambiental estatal, sitios ambientales del estado y www.asea.gob.mx.
 
+### Tarea 02. Avalúos, tabuladores y avisos agrarios (reporte de agente; sin cotejar por mí)
+- **No se localizaron tabuladores de valor de la tierra ni valor por hectárea** para ningún municipio de Guanajuato en 2016-2019; tampoco avisos de negociación, testigo social, mediaciones, servidumbres legales ni cifra oficial de contratos validados de este ducto.
+- **Cifras nacionales de la secretaría de energía, sin desglose por ducto:** 5.º informe, 4,577 avisos y 180 tabuladores; 6.º informe, 1,449 avisos, 273 tabuladores solicitados y un solo testigo social designado (en exploración y extracción).
+- Los lineamientos y modelos de contrato (Diario Oficial, 2-jun-2016) sí alcanzan al transporte por ducto; la metodología de tabuladores del 5-oct-2017 no lo nombra.
+- Un tribunal agrario de Hidalgo (22-nov-2016, empresa testada) no entró a validar, entre otras razones por falta de tabuladores. No atribuirlo a este ducto.
+- **Cuidado:** las 41 servidumbres sin mediación que cita la auditoría 510-DE son de Samalayuca–Sásabe, no de este ducto.
+- **Bloqueados:** sitios del instituto de avalúos, de la secretaría agraria y de la procuraduría agraria.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
