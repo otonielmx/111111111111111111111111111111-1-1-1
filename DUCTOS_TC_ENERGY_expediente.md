@@ -1351,6 +1351,28 @@ Informe del agente en `evidencia/municipios_gto/agua_estado_gto_informe.md`.
 - **Agua y suelo a nivel estatal:** nada localizado; los sitios de la comisión del agua y de la procuraduría ambiental no abrieron (error del servidor y bloqueo del propio sitio). No es concluyente.
 - **Falta:** el convenio con el instituto de educación para adultos, el registro de alta del camión en el inventario estatal y la versión de la empresa.
 
+## 5 quinquadragies. Villagrán: Acta 065 del 30-jun-2017, conteo de contratos (punto 10.3 leído por mí en el texto extraído, 23-dic-2026)
+**Fuente** [OFICIAL]: https://villagrangto.files.wordpress.com/2018/02/acta-65.pdf . Texto en `evidencia/municipios_gto/Villagran_Acta_065_2017-06-30_texto.md` (extraído por Firecrawl; cotejar contra el PDF). Informe del agente: `villagran_jrosas_informe_2.md`.
+
+- **Punto 10.3:** "petición de cambio de uso de suelo de agrícola-industrial" de la empresa. Oficio PMV/DOP/DU/129-17 del director de Obras Públicas, Francisco Fabián Pitahayo Ramírez.
+- **Uso de suelo temporal:** "(Solo el tiempo que dure la instalación del ducto de gas natural de 24")".
+- **Trazo en el municipio:** "Con una Longitud de 3,359.75 metros según plano", franja mínima de afectación de 10.00 m, "al norte del Municipio".
+- **Contratos:** "De los 41 contratos o convenios notariales con los propietarios de las parcelas afectadas por el proyecto, solo se cuenta con 30." Faltaba también el dictamen de Protección Civil.
+- **Trámite abierto "desde noviembre del 2016"**, con seguimiento del regidor Jorge Gervacio González, presidente de la Comisión de Desarrollo Urbano.
+- **Resultado:** sin votación; el cabildo "se manifiesta por enterados; en espera del dictamen correspondiente". Presidente municipal Antonio Acosta Guerrero; secretario Oscar Arvizu Briones.
+- **A cotejar, sin inferir:** los 3,359.75 m no coinciden con los "11 a 13 km" que da la prensa para Villagrán.
+- **Sigue sin localizar:** el acta que aprobó (prensa: 3-may-2018, 7 a 2); las actas 81 a ~118 no están en las rutas probadas.
+- **Juventino Rosas:** las ocho actas pendientes (147 a 180, feb-2020 a abr-2021) no mencionan el ducto ni a la empresa (búsqueda de términos, no lectura íntegra). Las actas 71 a 99 de 2018 siguen sin publicarse.
+
+## 5 sexquadragies. Organismos de agua municipales, San Diego de la Unión y San José Iturbide (reportes de agentes, sin cotejar por mí)
+Informes: `agua_municipal_informe.md`, `iturbide_sandiego_informe_2.md`.
+- **Celaya (organismo de agua):** el buscador del sitio no devuelve nada sobre el ducto; no hay actas ni informes 2017-2023 publicados.
+- **Apaseo el Grande (comité de agua):** 442 archivos 2017-2020 revisados por términos, sin mención del ducto, la empresa ni el pozo de Jocoqui. Las actas del consejo publicadas empiezan en 2024.
+- **Salamanca (organismo de agua):** el sitio no abrió; sin revisar.
+- **San Luis de la Paz** [PRENSA, Zona Franca 27-may-2018 y 16-mar-2019]: milpas y mezquites derribados en tres comunidades según vecinos; Desarrollo Urbano dijo después que la empresa cumplió requisitos y que la obra no se recibe sin reparación ecológica. La nota no describe daño a agua. Ojo: mezcla cifras de otro gasoducto (Los Ramones II Sur).
+- **San Diego de la Unión:** cuenta pública 2018-2021 (25 archivos) sin mención de la empresa ni del ducto (búsqueda de términos). Actas 2016-2021 no están en línea.
+- **San José Iturbide:** el sitio municipal no estaba permitido; se permitió el 23-dic-2026 y hay un agente leyendo las actas.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
