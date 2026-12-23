@@ -2061,6 +2061,14 @@ Una declaración patrimonial no es señalamiento. Solo versión pública oficial
 - Duda de trazo: el km 65+601 citado por el instituto de antropología (Apaseo el Grande) cae dentro del tramo que el repositorio atribuye a Celaya.
 - Pendiente manual: actas ene-sep 2017 y expediente del permiso en Desarrollo Urbano.
 
+### Punto 06-A. Salamanca: camino de 2023 y el fondo de aportaciones privadas (reporte de agente; sin cotejar por mí)
+- [OFICIAL, Periódico Oficial; OCR cotejado en imagen por el agente] El presupuesto 2023 de Salamanca tiene el fondo 1723913100 "TRANSFER SEC PRIV 23". Iba en 960,466.00 (sesiones del 14-jul y 5-ago), subió a 3,666,094.67 en la 6.ª modificación (6-oct-2023, votación 9 a 6; Periódico Oficial 227, 14-nov-2023, pp. 81-86) y cerró en 4,094,603.17 (8.ª y 9.ª).
+- [CÁLCULO] Aumento de la 6.ª modificación: 3,666,094.67 − 960,466.00 = 2,705,628.67.
+- **No atribuir:** el aumento es anterior a la firma publicada (26-oct-2023) y por tamaño podría contener los "más de 1.8 millones" del camino, pero el fondo mezcla aportaciones y **no nombra aportante, empresa ni camino**. El voto 9 a 6 fue sobre la modificación completa, no sobre el convenio.
+- 1.ª modificación 2024: el anexo de ese fondo (1,008,215.96, p. 157) no incluye el camino ni Obra Pública.
+- No localizado: convenio, firmante, acta que lo autorice, póliza del ingreso, contrato, contratista ni acta de entrega.
+- **Documento a conseguir:** acta de la 50.ª sesión ordinaria de Salamanca (6-oct-2023), que debe explicar el aumento.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
