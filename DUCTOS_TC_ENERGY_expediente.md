@@ -2373,6 +2373,16 @@ Detalle: `evidencia/gto_tareas/52_becas_y_notarios.md`. **Sin hallazgo nuevo de 
 - **Becas:** no localizados la persona moral que paga, convenio con el instituto estatal de becas ni reglas de operación. El Periódico Oficial 2015-2026 (8,591 ejemplares; 54 % de las páginas sin texto) no liga estas becas.
 - **Notarios:** ninguna fila nueva para los ocho municipios. Los permisos legibles de Apaseo el Alto no citan escritura de poder ni notario; el refrendo de 2022 deja esa casilla en "***". El acta notarial de Valtierrilla (2001) es de pozos de CFE, ajena al ducto.
 
+### Tarea 57. CENAGAS y CFE en la bolsa: quién surte a la refinería y a las plantas de Salamanca (reporte de agente; sin cotejar por mí)
+Tablas y series: `evidencia/gto_tareas/57_cenagas_energia_cnbv.md`.
+- **[OFICIAL] CENAGAS, reserva de capacidad de 2016:** termoeléctrica de CFE en Salamanca, 67,816 GJ/día; cogeneración, 107,375 GJ/día; ambas inyectadas en el punto V062. **V062 es la interconexión con la transportadora en Pedro Escobedo (sistema El Sauz), no el Ramal Salamanca.**
+- **[OFICIAL] Refinería Ing. Antonio M. Amor:** Pemex, 78,816 GJ/día reservados desde V025 Cactus, por el sistema nacional.
+- Series diarias por punto, oct-2018 a nov-2026 [promedios: CÁLCULO del agente]: cogeneración, de 103,819 (2018) a 88,967 GJ/día (2026); nodo de la refinería, de 33,496 a 47,914; termoeléctrica: última entrega por el sistema nacional el 7-oct-2024.
+- **[OFICIAL] CFE, pasivo por arrendamiento (total, no solo la transportadora), miles de pesos:** 954,913,707 (2024); 880,143,446 (2025); 847,791,018 (30-sep-2026). Inversión en la alianza: 6,845,945.
+- **[OFICIAL] Evento relevante de CFE, 7-jul-2022:** la alianza evita el arbitraje del Tula–Villa de Reyes; CFE entra con 15 % y "hasta 49 por ciento" desde 2026. **Difiere del 35 % que consta en otra parte del expediente: cotejar.**
+- **No localizado:** acuerdo de interconexión, capacidad o usuarios del Ramal Salamanca con el sistema nacional; con qué se surte la nueva central de ciclo combinado (ver Tarea 49: SEMARNAT dice que desde la estación de la transportadora); documentos de SENER sobre el ramal; el 13.01 % en lo abierto de la bolsa.
+- La CNBV no abrió: no envía su certificado intermedio y el sitio que lo publica está bloqueado. No se desactivó la verificación.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
