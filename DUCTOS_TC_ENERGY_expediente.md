@@ -1341,6 +1341,16 @@ Informe en `evidencia/municipios_gto/agua_conagua_informe.md`.
 - [PRENSA, Correo 18-ene-2021] Celaya: faltaba "la autorización de la Comisión Nacional del Agua para trabajar sobre algunos cruces". No consta si se dio después.
 - Dos ediciones del Diario Oficial que nombrarían a la empresa (16-ago-2023 y 22-abr-2020) quedaron sin abrir.
 
+## 5 quaterquadragies. Gobierno de Guanajuato: aportaciones de la empresa en boletines oficiales (los dos primeros leídos por mí, 23-dic-2026)
+Informe del agente en `evidencia/municipios_gto/agua_estado_gto_informe.md`.
+
+- **Centro Comunitario Digital en Salamanca, $1,800,000.00** [OFICIAL, boletín del 4-jun-2017]: el instituto estatal de educación para adultos se adhirió al convenio del instituto nacional con "TransCanada", que por el Sistema Tula–Villa de Reyes "en una acción solidaria, invertirá 1 millón 800 mil pesos para la construcción del Centro Comunitario Digital". https://boletines.guanajuato.gob.mx/2017/06/04/proyecta-inaeba-nuevo-espacio-atencion-salmantinos-rezago-educativo/
+  - Nota: es el mismo orden de magnitud que el convenio de oct-2023 por "más de 1.8 millones" para el camino a El Divisador (sección 5 quintricies). No hay dato que diga si son el mismo recurso o dos distintos.
+- **Camión de ataque rápido, $3,050,000.00** [OFICIAL, boletín del 5-nov-2021]: en la clausura de un curso de emergencias en gasoductos "se recibió por parte de la empresa TC Energía, la donación de un camión de Ataque Rápido, con un valor de 3 millones 050 mil pesos y la finalidad es promover la seguridad del gasoducto Tula-Villa de Reyes, en su cruce por Guanajuato". Presidió el coordinador estatal de Protección Civil, Luis Antonio Güereca Pérez, en representación del secretario de Seguridad Pública, Alvar Cabeza de Vaca Appendini. El encabezado del mismo boletín dice "tres millones de pesos". https://boletines.guanajuato.gob.mx/2021/11/05/clausura-la-coordinacion-estatal-de-proteccion-civil-el-curso-de-capacitacion-para-el-manejo-de-emergencias-en-gasoductos/
+- **Sin cotejar por mí** [OFICIAL según el agente]: unidad digital móvil (2017 y 2018) y terreno donado por el municipio de Salamanca para el centro (4-oct-2018).
+- **Agua y suelo a nivel estatal:** nada localizado; los sitios de la comisión del agua y de la procuraduría ambiental no abrieron (error del servidor y bloqueo del propio sitio). No es concluyente.
+- **Falta:** el convenio con el instituto de educación para adultos, el registro de alta del camión en el inventario estatal y la versión de la empresa.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
