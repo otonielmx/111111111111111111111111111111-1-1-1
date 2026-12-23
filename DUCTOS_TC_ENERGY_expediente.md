@@ -2052,6 +2052,15 @@ Una declaración patrimonial no es señalamiento. Solo versión pública oficial
 - De los demás funcionarios no hay coincidencia atribuible en el proveedor federal, que no cubre cargos municipales.
 - No se pudieron consultar los proveedores de Guanajuato (504), Querétaro (503) ni el del instituto electoral (página de verificación, no se rodeó). Eso no significa que no haya declaraciones. Reintentar más tarde.
 
+### Tarea 04. Celaya: acta de factibilidad y permiso (reporte de agente; sin cotejar por mí)
+- **No se obtuvieron** el acta de factibilidad de 2017, el permiso de 2019, el pago de derechos, la póliza ni licencias posteriores de la transportadora.
+- Cuenta pública municipal abierta (1,566 PDF y 26 XLSX): sin mención de la empresa en lo que tiene texto. **1,270 PDF escaneados quedaron sin revisar** (por nombre, sobre todo contratos y actas de obra).
+- Gacetas 2019-2026, licencias publicadas y actas abiertas: sin hallazgo del ducto. No prueba que no exista.
+- [OFICIAL] Luis Gustavo Báez Vega fue Director General de Desarrollo Urbano de 2016 a 2020, incluido el periodo del permiso (ago-2019, según prensa); no consta que él lo firmara.
+- **Pista nueva fuera de Celaya:** el índice del Periódico Oficial muestra a la transportadora como asunto en edictos de San Luis de la Paz (C0518/2021, C0862/2021, C0617/2022) y San José Iturbide (C0555/2022), 2022-2023. Texto no leído; no se sabe su papel.
+- Duda de trazo: el km 65+601 citado por el instituto de antropología (Apaseo el Grande) cae dentro del tramo que el repositorio atribuye a Celaya.
+- Pendiente manual: actas ene-sep 2017 y expediente del permiso en Desarrollo Urbano.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
