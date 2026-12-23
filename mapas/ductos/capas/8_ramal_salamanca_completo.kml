@@ -1,50 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>8 Ramal Salamanca completo (no es levantamiento)</name><Style id="oficial_puntos_recta"><LineStyle><color>ffcc00aa</color><width>4</width></LineStyle></Style><Style id="atlas_riesgos_estatal"><LineStyle><color>ff00aa00</color><width>4</width></LineStyle></Style><Style id="interpolado_sin_fuente"><LineStyle><color>ff00ffff</color><width>3</width></LineStyle></Style><Folder><name>oficial_puntos_recta</name><Placemark><name>Ramal Salamanca 01 KP 0.0-14.3 (oficial_puntos_recta)</name><description>tramo: 1
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>8 Ramal Salamanca completo (no es levantamiento)</name><Style id="oficial_puntos_recta"><LineStyle><color>ffcc00aa</color><width>4</width></LineStyle></Style><Style id="atlas_riesgos_estatal"><LineStyle><color>ff00aa00</color><width>4</width></LineStyle></Style><Style id="imagen_satelital_interpretada"><LineStyle><color>ff00a5ff</color><width>5</width></LineStyle></Style><Style id="interpolado_sin_fuente"><LineStyle><color>ff00ffff</color><width>3</width></LineStyle></Style><Style id="variante_sur_no_sumada"><LineStyle><color>ff0000ff</color><width>3</width></LineStyle></Style><Folder><name>oficial_puntos_recta</name><Placemark><name>Ramal Salamanca 01 (oficial_puntos_recta)</name><description>tramo: 1
 clase: oficial_puntos_recta
 confianza: media: trazo de diseño 2016, sin segunda fuente que lo confirme
 contraste_atlas: sin capa del atlas en esta zona
 kp_ini: 0.0
 kp_fin: 14.32
 km: 14.755
-municipios: Pedro Escobedo 10.93 km, Huimilpan 3.82 km
+municipios: Huimilpan 3.82 km, Pedro Escobedo 10.93 km
 fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.1482069,20.4545512,0 -100.1536456,20.4555519,0 -100.1604208,20.4564942,0 -100.1602764,20.4572006,0 -100.1627240,20.4578554,0 -100.1649805,20.4583953,0 -100.1663186,20.4591774,0 -100.1672306,20.4595897,0 -100.1816519,20.4634654,0 -100.1863607,20.4614705,0 -100.1867876,20.4615135,0 -100.1892449,20.4624839,0 -100.1956562,20.4623570,0 -100.1962744,20.4623977,0 -100.1975217,20.4625194,0 -100.2061392,20.4630721,0 -100.2090708,20.4638306,0 -100.2100401,20.4639541,0 -100.2201399,20.4650315,0 -100.2356645,20.4644209,0 -100.2401268,20.4653881,0 -100.2442966,20.4654151,0 -100.2533926,20.4675307,0 -100.2542595,20.4654793,0 -100.2557942,20.4659513,0 -100.2562526,20.4661245,0 -100.2623061,20.4684104,0 -100.2684717,20.4715903,0 -100.2729265,20.4732238,0 -100.2738185,20.4733374,0 -100.2796345,20.4731553,0 -100.2818398,20.4730863,0 -100.2829258,20.4730523,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 03 KP 16.4-32.3 (oficial_puntos_recta)</name><description>tramo: 3
+fecha_imagen: 2024-01-31 (inicio) / 2024-01-26
+contraste_imagen: parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.1482069,20.4545512,0 -100.1536456,20.4555519,0 -100.1604208,20.4564942,0 -100.1602764,20.4572006,0 -100.1627240,20.4578554,0 -100.1649805,20.4583953,0 -100.1663186,20.4591774,0 -100.1672306,20.4595897,0 -100.1816519,20.4634654,0 -100.1863607,20.4614705,0 -100.1867876,20.4615135,0 -100.1892449,20.4624839,0 -100.1956562,20.4623570,0 -100.1962744,20.4623977,0 -100.1975217,20.4625194,0 -100.2061392,20.4630721,0 -100.2090708,20.4638306,0 -100.2100401,20.4639541,0 -100.2201399,20.4650315,0 -100.2356645,20.4644209,0 -100.2401268,20.4653881,0 -100.2442966,20.4654151,0 -100.2533926,20.4675307,0 -100.2542595,20.4654793,0 -100.2557942,20.4659513,0 -100.2562526,20.4661245,0 -100.2623061,20.4684104,0 -100.2684717,20.4715903,0 -100.2729265,20.4732238,0 -100.2738185,20.4733374,0 -100.2796345,20.4731553,0 -100.2818398,20.4730863,0 -100.2829258,20.4730523,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 03 (oficial_puntos_recta)</name><description>tramo: 3
 clase: oficial_puntos_recta
 confianza: media: trazo de diseño 2016, sin segunda fuente que lo confirme
 contraste_atlas: sin capa del atlas en esta zona
 kp_ini: 16.42
-kp_fin: 32.28
-km: 15.729
-municipios: Huimilpan 9.44 km, Corregidora 6.29 km
+kp_fin: 17.2
+km: 0.69
+municipios: Huimilpan 0.69 km
 fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3023205,20.4688149,0 -100.3087311,20.4673015,0 -100.3160129,20.4657840,0 -100.3188758,20.4663058,0 -100.3292189,20.4651984,0 -100.3300674,20.4655095,0 -100.3347933,20.4667301,0 -100.3348141,20.4669145,0 -100.3380067,20.4679258,0 -100.3381675,20.4676855,0 -100.3397873,20.4668296,0 -100.3399299,20.4666899,0 -100.3400432,20.4665741,0 -100.3440762,20.4659352,0 -100.3485040,20.4659023,0 -100.3520710,20.4664348,0 -100.3602934,20.4651253,0 -100.3653204,20.4608451,0 -100.3749251,20.4565040,0 -100.3773787,20.4554709,0 -100.3823241,20.4535590,0 -100.3867883,20.4521117,0 -100.3883805,20.4521075,0 -100.3921149,20.4514615,0 -100.3954664,20.4504461,0 -100.3956417,20.4503951,0 -100.4007272,20.4507582,0 -100.4021999,20.4508783,0 -100.4058256,20.4511742,0 -100.4128361,20.4517464,0 -100.4129679,20.4517568,0 -100.4207813,20.4523938,0 -100.4318390,20.4534015,0 -100.4329169,20.4533962,0 -100.4376968,20.4538376,0 -100.4398069,20.4541417,0 -100.4470103,20.4555301,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 05 KP 37.2-38.0 (oficial_puntos_recta)</name><description>tramo: 5
+contraste_imagen: franja no distinguible con claridad en las vistas revisadas
+fecha_imagen: 2024-01-26
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3023205,20.4688149,0 -100.3087311,20.4673015,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 07 (oficial_puntos_recta)</name><description>tramo: 7
 clase: oficial_puntos_recta
-confianza: media: trazo de diseño 2016, sin segunda fuente que lo confirme
+confianza: baja: la imagen no muestra obra sobre esta recta
 contraste_atlas: sin capa del atlas en esta zona
-kp_ini: 37.16
-kp_fin: 37.95
-km: 0.806
-municipios: Apaseo el Alto 0.81 km
+kp_ini: 18.0
+kp_fin: 32.28
+km: 14.261
+municipios: Corregidora 6.29 km, Huimilpan 7.97 km
 fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4896801,20.4706323,0 -100.4961025,20.4746813,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 06 KP 38.0-39.5 (oficial_puntos_recta)</name><description>tramo: 6
-clase: oficial_puntos_recta
-confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
-contraste_atlas: difiere
-kp_ini: 37.95
-kp_fin: 39.48
-km: 1.492
-municipios: Apaseo el Alto 1.49 km
-fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)
-url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
-consulta: 2026-12-23
-separacion_max_atlas_m: 357
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4961025,20.4746813,0 -100.5091982,20.4800964,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 07 KP 39.5-45.3 (oficial_puntos_recta)</name><description>tramo: 7
+contraste_imagen: no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur
+fecha_imagen: 2024-01-26
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3160129,20.4657840,0 -100.3188758,20.4663058,0 -100.3292189,20.4651984,0 -100.3300674,20.4655095,0 -100.3347933,20.4667301,0 -100.3348141,20.4669145,0 -100.3380067,20.4679258,0 -100.3381675,20.4676855,0 -100.3397873,20.4668296,0 -100.3399299,20.4666899,0 -100.3400432,20.4665741,0 -100.3440762,20.4659352,0 -100.3485040,20.4659023,0 -100.3520710,20.4664348,0 -100.3602934,20.4651253,0 -100.3653204,20.4608451,0 -100.3749251,20.4565040,0 -100.3773787,20.4554709,0 -100.3823241,20.4535590,0 -100.3867883,20.4521117,0 -100.3883805,20.4521075,0 -100.3921149,20.4514615,0 -100.3954664,20.4504461,0 -100.3956417,20.4503951,0 -100.4007272,20.4507582,0 -100.4021999,20.4508783,0 -100.4058256,20.4511742,0 -100.4128361,20.4517464,0 -100.4129679,20.4517568,0 -100.4207813,20.4523938,0 -100.4318390,20.4534015,0 -100.4329169,20.4533962,0 -100.4376968,20.4538376,0 -100.4398069,20.4541417,0 -100.4470103,20.4555301,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 12 (oficial_puntos_recta)</name><description>tramo: 12
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -56,7 +53,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 124
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5091982,20.4800964,0 -100.5137824,20.4814956,0 -100.5159580,20.4821595,0 -100.5298827,20.4842992,0 -100.5298922,20.4843302,0 -100.5360461,20.4850873,0 -100.5372697,20.4852379,0 -100.5388573,20.4854331,0 -100.5496233,20.4867569,0 -100.5510889,20.4867298,0 -100.5563651,20.4890728,0 -100.5625735,20.4913376,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 09 KP 47.6-47.9 (oficial_puntos_recta)</name><description>tramo: 9
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5091982,20.4800964,0 -100.5137824,20.4814956,0 -100.5159580,20.4821595,0 -100.5298827,20.4842992,0 -100.5298922,20.4843302,0 -100.5360461,20.4850873,0 -100.5372697,20.4852379,0 -100.5388573,20.4854331,0 -100.5496233,20.4867569,0 -100.5510889,20.4867298,0 -100.5563651,20.4890728,0 -100.5625735,20.4913376,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 14 (oficial_puntos_recta)</name><description>tramo: 14
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -68,7 +66,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 38
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5823005,20.5012066,0 -100.5846058,20.5025166,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 11 KP 52.1-57.3 (oficial_puntos_recta)</name><description>tramo: 11
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5823005,20.5012066,0 -100.5846058,20.5025166,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 16 (oficial_puntos_recta)</name><description>tramo: 16
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -80,7 +79,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 292
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6157569,20.5266062,0 -100.6167455,20.5274371,0 -100.6164570,20.5281050,0 -100.6196212,20.5321594,0 -100.6231104,20.5323413,0 -100.6325725,20.5387878,0 -100.6326780,20.5388412,0 -100.6395093,20.5445074,0 -100.6407255,20.5454548,0 -100.6436989,20.5448413,0 -100.6456317,20.5477581,0 -100.6493852,20.5492122,0 -100.6537606,20.5513583,0 -100.6539753,20.5514240,0 -100.6554824,20.5534562,0 -100.6556657,20.5536281,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 13 KP 59.8-60.9 (oficial_puntos_recta)</name><description>tramo: 13
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6157569,20.5266062,0 -100.6167455,20.5274371,0 -100.6164570,20.5281050,0 -100.6196212,20.5321594,0 -100.6231104,20.5323413,0 -100.6325725,20.5387878,0 -100.6326780,20.5388412,0 -100.6395093,20.5445074,0 -100.6407255,20.5454548,0 -100.6436989,20.5448413,0 -100.6456317,20.5477581,0 -100.6493852,20.5492122,0 -100.6537606,20.5513583,0 -100.6539753,20.5514240,0 -100.6554824,20.5534562,0 -100.6556657,20.5536281,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 18 (oficial_puntos_recta)</name><description>tramo: 18
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -92,7 +92,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 196
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6750112,20.5669552,0 -100.6764500,20.5697155,0 -100.6782604,20.5686688,0 -100.6816138,20.5709937,0 -100.6837051,20.5714278,0 -100.6837909,20.5714784,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 14 KP 60.9-62.4 (oficial_puntos_recta)</name><description>tramo: 14
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6750112,20.5669552,0 -100.6764500,20.5697155,0 -100.6782604,20.5686688,0 -100.6816138,20.5709937,0 -100.6837051,20.5714278,0 -100.6837909,20.5714784,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 19 (oficial_puntos_recta)</name><description>tramo: 19
 clase: oficial_puntos_recta
 confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
 contraste_atlas: difiere
@@ -104,7 +105,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 473
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6837909,20.5714784,0 -100.6912458,20.5732334,0 -100.6975609,20.5745428,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 15 KP 62.4-63.4 (oficial_puntos_recta)</name><description>tramo: 15
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6837909,20.5714784,0 -100.6912458,20.5732334,0 -100.6975609,20.5745428,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 20 (oficial_puntos_recta)</name><description>tramo: 20
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -116,9 +118,10 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 214
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6975609,20.5745428,0 -100.7034665,20.5758840,0 -100.7069632,20.5766422,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 16 KP 63.4-73.0 (oficial_puntos_recta)</name><description>tramo: 16
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6975609,20.5745428,0 -100.7034665,20.5758840,0 -100.7069632,20.5766422,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 21 (oficial_puntos_recta)</name><description>tramo: 21
 clase: oficial_puntos_recta
-confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
+confianza: baja: fuentes en conflicto y la imagen no decide
 contraste_atlas: difiere
 kp_ini: 63.43
 kp_fin: 73.03
@@ -128,9 +131,12 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 2787
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.7069632,20.5766422,0 -100.7109859,20.5775145,0 -100.7173696,20.5788983,0 -100.7259829,20.5803080,0 -100.7343286,20.5816498,0 -100.7358241,20.5830517,0 -100.7398014,20.5824335,0 -100.7503622,20.5846425,0 -100.7627420,20.5835773,0 -100.7634777,20.5835260,0 -100.7650117,20.5834193,0 -100.7670502,20.5832773,0 -100.7724088,20.5828683,0 -100.7804269,20.5836675,0 -100.7805933,20.5824376,0 -100.7811496,20.5825829,0 -100.7865112,20.5838107,0 -100.7865232,20.5837866,0 -100.7944350,20.5835829,0 -100.7946528,20.5842793,0 -100.7947120,20.5842935,0 -100.7976026,20.5842687,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 17 KP 73.0-79.5 (oficial_puntos_recta)</name><description>tramo: 17
+contraste_imagen: franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya
+fecha_imagen: 2026-04-08
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.7069632,20.5766422,0 -100.7109859,20.5775145,0 -100.7173696,20.5788983,0 -100.7259829,20.5803080,0 -100.7343286,20.5816498,0 -100.7358241,20.5830517,0 -100.7398014,20.5824335,0 -100.7503622,20.5846425,0 -100.7627420,20.5835773,0 -100.7634777,20.5835260,0 -100.7650117,20.5834193,0 -100.7670502,20.5832773,0 -100.7724088,20.5828683,0 -100.7804269,20.5836675,0 -100.7805933,20.5824376,0 -100.7811496,20.5825829,0 -100.7865112,20.5838107,0 -100.7865232,20.5837866,0 -100.7944350,20.5835829,0 -100.7946528,20.5842793,0 -100.7947120,20.5842935,0 -100.7976026,20.5842687,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 22 (oficial_puntos_recta)</name><description>tramo: 22
 clase: oficial_puntos_recta
-confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
+confianza: baja: fuentes en conflicto y la imagen no decide
 contraste_atlas: concuerda
 kp_ini: 73.03
 kp_fin: 79.52
@@ -140,7 +146,10 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 205
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.7976026,20.5842687,0 -100.7995783,20.5846834,0 -100.7997099,20.5846495,0 -100.8039480,20.5873770,0 -100.8098434,20.5911971,0 -100.8101586,20.5913307,0 -100.8103199,20.5914123,0 -100.8141251,20.5921233,0 -100.8141689,20.5915247,0 -100.8141670,20.5921045,0 -100.8153260,20.5919670,0 -100.8310821,20.5902790,0 -100.8311843,20.5899110,0 -100.8329110,20.5900403,0 -100.8513585,20.5883867,0 -100.8521536,20.5892284,0 -100.8528895,20.5892572,0 -100.8533163,20.5883974,0 -100.8572003,20.5889678,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 18 KP 79.5-84.6 (oficial_puntos_recta)</name><description>tramo: 18
+contraste_imagen: franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya
+fecha_imagen: 2026-04-08
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.7976026,20.5842687,0 -100.7995783,20.5846834,0 -100.7997099,20.5846495,0 -100.8039480,20.5873770,0 -100.8098434,20.5911971,0 -100.8101586,20.5913307,0 -100.8103199,20.5914123,0 -100.8141251,20.5921233,0 -100.8141689,20.5915247,0 -100.8141670,20.5921045,0 -100.8153260,20.5919670,0 -100.8310821,20.5902790,0 -100.8311843,20.5899110,0 -100.8329110,20.5900403,0 -100.8513585,20.5883867,0 -100.8521536,20.5892284,0 -100.8528895,20.5892572,0 -100.8533163,20.5883974,0 -100.8572003,20.5889678,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 23 (oficial_puntos_recta)</name><description>tramo: 23
 clase: oficial_puntos_recta
 confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
 contraste_atlas: difiere
@@ -152,7 +161,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 1290
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.8572003,20.5889678,0 -100.8736763,20.5880641,0 -100.8817443,20.5856871,0 -100.8936171,20.5847026,0 -100.8973976,20.5850810,0 -100.9035827,20.5854707,0 -100.9051504,20.5855256,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 20 KP 90.1-91.3 (oficial_puntos_recta)</name><description>tramo: 20
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.8572003,20.5889678,0 -100.8736763,20.5880641,0 -100.8817443,20.5856871,0 -100.8936171,20.5847026,0 -100.8973976,20.5850810,0 -100.9035827,20.5854707,0 -100.9051504,20.5855256,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 25 (oficial_puntos_recta)</name><description>tramo: 25
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -164,7 +174,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 215
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9574326,20.5817961,0 -100.9610650,20.5815476,0 -100.9627077,20.5806734,0 -100.9643994,20.5813152,0 -100.9676440,20.5802750,0 -100.9689719,20.5807689,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 21 KP 91.3-93.0 (oficial_puntos_recta)</name><description>tramo: 21
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9574326,20.5817961,0 -100.9610650,20.5815476,0 -100.9627077,20.5806734,0 -100.9643994,20.5813152,0 -100.9676440,20.5802750,0 -100.9689719,20.5807689,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 26 (oficial_puntos_recta)</name><description>tramo: 26
 clase: oficial_puntos_recta
 confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
 contraste_atlas: difiere
@@ -176,7 +187,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 512
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9689719,20.5807689,0 -100.9729249,20.5790673,0 -100.9755603,20.5777385,0 -100.9832071,20.5763199,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 22 KP 93.0-94.1 (oficial_puntos_recta)</name><description>tramo: 22
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9689719,20.5807689,0 -100.9729249,20.5790673,0 -100.9755603,20.5777385,0 -100.9832071,20.5763199,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 27 (oficial_puntos_recta)</name><description>tramo: 27
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -188,31 +200,34 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 185
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9832071,20.5763199,0 -100.9845130,20.5782139,0 -100.9927481,20.5749561,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 23 KP 94.1-95.7 (oficial_puntos_recta)</name><description>tramo: 23
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9832071,20.5763199,0 -100.9845130,20.5782139,0 -100.9927481,20.5749561,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 28 (oficial_puntos_recta)</name><description>tramo: 28
 clase: oficial_puntos_recta
 confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
 contraste_atlas: difiere
 kp_ini: 94.13
 kp_fin: 95.69
 km: 1.7
-municipios: Villagrán 0.53 km, Santa Cruz de Juventino Rosas 1.17 km
+municipios: Santa Cruz de Juventino Rosas 1.17 km, Villagrán 0.53 km
 fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 442
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9927481,20.5749561,0 -100.9947457,20.5725693,0 -101.0030021,20.5731551,0 -101.0077413,20.5738640,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 24 KP 95.7-106.9 (oficial_puntos_recta)</name><description>tramo: 24
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9927481,20.5749561,0 -100.9947457,20.5725693,0 -101.0030021,20.5731551,0 -101.0077413,20.5738640,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 29 (oficial_puntos_recta)</name><description>tramo: 29
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
 kp_ini: 95.69
 kp_fin: 106.91
 km: 11.379
-municipios: Santa Cruz de Juventino Rosas 5.87 km, Villagrán 1.18 km, Salamanca 4.33 km
+municipios: Salamanca 4.33 km, Santa Cruz de Juventino Rosas 5.87 km, Villagrán 1.18 km
 fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 291
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.0077413,20.5738640,0 -101.0116208,20.5742086,0 -101.0161493,20.5746106,0 -101.0203779,20.5750357,0 -101.0265891,20.5761452,0 -101.0271951,20.5757358,0 -101.0387664,20.5769295,0 -101.0434389,20.5774197,0 -101.0467011,20.5777126,0 -101.0497472,20.5780795,0 -101.0526208,20.5772658,0 -101.0555068,20.5783107,0 -101.0571431,20.5774607,0 -101.0573163,20.5780305,0 -101.0658453,20.5764061,0 -101.0659274,20.5766295,0 -101.0775589,20.5752339,0 -101.0810660,20.5751737,0 -101.0846267,20.5751030,0 -101.0886513,20.5750059,0 -101.0907517,20.5749594,0 -101.0959960,20.5748808,0 -101.0960092,20.5748429,0 -101.1015097,20.5747208,0 -101.1031847,20.5746836,0 -101.1117883,20.5744976,0 -101.1145825,20.5744417,0 -101.1149386,20.5744340,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 25 KP 106.9-110.0 (oficial_puntos_recta)</name><description>tramo: 25
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.0077413,20.5738640,0 -101.0116208,20.5742086,0 -101.0161493,20.5746106,0 -101.0203779,20.5750357,0 -101.0265891,20.5761452,0 -101.0271951,20.5757358,0 -101.0387664,20.5769295,0 -101.0434389,20.5774197,0 -101.0467011,20.5777126,0 -101.0497472,20.5780795,0 -101.0526208,20.5772658,0 -101.0555068,20.5783107,0 -101.0571431,20.5774607,0 -101.0573163,20.5780305,0 -101.0658453,20.5764061,0 -101.0659274,20.5766295,0 -101.0775589,20.5752339,0 -101.0810660,20.5751737,0 -101.0846267,20.5751030,0 -101.0886513,20.5750059,0 -101.0907517,20.5749594,0 -101.0959960,20.5748808,0 -101.0960092,20.5748429,0 -101.1015097,20.5747208,0 -101.1031847,20.5746836,0 -101.1117883,20.5744976,0 -101.1145825,20.5744417,0 -101.1149386,20.5744340,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 30 (oficial_puntos_recta)</name><description>tramo: 30
 clase: oficial_puntos_recta
 confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
 contraste_atlas: difiere
@@ -224,7 +239,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 440
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.1149386,20.5744340,0 -101.1174555,20.5743840,0 -101.1174836,20.5742824,0 -101.1176468,20.5743802,0 -101.1236252,20.5742602,0 -101.1255998,20.5742205,0 -101.1297385,20.5741367,0 -101.1321691,20.5741093,0 -101.1343080,20.5738119,0 -101.1353463,20.5739539,0 -101.1362735,20.5738568,0 -101.1365361,20.5737388,0 -101.1365568,20.5738270,0 -101.1407186,20.5735107,0 -101.1440680,20.5730369,0 -101.1444394,20.5732342,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 26 KP 110.0-111.3 (oficial_puntos_recta)</name><description>tramo: 26
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.1149386,20.5744340,0 -101.1174555,20.5743840,0 -101.1174836,20.5742824,0 -101.1176468,20.5743802,0 -101.1236252,20.5742602,0 -101.1255998,20.5742205,0 -101.1297385,20.5741367,0 -101.1321691,20.5741093,0 -101.1343080,20.5738119,0 -101.1353463,20.5739539,0 -101.1362735,20.5738568,0 -101.1365361,20.5737388,0 -101.1365568,20.5738270,0 -101.1407186,20.5735107,0 -101.1440680,20.5730369,0 -101.1444394,20.5732342,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 31 (oficial_puntos_recta)</name><description>tramo: 31
 clase: oficial_puntos_recta
 confianza: media-alta: diseño 2016 y atlas estatal a 300 m o menos
 contraste_atlas: concuerda
@@ -236,7 +252,8 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 277
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.1444394,20.5732342,0 -101.1487869,20.5733735,0 -101.1543824,20.5726629,0 -101.1549996,20.5715059,0 -101.1560954,20.5710882,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 27 KP 111.3-112.9 (oficial_puntos_recta)</name><description>tramo: 27
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.1444394,20.5732342,0 -101.1487869,20.5733735,0 -101.1543824,20.5726629,0 -101.1549996,20.5715059,0 -101.1560954,20.5710882,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 32 (oficial_puntos_recta)</name><description>tramo: 32
 clase: oficial_puntos_recta
 confianza: media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016
 contraste_atlas: difiere
@@ -248,8 +265,36 @@ fuente: ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (s
 url: http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf
 consulta: 2026-12-23
 separacion_max_atlas_m: 785
+contraste_imagen: extremo final dentro de instalacion de medicion cercada junto a la central electrica (confirma el punto, no el recorrido)
+fecha_imagen: 2026-01-30
+rol: trazo
 No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#oficial_puntos_recta</styleUrl><LineString><tessellate>1</tessellate><coordinates>-101.1560954,20.5710882,0 -101.1598387,20.5702540,0 -101.1613357,20.5702400,0 -101.1661096,20.5706183,0 -101.1665367,20.5702128,0</coordinates></LineString></Placemark></Folder>
-<Folder><name>atlas_riesgos_estatal</name><Placemark><name>Ramal Salamanca 08 KP 45.3-47.6 (atlas_riesgos_estatal)</name><description>tramo: 8
+<Folder><name>atlas_riesgos_estatal</name><Placemark><name>Ramal Salamanca 09 (atlas_riesgos_estatal)</name><description>clase: atlas_riesgos_estatal
+confianza: media-baja: capa estatal simplificada, sin confirmacion de imagen
+km: 1.779
+municipios: Apaseo el Alto 1.78 km
+fuente: Capa estatal "Transporte por Ductos Gas Natural" (Guanajuato), ArcGIS Online, objeto 4
+url: https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0
+consulta: 2026-12-23
+contraste_atlas: capa estatal
+contraste_imagen: franja no distinguible con claridad en las vistas revisadas
+fecha_imagen: 2024-01-26
+tramo: 9
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4895147,20.4457744,0 -100.4918345,20.4480336,0 -100.4921488,20.4492456,0 -100.4931487,20.4534572,0 -100.4951333,20.4563962,0 -100.4979814,20.4591913,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 10 (atlas_riesgos_estatal)</name><description>clase: atlas_riesgos_estatal
+confianza: media: capa estatal; franja vista junto a ella en partes arboladas
+kp_fin: 39.5
+km: 3.064
+municipios: Apaseo el Alto 3.06 km
+fuente: Capa estatal "Transporte por Ductos Gas Natural" (Guanajuato), ArcGIS Online, objeto 4
+url: https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0
+consulta: 2026-12-23
+contraste_atlas: capa estatal
+contraste_imagen: confirmada en partes (arbolado): la franja sigue la capa estatal y no los puntos ASEA 2016 (hasta 357 m)
+fecha_imagen: 2024-01-26
+tramo: 10
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4979814,20.4591913,0 -100.4979966,20.4621531,0 -100.4990419,20.4704248,0 -100.4997539,20.4764089,0 -100.5000418,20.4770755,0 -100.5004963,20.4775149,0 -100.5035717,20.4784693,0 -100.5097376,20.4798782,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 13 (atlas_riesgos_estatal)</name><description>tramo: 13
 clase: atlas_riesgos_estatal
 confianza: media-baja: digitalizacion simplificada; sin levantamiento
 contraste_atlas: relleno de hueco
@@ -260,7 +305,8 @@ municipios: Apaseo el Alto 2.55 km
 fuente: Capa "Transporte por Ductos Gas Natural" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 124 m)
 url: https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0
 consulta: 2026-12-23
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5625735,20.4913376,0 -100.5626266,20.4902187,0 -100.5649430,20.4903164,0 -100.5669061,20.4919150,0 -100.5683917,20.4934419,0 -100.5797698,20.4998175,0 -100.5823115,20.5011883,0 -100.5823005,20.5012066,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 10 KP 47.9-52.1 (atlas_riesgos_estatal)</name><description>tramo: 10
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5625735,20.4913376,0 -100.5626266,20.4902187,0 -100.5649430,20.4903164,0 -100.5669061,20.4919150,0 -100.5683917,20.4934419,0 -100.5797698,20.4998175,0 -100.5823115,20.5011883,0 -100.5823005,20.5012066,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 15 (atlas_riesgos_estatal)</name><description>tramo: 15
 clase: atlas_riesgos_estatal
 confianza: media-baja: digitalizacion simplificada; sin levantamiento
 contraste_atlas: relleno de hueco
@@ -271,7 +317,8 @@ municipios: Apaseo el Alto 0.35 km, Apaseo el Grande 4.23 km
 fuente: Capa "Transporte por Ductos Gas Natural" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 85 m)
 url: https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0
 consulta: 2026-12-23
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5846058,20.5025166,0 -100.5843174,20.5027328,0 -100.5851224,20.5036859,0 -100.5869100,20.5090792,0 -100.5877281,20.5112608,0 -100.5963856,20.5149417,0 -100.6046512,20.5199178,0 -100.6059132,20.5207272,0 -100.6067724,20.5210889,0 -100.6094024,20.5245453,0 -100.6154021,20.5272936,0 -100.6157569,20.5266062,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 12 KP 57.3-59.8 (atlas_riesgos_estatal)</name><description>tramo: 12
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5846058,20.5025166,0 -100.5843174,20.5027328,0 -100.5851224,20.5036859,0 -100.5869100,20.5090792,0 -100.5877281,20.5112608,0 -100.5963856,20.5149417,0 -100.6046512,20.5199178,0 -100.6059132,20.5207272,0 -100.6067724,20.5210889,0 -100.6094024,20.5245453,0 -100.6154021,20.5272936,0 -100.6157569,20.5266062,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 17 (atlas_riesgos_estatal)</name><description>tramo: 17
 clase: atlas_riesgos_estatal
 confianza: media-baja: digitalizacion simplificada; sin levantamiento
 contraste_atlas: relleno de hueco
@@ -282,8 +329,24 @@ municipios: Apaseo el Grande 2.55 km
 fuente: Capa "Transporte por Ductos Gas Natural" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 17 m)
 url: https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0
 consulta: 2026-12-23
+rol: trazo
 No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#atlas_riesgos_estatal</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.6556657,20.5536281,0 -100.6555266,20.5537063,0 -100.6561527,20.5546938,0 -100.6683802,20.5630266,0 -100.6750731,20.5668592,0 -100.6750112,20.5669552,0</coordinates></LineString></Placemark></Folder>
-<Folder><name>interpolado_sin_fuente</name><Placemark><name>Ramal Salamanca 02 KP 14.3-16.4 (interpolado_sin_fuente)</name><description>tramo: 2
+<Folder><name>imagen_satelital_interpretada</name><Placemark><name>Ramal Salamanca 05 (imagen_satelital_interpretada)</name><description>clase: imagen_satelital_interpretada
+confianza: medio
+kp_ini: 17.3
+kp_fin: 17.9
+km: 0.561
+municipios: Huimilpan 0.56 km
+fuente: Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial
+url: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+consulta: 2026-12-23
+fecha_imagen: 2024-01-26
+contraste_atlas: sin capa del atlas en esta zona
+nota: franja clara hasta unos 90 m al norte de la recta ASEA
+tramo: 5
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#imagen_satelital_interpretada</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3095420,20.4679580,0 -100.3116880,20.4675560,0 -100.3132980,20.4671040,0 -100.3146920,20.4665510,0</coordinates></LineString></Placemark></Folder>
+<Folder><name>interpolado_sin_fuente</name><Placemark><name>Ramal Salamanca 02 (interpolado_sin_fuente)</name><description>tramo: 2
 clase: interpolado_sin_fuente
 confianza: NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza
 contraste_atlas: sin fuente
@@ -294,18 +357,57 @@ municipios: Huimilpan 2.08 km
 fuente: Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km
 consulta: 2026-12-23
 separacion_max_gem_m: 921
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.2829258,20.4730523,0 -100.3023205,20.4688149,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 04 KP 32.3-37.2 (interpolado_sin_fuente)</name><description>tramo: 4
-clase: interpolado_sin_fuente
-confianza: NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza
-contraste_atlas: sin fuente
-kp_ini: 32.28
-kp_fin: 37.16
-km: 4.756
-municipios: Corregidora 4.64 km, Apaseo el Alto 0.11 km
-fuente: Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km
+fecha_imagen: 2024-01-26
+contraste_imagen: franja no distinguible con claridad en las vistas revisadas; sigue interpolado
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.2829258,20.4730523,0 -100.3023205,20.4688149,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 04 (interpolado_sin_fuente)</name><description>clase: interpolado_sin_fuente
+confianza: NINGUNA: recta de relleno, sin fuente
+kp_ini: 17.2
+kp_fin: 17.3
+km: 0.112
+municipios: Huimilpan 0.11 km
+fuente: Sin fuente: recta de empalme o relleno
 consulta: 2026-12-23
-separacion_max_gem_m: 2479
-No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4470103,20.4555301,0 -100.4896801,20.4706323,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 19 KP 84.6-90.1 (interpolado_sin_fuente)</name><description>tramo: 19
+nota: empalme corto entre punto ASEA y franja vista
+contraste_atlas: sin fuente
+tramo: 4
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3087311,20.4673015,0 -100.3095420,20.4679580,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 06 (interpolado_sin_fuente)</name><description>clase: interpolado_sin_fuente
+confianza: NINGUNA: recta de relleno, sin fuente
+kp_ini: 17.9
+kp_fin: 18.0
+km: 0.162
+municipios: Huimilpan 0.16 km
+fuente: Sin fuente: recta de empalme o relleno
+consulta: 2026-12-23
+nota: empalme corto entre franja vista y punto ASEA
+contraste_atlas: sin fuente
+tramo: 6
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3146920,20.4665510,0 -100.3160129,20.4657840,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 08 (interpolado_sin_fuente)</name><description>clase: interpolado_sin_fuente
+confianza: NINGUNA: recta de relleno, sin fuente
+kp_ini: 32.28
+km: 4.565
+municipios: Corregidora 4.56 km
+fuente: Sin fuente: recta de empalme o relleno
+consulta: 2026-12-23
+nota: conector sin fuente del ultimo punto ASEA al inicio de la capa estatal; la posicion real probablemente va mas al sur (ver variante_sur)
+contraste_atlas: sin fuente
+tramo: 8
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4470103,20.4555301,0 -100.4895147,20.4457744,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 11 (interpolado_sin_fuente)</name><description>clase: interpolado_sin_fuente
+confianza: NINGUNA: recta de relleno, sin fuente
+kp_ini: 39.5
+kp_fin: 39.5
+km: 0.061
+municipios: Apaseo el Alto 0.06 km
+fuente: Sin fuente: recta de empalme o relleno
+consulta: 2026-12-23
+nota: empalme corto capa estatal - punto ASEA
+contraste_atlas: sin fuente
+tramo: 11
+rol: trazo
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.5097376,20.4798782,0 -100.5091982,20.4800964,0</coordinates></LineString></Placemark><Placemark><name>Ramal Salamanca 24 (interpolado_sin_fuente)</name><description>tramo: 24
 clase: interpolado_sin_fuente
 confianza: NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza
 contraste_atlas: sin fuente
@@ -317,5 +419,53 @@ fuente: Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km
 consulta: 2026-12-23
 separacion_max_atlas_m: 1162
 separacion_max_gem_m: 546
+contraste_imagen: franja no distinguible con claridad en las vistas revisadas; sigue interpolado
+fecha_imagen: 2026-03-27
+rol: trazo
 No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#interpolado_sin_fuente</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.9051504,20.5855256,0 -100.9366080,20.5844559,0 -100.9574326,20.5817961,0</coordinates></LineString></Placemark></Folder>
+<Folder><name>variante_sur_no_sumada</name><Placemark><name>Variante sur A (medio, no sumada)</name><description>clase: imagen_satelital_interpretada
+confianza: medio
+km: 0.312
+municipios: Huimilpan 0.31 km
+fuente: Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial
+url: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+consulta: 2026-12-23
+fecha_imagen: 2024-01-26
+rol: variante_sur_no_sumada
+contraste_atlas: sin capa del atlas en esta zona
+nota: franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#variante_sur_no_sumada</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3759860,20.4494520,0 -100.3777780,20.4472000,0</coordinates></LineString></Placemark><Placemark><name>Variante sur B (bajo, no sumada)</name><description>clase: imagen_satelital_interpretada
+confianza: bajo
+km: 1.515
+municipios: Corregidora 1.32 km, Huimilpan 0.19 km
+fuente: Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial
+url: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+consulta: 2026-12-23
+fecha_imagen: 2025-12-11
+rol: variante_sur_no_sumada
+contraste_atlas: sin capa del atlas en esta zona
+nota: franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#variante_sur_no_sumada</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.3855350,20.4373280,0 -100.3889680,20.4359610,0 -100.3890860,20.4358400,0 -100.3911240,20.4344020,0 -100.3924660,20.4330950,0 -100.3944500,20.4321400,0 -100.3957380,20.4318490,0 -100.3967030,20.4316880,0 -100.3979910,20.4307830,0</coordinates></LineString></Placemark><Placemark><name>Variante sur C (bajo, no sumada)</name><description>clase: imagen_satelital_interpretada
+confianza: bajo
+km: 0.815
+municipios: Corregidora 0.81 km
+fuente: Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial
+url: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+consulta: 2026-12-23
+fecha_imagen: 2024-01-26
+rol: variante_sur_no_sumada
+contraste_atlas: sin capa del atlas en esta zona
+nota: franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#variante_sur_no_sumada</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4228710,20.4348450,0 -100.4237290,20.4354480,0 -100.4255530,20.4361020,0 -100.4275920,20.4364530,0 -100.4301670,20.4372580,0</coordinates></LineString></Placemark><Placemark><name>Variante sur D (bajo, no sumada)</name><description>clase: imagen_satelital_interpretada
+confianza: bajo
+km: 1.586
+municipios: Corregidora 1.59 km
+fuente: Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial
+url: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+consulta: 2026-12-23
+fecha_imagen: 2024-01-26
+rol: variante_sur_no_sumada
+contraste_atlas: sin capa del atlas en esta zona
+nota: franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada
+No es levantamiento. No sirve para excavar ni para linderos.</description><styleUrl>#variante_sur_no_sumada</styleUrl><LineString><tessellate>1</tessellate><coordinates>-100.4375050,20.4391380,0 -100.4397580,20.4400630,0 -100.4417970,20.4407460,0 -100.4431920,20.4414000,0 -100.4450150,20.4423550,0 -100.4471610,20.4432600,0 -100.4490920,20.4438630,0 -100.4514530,20.4447670,0</coordinates></LineString></Placemark></Folder>
 </Document></kml>

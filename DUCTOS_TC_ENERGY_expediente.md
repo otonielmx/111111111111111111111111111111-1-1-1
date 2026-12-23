@@ -1461,6 +1461,18 @@ Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson`, `mapas/d
 
 - **Villagrán, segundo intento (23-dic-2026, hecho por mí):** con el servicio público del sitio ya permitido en la red, la mediateca respondió "User cannot view media": pide inicio de sesión y no se rodeó. Las 17 páginas y 7 entradas públicas enlazan 4,800 direcciones; las actas enlazadas son de la 1 a la 59 (con saltos) y de la 119 a la 126. No hay enlace ni página de adjunto para las actas 60 a 118; se probaron las direcciones de adjunto de cada una, sin resultado. El acta 65 solo se halló antes por su dirección directa.
 
+## 5 sexquinquagies. Ramal Salamanca, capa 8 versión 2: lo que la imagen satelital resolvió y lo que no (agente; dos imágenes de auditoría vistas por mí)
+Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson` (la versión anterior queda como `_v1`), `mapas/ductos/LEEME_ramal_completo.md`, `mapas/ejidos/ejidos_ramal_capa8.csv`. Imagen: Esri World Imagery, 2024 a 2026 según la zona; solo referencia visual. Revisar términos de uso antes de publicar geometría derivada.
+
+- **El trazo no quedó completo.** Km por fuente: puntos oficiales de 2016 unidos con recta 89.15; capa estatal 14.52; interpretado en imagen 0.56; **interpolado sin fuente 12.45**. Total 116.68 km contra 112.861 nominal.
+- **Huecos que siguen:** KP 14.3-16.4 (2.08 km); KP 32.3 hasta el inicio de la capa estatal (4.57 km, probablemente mal colocado); KP 84.6-90.1 (5.47 km).
+- **Celaya (KP 63-73):** la imagen no confirma ni los puntos de 2016 ni la capa estatal. El conflicto entre fuentes sigue abierto.
+- **Lo que sí mostró:** el inicio y el final caen dentro de instalaciones cercadas; el final, junto a la central eléctrica de Salamanca (imagen vista por mí: predio cercado pequeño al oriente de la central). En KP 37-39.5 la franja sigue en partes la capa estatal.
+- **Hallazgo a verificar, confianza media a baja:** entre KP 25 y 37 no se vio franja sobre la recta de 2016 y sí franjas sueltas 2 a 4 km al sur (4.23 km, no sumados al trazo), sin enlace entre sí y sin atribución comprobada al ramal. En la imagen que vi, solo el tramo central se distingue como franja recta; el resto de la línea dibujada no es evidente. Esa variante toca Charco Blanco, San Rafael, San Isidro y Loma de San Isidro, que la Gaceta 19/2018 de Corregidora lista: sirve para saber dónde preguntar, no para afirmar afectación.
+- **Ejidos:** solo Estancia de Espejo cambia de estado (queda respaldado únicamente por la capa estatal).
+- **Sin geometría del ramal** en el gestor federal de ductos, el instituto de planeación estatal ni OpenStreetMap.
+- **Qué cerraría el trazo:** el archivo de trazo (SHAPE) que cita la Gaceta 19/2018 de Corregidora, o recorrido en campo de los postes señalizadores.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
