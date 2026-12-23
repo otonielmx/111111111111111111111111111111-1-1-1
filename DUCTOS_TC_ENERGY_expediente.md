@@ -1906,6 +1906,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - **Hueco principal:** no se localizaron los auxiliares contables municipales de ago-2022 a 2023, cuando debió entrar el donativo.
 - Sin localizar: convenio, contrato de confidencialidad, reserva del Comité de Transparencia, monto y destino. Sin versión de la empresa.
 
+### Punto 06, Salamanca, camino a El Divisador 2023 (agente B; sin cotejar por mí)
+- El convenio del 26-oct-2023 (más de 1.8 millones de pesos, 600 m, gestiona Obra Pública) **se sostiene solo en la nota municipal replicada en prensa**. No nombra firmante de la empresa.
+- Sin versión de la empresa, crítica pública, litigio ni punto de acuerdo localizados. El informe de sostenibilidad 2025 en español no menciona Salamanca ni El Divisador.
+- Los dictámenes del Congreso sobre las cuentas 2023 (12 observaciones, ninguna solventada) y 2024 (14 observaciones) no mencionan a la empresa ni El Divisador. **Nada liga esas observaciones con este camino.**
+- Sin nota de arranque ni de entrega. En agosto de 2024 hay notas de mantenimiento con tezontle en El Divisador; no consta que sea el mismo camino.
+- César Prieto Gallardo: presidente municipal 2021-2024 y reelecto 2024-2027. Roberto Muñoz Robles: director de Obras Públicas, consta en julio de 2022; no acreditado directamente en octubre de 2023.
+- Faltan convenio, acta de cabildo, contrato de obra y contratista, registro del ingreso y constancia de ejecución.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
