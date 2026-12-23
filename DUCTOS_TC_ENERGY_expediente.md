@@ -1449,6 +1449,16 @@ Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson`, `mapas/d
 - **San Luis de la Paz** (`san_luis_de_la_paz_informe_2.md`): [PRENSA, SinEmbargo 28-may-2018] el director de Desarrollo Urbano Gustavo Mares señaló que la empresa cumplía normas; el regidor Roberto Carlos Terán Ramos se disculpó porque el Ayuntamiento no conocía el asunto. [PRENSA, Zona Franca 15-mar-2019] la directora Maribel Hernández alude a un "contrato previo" que condiciona la terminación a la reparación ecológica. Actas, convenio, licencia e inventario no obtenidos: los cuatro sitios municipales están bloqueados por la red.
 - **Actas de los Apaseos, búsqueda final:** reconocimiento de texto terminado en 263 archivos (256 por reconocimiento óptico, 7 con texto nativo); cadena de custodia en `evidencia/actas_apaseos/`. El ducto o la empresa aparecen solo en las tres actas ya conocidas. Apaseo el Grande 2018-2021 (75 archivos): ninguna mención.
 
+## 5 quinquinquagies. Juventino Rosas: nueve registros de licencias a nombre de la transportadora, 2019-2021 (agente; un registro cotejado por mí en la extracción)
+**Fuente** [OFICIAL]: formatos de transparencia de la Coordinación de Desarrollo Urbano, https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/ (archivos licenciasSuelo4t2019, licenciasSuelo1t20, usoSuelo1t20, licenciasSuelo3t2020, licenciasSuelo4t2020, licenciasSuelo1t2021, usoSuelo1t2021, todos .xlsx). Filas en `evidencia/municipios_gto/JuventinoRosas_licencias_TGNH_filas.md`; informe `villagran_jrosas_informe_3.md`.
+
+- **Nueve registros** de construcción o uso de suelo a nombre de la transportadora (escrita con variantes), con vigencias que inician entre el 1-oct-2019 y el 16-mar-2021: siete de construcción (1-oct-2019, 6-dic-2019, 10-feb-2020, 23-sep-2020, 9-nov-2020, 12-nov-2020, 16-mar-2021) y dos de uso de suelo (28-feb-2020 y 12-mar-2021).
+- **Registro del 12-mar-2021 (cotejado):** objeto "Regularizar usos de suelo"; solicitante "TRANSPORTADORA DE GAS NATURAL LA HUASTECA"; vialidad "GASEODUCTO"; asentamiento "TULA- VILLA DE REYES". Corrección: el agente lo citó como una sola frase; son dos campos del formato.
+- **Lo que el formato no trae:** monto pagado, folio, superficie ni el documento de la licencia. No consta a qué predios corresponde cada registro.
+- **Nota:** "regularizar" es la palabra del formato; no se infiere de ella que la obra se hiciera sin permiso. Tampoco se infiere relación con la condición de seis meses del acta 64.
+- **Actas 71-100 (2018):** se localizaron los órdenes del día; ninguno menciona el ducto (búsqueda de términos, no lectura del acta). Los documentos no se obtuvieron: 8 enlaces dan error y 21 piden iniciar sesión.
+- **Villagrán:** el acta de aprobación que cita la prensa (3-may-2018, 7 a 2) sigue sin localizarse; ninguna mención de la empresa en 4,356 archivos descargados (348 dieron error; 127 casi sin texto). No se pudo listar la mediateca del sitio.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
