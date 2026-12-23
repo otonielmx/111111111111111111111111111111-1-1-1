@@ -1484,6 +1484,22 @@ Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson` (la versi
 - **No obtenido:** actas de cabildo (incluida la del 10-abr-2018; no están publicadas), permiso, uso de suelo, licencia, convenio o contrato; cuenta pública 2016-2018; relación de donaciones. Ingresos 2019-2021 solo por rubro. Sin mención del ducto o la empresa en unos 530 archivos (búsqueda de términos). Cierre del conflicto 2019-2023: no localizado.
 - **Acceso:** la descarga en paralelo activó la página de verificación de Tesorería; el agente no la resolvió y se detuvo; quedaron 89 archivos sin bajar.
 
+## 5 octoquinquagies. Celaya: el conflicto de Plancarte y comunidades vecinas, 2017-2023 (agente; dos notas de AM leídas por mí)
+Informe completo con cronología, autoridades y pendientes: `evidencia/municipios_gto/celaya_conflicto_informe.md`.
+
+- **Factibilidad en 2017** [PRENSA, AM 11-sep-2017, leída por mí; https://www.am.com.mx/news/2017/09/11/proyectan-gasoducto-304619.html]: la regidora Martha Norma Hernández, presidenta de la Comisión de Desarrollo Urbano, dijo: "Lo que se aprobó es dar la factibilidad al director de Desarrollo Urbano para poder llevar a cabo la solicitud y armar la documentación para la construcción de gasoducto". 18.5 km en Celaya; comunidades citadas: Yustis, Roque y San Miguel Octopan. El acta no se localizó.
+- **Primera protesta hallada** [PRENSA, AM 24-abr-2018]: ducto "a menos de 100 metros" de la secundaria y el preescolar de Plancarte; un representante escolar dijo que se enteraron por ejidatarios que vendieron tierras.
+- **Permiso municipal** hacia ago-2019, con distancia de 50 m [PRENSA]; fecha exacta, número, firmante y pago de derechos no localizados.
+- **Paro de obra** desde el 18-oct-2019 por vecinos de Plancarte, Tenería del Santuario, San Luis Rey y La Trinidad; dijeron que la empresa "los engañó" sobre el trazo [PRENSA].
+- **Demanda de la empresa** contra quienes encabezaban el movimiento: solo un extracto de El Sol del Bajío, sin juzgado, materia ni expediente.
+- **18-ene-2021** [PRENSA, Correo]: el director de Desarrollo Económico, Gustavo Báez Vega, dijo que la inconformidad "ya fue solventada", sin decir cómo; faltaban permisos de CONAGUA para cruces.
+- **11-abr-2023** [PRENSA, AM, leída por mí]: un habitante de Plancarte, ante el alcalde Javier Mendoza, acusó que el director de Medio Ambiente "permitió también mucha tala de árboles cuando (pusieron) el ducto de gas". Es una acusación; la nota no recoge respuesta sobre el ducto.
+- **Puesta en servicio** [EMPRESA, extracto]: agosto de 2023 según el informe anual; el anuncio es del 8-nov-2023.
+- **No localizado:** minuta, convenio, pago, obra social, monto o cambio de trazo; fin del plantón; declaración de la empresa sobre Celaya; amparo de vecinos; juicio agrario; detenciones. Sin donativo ni obra de la empresa en Celaya.
+- **Trazo KP 63-73** [CÁLCULO del agente]: la capa estatal pasa al sur del diseño de 2016, hasta 2,787 m, y no cruza el ejido Tenería del Santuario (el diseño de 2016 lo cruza 1,098 m). Es compatible con un desvío; no lo prueba. Ningún documento dice que el ducto se haya movido.
+- **Contradicciones:** distancia (menos de 100 m según vecinos; 50 m según el municipio); quién objetaba ("algunos ejidatarios" según el municipio; comunidad escolar y vecinos de cuatro comunidades según la prensa); avance en 2021 ("70%" y a la vez 15 a 17 de 18.5 km).
+- **Pendientes para abrir a mano:** seis notas de El Sol del Bajío (fechas, demanda y una nota vecina sobre "13 manifestantes" que no consta que sea de Plancarte); un acta del Comité de Transparencia de la CFE del 2-abr-2019 que menciona el ejido San Miguel Octopan (no se sabe si trata del gasoducto; el control automático de la sesión no permitió abrirla y no se insistió).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
