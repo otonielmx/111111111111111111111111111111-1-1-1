@@ -207,7 +207,7 @@ Hidalgo, San Luis Potosí: sin actos con firma o voto de funcionarios localizado
 
 | Fecha | Nombre | Cargo | Qué dijo o consta | Fuente | Tipo |
 |---|---|---|---|---|---|
-| 31-mar-2017 | Miguel Ángel Sánchez Escutia | Presidente municipal, Apaseo el Alto | La empresa "cumplió con todo" | EXP 5 octotricies | [OFICIAL] |
+| 31-mar-2017 | Miguel Ángel Sánchez Escutia | Presidente municipal, Apaseo el Alto | Dijo que la empresa "hasta donde entiendo cumple con todo"; la frase "cumplió con todo" es del director de Desarrollo Urbano, Juan Manuel Ramírez Gutiérrez (corregido 23-dic-2026) | EXP 5 octotricies | [OFICIAL] |
 | 31-mar-2017 | Alejandra Álvarez Aguirre | Regidora, Apaseo el Alto | Dijo haberse reunido con la representante legal; pidió apoyo a "los 120 beneficiarios" | EXP 5 octotricies; DIR 4.1 ter | [OFICIAL] |
 | 31-mar-2017 | Ma. Alicia Espino Espino | Regidora, Apaseo el Alto | Reclamó información sobre el "arrendamiento" | EXP 5 octotricies; DIR 4.1 ter | [OFICIAL] |
 | 17-may-2017 | Octavio Licea Rojas | Regidor, Apaseo el Grande | "los contratos que se presentan no corresponden a los cadenamientos que señala el dictamen" | EXP 5 quadragies | [OFICIAL] |

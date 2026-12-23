@@ -158,7 +158,7 @@ Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Com
 
 | Nombre | Cargo en la fecha | Qué hizo | Fuente | Tipo |
 |---|---|---|---|---|
-| Miguel Ángel Sánchez Escutia | Presidente municipal | Presentó el punto; dijo que la empresa "cumplió con todo" y que contaba con dictamen del INAH y resolutivos ambiental y de Protección Civil | Acta LXIII; EXP 5 octotricies | [OFICIAL] |
+| Miguel Ángel Sánchez Escutia | Presidente municipal | Presentó el punto; dijo que la empresa "hasta donde entiendo cumple con todo". La frase "cumplió con todo" y la cita de los dictámenes son del director de Desarrollo Urbano, Juan Manuel Ramírez Gutiérrez (corregido 23-dic-2026) | Acta LXIII; EXP 5 octotricies | [OFICIAL] |
 | Santos Jacobo Ramírez Zetina | Regidor | Votó en contra por expediente incompleto | Acta LXIII | [OFICIAL] |
 | Iván Ortiz Mandujano | Regidor | Votó en contra por aviso tardío | Acta LXIII | [OFICIAL] |
 | Alejandra Álvarez Aguirre | Regidora | Dijo haberse reunido con la representante legal de la empresa; pidió asesoría para 120 beneficiarios y mano de obra local | Acta LXIII | [OFICIAL] |

@@ -1258,7 +1258,7 @@ Textos en `evidencia/municipios_gto/` (OCR: cotejar citas contra el PDF antes de
 - Se aprobó el permiso de uso de suelo "Industrial" para la trayectoria del ducto, solicitado con el oficio D.U.E. 9.1.No. 123/2017, "y girar un oficio para que se contrate mano de obra local, así como de que los árboles sean acorde a los apropiados al Municipio".
 - En contra: los regidores Santos Jacobo Ramírez Zetina ("falta documentación… no venía completo el expediente") e Iván Ortiz Mandujano ("la carpeta tiene más de seis meses y apenas me enteran"; el director replicó que sí la conocía por ser parte de la comisión).
 - Una regidora dijo haberse reunido meses antes con la representante legal de la empresa, pidió "apoyar a los 120 beneficiarios en el caso que necesiten de asesoría jurídica para que les paguen las afectaciones" y mencionó un ejido sin nombrarlo. Otra regidora reclamó que hasta la sesión se enteraban de que habría "arrendamiento".
-- El alcalde, Miguel Ángel Sánchez Escutia, dijo que la empresa "cumplió con todo" y que contaba con dictamen del INAH y resolutivos ambiental y de Protección Civil.
+- **[Corregido el 23-dic-2026]** El director de Desarrollo Urbano, arquitecto Juan Manuel Ramírez Gutiérrez, dijo que la empresa "cumplió con todo" y citó el dictamen del INAH y los resolutivos ambiental y de Protección Civil. El alcalde, Miguel Ángel Sánchez Escutia, dijo que la empresa "hasta donde entiendo cumple con todo" (Acta LXIII, pp. 14-15).
 - El acta no asienta derechos cobrados ni donativos.
 
 **Apaseo el Alto: ambulancia** [OFICIAL-leído por mí: Acta CXXV, 3-sep-2018, tercer informe de gobierno]
