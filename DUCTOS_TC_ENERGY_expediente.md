@@ -2094,6 +2094,15 @@ Informe completo: `TRATADOS_PERTINENTES.md`. **No afirma ninguna violación;** n
 - El Segundo Informe de Gobierno y su anexo II no mencionan a la empresa.
 - Ruta manual: solicitudes ya respondidas en transparencia.guanajuato.gob.mx/acceso_informacion/solicitudes.php.
 
+### Tarea 29. 2026 a fondo (reporte de agente; sin cotejar por mí)
+Cronología mes por mes y huecos: `evidencia/gto_tareas/29_2026_a_fondo.md`. Búsqueda no exhaustiva.
+- **Salamanca II:** el Consejo de Administración de la CFE reevaluó el proyecto y actualizó su garantía el 11-nov-2026 (acuerdo CA-CFE-109/2026, leído por OCR). El acuerdo no menciona gas, volumen, proveedor ni monto. Boletín de la CFE del 23-mar-2026: 495.45 MW, en especificaciones y concurso.
+- **Secretaría de Energía, Diario Oficial del 7-sep-2026:** Tula–Villa de Reyes Sur (110 km) y la re-ruta Tuxpan–Tula figuran como proyectos de la CFE **en espera de derechos de vía.** Los 403 millones de dólares del 7-may-2026 no dicen quién paga ni cuándo.
+- **Factoraje ago-nov 2026:** 59 millones de dólares (84 millones de dólares canadienses) cedidos y cobrados al 30-sep, según la empresa. **El banco sigue sin nombre.** No se vieron pagos a la transportadora desglosados en los informes de la CFE leídos.
+- **Nuevo:** TC Energía Mexicana canceló en mayo una línea de crédito de 500 millones de dólares y el 29-oct-2026 liquidó su préstamo a plazo. El folleto de ESENTIA (18-dic-2026) da condiciones de la venta y menciona una indemnización por ciertos cargos facturados a la CFE, sin detalle en lo leído.
+- **Guanajuato:** sin actos en los nueve municipios que nombren a la empresa en el texto legible del Periódico Oficial. Nuevo: reglamento de Juventino Rosas (21-dic-2026) con franja de protección para gasoductos, sin nombrarla.
+- Límite: 21,039 páginas del Periódico Oficial de 2026 tienen poco o ningún texto y el OCR quedó parcial. Estados financieros de la CFE del 2.º trimestre y de septiembre quedaron tras página de verificación (no se rodeó).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
