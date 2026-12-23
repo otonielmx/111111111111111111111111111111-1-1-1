@@ -1545,6 +1545,18 @@ Informe: `evidencia/municipios_gto/celaya_conflicto_informe_2.md`.
 - **Juzgados federales:** nada; la consulta de expedientes exige usuario o captcha y el agente se detuvo. Las fichas de expedientes siguen [SIN VERIFICAR].
 - **Sitios que no respondieron:** cuenta pública de Celaya, agencia ambiental, procuraduría de derechos humanos, Poder Judicial del estado, tribunales agrarios y dos medios locales.
 
+## 5 tersexagies. Tarifa, segunda ronda: permiso y tarifas máximas localizadas, no abiertas (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Informe: `evidencia/guanajuato/Contrato_TUVR_tarifa_oferta_informe_2.md`.
+
+- **Resultado:** la tarifa del contrato (Anexo 3) y la oferta económica (Anexo 14) siguen sin hallarse.
+- **Sitios permitidos que no abrieron:** www.tcmas.mx (conexión cortada, 502) y portal.cfe.mx (502).
+- **Permiso de transporte** [OFICIAL]: G/19897/TRA/2017, sistema Tuxpan–Tula–Villa de Reyes. La comisión de energía publicó el 28-ago-2025 una página que enlaza sus listas de tarifas máximas reguladas: https://www.gob.mx/cne/articulos/transportadora-de-gas-natural-de-la-huasteca-s-de-r-l-de-c-v-tuxpan-tula-villa-de-reyes. **Las tarifas máximas no son la tarifa pactada con la CFE.**
+- **Listas de tarifas máximas en el Diario Oficial:** 18-sep-2025 (vigente, en pesos de julio de 2024; nota 5768086), 16-ago-2023 y 22-feb-2019. No se abrieron: sidof.segob.gob.mx está bloqueado y www.dof.gob.mx presenta un certificado que no corresponde a su nombre (intento mío; no se desactivó la verificación).
+- **Temporada abierta, 11-ene-2017** [EMPRESA]: 900 millones de pies cúbicos diarios; troncal de unos 300 km y ramal de unos 110 km; inicio estimado 31-ene-2018; sin tarifas.
+- **Informes anuales** [EMPRESA]: tramo norte en servicio en el 3.er trimestre de 2022 y lateral en el 3.er trimestre de 2023 (316 km juntos); tramo sur de 110 km sin fecha, con costo estimado de 0.4 miles de millones de dólares (informe 2025, pp. 33 y 42).
+- **Discrepancia:** el sitio actual de la empresa da 886 millones de pies cúbicos diarios y más de 420 km, que no cuadra del todo con los dos renglones anteriores.
+- **Licitación:** sin testimonio del testigo social, fallo ni aclaraciones. La auditoría 502-DE (Cuenta Pública 2018) dice que revisó las proposiciones económicas pero no publica montos en lo leído; remite los testimonios a Transparencia Mexicana (www.tm.org.mx, bloqueado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

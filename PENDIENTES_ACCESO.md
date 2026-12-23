@@ -14,10 +14,14 @@ Corte: 23-dic-2026. Investigación TransCanada / TC Energía. Cada renglón dice
 | Acta 95 en adelante de Celaya | www.celaya.gob.mx | Pide inicio de sesión | Abrir en navegador |
 | Expedientes de juzgados federales (demanda de la empresa en Celaya; amparo citado como P-6841/2018, sin verificar) | Consulta de expedientes del Consejo de la Judicatura | Exige usuario o captcha | Consulta manual |
 
+| Listas de tarifas máximas del permiso G/19897/TRA/2017 | Diario Oficial: 18-sep-2025 (nota 5768086), 16-ago-2023 y 22-feb-2019; enlazadas desde la página de la comisión de energía en www.gob.mx/cne | sidof.segob.gob.mx bloqueado; www.dof.gob.mx con certificado que no corresponde | Abrirlas en navegador y guardar en PDF. Son tarifas máximas, no la del contrato |
+| Boletín electrónico de la transportadora | www.tcmas.mx | Permitido, pero corta la conexión (502) | Abrir en navegador: tarifas, términos y condiciones |
+| Testimonio del testigo social de la licitación LPSTGN-004-15 | portal.cfe.mx y www.tm.org.mx | El primero no conecta (502); el segundo, bloqueado | Bajar el PDF en navegador |
+
 ## 2. Sitios bloqueados por la red de la sesión
 
 - **web.archive.org** — la herramienta de la sesión no permite añadirlo. Solo se puede permitir desde los ajustes del entorno (Acceso de red, Dominios permitidos) o consultarlo a mano.
-- **Otros sin permiso todavía:** www.cfe.mx, app.cfe.mx, elfinanciero.com.mx, forbes.com.mx, expansion.mx, goo.gl, docs.google.com, banxico.org.mx.
+- **Otros sin permiso todavía:** www.cfe.mx, app.cfe.mx, elfinanciero.com.mx, forbes.com.mx, expansion.mx, goo.gl, docs.google.com, banxico.org.mx, sidof.segob.gob.mx, www.cne.gob.mx, drive.cne.gob.mx, www.tm.org.mx, tcmas.mx (sin www).
 - **Nota:** la cifra de la oferta ganadora (336,791,032 dólares) proviene de prensa de dominios bloqueados; falta respaldo oficial.
 
 ## 3. Sitios permitidos que no responden
