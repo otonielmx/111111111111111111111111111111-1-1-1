@@ -13,6 +13,12 @@ Convenciones: "R" = oficio ASEA 1054/2016; páginas del PDF (el folio impreso es
 5. El ramal entró en servicio, según la empresa, en ago-2023. No localicé dato posterior que mida reducciones en Salamanca. Las excedencias de SO2 publicadas llegan a 2022.
 6. PROFEPA reportó el 31-jul-2018 afectación a manglar por la construcción del Sur de Texas–Tuxpan (Tamaulipas) y pidió a la ASEA verificar condicionantes. No localicé el resultado.
 
+## [NUEVO 2] Segunda pasada: qué cambió
+
+1. Se obtuvo el resolutivo de impacto del Tamazunchale–El Sauz (SGPA/DGIRA/DG/7629, 20-sep-2012): 642.355 ha, 215.029 ha de vegetación forestal, informes anuales por cinco años ante PROFEPA.
+2. Corrección al expediente: el archivo 22QE2020H0034 **no es** el estudio forestal del Tula–Villa de Reyes en Querétaro, al menos en lo leído (45 de 314 páginas): la primera página trae una carátula de TGNH y el resto es una MIA del municipio de Landa de Matamoros (andador, colector y dren).
+3. No se localizaron ampliaciones, modificaciones ni avisos del 13HI2016G0024; tampoco más autorizaciones forestales de Guanajuato, registro de emisiones ni resultado de la vista por el manglar.
+
 ## Inventario de estudios y resolutivos
 
 | Documento | Dónde | Qué se extrajo | Lectura |
@@ -28,7 +34,7 @@ Convenciones: "R" = oficio ASEA 1054/2016; páginas del PDF (el folio impreso es
 
 Sobre los "unos 87 archivos": no localicé un conjunto de 87 documentos ambientales. La mención de 87 que hallé en el expediente (línea 1275) son actas de Apaseo el Alto pendientes de leer.
 
-Identificados en el expediente y **no abiertos** (hosts bloqueados): estudio de cambio de uso de suelo de Querétaro 2020 (22QE2020H0034, 314 pp) y resumen ambiental Tamazunchale–El Sauz 2012 (13HI2012G0001).
+[NUEVO 2] Abiertos en la segunda pasada (portal apps1.semarnat.gob.mx:8443, mediante Firecrawl; texto extraído, cotejar contra imagen): resolutivo y resumen ejecutivo del Tamazunchale–El Sauz (13HI2012G0001; resolutivo leído en términos y partes, resumen solo descargado) y 45 páginas de 22QE2020H0034 (ver arriba). Copias de texto en `gto35/33/s2/`.
 
 ## (a) Resolutivos y autorizaciones
 
@@ -41,7 +47,30 @@ Identificados en el expediente y **no abiertos** (hosts bloqueados): estudio de 
 | ASEA/UGI/DGGGOI/0572/2016 | no visto | Forestal, Tuxpan–Tula tramo 2 (Honey, Puebla, según la fuente) | 0.4375 ha | [SECUNDARIA: estudio CFEnergía](https://www.cfenergia.com/wp-content/uploads/2023/04/Conflictos-economicos-ambientales-sociales-y-culturales-en-torno-al-Gasoducto-Tuxpan-Tula-.pdf), p. 50 del PDF |
 | ASEA/UGI/DGGGOI/0764/2016, 22-nov-2016 | no visto | Forestal, Tuxpan–Tula tramo 5 (Veracruz) | 7 ha | ídem, p. 26 |
 
-Sur de Texas–Tuxpan, Puerta al Sureste, Tamazunchale, El Encino–Topolobampo, Mazatlán y Guadalajara: no se obtuvo ningún resolutivo. No se revisó si las búsquedas cubren cada uno; quedan como pendientes manuales.
+| [NUEVO 2] SGPA/DGIRA/DG/7629, 20-sep-2012 | Alfonso Flores Ramírez, Director General de Impacto y Riesgo Ambiental (SEMARNAT) | Impacto y riesgo, Tamazunchale–El Sauz (SLP, Hgo., Qro.); TGNH | 642.355 ha (239.552 permanentes, 402.793 temporales); forestal 215.029 ha; 228.780 km, 30" y 36" | [Resolutivo](https://apps1.semarnat.gob.mx:8443/dgiraDocs/documentos/hgo/resolutivos/2012/13HI2012G0001.pdf), folios 55-57 de 57 aprox. [OFICIAL] |
+
+[NUEVO 2] Sur de Texas–Tuxpan, Tuxpan–Tula, Puerta al Sureste, El Encino–Topolobampo, Mazatlán y Guadalajara: sin resolutivo. No tengo sus claves de expediente y las búsquedas no las dieron. Un resultado sobre "Sur de Texas" (30VE2018E0140) es de la central Tajín Energía, otra empresa: no se cuenta.
+
+### [NUEVO 2] Tamazunchale–El Sauz: condicionantes y antecedentes
+
+| Obligación / hecho | Plazo | Estado |
+|---|---|---|
+| Vigencia: 24 meses de construcción desde la recepción y 25 años de operación; ampliable antes del vencimiento (término segundo) | | Ampliaciones no localizadas |
+| Autorización forestal aparte (término tercero) | antes de desmontar | No localizada |
+| Cumplir medidas de la MIA (cond. 1) | | No localizado |
+| Instrumento de garantía; la DGIRA dijo que el estudio técnico económico de la empresa no cubría las condicionantes y pidió rehacerlo (cond. 2) | 30 días hábiles | No localizado |
+| Plan de Manejo Ambiental, rescate de flora y fauna con bitácora (cond. 3) | 3 meses tras inicio y luego anual | No localizado |
+| Resumen del estudio de riesgo a municipios y secretarías estatales, con acuse (cond. 4) | | No localizado |
+| Evidencia de restitución de campamentos, accesos y cruces (cond. 5) | al fin de cada etapa | No localizado |
+| Prohibido interrumpir o desviar cauces, drenes o canales no descritos (cond. 7 d) | | Sin reporte localizado |
+| Informes de cumplimiento anuales durante cinco años a PROFEPA (SLP, Hgo., Qro.), copia a DGIRA (término noveno) | 5 años | No localizado |
+
+- Flora NOM-059 señalada por la promovente: Cedrela odorata (protección especial) y Echinocactus platyacanthus (anotada como peligro de extinción). En el oficio 1054 la segunda aparece en protección especial; son documentos de fechas distintas.
+- Fuera de áreas naturales protegidas; incide en una región hidrológica prioritaria (considerando 8).
+- El Ayuntamiento de Tasquillo (Hgo.) respondió con rechazo al proyecto, por seguridad y afectación ambiental. El de Ixmiquilpan señaló que la zona es poblado hñahñu y sugirió el procedimiento del art. 34 LGEEPA.
+- La dirección de política ambiental de SEMARNAT (DGPAIRS) consideró el proyecto no congruente con criterios de ordenamientos ecológicos (entre ellos el estatal de Hidalgo); la DGIRA resolvió que no los contravenía y autorizó.
+- La dirección forestal (DGGFS) opinó sobre 571.95 ha de vegetación forestal; el resolutivo autoriza con 215.029 ha. No establecí la causa de la diferencia.
+- Versión de la empresa (recogida en el resolutivo): la mayor parte del tramo objetado es agrícola y la vegetación no se afecta de forma permanente.
 
 ### Vegetación, especies y entorno (Tula–Villa de Reyes)
 
@@ -105,6 +134,8 @@ No localicé: informes de cumplimiento, actas de inspección, sanciones de ASEA 
 
 | Fecha | Hecho | Quién / oficio | Cifra | Fuente | Etiqueta |
 |---|---|---|---|---|---|
+| [NUEVO 2] 12-mar-2012 a 20-sep-2012 | Ingreso y autorización del Tamazunchale–El Sauz | TGNH; DGIRA 7629 | 215.029 ha forestales | resolutivo arriba | [OFICIAL] |
+| [NUEVO 2] may-2012 | Tasquillo rechaza el proyecto | Ayuntamiento | | ídem, resultandos | [OFICIAL] |
 | 17-jun-2016 | Se presenta MIA regional y estudio de riesgo | TGNH | | R p. 1 | [OFICIAL] |
 | 23-jun a 7-jul-2016 | Plazo de consulta pública sin solicitudes | ASEA | | R p. 5 | [OFICIAL] |
 | 21-sep-2016 | CONANP: viable con condiciones | DRNE-UIA-542/2016 | | R p. 3 | [OFICIAL] |
@@ -220,9 +251,15 @@ Aviso de datos personales: la lista de copias del 1054 (pp. 89-90) y otros docum
 | Host | Situación |
 |---|---|
 | 104.209.210.233, web.archive.org | Bloqueados por regla; no abiertos |
-| apps1.semarnat.gob.mx:8443, sinat.semarnat.gob.mx, www.semarnat.gob.mx, gaceta.semarnat.gob.mx, mia.semarnat.gob.mx, retc.semarnat.gob.mx | Proxy/sin acceso |
-| www.asea.gob.mx, www.profepa.gob.mx, paot.guanajuato.gob.mx, smaot.guanajuato.gob.mx | Sin acceso (el comunicado de PROFEPA se leyó en www.gob.mx) |
-| consultaspublicas.semarnat.gob.mx | 503 del servidor en esta sesión |
+| [NUEVO 2] gaceta.semarnat.gob.mx, retc.semarnat.gob.mx | Ya permitidos, pero 502 en el proxy y el nombre no resuelve (tampoco por Firecrawl) |
+| [NUEVO 2] sinat.semarnat.gob.mx | Abre por https; las rutas de documentos probadas dan 404 |
+| [NUEVO 2] apps1.semarnat.gob.mx:8443, mia.semarnat.gob.mx | Conexión reiniciada por curl; apps1 se leyó con Firecrawl |
+| [NUEVO 2] app.semarnat.gob.mx (nueva "consulta de trámite") | 403 del proxy; no abierto. Haría falta permitirlo |
+| [NUEVO 2] www.datos.gob.mx | 403 del sitio |
+| [NUEVO 2] tejav.org.mx | 403 del proxy; no abierto |
+| (primera pasada) apps1, sinat, www, gaceta, mia y retc de semarnat.gob.mx | Sin acceso entonces; ver filas [NUEVO 2] |
+| www.asea.gob.mx, paot.guanajuato.gob.mx, smaot.guanajuato.gob.mx | Sin acceso (el comunicado de PROFEPA se leyó en www.gob.mx) |
+| consultaspublicas.semarnat.gob.mx | 503 o 405 a las descargas probadas |
 | www.nexi.go.jp | 403 del proxy; no se usó su contenido |
 
 ## Consultas que requieren trabajo manual
@@ -238,11 +275,17 @@ Aviso de datos personales: la lista de copias del 1054 (pp. 89-90) y otros docum
 9. Evaluación de impacto social de la central de ciclo combinado Salamanca alojada en www.nexi.go.jp.
 10. Un oficio en 104.209.210.233 (`.../A_09-DMA0020-08-16_DGGTA.pdf`) sin identificar, visto solo en buscador.
 
+11. [NUEVO 2] app.semarnat.gob.mx/consulta-tramite: estado y modificaciones por bitácora (09/DLA0144/06/16).
+12. [NUEVO 2] PROFEPA en SLP, Hidalgo y Querétaro: informes anuales del Tamazunchale–El Sauz (2012 en adelante).
+13. [NUEVO 2] Buscar el verdadero estudio forestal de Querétaro del Tula–Villa de Reyes; la clave 22QE2020H0034 no sirve.
+
 No se redactó ni envió ninguna solicitud.
 
 ## (g) Qué leí y qué tomo de informes previos
 
 **Leído en esta sesión:** 1054 (OCR completo de 90 pp; términos y condicionantes en detalle, anexos de cruces por partes); partes del 1302, 1494/18 y 2272/2018 (texto del repositorio); páginas seleccionadas de la MIA; comunicado de PROFEPA; tres boletines de SMAOT; secciones de los dos ProAire; tres páginas de tcenergia.com; páginas 28, 103 (RoS 2025) y 31, 58 (RoS 2026); búsqueda de términos en los estudios de CFEnergía.
+
+[NUEVO 2] Además: resolutivo 7629 (términos, condicionantes y antecedentes, por búsqueda y tramos; no las 57 páginas íntegras) y 45 páginas de 22QE2020H0034. PROFEPA: no hallé seguimiento del manglar ni versión de la empresa; las búsquedas no son un registro de sanciones.
 
 **Tomado de informes previos sin reabrir:** puntos del atlas; actas municipales y notas de Grieta, Zona Franca, Correo, AM, SinEmbargo, Lado B; fecha de operación del ramal; referencias de Puerta al Sureste y San Pablito; la fecha del 25-nov-2016 del 1302 y del 23-nov-2018 del 2272.
 

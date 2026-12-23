@@ -2168,6 +2168,12 @@ Tabla por año y por estado: `evidencia/gto_tareas/31_registros_extranjeros_beca
 - Otros no solventados, sin relación documentada: Salamanca nov-dic 2018 ("donación de caballos"); San José Iturbide 2021 ("áreas de donación de fraccionamientos"); San Luis de la Paz 2021 ("comodato de bien de dominio público").
 - Sin localizar: Apaseo el Alto 2018 y 2019, Juventino Rosas 2019, Salamanca 2019 y 2024, San Diego de la Unión 2019. No se revisaron auditorías de obra pública ni de aportaciones federales.
 
+### Tarea 33, segunda pasada ambiental (reporte de agente; sin cotejar por mí)
+- **Nuevo:** resolutivo del ducto Tamazunchale–El Sauz (oficio 7629, 20-sep-2012): 642.355 ha de proyecto, 215.029 ha forestales, informes anuales por 5 años a la procuraduría ambiental. El municipio de Tasquillo lo rechazó y un área de la secretaría lo consideró no congruente con ordenamientos; la dirección de impacto ambiental autorizó. Texto extraído automáticamente: cotejar cifras contra el PDF.
+- **CORRECCIÓN:** el expediente 22QE2020H0034 **no** es el estudio de Querétaro del Tula–Villa de Reyes; en 45 de 314 páginas solo hay una carátula de la transportadora y el resto es una obra municipal de Landa de Matamoros.
+- Sin localizar: ampliaciones o avisos del 13HI2016G0024, más autorizaciones forestales de Guanajuato, resolutivos de los demás ductos (faltan sus claves), resultado de la vista por el manglar, emisiones por estación (dos sitios dan 502).
+- La vía para estado y modificaciones del trámite es `app.semarnat.gob.mx/consulta-tramite`, bloqueada.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
