@@ -132,16 +132,19 @@ Las distancias son aproximadas, entre cabeceras municipales, no al predio. Otorg
 
 ### D. La prueba
 
-| ID | Documento que lo cita y línea | ¿Se tiene el instrumento? | Nivel de cotejo | Qué testó la autoridad | Discrepancias |
-|---|---|---|---|---|---|
-| N01-N08 | D1, líneas 296, 355-383, 395, 423, 101, 133, 143, 191 | No; solo mención | Texto extraído del PDF, leído por mí; falta cotejo contra el PDF | Nombres de poseedores y testigos | El conteo previo decía "un mismo notario"; son dos. En N02 el nombre queda partido por un pie de página |
-| N09-N13 | D1, líneas 238, 245, 258, 252, 328 | No | Igual | Nombres de compradores y vendedores | La superficie del predio aparece como "412-22-18" rectificada a "180-14-00" |
-| N14 | D1, línea 186 | No | Igual | Nombre del poderdante | Ninguna |
-| N15 | D2, línea 212 | No | Igual | Nombres del comisariado | Escritura anterior a la asamblea citada |
-| N16 | D2, línea 215 | No | Igual | Nombres del comisariado | Ninguna |
-| N17 | D1 línea 65; D2 línea 85; D3 línea 123 | No | Igual; D3 es copia de un tercero | Nada | Libro "3734" (D2) contra "3,634" (D3) |
-| N18 | D1 línea 67; D2 línea 87 | No | Igual | Nada | "León Orantes" (D1) contra "León Orante" (D2) |
-| N19 | D3, líneas 85, 232, 275, 329, 345, 366 | No | Copia subida por un tercero, sin cotejar con el tribunal | Número de escritura, ejido, municipio, parcela, superficies, partes, representante | La sentencia llama a la empresa también "Sociedad Anónima de Capital Variable"; los oficios, "S. de R.L. de C.V." |
+| ID | Documento que lo cita y línea | ¿Se tiene el instrumento? | Nivel de cotejo | Qué testó la autoridad | Discrepancias | Enlace al documento fuente |
+|---|---|---|---|---|---|---|
+| N01-N08 | D1, líneas 296, 355-383, 395, 423, 101, 133, 143, 191 | No; solo mención | Texto extraído del PDF, leído por mí; falta cotejo contra el PDF | Nombres de poseedores y testigos | El conteo previo decía "un mismo notario"; son dos. En N02 el nombre queda partido por un pie de página | [D1, oficial](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) |
+| N09-N13 | D1, líneas 238, 245, 258, 252, 328 | No | Igual | Nombres de compradores y vendedores | La superficie del predio aparece como "412-22-18" rectificada a "180-14-00" | [D1, oficial](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) |
+| N14 | D1, línea 186 | No | Igual | Nombre del poderdante | Ninguna | [D1, oficial](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) |
+| N15 | D2, línea 212 | No | Igual | Nombres del comisariado | Escritura anterior a la asamblea citada | [D2, oficial](http://104.209.210.233/gobmx/2018/4to_T/A73/j/A-09-DSA0126-07-18-DGGPI.pdf) |
+| N16 | D2, línea 215 | No | Igual | Nombres del comisariado | Ninguna | [D2, oficial](http://104.209.210.233/gobmx/2018/4to_T/A73/j/A-09-DSA0126-07-18-DGGPI.pdf) |
+| N17 | D1 línea 65; D2 línea 85; D3 línea 123 | No | Igual; D3 es copia de un tercero | Nada | Libro "3734" (D2) contra "3,634" (D3) | [D1](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) · [D2](http://104.209.210.233/gobmx/2018/4to_T/A73/j/A-09-DSA0126-07-18-DGGPI.pdf) · [D3, copia de tercero](https://de.scribd.com/document/1023357423/755-2025-Gasera-Calificacion-Procedente-Ley-Nueva-de-Hidrocarburos) |
+| N18 | D1 línea 67; D2 línea 87 | No | Igual | Nada | "León Orantes" (D1) contra "León Orante" (D2) | [D1](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) · [D2](http://104.209.210.233/gobmx/2018/4to_T/A73/j/A-09-DSA0126-07-18-DGGPI.pdf) |
+| N19 | D3, líneas 85, 232, 275, 329, 345, 366 | No | Copia subida por un tercero, sin cotejar con el tribunal | Número de escritura, ejido, municipio, parcela, superficies, partes, representante | La sentencia llama a la empresa también "Sociedad Anónima de Capital Variable"; los oficios, "S. de R.L. de C.V." | [D3, copia de tercero; no es fuente oficial](https://de.scribd.com/document/1023357423/755-2025-Gasera-Calificacion-Procedente-Ley-Nueva-de-Hidrocarburos) |
+
+
+Criterio de enlaces: se enlaza el documento oficial que cita el instrumento, no notas de prensa. D1 y D2 están en el servidor de transparencia de la agencia ambiental. D3 es la única fuente no oficial: una copia de la versión pública subida por un tercero; el original debe pedirse al tribunal.
 
 ### Columnas que siguen vacías y cómo llenarlas
 - **Monto o contraprestación:** en ningún caso consta. Vías: actas de asamblea inscritas en el registro agrario; el instrumento mismo.
