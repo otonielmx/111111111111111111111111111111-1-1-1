@@ -2204,6 +2204,14 @@ Informe y tablas: `evidencia/gto_tareas/35_caidos_subdominios_trampas.md` y `evi
 - Trampas: pantalla de verificación en juventinorosas y sji; enlace señuelo en la tesorería de San Luis de la Paz; exclusión de agentes automáticos en aseg.gob.mx, cfenergia, corregidora y jornada. **No volver a automatizar esos sitios.**
 - Las 294 huellas SHA-256 citadas tienen copia local idéntica.
 
+### Tarea 34. Villagrán: actas de 2018 (reporte de agente; sin cotejar por mí)
+- **El acta de 2018 (votación 7 a 2) sigue sin localizarse**; tampoco licencia, recibo, convenios, donativos ni notarios.
+- Sitio anterior (villagrangto.wordpress.com): 2,108 enlaces, 1,878 bajados; sin mención del ducto en el texto extraído ni en el OCR de 93 PDF. **Quedan 811 PDF sin OCR** y 202 enlaces dan 404.
+- Sitio vigente: municipiovillagran.gob.mx; su sección de actas solo conserva 2024 y 2025 (visto por el autor el 23-dic-2026).
+- Ambiental: el programa municipal de ordenamiento ecológico (Periódico Oficial, 22-jul-2016, p. 122) registra 79.9 % de la superficie en agricultura de riego y ninguna área natural protegida decretada. **El "gasoducto" con riesgo para colonias (p. 135) es de Pemex, no de la transportadora.**
+- No se hallaron condiciones ambientales municipales para Villagrán.
+- Las descargas traen datos personales de particulares: no se copian al repositorio.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
