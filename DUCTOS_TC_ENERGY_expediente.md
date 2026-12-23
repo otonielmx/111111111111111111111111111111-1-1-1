@@ -352,7 +352,9 @@ Costo reportado por el agente: 100 a 120 créditos de Firecrawl (estimado).
 
 **Corrección de permisos** [OFICIAL, **cotejado por mí** en la tabla de la SENER de abril de 2018; PDF en `evidencia/sener/`, SHA-256 `d1393144ec06825e643bd6129985336bc605375c8e075f4f43195cf74870da83`]
 - En 2018, **Tula–Villa de Reyes tenía el permiso G/19988/TRA/2017** (otorgado el 31-mar-2017, 30 años) y **Tuxpan–Tula el G/19897/TRA/2017**.
-- En 2025 el DOF publica las tarifas de los seis tramos, incluido Tula–Villa de Reyes, bajo el G/19897. **Interpretación mía:** los permisos se integraron en uno después de la alianza de 2022; falta la resolución que lo hizo. Corrige la sección 5 quater, donde dije que un solo permiso cubría todo sin matizar la fecha.
+- En 2025 el DOF publica las tarifas de los seis tramos, incluido Tula–Villa de Reyes, bajo el G/19897. Corrige la sección 5 quater, donde dije que un solo permiso cubría todo sin matizar la fecha.
+- **Verificación del 23-dic-2026 (a petición): mi lectura de que la integración vino "después de la alianza de 2022" no se sostiene tal cual.** El 23-ago-2024 TGNH todavía publicó en el DOF tarifas del permiso **G/160/TRA/2004** por separado, solo para Naranjos–Tamazunchale y Tamazunchale–El Sauz (https://dof.gob.mx/nota_detalle_popup.php?codigo=5743567, leído completo). El 29-jul-2025 esos dos tramos ya aparecen como segmentos 1 y 2 del G/19897, con la resolución CNE/RES/050/2025. **Lo que los documentos permiten decir: la lista de tarifas unificada apareció entre agosto de 2024 y julio de 2025.** No encontré la resolución CNE/RES/050/2025 ni ninguna que integre o extinga los permisos G/160 y G/19988; dos búsquedas no la devolvieron. No sé si los permisos se fusionaron o si solo se unificaron las tarifas. Pedirla a la Comisión Nacional de Energía.
+- **Los 554 millones de dólares: verificado.** La columna de la tabla de la SENER se titula "Inversión (MMUSD)". La misma fila dice "Hidalgo; SLP; Qro.; Gto.", sin Estado de México.
 - La misma tabla da para Tula–Villa de Reyes: 418 km, 886 millones de pies cúbicos diarios, **554 millones de dólares de inversión** y operación estimada en julio de 2018. Eso explica la cifra de 554 millones que no cuadraba: es inversión estimada, no el monto de la oferta (336.8 millones).
 
 **Donativos y obra social a municipios** [OFICIAL: gacetas municipales, según el agente]
@@ -434,6 +436,48 @@ San Luis de la Paz (abr-2018), El Marqués (may-2018), Huimilpan (2023) y la obr
 - Central Salamanca, feb-2025: https://almomento.mx/la-sener-y-cfe-supervisan-entrada-en-operacion-comercial-de-la-central-de-ciclo-combinado-salamanca/
 
 Costo reportado por el agente: 120 a 140 créditos de Firecrawl (estimado).
+
+## 5 quaterdecies. Veracruz (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Cuatro ductos de la empresa tocan Veracruz. Los conflictos documentados están en los dos marinos; en los dos terrestres no apareció nada en este estado.
+
+**1. Naranjos–Tamazunchale** (opera desde el 1-dic-2006)
+- La ASF observó que la convocatoria de 2005 no traía elementos de términos de referencia y que no había estudio de factibilidad. [OFICIAL: ASF 502-DE]
+- Cargo fijo pagado por la CFE: 650.2 millones de pesos en 2019 y 872.5 millones en 2020. [OFICIAL]
+- Una manifestación de impacto ambiental de 2005 lista municipios (Naranjos Amatlán, Ozuluama, Platón Sánchez, Tantima, Tantoyuca) e indemnizaciones pendientes a ejidatarios, pero describe un ducto de 48 pulgadas de otro promovente. **No atribuir a TC sin confirmar.**
+
+**2. Tuxpan–Tula** (tramo veracruzano con 87 % de avance)
+- Localidades a menos de 100 metros del ducto: El Mirador, Gustavo Díaz Ordaz y Framboyán (Tihuatlán); Nueva Esperanza y Santa Elena (Tuxpan). [CFEnergía, p. 13]
+- Sin conflictos hallados en Veracruz; los documentados son de Puebla e Hidalgo.
+
+**3. Sur de Texas–Tuxpan** (marino; socio IEnova; opera desde el 17-sep-2019, renegociado a 35 años)
+- **Capacidad contratada que no se podía recibir:** la CFE contrató 2,600 millones de pies cúbicos diarios, pero la ASF señaló que no podía recibirlos por la menor capacidad de los ductos aguas abajo; en 2020 se usaron 1,037. Cargo fijo: 4,235 millones de pesos en 2019 y 9,532 millones en 2020. [OFICIAL: ASF 2019 y 2020, según el agente] **Es el monto más grande del expediente y hay que cotejarlo.**
+- Atrasos por concesiones de zona federal marítima en Tamiahua y Altamira. [OFICIAL: ASF 510-DE]
+- 21-abr-2017: una cooperativa de Tampamachoco advirtió afectaciones a unas 15 cooperativas y pidió compensación diaria por pescador. [PRENSA]
+- 1-nov-2017: El Financiero reportó una **suspensión provisional** de la construcción concedida por una jueza de distrito en un amparo de pescadores de Tamaulipas. Sin número de expediente ni desenlace. [PRENSA]
+- 30-dic-2017: un líder pesquero opositor al ducto fue privado de la libertad y apareció golpeado unas 36 horas después, según su familia. El gobernador de entonces descartó relación con su activismo. No hay resolución conocida que ligue el hecho al ducto. [PRENSA]
+- 11-mar-2022: una cooperativa de Ciudad Madero señaló que la empresa dio 8,000 pesos iniciales y no pagó el resto. La nota no trae versión de la empresa. [PRENSA: Milenio]
+
+**4. Puerta al Sureste** (marino; Tuxpan–Coatzacoalcos–Dos Bocas)
+- Dos manifestaciones de impacto ambiental en 2022 (etapas I y II). [OFICIAL]
+- 12-sep-2023: reunión del gobernador de Veracruz con la secretaria de Energía, el director de la CFE, la empresa y el embajador de Canadá; el gobernador refrendó disposición en estudios y permisos. [OFICIAL: boletín estatal]
+- Organizaciones e investigadores señalan riesgo para arrecifes y coordenadas testadas en la manifestación. **Versión de la empresa** (Forbes, 1-sep-2023): no cruza arrecife vivo, va a 100-120 m de profundidad y gastó más de 880 millones de pesos en estudios.
+- **Amparos:** 15 comunidades nahuas y nuntajiiyi' de Mecayapan, Tatahuicapan y Pajapan demandaron el 25-jun-2025; se desechó y presentaron queja el 7-jul. En febrero de 2026, según La Jornada Veracruz, una jueza de distrito negó la suspensión total pero ordenó medidas de protección; el fondo está pendiente. No se sabe si es el mismo juicio ni el número de expediente. La empresa sostiene que el amparo es infundado.
+- Inversión: 3,900 o más de 4,500 millones de dólares, según el documento de la empresa que se lea.
+
+**No encontrado:** resolutivo ambiental de Puerta al Sureste, títulos de zona federal, nada de CNDH, Congreso o Gaceta de Veracruz ni PROFEPA. Minería de datos: compras federales, 0 resultados.
+
+**Fuentes principales**
+- El Financiero, 1-nov-2017: https://www.elfinanciero.com.mx/monterrey/suspende-jueza-gasoducto-marino/
+- Milenio, 11-mar-2022: https://www.milenio.com/politica/comunidad/transcanada-no-dio-indemnizacion-pescadores-en-gasoducto-texas-tuxpan
+- Foro Tuxpan, 21-abr-2017: https://forotuxpan.com/produccion-pesquera-sera-afectada-por-gasoducto-texas-tuxpan/
+- Al Calor Político, 31-dic-2017: https://www.alcalorpolitico.com/informacion/pescador-no-desaparecio-por-activismo-asegura-gobernador-252515.html
+- Forbes, 1-sep-2023: https://forbes.com.mx/tc-energia-niega-afectacion-ambiental-por-gasoducto-en-golfo-de-mexico/
+- Gobierno de Veracruz, 12-sep-2023: https://www.veracruz.gob.mx/2023/09/12/gobiernos-federal-y-estatal-evaluan-avances-del-proyecto-puerta-al-sureste/
+- Greenpeace, 14-jul-2025: https://www.greenpeace.org/mexico/informacion-prensa/59764/comunidades-presentan-nuevo-recurso-legal-del-movimiento-regional-indigena-en-defensa-y-respeto-por-la-vida-ante-la-instalacion-del-gasoducto-maritimo-puerta-del-sureste-en-sus-terri/
+- La Jornada Veracruz, 19-may-2026: https://jornadaveracruz.com.mx/pueblos-originarios-rechazan-exploracion-petrolera-sinopec/
+- Climate Tracker, 16-ago-2023: https://climatetrackerlatam.org/historias/gasoducto-puerta-al-sureste-en-zona-de-arrecifes-protegidos/
+
+Costo reportado por el agente: unos 140 créditos de Firecrawl (estimado).
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
