@@ -228,6 +228,49 @@ Cargos sin nombre en la lista final.
 | Fidel Armando Ruíz Ramírez | Presidente municipal de Santa Cruz de Juventino Rosas | Reglamento de Desarrollo Urbano con franja para gasoductos (28-jul-2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [OFICIAL] (agente, sin cotejar) |
 | Gastón Peña | Director de Medio Ambiente de Celaya | Señalado por un habitante por un permiso de tala (11-abr-2023); la nota no recoge su respuesta | evidencia/gto_tareas/33_impacto_ambiental.md | [PRENSA] (agente, sin cotejar) |
 
+### 4.3 Actualización 23-dic-2026 (tareas 36 a 45; reporte de agente, sin cotejar)
+
+Aparecer en un acto no es señalamiento. Los nombres vienen de OCR o texto extraído; cotejar antes de citar.
+
+#### Apaseo el Alto
+
+| Nombre | Cargo en la fecha | Acto (fecha) | Fuente | Tipo |
+|---|---|---|---|---|
+| Miguel Ángel Sánchez Escutia | Presidente municipal | Autorizado por el cabildo a recibir de TGNH dos sillas de ruedas, cinco andaderas y una ambulancia, y a celebrar convenios (23-mar-2018; no consta entrega) | Acta CV, p. 4; evidencia/gto_tareas/43_reocr_apaseos.md | [OFICIAL] |
+| Javier Girón Arzate | Secretario del Ayuntamiento | Anunció la donación de TGNH (23-mar-2018) | Acta CV, p. 4; evidencia/gto_tareas/43_reocr_apaseos.md | [OFICIAL] |
+| Alejandra Álvarez Aguirre | Regidora | Agradeció la donación (23-mar-2018); el acta la llama «Regidora Alejandra» | Acta CV, p. 4; evidencia/gto_tareas/43_reocr_apaseos.md | [OFICIAL] |
+| Iván Alberto Castillo Malagón | Director de Desarrollo Urbano, Ecología y Planeación | Permisos a TGNH: refrendo 011/2022 (4-mar-2022), PC-104/2022 (25-jul-2022), PC-117/2023 (24-jul-2023), PC-065/2024 (12-jun-2024) | evidencia/gto_tareas/42_apaseo_el_alto_sitio.md | [OFICIAL] |
+
+#### Villagrán
+
+| Nombre | Cargo en la fecha | Acto (fecha) | Fuente | Tipo |
+|---|---|---|---|---|
+| Antonio Acosta Guerrero | Presidente municipal | Presente en el Acta 076, presupuesto 2018 (29-nov-2017) | evidencia/gto_tareas/44_ocr_villagran.md | [OFICIAL] |
+| Carlos Alberto Ramos Naranjo | Síndico | Presente en el Acta 076 (29-nov-2017) | evidencia/gto_tareas/44_ocr_villagran.md | [OFICIAL] |
+| Jorge Gervacio González; Martha Montiel Rodríguez; Javier González Pitayo; Jesús Eduardo Alanís Mosqueda; Mayra Guadalupe Cruz Carrillo; Cinthia Guadalupe Teniente Mendoza; Carlos Cerritos Rodríguez; Arturo Figueroa Mendoza | Regidores | Presentes en el Acta 076 (29-nov-2017) | evidencia/gto_tareas/44_ocr_villagran.md | [OFICIAL] |
+| Edgar Alejandro Gasca Elías | Secretario del Ayuntamiento | Firmó la certificación del Acta 012 (14-dic-2018; sesión del 13-dic) | evidencia/gto_tareas/44_ocr_villagran.md | [OFICIAL] |
+| Cinthia Guadalupe Teniente Mendoza | Presidenta municipal | Firmó la respuesta a la auditoría ASF 1077 (21-ene-2025). Coincide el nombre con la regidora de 2017; no se verificó con un segundo dato que sea la misma persona | ASF 1077, p. 10; evidencia/gto_tareas/40_asf_municipios_y_referencias_villagran.md | [OFICIAL] |
+
+#### Auditoría federal 1077 (Villagrán, cuenta 2023; ajena al ducto)
+
+| Nombre | Cargo en la fecha | Acto (fecha) | Fuente | Tipo |
+|---|---|---|---|---|
+| Joanna Ediressel Gamboa Silveira | Directora de área, ASF | Firmó el dictamen (fecha de firma no anotada) | ASF 1077, pp. 6-7; evidencia/gto_tareas/40_asf_municipios_y_referencias_villagran.md | [OFICIAL] |
+| Aureliano Hernández Palacios Cardel | Director general, ASF | Firmó el dictamen (fecha de firma no anotada) | ASF 1077, pp. 6-7; evidencia/gto_tareas/40_asf_municipios_y_referencias_villagran.md | [OFICIAL] |
+
+#### Empresa (directivos y apoderados)
+
+| Nombre | Cargo en la fecha | Acto (fecha) | Fuente | Tipo |
+|---|---|---|---|---|
+| Tomasz Budny | Apoderado de TGNH | Aviso de tarifas de seis segmentos (fechado 29-jul-2025, publicado 6-ago-2025) | PO 156 de 2025, pág. 4; evidencia/gto_tareas/36_edictos_po_y_ocr_celaya.md | [OFICIAL] |
+| Leonardo Robles Castillo | Apoderado | Avisos de tarifas en el PO (17-mar-2020, publicado 7-jul-2020; 8-mar-2021, publicado 8-nov-2021) | PO 135 de 2020 y 222 de 2021; evidencia/gto_tareas/36_edictos_po_y_ocr_celaya.md | [OFICIAL] |
+| Claudia Fabiola Peto Ramírez | Apoderada | Aviso de tarifas del permiso G/19897/TRA/2017 (7-jun-2023, publicado 5-sep-2023) | PO 177 de 2023, pág. 2; evidencia/gto_tareas/36_edictos_po_y_ocr_celaya.md | [OFICIAL] |
+| Karl R. Johannson | Vicepresidente ejecutivo y presidente, gasoductos de Canadá y México y Energía (TC) | Hasta el 31-dic-2018 | AIF 2018; evidencia/gto_tareas/39_red_corporativa_cuadre.md | [OFICIAL] |
+| Stanley G. Chapman III | Vicepresidente ejecutivo y presidente, gasoductos de EE. UU. y México; después «Group Executive» | sep-2020 a ago-2023 | AIF 2020 y 2023; evidencia/gto_tareas/39_red_corporativa_cuadre.md | [OFICIAL] |
+| Lorena Ann Patterson; Robert Edward Jones | Representantes legales de TGNH | 2016 (convenio con el INEA) | repositorio, según evidencia/gto_tareas/39_red_corporativa_cuadre.md (no reabierto) | [OFICIAL] |
+| María del Carmen Muñiz García | Apoderada y representante legal de TGNH | 2016; dictamen del 17-may-2017 | MIA y expediente, según evidencia/gto_tareas/39_red_corporativa_cuadre.md (no reabierto) | [OFICIAL] |
+| Ramón Eduardo Abarca Millán | Apoderado legal de TGNH | 2018 (ASEA 2272/2018) | repositorio, según evidencia/gto_tareas/39_red_corporativa_cuadre.md (no reabierto) | [OFICIAL] |
+
 ## 5. Hidalgo, Estado de México, San Luis Potosí, Puebla, Veracruz
 
 | Nombre | Cargo en la fecha | Qué hizo (fecha) | Fuente | Tipo |
