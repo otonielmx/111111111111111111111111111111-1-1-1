@@ -1778,6 +1778,15 @@ Cronología completa: `evidencia/gto_tareas/25_barrido_2022_2019.md`. Barrido no
 - **19-feb-2019:** reunión del director de la CFE con Robert E. Jones, presidente de TransCanada en México. Ago-2019: 2,000 millones de dólares del ahorro se atribuyeron a Sur de Texas.
 - **Sin hallazgos:** agencia ambiental, incidentes, Salamanca; cinco auditorías federales de 2021-2022 revisadas no mencionan estos ductos.
 
+## 5 octoseptuagies. Barrido hacia atrás 2026-2023 (reporte de agente; sin cotejar por mí)
+Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se determinó por palabras clave, no por lectura íntegra del expediente. No se halló fuente abierta que acuse o sancione a funcionarios por estos ductos en 2023-2026; búsqueda no exhaustiva.
+- **[EMPRESA] Factoraje:** dos operaciones de venta de facturas de TGNH a cargo de la CFE con un banco mexicano no nombrado (ago-nov 2025, 351 millones de dólares canadienses cobrados en 2025; y ago-nov 2026). La empresa no lo presenta como irregular.
+- **[EMPRESA] Provisión de pérdida crediticia esperada sobre TGNH:** saldo de 141 millones al 31-dic-2025 (59 en 2024). Es estimación contable, no impago documentado.
+- **[EMPRESA] Entrada de la CFE a TGNH (13.01 %):** 561 millones de dólares canadienses (411 millones de dólares), de ellos 340 millones de dólares en efectivo y el resto no monetario (tierras y apoyo en permisos).
+- **[OFICIAL] CFE, 7-may-2026:** el Tula–Villa de Reyes figura con 403 millones de dólares, "en proceso de definición"; CFE Generación I reporta gestiones con la empresa para el gas del ciclo combinado de Salamanca.
+- **[EMPRESA]** En el tercer trimestre de 2023 la empresa atribuye el retraso del tramo sur a problemas con actores locales.
+- **Solo extractos, sin verificar:** plan de vender participaciones en activos mexicanos; Gregory Romero como vicepresidente para México; nota sobre 15 comunidades de Veracruz (dic-2026).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
