@@ -2043,6 +2043,15 @@ Aparecer en el acto no es señalamiento. No se encontraron datos de irregularida
 - [CÁLCULO] Un mapa de becarios de la empresa (rotulado 2019; año no confirmado) da 64 de 501 puntos en Guanajuato: San Luis de la Paz 13, León 13, Celaya 8. Los nueve municipios del ducto suman 30; **Villagrán y Juventino Rosas, 0.**
 - **Privacidad:** ese archivo público trae una coordenada por becario, posiblemente domicilio. No se copiaron coordenadas ni se enlaza aquí.
 
+### Punto 12, tercera pasada. Declaraciones patrimoniales públicas (reporte de agente; sin cotejar por mí)
+Una declaración patrimonial no es señalamiento. Solo versión pública oficial; sin datos de terceros.
+- **Primera declaración obtenida:** Genaro Martín Zúñiga Soto, en la Plataforma Digital Nacional (proveedor federal): inicial de 2022 y modificación de 2023, como director en la procuraduría federal del consumidor. Declara haber sido "alcalde" del 10-oct-2018 al 10-oct-2021, **sin nombrar el municipio**; coinciden nombre y periodo con el alcalde registrado en este expediente.
+- Declara ser socio al 30 % de una sociedad de producción rural agrícola en Guanajuato, sin remuneración. Sin inmuebles ni adeudos; un bien clasificado como "rancho" (15 ha, 120,000 pesos, 2020) y, en 2023, un vehículo de 760,000 pesos.
+- **No sacar conclusiones de los ingresos:** parecen mal capturados (5,610,204 pesos mensuales en la inicial; todo en cero en 2023).
+- **No declara vínculo con energía, constructoras ni la transportadora.**
+- De los demás funcionarios no hay coincidencia atribuible en el proveedor federal, que no cubre cargos municipales.
+- No se pudieron consultar los proveedores de Guanajuato (504), Querétaro (503) ni el del instituto electoral (página de verificación, no se rodeó). Eso no significa que no haya declaraciones. Reintentar más tarde.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

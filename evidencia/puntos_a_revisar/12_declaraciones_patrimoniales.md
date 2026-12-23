@@ -2,6 +2,46 @@
 
 Consulta hecha en esta sesión. No se leyó ninguna declaración individual: ninguna quedó accesible. Lo que aparece abajo sobre contenido viene de extractos de buscador de prensa (no abierta) y no sustituye a la declaración oficial. No se sacan conclusiones sobre evolución patrimonial. No se copian datos de cónyuge ni de dependientes.
 
+## Tercera pasada: Plataforma Digital Nacional [NUEVO 3]
+**Cambia la primera conclusión: sí hay declaraciones de uno de los funcionarios, Genaro Martín Zúñiga Soto** (versión pública, sistema federal). Las filas "sin versión pública" de las pasadas anteriores quedan superadas para él.
+
+### Genaro Martín Zúñiga Soto [NUEVO 3] [OFICIAL, leído]
+Fuente: PDN, https://www.plataformadigitalnacional.org/declaraciones, proveedor Secretaría de la Función Pública; búsqueda por nombre completo. No hay enlace individual. Extracto sin datos de terceros: puntos/d12/zuniga_extracto.json.
+
+Regla de homónimos: el nombre completo coincide; él declara como experiencia anterior el cargo de "ALCALDE" en "PRESIDENCIA MUNICIPAL" del 10-oct-2018 al 10-oct-2021, y su cargo de 2022 está en Guanajuato. La declaración no nombra el municipio: la atribución al alcalde de San José Iturbide es firme por nombre y periodo, con esa reserva.
+
+| Concepto | Inicial (registro del 16-may-2022) | Modificación (registro del 19-may-2023) |
+|---|---|---|
+| Cargo | Director, Procuraduría Federal del Consumidor; posesión 16-mar-2022 | El mismo |
+| Ingresos | Remuneración mensual por el cargo: 5610204; otros ingresos mensuales: 100000 (actividad empresarial, agricultura); ingreso mensual neto del declarante: 5710204. Año anterior (1-ene a 10-oct-2021), remuneración neta: 75000 | Todos los rubros de ingreso anual en 0 |
+| Inmuebles | Ninguno | Ninguno |
+| Vehículos | Ninguno | 1: JAC EJ7 modelo 2022, compraventa a crédito el 15-abr-2022, 760000 |
+| Bienes muebles | 1: "RANCHO", "15 HECTAREAS", compraventa de contado el 27-ene-2020, 120000 (así clasificado por él) | El mismo |
+| Inversiones | 1 cuenta de nómina | La misma |
+| Adeudos | Ninguno | Ninguno |
+| Participación en empresas | Socio, 30 %, "AGRICOLA HACIENDA EL HUIZACHAL SPR DE RL", Guanajuato, sector agricultura, sin remuneración | La misma |
+| Otros intereses (toma de decisiones, apoyos, representaciones, clientes, beneficios privados, fideicomisos) | Ninguno | Ninguno |
+
+Cifras tal cual aparecen. La remuneración mensual de 5610204 frente a 75000 del año anterior y los ceros de 2023 parecen errores de captura; no se puede establecer. No se saca ninguna conclusión de evolución patrimonial. No declara relación con empresas de energía, constructoras ni la transportadora.
+
+No aparece en la PDN una declaración suya como alcalde (2018-2021) en el proveedor federal; la de ese cargo correspondería al sistema de Guanajuato, que no respondió.
+
+### Estado de los proveedores de la PDN [NUEVO 3]
+| Proveedor | Resultado |
+|---|---|
+| Secretaría de la Función Pública (federal) | Responde. Solo para Zúñiga Soto hubo coincidencia atribuible. Los demás: sin coincidencia atribuible (hay homónimos parciales o de otro nombre, descartados). No cubre cargos municipales |
+| Guanajuato (SESEA) | 504 Gateway Time-out en todos los intentos: **no consultado** |
+| Querétaro (SESEA) | 503 Service Unavailable: **no consultado** |
+| INE | 403, página de verificación del proveedor: no se pasó |
+
+Los errores de Querétaro e INE llegan dentro de una respuesta 200 con la lista vacía: en el buscador pueden verse como "sin resultados" sin serlo.
+
+### Otros portales [NUEVO 3]
+- plataformadigital.guanajuato.gob.mx/Declaraciones y sistemaestatalanticorrupcion.guanajuato.gob.mx: conexión cortada en todos los intentos. No consultados.
+
+### Pendiente
+Reintentar el proveedor de Guanajuato (PDN) para los municipales de la lista y el de Querétaro para Kuri, Guerrero Trápala y Roberto Sosa. Esto sustituye el paso de "permitir api.plataformadigitalnacional.org".
+
 ## Segunda pasada [NUEVO]
 Se probaron los portales indicados como permitidos. No se obtuvo ninguna declaración individual.
 
