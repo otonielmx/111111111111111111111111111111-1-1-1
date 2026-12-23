@@ -73,6 +73,82 @@ Qué hizo: escritura del 23-oct-2025 (número testado) con el contrato de servid
 ### 3.2 Titular de la Notaría 103 de la Ciudad de México (sin nombre en la sentencia)
 Qué hizo: instrumento 104,521, libro 3,634, del 16-ago-2004, constitución de la transportadora (línea 123). Es el mismo instrumento de 1.5 y 2.3.
 
+## Tabla ampliada por instrumento (23-dic-2026)
+
+Reglas de lectura: "no consta" = el documento que cita el instrumento no da el dato. "No consultado" = requiere una fuente que no se abrió. Ninguna escritura se tiene en mano: todo proviene de la mención que hace el documento que la cita. Claves de documento: D1 = oficio ASEA 1494/18; D2 = oficio ASEA 2272/2018; D3 = sentencia agraria 755/2025.
+
+### A. El acto
+
+| ID | Notario | Tipo | Número y libro | Fecha | Partes | Firmó por la empresa | Predio, superficie, municipio | Monto | Vigencia |
+|---|---|---|---|---|---|---|---|---|---|
+| N01 | López Márquez (3 SLPaz) | Fe de hechos | Partida 16,166 | 21-dic-2017 | Notario y testigos sobre un poseedor particular | No interviene | San Rafael de Piedra Parada; superficie no consta; San Luis de la Paz | No aplica | No aplica |
+| N02 | López Márquez | Fe de hechos | Partida 16,167 | 21-dic-2017 | Igual | No interviene | "San Rafael", San Rafael de la Curva; 00-72-66.87 ha; SLPaz | No aplica | No aplica |
+| N03 | López Márquez | Fe de hechos | Partida 16,168 | 21-dic-2017 | Igual | No interviene | "San Rafael"; superficie no consta; SLPaz | No aplica | No aplica |
+| N04 | López Márquez | Fe de hechos | Partida 16,169 | 21-dic-2017 | Igual | No interviene | Fracción de "San Rafael"; 00-70-20 ha; SLPaz | No aplica | No aplica |
+| N05 | López Márquez | Fe de hechos | Partida 16,187 | 9-ene-2018 | Igual | No interviene | Sin nombre, Comunidad del Pozo; 7,458.02 m²; SLPaz | No aplica | No aplica |
+| N06 | López Márquez | Fe de hechos | Partida 16,188 | 9-ene-2018 | Igual | No interviene | Sin nombre, Espinas Blancas; 21,699.59 m²; SLPaz | No aplica | No aplica |
+| N07 | López Márquez | Fe de hechos | Partida 16,190 | 9-ene-2018 | Igual | No interviene | Sin nombre, Espinas Blancas; 13,910.63 m²; SLPaz | No aplica | No aplica |
+| N08 | Caballero Vértiz (5 SLPaz) | Fe de hechos | Partida 5,796 | 17-jun-2017 | Igual | No interviene | Sin nombre, Comunidad de Pozos; 525,545.91 m²; SLPaz | No aplica | No aplica |
+| N09 | Ramírez Martínez (1 SLPaz) | Escritura de compraventa | 1070 | 7-ago-2001 | Particulares | No interviene | "La Tinaja o El Jardín"; 25% de derechos; SLPaz | No consta | No aplica |
+| N10 | Ramírez Martínez | Escritura de compraventa | 2404 | 7-ago-2001 | Particulares | No interviene | Mismo predio; 180-14-00; SLPaz | No consta | No aplica |
+| N11 | Ramírez Martínez | Compraventa y cesión de derechos hereditarios | 2411 | 27-dic-2003 | Particulares | No interviene | Mismo predio; 11.66% | No consta | No aplica |
+| N12 | Ramírez Martínez | Compraventa de copropiedad y cesión de derechos | 2415 | 30-dic-2003 | Particulares | No interviene | Mismo predio; 3.34% y 8.34% | No consta | No aplica |
+| N13 | Ramírez Martínez | Escritura de compraventa | 2,472 | 15-jun-2004 | Particulares | No interviene | Otro inmueble; no consta | No consta | No aplica |
+| N14 | Cholula Guasco (2 San Juan del Río) | Poder general (pleitos y cobranzas, administración, dominio) | 32,938 | 2-mar-2017 | Un propietario particular a su apoderado | No interviene | Predio en Pozos (el de N08) | No aplica | No consta |
+| N15 | Olvera Villaseñor (21 Querétaro) | Contrato de servidumbre voluntaria, continua y aparente de paso | 39696, tomo 673 | 23-nov-2016 | Comunidad Agraria Santa María del Río (comisariado) y la transportadora | Ramón Eduardo Abarca Millán, apoderado legal | Tierras de la comunidad; superficie no leída; Santa María del Río, S.L.P. | No consta en el oficio | No consta |
+| N16 | Cholula Guasco | Convenio modificatorio de N15 | 34840, tomo 398, expediente 10345.17 | 20-jul-2017 | Las mismas | No leído | Las mismas | No consta | No consta |
+| N17 | Gálvez Pérez Aragón (103 CDMX) | Protocolización de poderes del extranjero y contrato de sociedad | 104,521, libro 3734 (D2) o 3,634 (D3) | 16-ago-2004 | Socias extranjeras de la transportadora | Apoderados de 2004 | No aplica | No aplica | No aplica |
+| N18 | León Orantes (238 CDMX) | Poder (pleitos y cobranzas, administración) | 21,643, libro 392 | 11-ene-2018 | La transportadora a sus apoderados | Otorgante no leído | No aplica | No aplica | No consta |
+| N19 | Ortega Osorio (37 Querétaro) | Contrato de servidumbre voluntaria, continua y aparente de paso, con arrendamiento de franjas temporales | Número testado | 23-oct-2025 | La transportadora y el titular de una parcela ejidal | Representante legal, nombre testado | Parcela ejidal; superficie, ejido y municipio testados; Guanajuato | Testado o no transcrito | Servidumbre: 30 años desde el 24-ene-2017. Franjas temporales: 6 años desde el 15-feb-2019 |
+
+### B. Registro y validación agraria
+
+| ID | Registro Público de la Propiedad | Registro Agrario Nacional | Tribunal agrario | Asamblea frente a escritura |
+|---|---|---|---|---|
+| N01-N08 | No aplica: una fe de hechos no se inscribe | No aplica (predios descritos como rústicos de particulares) | No consta | No aplica |
+| N09-N13 | D1 cita certificados de gravámenes del Registro Público de San Luis de la Paz; folio no consta | No aplica | No aplica | No aplica |
+| N14 | No consta | No aplica | No aplica | No aplica |
+| N15 | No consta | D2 cita constancias del registro agrario sobre el comisariado (núm. 36226, 16-dic-2015); inscripción de la servidumbre no consta | No consta | La asamblea que D2 cita es del 25-mar-2017 (segunda convocatoria del 18-mar-2017); la escritura es del 23-nov-2016: cuatro meses antes |
+| N16 | No consta | No consta | No consta | Posterior a la asamblea (20-jul-2017) |
+| N17-N18 | No leído | No aplica | No aplica | No aplica |
+| N19 | No consta | Certificado parcelario del 22-jul-2025; la sentencia ordena girar oficio con copia del contrato | Expediente 755/2025, Tribunal Unitario Agrario Distrito 53: validado y elevado a cosa juzgada | No consta asamblea (parcela individual). La escritura es de 2025 y la vigencia corre desde 2017 |
+
+Nota: para el Ejido San Pedro (San Diego de la Unión, Guanajuato), D2 cita un acta de asamblea del 5-jun-2017 y ninguna escritura de servidumbre ni notario.
+
+### C. El notario
+
+| Notario | Carácter según el documento | Sede | Actos del proyecto localizados | Distancia sede–lugar del acto [CÁLCULO, línea recta entre cabeceras] | Patente y estatus actual | Otros actos en las actas municipales minadas |
+|---|---|---|---|---|---|---|
+| Javier Adolfo López Márquez | "notario 3" | San Luis de la Paz, Gto. | 7 | Mismo municipio | No consultado | Ninguno hallado |
+| Héctor Arturo Caballero Vértiz | "notario 5" | San Luis de la Paz, Gto. | 1 | Mismo municipio | No consultado | Ninguno hallado |
+| Bulmaro Ramírez Martínez | "notario 1" | San Luis de la Paz, Gto. | 5 (antecedentes de 2001-2004) | Mismo municipio | No consultado | Ninguno hallado |
+| Daniel Cholula Guasco | "titular" (D2); "notario 2" (D1) | San Juan del Río, Qro. | 2 | A Santa María del Río, S.L.P.: unos 175 km; a San Luis de la Paz: unos 115 km | No consultado | Ninguno hallado |
+| Enrique Javier Olvera Villaseñor | "titular" | Santiago de Querétaro | 1 | A Santa María del Río, S.L.P.: unos 139 km | No consultado | Ninguno hallado |
+| José Adolfo Ortega Osorio | "Notario Público 37" | Santiago de Querétaro | 1 | No calculable: municipio testado; es otro estado (Guanajuato) | No consultado | Ninguno hallado |
+| Armando Gálvez Pérez Aragón | "titular" | Ciudad de México | 1 (acto corporativo) | No aplica | No consultado | Ninguno hallado |
+| Alfonso Martín León Orantes | "titular" | Ciudad de México | 1 (acto corporativo) | No aplica | No consultado | Ninguno hallado |
+
+Las distancias son aproximadas, entre cabeceras municipales, no al predio. Otorgar una escritura ante notario de otro estado puede ser válido según el acto; el dato solo describe.
+
+### D. La prueba
+
+| ID | Documento que lo cita y línea | ¿Se tiene el instrumento? | Nivel de cotejo | Qué testó la autoridad | Discrepancias |
+|---|---|---|---|---|---|
+| N01-N08 | D1, líneas 296, 355-383, 395, 423, 101, 133, 143, 191 | No; solo mención | Texto extraído del PDF, leído por mí; falta cotejo contra el PDF | Nombres de poseedores y testigos | El conteo previo decía "un mismo notario"; son dos. En N02 el nombre queda partido por un pie de página |
+| N09-N13 | D1, líneas 238, 245, 258, 252, 328 | No | Igual | Nombres de compradores y vendedores | La superficie del predio aparece como "412-22-18" rectificada a "180-14-00" |
+| N14 | D1, línea 186 | No | Igual | Nombre del poderdante | Ninguna |
+| N15 | D2, línea 212 | No | Igual | Nombres del comisariado | Escritura anterior a la asamblea citada |
+| N16 | D2, línea 215 | No | Igual | Nombres del comisariado | Ninguna |
+| N17 | D1 línea 65; D2 línea 85; D3 línea 123 | No | Igual; D3 es copia de un tercero | Nada | Libro "3734" (D2) contra "3,634" (D3) |
+| N18 | D1 línea 67; D2 línea 87 | No | Igual | Nada | "León Orantes" (D1) contra "León Orante" (D2) |
+| N19 | D3, líneas 85, 232, 275, 329, 345, 366 | No | Copia subida por un tercero, sin cotejar con el tribunal | Número de escritura, ejido, municipio, parcela, superficies, partes, representante | La sentencia llama a la empresa también "Sociedad Anónima de Capital Variable"; los oficios, "S. de R.L. de C.V." |
+
+### Columnas que siguen vacías y cómo llenarlas
+- **Monto o contraprestación:** en ningún caso consta. Vías: actas de asamblea inscritas en el registro agrario; el instrumento mismo.
+- **Folio real e inscripción:** consulta en el Registro Público de cada partido judicial, a mano.
+- **Patente, fecha de nombramiento y estatus del notario:** directorio notarial de Guanajuato, Querétaro y Ciudad de México o sus periódicos oficiales.
+- **Quién firmó por la empresa en N16 y N18, superficie en N15:** releer D2 completo.
+
 ## Discrepancias detectadas al auditar
 1. **Libro del instrumento 104,521:** "3734" en el oficio 2272/2018 y "3,634" en la sentencia agraria.
 2. **Apellido del notario 238:** "León Orantes" en el oficio 1494/18 y "León Orante" en el 2272/2018.
