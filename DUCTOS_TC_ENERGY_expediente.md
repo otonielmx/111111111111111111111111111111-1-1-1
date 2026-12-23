@@ -672,7 +672,7 @@ Costo reportado por los agentes: unos 500 a 620 créditos de Firecrawl (estimado
 
 **El Marqués, detalle**
 - El acuerdo del donativo de 2018 menciona el proyecto "Gasoducto Tula-Villa de Reyes" y presenta las obras "como un proyecto de inversión social" en la "zona de influencia". No menciona licencias, permisos ni derecho de vía, ni registra quién lo propuso ni la votación. Se aprobó con presidenta municipal interina.
-- La venta de 2021 es compraventa, no donativo: TGNH la pidió el 13-jul-2021 y paga los gastos. El acuerdo aclara que "no implica permisos para la construcción". El dictamen menciona además una solicitud de arrendar 721.90 m².
+- La venta de 2021 es compraventa, no donativo: TGNH la pidió el 13-jul-2021 y paga los gastos. El acuerdo aclara que "no implica permisos para la construcción". El dictamen menciona además una solicitud de arrendar 1,801.95 m² [corregido 23-dic-2026; antes 721.90].
 
 **Huimilpan, detalle del convenio** (ver también la sección 5 sexdecies; rastreo del dinero en curso)
 - La junta del DIF lo vio el 18-ago-2023 y se protocolizó el 31-ago-2023. Modificatorios: 13-sep-2023 (quita "IVA incluido") y 21-mar-2024 (calendario).
@@ -880,7 +880,7 @@ Costo reportado por el agente: unos 80 créditos de Firecrawl (estimado).
 | Municipio, fecha | Qué y monto | Cómo llegó | Registro y destino |
 |---|---|---|---|
 | El Marqués, 16-may-2018 | 1,000 estufas y 12 arcotechos; monto no localizado | Cabildo, Gaceta 75, pp. 17-18 | Sin alta en los libros de 2018; comunidades y planteles no localizados |
-| El Marqués, 11-nov-2021 | Venta de 774 m² a TGNH por 1,450,000 (ingreso por venta, no donativo) | Gaceta 06/2021; periódico oficial núms. 17 y 18 de 2022 | Pago no comprobado; arrendamiento de 721.90 m² sin registro |
+| El Marqués, 11-nov-2021 | Venta de 774 m² a TGNH por 1,450,000 (ingreso por venta, no donativo) | Gaceta 06/2021; periódico oficial núms. 17 y 18 de 2022 | Pago no comprobado; arrendamiento de 1,801.95 m² [corregido 23-dic-2026; antes 721.90] sin registro |
 | El Marqués, publicado 15-abr-2022 | **15,500,000** en dinero | Periódico oficial núm. 25 | Depósito y destino no comprobados |
 | Pedro Escobedo, 1-abr-2020 | Ambulancia; monto no localizado | Cabildo, Gaceta 492, punto 5.5 | Entrega a la presidencia municipal hacia el 9-abr-2020 [PRENSA]; inventario no localizado |
 
@@ -2173,6 +2173,15 @@ Tabla por año y por estado: `evidencia/gto_tareas/31_registros_extranjeros_beca
 - **CORRECCIÓN:** el expediente 22QE2020H0034 **no** es el estudio de Querétaro del Tula–Villa de Reyes; en 45 de 314 páginas solo hay una carátula de la transportadora y el resto es una obra municipal de Landa de Matamoros.
 - Sin localizar: ampliaciones o avisos del 13HI2016G0024, más autorizaciones forestales de Guanajuato, resolutivos de los demás ductos (faltan sus claves), resultado de la vista por el manglar, emisiones por estación (dos sitios dan 502).
 - La vía para estado y modificaciones del trámite es `app.semarnat.gob.mx/consulta-tramite`, bloqueada.
+
+### Tarea 03. Licencias y permisos en Apaseo el Grande y Apaseo el Alto (reporte de agente; sin cotejar por mí)
+- **En lo revisado no consta** licencia, permiso, terminación de obra, convenio ni pago de derechos de la transportadora en ninguno de los dos municipios. No prueba que no existan.
+- **Apaseo el Grande, Acta 51 (leída en imagen por el agente):** condiciones para autorizar la licencia: escritura o posesión de los derechos de vía, acta constitutiva, poder, resolutivo ambiental, visto bueno de Protección Civil municipal y de su Coordinación, visto bueno del INAH y perito; la factibilidad no faculta obra. **De ninguna consta cumplimiento.**
+- **Jocoqui:** el regidor Licea señaló que el dictamen no menciona el escrito de los usuarios del pozo; el acuerdo no puso condición sobre él. Nada posterior localizado.
+- Apaseo el Alto, Acta 128 (30-sep/4-oct-2021): no menciona el ducto ni la ambulancia de 2018.
+- Apaseo el Grande: 221 hojas de transparencia (licencias 2023-2026, contratos 2021-2026) y 110 PDF de gaceta, sin registros de la transportadora.
+- **CORRECCIÓN:** donde el expediente dice "Apaseo el Grande 2018-2021: ninguna mención", la revisión solo cubrió hasta dic-2019.
+- Límites: de 189 actas 2020-2024 de Apaseo el Grande solo se leyeron las páginas 1-2 de cada una (378 de 2,147). `apaseoelalto.gob.mx` estaba bloqueado.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
