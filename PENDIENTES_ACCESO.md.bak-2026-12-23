@@ -1,0 +1,65 @@
+# Lo que no se pudo abrir desde la sesión (para trabajo conjunto)
+
+Corte: 23-dic-2026. Investigación TransCanada / TC Energía. Cada renglón dice qué falta, dónde está y qué se necesita de una persona. Al conseguir un archivo, subirlo a `evidencia/` y avisar: se le saca huella digital (SHA-256), texto y resumen.
+
+## 1. Documentos localizados que no se pudieron bajar
+
+| Documento | Dónde está | Por qué no se obtuvo | Qué hacer a mano |
+|---|---|---|---|
+| Contrato SE-DM-TUVR-003-2016, versión pública (1,018 pp.) | `https://www.proyectosmexico.gob.mx/wp-content/uploads/2020/01/Gasoducto-Tula-Villa-de-Reyes-Contrato.pdf` | Portal en migración; responde error 504 | Reintentar más adelante; o abrir `https://web.archive.org/web/*/proyectosmexico.gob.mx/wp-content/uploads/2020/01/Gasoducto-Tula-Villa-de-Reyes-Contrato.pdf` en navegador y bajar el PDF |
+| Respuesta al folio SAIP-19-0472 de la CFE (13 contratos en versión pública y bases) | Plataforma Nacional de Transparencia, buscador de solicitudes | La plataforma rechaza acceso automatizado | Buscar el folio en la plataforma y bajar los anexos |
+| 80 archivos de la tesorería de San Luis de la Paz | `https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/` | El sitio muestra página de verificación a descargas automáticas | Bajarlos en navegador; la lista de pendientes está en el directorio de trabajo de la sesión y se puede regenerar |
+| Seis notas de El Sol del Bajío sobre el conflicto de Celaya | oem.com.mx | El sitio rechaza acceso automatizado (403 propio) | Abrirlas en navegador y guardar en PDF |
+| Actas de Villagrán 60 a 118 (incluye la aprobación del 3-may-2018, 7 votos contra 2) | Biblioteca de medios de villagrangto.wordpress.com | La biblioteca exige inicio de sesión; las actas no están enlazadas | Pedirlas al municipio o localizar enlace directo |
+| Acta 95 en adelante de Celaya | www.celaya.gob.mx | Pide inicio de sesión | Abrir en navegador |
+| Expedientes de juzgados federales (demanda de la empresa en Celaya; amparo citado como P-6841/2018, sin verificar) | Consulta de expedientes del Consejo de la Judicatura | Exige usuario o captcha | Consulta manual |
+
+| Listas de tarifas máximas del permiso G/19897/TRA/2017 | Diario Oficial: 18-sep-2025 (nota 5768086), 16-ago-2023 y 22-feb-2019; enlazadas desde la página de la comisión de energía en www.gob.mx/cne | sidof.segob.gob.mx bloqueado; www.dof.gob.mx con certificado que no corresponde | Abrirlas en navegador y guardar en PDF. Son tarifas máximas, no la del contrato |
+| Boletín electrónico de la transportadora | www.tcmas.mx | Permitido, pero corta la conexión (502) | Abrir en navegador: tarifas, términos y condiciones |
+| Testimonio del testigo social de la licitación LPSTGN-004-15 | portal.cfe.mx y www.tm.org.mx | El primero no conecta (502); el segundo, bloqueado | Bajar el PDF en navegador |
+
+## 2. Sitios bloqueados por la red de la sesión
+
+- **web.archive.org** — la herramienta de la sesión no permite añadirlo. Solo se puede permitir desde los ajustes del entorno (Acceso de red, Dominios permitidos) o consultarlo a mano.
+- **Otros sin permiso todavía:** www.cfe.mx, app.cfe.mx, elfinanciero.com.mx, forbes.com.mx, expansion.mx, goo.gl, docs.google.com, banxico.org.mx, sidof.segob.gob.mx, www.cne.gob.mx, drive.cne.gob.mx, www.tm.org.mx, tcmas.mx (sin www).
+- **Servidor de transparencia de la agencia ambiental (104.209.210.233):** bloqueado por la red; ahí están los oficios forestales (incluidos los que citan notarios) y una póliza a nombre de la transportadora (58842, sin verificar). Abrir a mano.
+- **También bloqueados:** elmarques.gob.mx (ya abierto; la fianza 1055-08140-8 resultó ser de un fraccionamiento, no del ducto), www.ienova.com.mx, www.lw.com, latinlawyer.com.
+- **Boletines judiciales agrarios 2017-2021:** www.tribunalesagrarios.gob.mx no envía su certificado intermedio; el emisor (cacerts.rapidssl.com) está bloqueado. Sin revisar la mayoría.
+- **Otros bloqueados:** ran.gob.mx, periodico.hidalgo.gob.mx, legislacion.edomex.gob.mx.
+- **Nota:** la cifra de la oferta ganadora (336,791,032 dólares) proviene de prensa de dominios bloqueados; falta respaldo oficial.
+
+## 3. Sitios permitidos que no responden
+
+Sin respuesta en todos los intentos (puede ser bloqueo geográfico o caída):
+transparenciasanjoseiturbide.com.mx, overpass-api.de, www.cre.gob.mx, www.atlasnacionalderiesgos.gob.mx, inaeba.guanajuato.gob.mx, cuentapublica.celaya.gob.mx, www.asea.gob.mx, www.prodheg.org.mx, www.poderjudicial-gto.gob.mx, www.tribunalesagrarios.gob.mx, articulo7.net, numerocero.com.mx, sitios municipales de Salamanca.
+
+Con respuesta de rechazo del propio sitio: www.gem.wiki (403), geocomunes.org (406).
+
+## 4. Documentos que no están publicados en ningún sitio revisado
+
+| Documento | Indicio de que existe |
+|---|---|
+| Convenio y "contrato de confidencialidad" de San José Iturbide con la empresa | Acta 5 del 13-nov-2018 y sesión del 22-ago-2019 |
+| Actas de cabildo de San Luis de la Paz | El municipio no las publica |
+| Actas de Celaya 2016-2018 (factibilidad, sep-2017) y permiso de ago-2019 | Prensa; el municipio no publica esos años |
+| Actas 71 a 99 de Juventino Rosas (2018) | Solo constan los órdenes del día |
+| Convenio, factura y alta en inventario del camión donado al estado (2021) | Boletín estatal del 5-nov-2021 |
+| Constancia de construcción del centro digital de El Divisador (Salamanca) | Donación de terreno de 2017 en el Periódico Oficial |
+| "Contrato previo" de San Luis de la Paz sobre reparación ecológica | Declaración de una funcionaria, 15-mar-2019 |
+| Lista de contratos de servidumbre (41 en Villagrán, de los que el municipio tenía 30) | Acta 065 del 30-jun-2017 |
+| Archivo SHAPE del trazo en Corregidora | Gaceta 19/2018 |
+| Acta de fallo, ofertas perdedoras y presupuesto de la licitación de 2016 | Convocatoria LPSTGN-004-15 |
+| Pagos de la CFE por el ducto de 2021 en adelante | Auditorías posteriores no localizadas |
+
+## 5. Información testada (no se retira)
+
+| Documento | Qué está testado | Vía legítima |
+|---|---|---|
+| Contrato CFE | Anexo 3 (tarifa, tablas de pago) y Anexo 14 (proposición económica) | Otras fuentes públicas; recurso de revisión contra la clasificación |
+| Estudio de impacto ambiental 13HI2016G0024 | Tablas de coordenadas del ducto, ramal y cruces | Ya reconstruido en parte con oficios forestales y capa estatal |
+| Oficio ASEA 1494/18 | Nombres de poseedores | No se buscan: son particulares |
+| Resolutivo de impacto social y sentencia agraria 755/2025 | Montos, ejido, titulares | Actas de asamblea en el registro agrario; cuentas públicas |
+
+## 6. En curso al corte
+
+Dos agentes: tarifa (boletín de la transportadora y portal de la CFE) y Celaya (transparencia municipal y listas de acuerdos federales). Sus resultados pueden cerrar o ampliar renglones de esta lista.
