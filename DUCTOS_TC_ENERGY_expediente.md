@@ -2383,6 +2383,22 @@ Tablas y series: `evidencia/gto_tareas/57_cenagas_energia_cnbv.md`.
 - **No localizado:** acuerdo de interconexión, capacidad o usuarios del Ramal Salamanca con el sistema nacional; con qué se surte la nueva central de ciclo combinado (ver Tarea 49: SEMARNAT dice que desde la estación de la transportadora); documentos de SENER sobre el ramal; el 13.01 % en lo abierto de la bolsa.
 - La CNBV no abrió: no envía su certificado intermedio y el sitio que lo publica está bloqueado. No se desactivó la verificación.
 
+### Tarea 58. Sentencias agrarias: primer monto de servidumbre documentado en Guanajuato (reporte de agente, que cotejó las cifras a la vista; sin cotejar por mí)
+Fichas, enlaces y huellas SHA-256: `evidencia/gto_tareas/58_sentencias_agrarias.md`. Once versiones públicas oficiales leídas (solo lo visible; nada bajo testado). Los archivos descargados no se suben: dejan sin testar datos de particulares.
+- **[OFICIAL] Expediente 582/2019, Tribunal Unitario Agrario 53 (Celaya); Apaseo el Grande según la lista de acuerdos:** un ejido (núcleo testado) demandó la nulidad e inexistencia de la servidumbre; terminó en convenio de transacción calificado y aprobado. Demanda 4-oct-2019; convenio 27-oct-2021; sentencia 29-ago-2025. Afecta parcela escolar y tierras de uso común.
+  - Superficie: servidumbre 3,478.70 m²; franja de uso temporal 8,178.21 m²; total 11,656.91 m².
+  - **Contraprestación: $13,750,000.00 más IVA $2,200,000.00 = $15,950,000.00.** Sin IVA: servidumbre $12,944,329.67; renta de franja temporal $736,038.90; bienes distintos a la tierra, daños y perjuicios $69,631.43.
+  - Pagos: $5,800,000.00 (15-sep-2021) y $10,150,000.00 (21-oct-2021); de ellos, cheques al notario por $1,800,000.00 y $3,150,000.00 (el texto describe retención de ISR e IVA).
+  - **Pago anterior reconocido: $787,368.97, cheques del 26-ene-2017** [CÁLCULO: 543,013.18 + 244,355.89 = 787,369.07; 0.10 más que el total escrito].
+  - Vigencia: 25 años; franja temporal 2 años. La cláusula dice que el gravamen permanece mientras las instalaciones no se retiren, y que la contraprestación no se considera confidencial.
+  - Fedatarios: convenio ante José Adolfo Ortega Osorio, notaría 37 de Querétaro. El ejido amplió la demanda contra un notario adscrito y el titular de la notaría 2 de San Juan del Río; la sentencia aprueba el convenio y no resuelve por separado sobre ellos.
+  - Firman: magistrado Rafael Rodríguez Rodríguez; secretario de acuerdos Víctor Manuel Salas Martínez. Por los acuerdos: amparo directo 691/2025.
+- **[OFICIAL] 755/2025 (Apaseo el Alto según la lista):** validación de servidumbre voluntaria; nombra a la transportadora; 30 años desde el 24-ene-2017; superficie y monto testados. Describe 305 km Tula–Villa de Reyes y ramal de 24 pulgadas, 112 km, Pedro Escobedo–Salamanca.
+- **516 y 533 a 536/2025 (Juventino Rosas según la lista):** su texto describe el gasoducto Tula–Villa de Reyes y el ramal a Salamanca; el nombre de la empresa está testado. 533 a 536: 611.90 m² y franja de 1,751.09 m², 25 años desde el 6-jul-2017; **los cuatro textos visibles son iguales salvo el número: no sumarlos como cuatro parcelas sin cotejar.**
+- **San José Iturbide (1564/2017, 1565/2017, 20/2018):** poblado Álvaro Obregón visible en dos; notario 3 de San Luis de la Paz, Javier Adolfo López Márquez (escrituras 15,986, 15,988 y 16,130).
+- De los 38 expedientes probables: 0 confirmados, 0 descartados.
+- **La sentencia no dice que el pago de 2017 fuera insuficiente ni irregular;** registra que el ejido demandó la nulidad y que las partes transigieron. No estimar ni extrapolar este monto a otras parcelas.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

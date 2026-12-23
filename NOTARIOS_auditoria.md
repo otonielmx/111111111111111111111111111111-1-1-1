@@ -362,3 +362,18 @@ Descartados: 43 con nombre. Sustituye el recuento anterior de 17, que no traía 
 | María Eugenia Rodríguez Muñoz | 6, Tulancingo, Hidalgo | Boletín 296, expediente 254/2016-14 | Contrato de gas por ducto en Metepec, Hidalgo; volumen 401 | Empresa testada y sin dato que permita atribuirlo a la transportadora; el contrato no se validó |
 
 No contados: notarios sin nombre (adscrito a la Notaría 16 de Querétaro, Notaría 2 del partido de Villagrán, los de expedientes agrarios de Sonora o testados) y Fernando Lugo García Pelayo, titular de la 24 de Querétaro, que no dio fe. Reyes Retana y Zepeda Guerra tienen además escrituras ajenas en las gacetas, pero se cuentan como relacionados.
+
+
+## Añadido 23-dic-2026: notarios en sentencias agrarias de Guanajuato (reporte de agente; sin cotejar)
+Fuente: versiones públicas de los tribunales agrarios; detalle en `evidencia/gto_tareas/58_sentencias_agrarias.md`. "Aparecer en un acto no es señalamiento".
+
+| ID | Notario | Tipo | Número y libro | Fecha | Partes | Firmó por la empresa | Predio, superficie, municipio | Monto | Vigencia |
+|---|---|---|---|---|---|---|---|---|---|
+| N34 | López Márquez (3 SLPaz) | Contrato de servidumbre voluntaria, continua y aparente de paso, con arrendamiento | 15,986 | 8-sep-2017 | La transportadora y titular de parcela ejidal | Apoderado, nombre testado | Parcela ejidal, Álvaro Obregón (encabezado); superficie testada; San José Iturbide (1564/2017) | Testado | 25 años; franja 24 meses |
+| N35 | López Márquez | Ídem | 15,988 | 8-sep-2017 | Ídem | Testado | Parcela ejidal; testados; San José Iturbide (1565/2017) | Testado | 25 años; franja 24 meses |
+| N36 | López Márquez | Ídem | 16,130 | 1-dic-2017 | Ídem | Esteban Ramiro Gordillo Jaramillo, representante legal | Parcela ejidal, Álvaro Obregón (encabezado); testada; San José Iturbide (20/2018) | Testado | 25 años; franja 24 meses |
+| N37 | Ortega Osorio (37 Querétaro) | Convenio de transacción: servidumbre y arrendamiento | No consta | 27-oct-2021 | Ejido (comisariado) y la transportadora | Apoderado, nombre testado | Parcela escolar y uso común; 3,478.70 + 8,178.21 m²; Apaseo el Grande según lista (582/2019) | $13,750,000.00 más IVA | 25 años; franja 2 años |
+| N38 | Ochoa Rodríguez (23, municipio testado) | Notificación de inicio de obra | No consta | 2-oct-2019 | Por instrucción de la demandada | No consta | No consta | No aplica | No aplica |
+| N39 | Ortega Osorio | Contrato de servidumbre voluntaria | Testado | 10-jul-2025 | Empresa (testada) y titular de parcela | Testado | Testados; Juventino Rosas según lista (516/2025) | Testado o no transcrito | 25 años |
+| N40 | Ortega Osorio | Ídem (cuatro expedientes, texto igual) | Testado | 18-jul-2025 | Ídem | Testado | 611.90 + 1,751.09 m²; Juventino Rosas según lista (533-536/2025) | No consta | 25 años desde 6-jul-2017; franja 2 años desde 9-abr-2019 |
+| N41 | Reyes Retana Popovich (adscrito 24 Querétaro) | Compraventa (predio dominante) | 48,609 | 8-ago-2016 | La transportadora como parte de la compraventa | No se copia | Fracciones "L" y "M", Nopala, Hidalgo; superficie testada | No consta | No aplica |
