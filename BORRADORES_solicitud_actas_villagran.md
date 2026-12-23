@@ -20,3 +20,6 @@ Según el Reglamento Interior del H. Ayuntamiento de Villagrán, el Archivo Gene
 2. La constancia de recepción de esos duplicados (fecha y número de libros o fojas).
 
 Si el Archivo no los recibió, pido que así lo informe y que indique qué autoridad los resguarda.
+
+## Dato para acotar la solicitud (23-dic-2026, reporte de agente sin cotejar)
+El Periódico Oficial cita, sin publicarlas, estas actas de Villagrán: 87 (28-mar-2018), 88 (27-abr-2018), 090 (24-may-2018), 095 (27-jul-2018), 096 (17-ago-2018), 098 (4-sep-2018), 101 (8-oct-2018), y de la administración 2018-2021 las 004, 05, 012, 20 y 042 (26-jun-2019). La numeración conocida llega al menos a la 118: pedir expresamente las actas 81 a 118 y las 1 a 45 de la administración siguiente.

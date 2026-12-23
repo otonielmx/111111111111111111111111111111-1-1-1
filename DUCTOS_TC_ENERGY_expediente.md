@@ -2252,6 +2252,13 @@ Tablas: `evidencia/gto_tareas/39_red_corporativa_cuadre.md`. **Nada de lo hallad
 - Sin consultar: listas de sancionados (pide clave), lista 69-B y registro de comercio.
 - Los PDF de sociedades mercantiles traen el RFC de una persona física: no se copian al repositorio.
 
+### Tarea 40. Auditorías federales a los municipios y referencias a actas de Villagrán (reporte de agente; sin cotejar por mí)
+Lista de 46 informes y de 33 referencias: `evidencia/gto_tareas/40_asf_municipios_y_referencias_villagran.md`.
+- **Auditoría federal 1077 (Villagrán, Cuenta Pública 2023, leída completa por el agente):** participaciones federales; universo y muestra de 8,890.4 miles de pesos (ferias, aniversario, servicios médicos, gastos diversos). Pliego por 6,542,400.00 pesos, solicitud de aclaración por 1,248,000.00 y promoción sancionatoria; pendiente por aclarar 7,790,400.00 (87.6 %). **No menciona donativos, a la empresa ni el ducto.**
+- **Auditorías federales 2016-2024:** 46 informes de los nueve municipios; ninguno menciona donativos, gasoducto ni transportadora (búsqueda por términos, no lectura completa).
+- **Periódico Oficial 2017-2019: 33 referencias a sesiones del Ayuntamiento de Villagrán. Son referencias, NO las actas.** Del hueco de actas 81 a 118 aparecen: 87 (28-mar-2018), 88 (27-abr-2018), 090 (24-may-2018), 095 (27-jul-2018), 096 (17-ago-2018), 098 (4-sep-2018) y 101 (8-oct-2018). De 2018-2021: actas 004, 05, 012, 20 y 042 (26-jun-2019). Números de OCR: verificar en imagen.
+- Ninguna referencia corresponde al uso de suelo del ducto, y las páginas leídas no lo mencionan.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
