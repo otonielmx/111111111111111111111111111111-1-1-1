@@ -14,24 +14,37 @@ Corte: 23-dic-2026. Investigación TransCanada / TC Energía. Cada renglón dice
 | Acta 95 en adelante de Celaya | www.celaya.gob.mx | Pide inicio de sesión | Abrir en navegador |
 | Expedientes de juzgados federales (demanda de la empresa en Celaya; amparo citado como P-6841/2018, sin verificar) | Consulta de expedientes del Consejo de la Judicatura | Exige usuario o captcha | Consulta manual |
 
-| Listas de tarifas máximas del permiso G/19897/TRA/2017 | Diario Oficial: 18-sep-2025 (nota 5768086), 16-ago-2023 y 22-feb-2019; enlazadas desde la página de la comisión de energía en www.gob.mx/cne | sidof.segob.gob.mx bloqueado; www.dof.gob.mx con certificado que no corresponde | Abrirlas en navegador y guardar en PDF. Son tarifas máximas, no la del contrato |
+| Listas de tarifas máximas del permiso G/19897/TRA/2017 | Diario Oficial: 18-sep-2025 (nota 5768086), 16-ago-2023 y 22-feb-2019; enlazadas desde la página de la comisión de energía en www.gob.mx/cne | sidof.segob.gob.mx estaba bloqueado (informes posteriores del 23-dic sí lo leyeron: reintentar); www.dof.gob.mx con certificado que no corresponde | Abrirlas en navegador y guardar en PDF. Son tarifas máximas, no la del contrato |
 | Boletín electrónico de la transportadora | www.tcmas.mx | Permitido, pero corta la conexión (502) | Abrir en navegador: tarifas, términos y condiciones |
 | Testimonio del testigo social de la licitación LPSTGN-004-15 | portal.cfe.mx y www.tm.org.mx | El primero no conecta (502); el segundo, bloqueado | Bajar el PDF en navegador |
 
 ## 2. Sitios bloqueados por la red de la sesión
 
+### Pendientes manuales (no se pueden abrir desde la sesión)
 - **web.archive.org** — la herramienta de la sesión no permite añadirlo. Solo se puede permitir desde los ajustes del entorno (Acceso de red, Dominios permitidos) o consultarlo a mano.
-- **Otros sin permiso todavía:** www.cfe.mx, app.cfe.mx, elfinanciero.com.mx, forbes.com.mx, expansion.mx, goo.gl, docs.google.com, banxico.org.mx, sidof.segob.gob.mx, www.cne.gob.mx, drive.cne.gob.mx, www.tm.org.mx, tcmas.mx (sin www).
-- **Servidor de transparencia de la agencia ambiental (104.209.210.233):** bloqueado por la red; ahí están los oficios forestales (incluidos los que citan notarios) y una póliza a nombre de la transportadora (58842, sin verificar). Abrir a mano.
-- **También bloqueados:** elmarques.gob.mx (ya abierto; la fianza 1055-08140-8 resultó ser de un fraccionamiento, no del ducto), www.ienova.com.mx, www.lw.com, latinlawyer.com.
-- **Boletines judiciales agrarios 2017-2021:** www.tribunalesagrarios.gob.mx no envía su certificado intermedio; el emisor (cacerts.rapidssl.com) está bloqueado. Sin revisar la mayoría.
-- **Otros bloqueados:** ran.gob.mx, periodico.hidalgo.gob.mx, legislacion.edomex.gob.mx.
-- **Nota:** la cifra de la oferta ganadora (336,791,032 dólares) proviene de prensa de dominios bloqueados; falta respaldo oficial.
+- **104.209.210.233** (servidor de transparencia de la agencia ambiental) — bloqueado por la red; ahí están los oficios forestales (incluidos los que citan notarios) y una póliza a nombre de la transportadora (58842, sin verificar). Abrir a mano.
+
+### Cortan la conexión a este servidor (abrir en navegador)
+- salamanca.gob.mx, gaceta.salamanca.gob.mx, ptransparencia.salamanca.gob.mx
+- gaceta.congresogto.gob.mx
+- www.poderjudicial-gto.gob.mx
+- inaeba.guanajuato.gob.mx, smaot.guanajuato.gob.mx, app.guanajuato.gob.mx, educafin.guanajuato.gob.mx
+- Nota: en la revisión del 23-dic en un navegador de persona, gaceta.salamanca.gob.mx y gaceta.congresogto.gob.mx sí cargan.
+
+### Responden 403
+- portaldgi.guanajuato.gob.mx (página «Bloqueado» del propio sitio)
+- aseg.gob.mx (y www.aseg.gob.mx, con página de verificación; no se elude)
+
+### Otros sin permiso o sin revisar
+- **Sin permiso registrado:** www.cfe.mx, app.cfe.mx, elfinanciero.com.mx, forbes.com.mx, expansion.mx, goo.gl, banxico.org.mx, www.cne.gob.mx, drive.cne.gob.mx, www.tm.org.mx, tcmas.mx (sin www), www.ienova.com.mx, www.lw.com, latinlawyer.com.
+- **También sin permiso:** ran.gob.mx, periodico.hidalgo.gob.mx, legislacion.edomex.gob.mx.
+- **Boletines judiciales agrarios 2017-2021:** www.tribunalesagrarios.gob.mx no envía su certificado intermedio. Ya hay procedimiento (bajar el intermedio del emisor y usar `--cacert`, sin desactivar TLS); revisar cobertura en evidencia/gto_tareas/12 y 13.
+- **Nota:** la cifra de la oferta ganadora (336,791,032 dólares) proviene de prensa de dominios que estaban bloqueados; falta respaldo oficial.
 
 ## 3. Sitios permitidos que no responden
 
 Sin respuesta en todos los intentos (puede ser bloqueo geográfico o caída):
-transparenciasanjoseiturbide.com.mx, overpass-api.de, www.cre.gob.mx, www.atlasnacionalderiesgos.gob.mx, inaeba.guanajuato.gob.mx, cuentapublica.celaya.gob.mx, www.asea.gob.mx, www.prodheg.org.mx, www.poderjudicial-gto.gob.mx, www.tribunalesagrarios.gob.mx, articulo7.net, numerocero.com.mx, sitios municipales de Salamanca.
+transparenciasanjoseiturbide.com.mx, overpass-api.de, www.cre.gob.mx, www.atlasnacionalderiesgos.gob.mx, cuentapublica.celaya.gob.mx, www.asea.gob.mx, www.prodheg.org.mx, articulo7.net, numerocero.com.mx. (Salamanca, poderjudicial-gto e INAEBA: ver sección 2.)
 
 Con respuesta de rechazo del propio sitio: www.gem.wiki (403), geocomunes.org (406).
 

@@ -25,6 +25,10 @@ Los textos OCR pueden contener errores de grafía.
 | François Poirier | Encargado de México (may-2019 a sep-2020); director general de TC Energy (desde ene-2021) | El documento solo registra los cargos | EXP 5 sexies | [OFICIAL] |
 | Jennifer Pierce | Al frente de TC Energía México desde may-2021 según nota de 2023; "presidenta" en nota de 4-mar-2022 | Agradeció al gobernador Kuri "el constante respaldo" (2022) | EXP 5 sexies, 5 duodecies, 5 septdecies | [PRENSA] |
 | Héctor Soberano de la Rosa | Apoderado (empresa) | Figura como apoderado en el oficio ASEA/UGI/DGGPI/1494/18 (24-jul-2018) | EXP 5 duoquadragies | [OFICIAL] |
+| Raúl Arias | Gerente de Relaciones con Comunidades, TC Energía | La empresa lo cita en una ceremonia en Tula (1-oct-2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [EMPRESA] (agente, sin cotejar) |
+| Claudia Fabiola Peto Ramírez | Apoderada de Energía Occidente de México | Firma el aviso de tarifas máximas del permiso G/233/TRA/2009 (DOF 26-may-2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [OFICIAL] (agente, sin cotejar) |
+| Gregory Romero | Vicepresidente sénior de gasoductos en México (según panel AS/COA) | El informe solo registra el cargo (2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [SECUNDARIA] (extracto, sin cotejar) |
+| Rodolfo Andrés Aragón Sierra | Apoderado legal de TGNH | Escrito del 12-jul-2021 para comprar 774 m² y arrendar 1,801.95 m² en El Marqués | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
 
 ## 2. Federación
 
@@ -45,6 +49,14 @@ Los textos OCR pueden contener errores de grafía.
 | Ing. Mauricio Reyes Caracheo | Superintendente Zona Querétaro, División Bajío, CFE | Intervino en actas de entrega-recepción de obra eléctrica de un fraccionamiento (16-jun-2008, 2-sep-2009, 23-ene-2014); no se refieren al ducto | G19, l. 2440-2625 | [OFICIAL] |
 | Sr. Ing. J. Fernando Porras Zamudio | Supervisor de CFE | Certificó acta de entrega-recepción (16-jun-2008); no es del ducto | G19, l. 2499 | [OFICIAL] |
 | Ing. Guillermo Herrera Díaz | Supervisor de CFE | Certificó actas (2-sep-2009, 23-ene-2014); no es del ducto | G19, l. 2514, 2622 | [OFICIAL] |
+| Ricardo Cruz Cruz | Director de Autorización, ASEA (en suplencia del director general) | Firmó el oficio 1054/2016 (30-sep-2016) | evidencia/gto_tareas/33_impacto_ambiental.md | [OFICIAL] (agente, sin cotejar) |
+| David Rivera Bello | Director General, ASEA | Firmó la modificación 1302/2016 y los oficios forestales 1494/18 y 2272/2018 | evidencia/gto_tareas/33_impacto_ambiental.md | [OFICIAL] (agente, sin cotejar) |
+| Alfonso Flores Ramírez | Director General de Impacto y Riesgo Ambiental, SEMARNAT | Firmó el resolutivo SGPA/DGIRA/DG/7629 (20-sep-2012), Tamazunchale–El Sauz | evidencia/gto_tareas/33_impacto_ambiental.md | [OFICIAL] (agente, sin cotejar) |
+| Luz Elena González Escobar | Secretaria de Energía | Plan del sector hidrocarburos con las re-rutas de la CFE (DOF 7-sep-2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [OFICIAL] (agente, sin cotejar) |
+| Emilia Esther Calleja Alor | Directora general de la CFE | Presentó el plan de gasoductos con Tula–Villa de Reyes «en proceso de definición» (7-may-2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [OFICIAL] (agente, sin cotejar) |
+| Luis Guillermo Alfaro Díaz | Secretario del Consejo de Administración de la CFE | Acuerdos de la sesión del 11-nov-2026 (CA-CFE-109/2026, Salamanca II) | evidencia/gto_tareas/29_2026_a_fondo.md | [OFICIAL] (agente, sin cotejar) |
+| Rafael Rodríguez Rodríguez | Magistrado, Tribunal Unitario Agrario Distrito 53 (Celaya) | Sentencia 755/2025 (30-ene-2026) | evidencia/gto_tareas/13_juicios_amparos.md | [OFICIAL, copia de tercero] (agente, sin cotejar) |
+| Graeme C. Clark | Embajador de Canadá en México | La empresa dice que entregó becas en Querétaro (21-dic-2023); sin comunicado oficial localizado | evidencia/gto_tareas/31_registros_extranjeros_becas.md | [EMPRESA] (agente, sin cotejar) |
 
 ## 3. Querétaro
 
@@ -120,6 +132,19 @@ Los textos OCR pueden contener errores de grafía.
 | Luis Felipe Núñez Domínguez | Representante y apoderado legal de TGNH (poder del 29-jun-2021) | Firmó el convenio marco (24-nov-2021) y el escrito que comunica la intención de donar 15,500,000 (4-feb-2022) | PO25 pp. 8965-8968 | [OFICIAL] |
 | Leonardo Robles C. | Vicepresidente de Desarrollo de Negocios y Relaciones con Gobierno (empresa) | Figura con copia del escrito (4-feb-2022) | PO25 p. 8966 | [OFICIAL] |
 | Lorena Reza | Directora de Relaciones con Gobierno (empresa) | Figura con copia del escrito (4-feb-2022) | PO25 p. 8966 | [OFICIAL] |
+| Enrique Fernández de Cevallos y Castañeda | Secretario de Administración de El Marqués | Presidió el comité que dio criterio favorable a la venta (22-oct-2021) | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Norma Patricia Hernández Barrera | Secretaria de Finanzas de El Marqués | Oficios de valor catastral y exención de predial (28-sep-2021) | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Joatán Leví Martínez Gómez | Director de Desarrollo Urbano de El Marqués | Subdivisión SUB-0209/2021 (30-sep-2021) | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Alejandro Vázquez Mellado Larracoechea | Área municipal de El Marqués (el informe no asigna cargo a cada nombre) | Opinión sobre la solicitud de la empresa (20-jul a 31-ago-2021): Protección Civil, IMPLAN, Servicios Públicos, Jurídico, Desarrollo Sustentable u Obras Públicas | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| José Guadalupe Bautista Rubio | Área municipal de El Marqués (el informe no asigna cargo a cada nombre) | Opinión sobre la solicitud de la empresa (20-jul a 31-ago-2021): Protección Civil, IMPLAN, Servicios Públicos, Jurídico, Desarrollo Sustentable u Obras Públicas | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Mauro Aragón Chávez | Área municipal de El Marqués (el informe no asigna cargo a cada nombre) | Opinión sobre la solicitud de la empresa (20-jul a 31-ago-2021): Protección Civil, IMPLAN, Servicios Públicos, Jurídico, Desarrollo Sustentable u Obras Públicas | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Luis Fernando Soto Rojas | Área municipal de El Marqués (el informe no asigna cargo a cada nombre) | Opinión sobre la solicitud de la empresa (20-jul a 31-ago-2021): Protección Civil, IMPLAN, Servicios Públicos, Jurídico, Desarrollo Sustentable u Obras Públicas | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Juan Manuel Guerrero Palma | Área municipal de El Marqués (el informe no asigna cargo a cada nombre) | Opinión sobre la solicitud de la empresa (20-jul a 31-ago-2021): Protección Civil, IMPLAN, Servicios Públicos, Jurídico, Desarrollo Sustentable u Obras Públicas | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Abraham Ibarra Villaseñor | Área municipal de El Marqués (el informe no asigna cargo a cada nombre) | Opinión sobre la solicitud de la empresa (20-jul a 31-ago-2021): Protección Civil, IMPLAN, Servicios Públicos, Jurídico, Desarrollo Sustentable u Obras Públicas | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Edgar Magaña Carbajal | Secretario ejecutivo suplente del comité | Firmó el dictamen de la venta (2021) | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Yadira Azucena Córdova Salinas | Auditora superior municipal | Firmó el mismo dictamen | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Rosa Asunción López Munguía | Vocal suplente, Finanzas | Firmó el mismo dictamen | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
+| Lorenia Cervantes Enríquez | Coordinadora de Control Patrimonial | Firmó el mismo dictamen | evidencia/puntos_a_revisar/13_el_marques_pago_valor.md | [OFICIAL] (agente, sin cotejar) |
 
 ### 3.6 Pedro Escobedo, San Juan del Río, Tequisquiapan
 No se localizó ninguna persona con nombre en los documentos leídos.
@@ -189,6 +214,19 @@ Cargos sin nombre en la lista final.
 | Gustavo Mares | Director de Desarrollo Urbano de San Luis de la Paz | Señaló que la empresa cumplía normas (nota del 28-may-2018) | EXP 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
 | Roberto Carlos Terán Ramos | Regidor de San Luis de la Paz | Se disculpó porque el Ayuntamiento no conocía el asunto (nota del 28-may-2018) | EXP 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
 | Maribel Hernández | Directora (San Luis de la Paz); dependencia no indicada | Aludió a un "contrato previo" que condiciona la terminación a la reparación ecológica (nota del 15-mar-2019) | EXP 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
+| Hugo César Romero Rodríguez | Subsecretario de Seguridad del Estado | Asistió al taller de emergencias en gasoductos (5-nov-2025) | evidencia/gto_tareas/30_registro_estatal_becas.md | [OFICIAL] (agente, sin cotejar) |
+| Esther Angélica Medina Rivero | Directora general de INAEBA | Boletín de sedes de examen en Salamanca (30-oct-2020) | evidencia/puntos_a_revisar/05_D_mineria_divisador.md | [OFICIAL] (agente, sin cotejar) |
+| María Isabel Ortiz Mancilla | SMAOT (cargo no precisado en el informe) | Exhorto a CFE y Pemex por SO2 en Salamanca (1-dic-2020) | evidencia/gto_tareas/33_impacto_ambiental.md | [OFICIAL] (agente, sin cotejar) |
+| Julio César Ernesto Prieto Gallardo | Presidente municipal de Salamanca | Publica las modificaciones al presupuesto 2023 (mismo alcalde citado como César Prieto) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| Mayra Edith Gutiérrez Vázquez | Regidor(a) de Salamanca | Voto en contra de la 6.ª y 7.ª modificación presupuestal 2023 (voto sobre la modificación completa) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| Michelle Alcocer Carrillo | Regidor(a) de Salamanca | Voto en contra de la 6.ª y 7.ª modificación presupuestal 2023 (voto sobre la modificación completa) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| Iván Israel Casillas Albéjar | Regidor(a) de Salamanca | Voto en contra de la 6.ª y 7.ª modificación presupuestal 2023 (voto sobre la modificación completa) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| María Guadalupe Arredondo Hernández | Regidor(a) de Salamanca | Voto en contra de la 6.ª y 7.ª modificación presupuestal 2023 (voto sobre la modificación completa) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| Diego Calderón Martínez | Regidor(a) de Salamanca | Voto en contra de la 6.ª y 7.ª modificación presupuestal 2023 (voto sobre la modificación completa) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| Teresa de Jesús Segovia Salmerón | Regidor(a) de Salamanca | Voto en contra de la 6.ª y 7.ª modificación presupuestal 2023 (voto sobre la modificación completa) | evidencia/puntos_a_revisar/06_A.md | [OFICIAL] (agente, sin cotejar) |
+| Rubén Urías Ruiz | Presidente municipal de San Luis de la Paz | Concesión de recolección aprobada el 12-jun-2025 (no es hecho del gasoducto) | evidencia/gto_tareas/10_donativos_sanluisdelapaz.md | [PRENSA] (agente, sin cotejar) |
+| Fidel Armando Ruíz Ramírez | Presidente municipal de Santa Cruz de Juventino Rosas | Reglamento de Desarrollo Urbano con franja para gasoductos (28-jul-2026) | evidencia/gto_tareas/29_2026_a_fondo.md | [OFICIAL] (agente, sin cotejar) |
+| Gastón Peña | Director de Medio Ambiente de Celaya | Señalado por un habitante por un permiso de tala (11-abr-2023); la nota no recoge su respuesta | evidencia/gto_tareas/33_impacto_ambiental.md | [PRENSA] (agente, sin cotejar) |
 
 ## 5. Hidalgo, Estado de México, San Luis Potosí, Puebla, Veracruz
 
@@ -212,6 +250,8 @@ Estado de México, San Luis Potosí, Puebla y Veracruz: sin servidores públicos
 | Alfonso Martín León Orantes | Notario 238 de la Ciudad de México | Escritura 21,643 (11-ene-2018): poder a favor, entre otros, de Verónica Muñiz García | Textos de los oficios ASEA 1494/18 y 2272/2018, cotejados | [OFICIAL] |
 | José Adolfo Ortega Osorio | Notario 37 de Querétaro | Escritura del 23-oct-2025 con el convenio de la transportadora presentado en el expediente agrario 755/2025 (Celaya) | EXP 5 untricies | [OFICIAL] |
 | Mario Reyes Retana Popovich | Notario adscrito de la Notaría 24 de Santiago de Querétaro | Ante él se otorgó un contrato de servidumbre sobre una parcela ejidal de El Marqués, calificado de legal por el tribunal agrario (expediente 93/2017, 25-abr-2017). La empresa está testada; atribución por inferencia | NOTARIOS_auditoria.md, documento 4 | [OFICIAL] |
+| Sergio Zepeda Guerra | Notario titular 16 de Querétaro | Dos escrituras de antecedente de la propiedad municipal de El Marqués: 38,336 (8-may-2004) y 78,234 (8-ene-2019). No es notario de la venta ni actúa por la empresa | NOTARIOS_auditoria.md §7.1 | [OFICIAL] (sin cotejar) |
+| Víctor Rafael Aguilar Molina | Notario 174 de la Ciudad de México | Dio fe de hechos en tres actos de la licitación LPSTGN-003/15 de la CFE (4-mar, 30-mar y 8-abr-2016). No interviene a nombre de la empresa | NOTARIOS_auditoria.md §5.1 | Testimonio del testigo social (OCR, sin cotejar) |
 
 ### 6.2 Empresas (no cuentan como personas)
 
