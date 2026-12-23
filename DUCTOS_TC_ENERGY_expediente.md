@@ -1459,6 +1459,8 @@ Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson`, `mapas/d
 - **Actas 71-100 (2018):** se localizaron los órdenes del día; ninguno menciona el ducto (búsqueda de términos, no lectura del acta). Los documentos no se obtuvieron: 8 enlaces dan error y 21 piden iniciar sesión.
 - **Villagrán:** el acta de aprobación que cita la prensa (3-may-2018, 7 a 2) sigue sin localizarse; ninguna mención de la empresa en 4,356 archivos descargados (348 dieron error; 127 casi sin texto). No se pudo listar la mediateca del sitio.
 
+- **Villagrán, segundo intento (23-dic-2026, hecho por mí):** con el servicio público del sitio ya permitido en la red, la mediateca respondió "User cannot view media": pide inicio de sesión y no se rodeó. Las 17 páginas y 7 entradas públicas enlazan 4,800 direcciones; las actas enlazadas son de la 1 a la 59 (con saltos) y de la 119 a la 126. No hay enlace ni página de adjunto para las actas 60 a 118; se probaron las direcciones de adjunto de cada una, sin resultado. El acta 65 solo se halló antes por su dirección directa.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
