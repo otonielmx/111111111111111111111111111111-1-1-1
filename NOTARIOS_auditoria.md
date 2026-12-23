@@ -1,6 +1,9 @@
 # Notarios nombrados en documentos del ducto: auditoría documento por documento
 
-Corte: 23-dic-2026. Cada renglón fue cotejado contra el texto del documento que se indica (archivo y línea del texto extraído). Los textos provienen de extracción automática: conviene cotejar contra el PDF antes de publicar citas literales. Registrar a un notario solo deja constancia de que un documento oficial lo nombra dando fe de un acto; no implica señalamiento alguno. No se nombran particulares.
+Actualizado: 23-dic-2026. Relacionados con el ducto, la empresa o sus actos: 11 con nombre, más 1 titular sin nombre (Poza Rica, Veracruz; por inferencia). Con nombre: Guanajuato 3, Querétaro 5, Ciudad de México 3. Descartados: 43. Actos sin notario identificado: 11 renglones.
+Incluye antecedentes de propiedad y actos corporativos o de licitación; el renglón de cada uno dice cuál es el caso.
+
+Corte: 23-dic-2026. Los renglones de los documentos 1 a 4 fueron cotejados contra el texto del documento que se indica (archivo y línea del texto extraído). Los textos provienen de extracción automática: conviene cotejar contra el PDF antes de publicar citas literales. Registrar a un notario solo deja constancia de que un documento oficial lo nombra dando fe de un acto; no implica señalamiento alguno. No se nombran particulares. Lo añadido después (documentos 5 a 11, filas N20 a N33, tablas de actos sin notario y de descartados) viene de informes o lecturas de agente: sin cotejar por el autor.
 
 ## Documento 1. Oficio ASEA/UGI/DGGPI/1494/18 (24-jul-2018, 122 pp.)
 Autoriza el cambio de uso de suelo forestal en 4.4241 ha para la "Sección 3-2" en San Luis de la Paz, Guanajuato.
@@ -88,16 +91,82 @@ Advertencias:
 - **Número de licitación:** aquí "LPSTGN-003/15"; el reporte del testigo social que se busca se cita como "LPSTGN-004-15". No resuelto.
 - El titular de la Notaría 24 aparece solo como titular; no dio fe y no se cuenta.
 
-## Datos nuevos de notarios ya registrados (reporte de agente, sin cotejar por mí)
-- **José Adolfo Ortega Osorio (37 de Querétaro):** escritura 16,954, convenio modificatorio entre la transportadora y el DIF de Huimilpan (Gaceta de Huimilpan, 31-ene-2025). La escritura 16,869 del convenio original no nombra notario.
-- **Alfonso Martín León Orantes (238 de Ciudad de México):** escritura 27,698 del 29-jun-2021, poder de la transportadora para la donación a El Marqués (La Sombra de Arteaga, 15-abr-2022, pp. 8965 y 8968). Un texto OCR local decía "21,698, diciembre"; es error de lectura.
+## Documentos añadidos en la actualización del 23-dic-2026
+Todo lo de este bloque y las filas N20 a N33: sin cotejar por el autor, salvo donde el documento 4 ya decía que el autor leyó el pasaje.
+
+### 4.2 Boletín 296, expediente 93/2017: otros dos actos del mismo asunto
+- Reyes Retana Popovich (24 de Querétaro): escritura de antecedente (número y fecha testados) de un predio en Nopala de Villagrán, Hidalgo, en favor del cual se constituye la servidumbre (PDF p. 68).
+- Alfonso Martín León Orantes (238): escritura del Libro 329 (número y fecha testados), poder del apoderado de la empresa en ese contrato (PDF p. 67).
+
+## Documento 5. Testimonio del testigo social, licitación LPSTGN-003/15 (Transparencia Mexicana, carta de entrega de jun-2016)
+Enlace: https://www.tm.org.mx/wp-content/uploads/2016/06/Informe-Tula-Villa-de-Reyes.pdf
+Texto: `evidencia/guanajuato/testigo_social/Informe_testigo_social_LPSTGN-003-15_texto.txt` (OCR).
+
+### 5.1 Víctor Rafael Aguilar Molina, notario 174 de la Ciudad de México
+Qué hizo: dio fe de hechos en tres actos de la licitación de la CFE que ganó la transportadora. No interviene a nombre de la empresa. El testimonio no da número de instrumento.
+
+| Acto | Fecha | Partes | PDF p. |
+|---|---|---|---|
+| Presentación de proposiciones y apertura de propuestas técnicas; rubricó los sobres económicos | 4-mar-2016 | CFE (Gerencia de Abastecimientos) y tres licitantes, entre ellos la transportadora | 10 |
+| Resultado técnico y apertura de propuestas económicas | 30-mar-2016 | Las mismas | 12 |
+| Fallo | 8-abr-2016 | Las mismas | 14 |
+
+## Documento 6. Convenio de colaboración INEA y transportadora (10-jun-2016)
+Enlace: https://www.gob.mx/cms/uploads/attachment/file/153507/TRASCANADA_SIN_FIRMAS.pdf
+Texto: `evidencia/guanajuato/Convenio_INEA_TGNH_2016-06-10_texto.md` (p. 3 del convenio).
+
+Dato nuevo de León Orantes (238): escrituras 16,727 (18-nov-2014) y 17,741 (29-jun-2015), facultades de los representantes legales que firmaron, Lorena Ann Patterson y Robert Edward Jones. El mismo convenio cita la 104,521 ante Gálvez Pérez Aragón.
+
+## Documento 7. La Sombra de Arteaga núm. 17 (4-mar-2022): venta de 774 m² de terreno municipal de El Marqués a la transportadora
+Enlace: https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220317-01.pdf (pp. 4831-4855; escrituras en la p. 4835). El Ayuntamiento autorizó la venta el 11-nov-2021, por 1,450,000.00 pesos, para alojar el ducto. Solicitó, por la empresa, el apoderado legal Rodolfo Andrés Aragón Sierra (escrito del 12-jul-2021).
+
+### 7.1 Sergio Zepeda Guerra, notario titular 16 de Querétaro
+Qué hizo: dos escrituras de antecedente de la propiedad municipal del lote del que sale la fracción vendida. No es notario de la venta ni actúa por la empresa. No aparecía en este archivo.
+
+| Escritura | Fecha | Acto | Folio real |
+|---|---|---|---|
+| 38,336 | 8-may-2004 | Transmisión gratuita de áreas de donación del Fraccionamiento Libertadores al municipio | 184981/1 (17-nov-2005) |
+| 78,234 | 8-ene-2019 | Protocolización, entre otros, de acuerdo de cabildo del 9-sep-2015 sobre relotificación del mismo fraccionamiento | 621527/1 (27-ene-2020) |
+
+## Documento 8. La Sombra de Arteaga núm. 25 (15-abr-2022): donativo de 15.5 millones de la transportadora a El Marqués
+Enlace: https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220425-01.pdf (pp. 8965 y 8968; son páginas en imagen, leídas en la copia `evidencia/elmarques/`).
+
+Dato nuevo de León Orantes (238): escritura 27,698, libro 528, 29-jun-2021, poder general del representante de la empresa (firma la comunicación Luis Felipe Núñez Domínguez, representante legal). La p. 8968 cita también la 104,521, libro 3,634, ante Gálvez Pérez Aragón, folio mercantil 322,517. Un OCR local decía "21,698, 29 de diciembre": es error de lectura.
+
+## Documento 9. Gaceta Municipal de Huimilpan, Tomo II (31-ene-2025)
+Enlace: https://huimilpan.gob.mx/ADMINISTRACION24-27/ART67/1TRIM2025/S-AYUNT/67-VIII-1T-2025%20002%20TOMO%20II.pdf
+
+Dato nuevo de Ortega Osorio (37): escritura 16,954, convenio modificatorio firmado el 13-sep-2023 del convenio de inversión social entre la transportadora y el DIF municipal. La 16,869 (31-ago-2023, convenio original) y la 18,486 (segundo modificatorio, 21-mar-2024) no nombran notario en lo leído.
+
+## Documento 10. Boletín Judicial Agrario 296: Tribunal Unitario Agrario Distrito 32, expediente 005/2017 (23-may-2017), Tuxpan, Veracruz
+Enlace: https://www.tribunalesagrarios.gob.mx/ta/docs/pub/bol/296.pdf (PDF pp. 44-51).
+
+### 10.1 Titular de la Notaría 9 de la Séptima Demarcación, Poza Rica de Hidalgo, Veracruz (sin nombre en lo leído)
+Qué hizo: ante esa notaría consta el contrato de servidumbre y arrendamiento sobre una parcela ejidal (número testado). **La empresa está testada**: se relaciona con la transportadora por inferencia (cita el libro 3,634 de la Notaría 103 y un poder del Libro 329 de la Notaría 238). Es un ducto distinto del de Guanajuato; la sentencia no lo nombra.
+
+## Documento 11. Modelo de contrato del gasoducto Tuxpan-Tula (publicado por la empresa)
+Enlace: https://www.tcenergia.com/siteassets/es-mx/documents/tc-bases-y-lineamientos-tuxpan-tula.pdf
+Dato de la Notaría 238: escritura 13,219 (31-ago-2012), folio mercantil 480604-1, para acreditar a la transportadora (informe `evidencia/guanajuato/red_corporativa_informe.md`). El informe cita el número de notaría, no el nombre del notario.
+
+## Datos nuevos de notarios ya registrados
+Quedaron detallados en los documentos 8 y 9 de arriba (Ortega Osorio, escritura 16,954; León Orantes, escritura 27,698) y en las filas N23 y N24.
 
 ## Búsqueda de faltantes: resultado (23-dic-2026)
-Informe: `evidencia/guanajuato/notarios_busqueda_informe.md`. Sin notario identificado en Apaseo el Grande, Apaseo el Alto, Celaya, Villagrán, Juventino Rosas, Salamanca, San José Iturbide y San Diego de la Unión; tampoco en Estado de México, Villa de Reyes ni Pedro Escobedo. La fuente más probable de nombres nuevos son los demás oficios forestales de la agencia ambiental (servidor bloqueado por la red) y los boletines agrarios de 2017 a 2021 (revisados 294 a 298 y 300; solo el 296 tiene el caso).
+Informe: `evidencia/guanajuato/notarios_busqueda_informe.md`. Sin notario identificado del ducto en Apaseo el Grande, Apaseo el Alto, Celaya, Villagrán, Juventino Rosas, Salamanca, San José Iturbide y San Diego de la Unión; tampoco en Estado de México, Villa de Reyes ni Pedro Escobedo. Ausencia en lo revisado no prueba que no exista. La fuente más probable de nombres nuevos son los demás oficios forestales de la agencia ambiental (servidor bloqueado por la red).
+
+Búsquedas negativas con su universo (reportes de agente, sin cotejar por el autor):
+
+| Universo | Resultado | Límite | Informe |
+|---|---|---|---|
+| Villagrán, actas 60 a 80 (21 actas, abr-dic 2017), OCR de todas las páginas; términos "gaso", "ducto", "canad", "huast", "donativo", "servidumbre", "gas natural", "transportadora", "notar" | Del ducto solo habla la 065; **ninguna nombra notario** ni actualiza el "30 de 41" | OCR de 061 y 062 pobre (061 releída con otra extracción); actas 81 a 118 y la sesión de 2018 no localizadas | `evidencia/gto_tareas/05_villagran_juventino.md` |
+| Juventino Rosas, actas 51, 62, 63 y 64 (2017) | Ninguna nombra al notario de los convenios | Actas 71 a 99 (2018) no publicadas | expediente, 5 octovicies |
+| Apaseo el Grande (acta 51), Apaseo el Alto (actas LXIII y CXXV), Celaya, Salamanca, San José Iturbide, San Diego de la Unión: informes y textos locales | Ningún notario ligado al ducto | No es lectura de todas las actas | informe de notarios, sección 4 |
+| Boletín Judicial Agrario 270 a 373 (103 PDF), búsqueda por términos | Sin mención de la empresa ligada a Guanajuato ni del expediente 755/2025 | Búsqueda por términos; las sentencias con empresa testada no se detectan así | `evidencia/gto_tareas/13_juicios_amparos.md` |
+| Trayectorias de funcionarios (búsqueda web) | No se revisaron listas de notarios ni padrones | No concluye nada sobre notarios | `evidencia/gto_tareas/20_trayectorias_funcionarios.md` |
 
 ## Tabla ampliada por instrumento (23-dic-2026)
 
-Reglas de lectura: "no consta" = el documento que cita el instrumento no da el dato. "No consultado" = requiere una fuente que no se abrió. Ninguna escritura se tiene en mano: todo proviene de la mención que hace el documento que la cita. Claves de documento: D1 = oficio ASEA 1494/18; D2 = oficio ASEA 2272/2018; D3 = sentencia agraria 755/2025.
+Reglas de lectura: "no consta" = el documento que cita el instrumento no da el dato. "No consultado" = requiere una fuente que no se abrió. Ninguna escritura se tiene en mano: todo proviene de la mención que hace el documento que la cita. Claves de documento: D1 = oficio ASEA 1494/18; D2 = oficio ASEA 2272/2018; D3 = sentencia agraria 755/2025. N20 a N33 son los añadidos.
 
 ### A. El acto
 
@@ -122,6 +191,20 @@ Reglas de lectura: "no consta" = el documento que cita el instrumento no da el d
 | N17 | Gálvez Pérez Aragón (103 CDMX) | Protocolización de poderes del extranjero y contrato de sociedad | 104,521, libro 3734 (D2) o 3,634 (D3) | 16-ago-2004 | Socias extranjeras de la transportadora | Apoderados de 2004 | No aplica | No aplica | No aplica |
 | N18 | León Orantes (238 CDMX) | Poder (pleitos y cobranzas, administración) | 21,643, libro 392 | 11-ene-2018 | La transportadora a sus apoderados | Otorgante no leído | No aplica | No aplica | No consta |
 | N19 | Ortega Osorio (37 Querétaro) | Contrato de servidumbre voluntaria, continua y aparente de paso, con arrendamiento de franjas temporales | Número testado | 23-oct-2025 | La transportadora y el titular de una parcela ejidal | Representante legal, nombre testado | Parcela ejidal; superficie, ejido y municipio testados; Guanajuato | Testado o no transcrito | Servidumbre: 30 años desde el 24-ene-2017. Franjas temporales: 6 años desde el 15-feb-2019 |
+| N20 | Reyes Retana Popovich (adscrito 24 Querétaro) | Contrato de servidumbre voluntaria, continua y aparente de paso | Testado; expediente notarial 1666.16 MRR | Testada | Titular de parcela ejidal y empresa (testada) | Apoderado, nombre testado | Parcela ejidal de El Marqués; testados | Testado; la sentencia dice que se entregó | No consta |
+| N21 | Reyes Retana Popovich | Escritura de antecedente de propiedad | Testado | Testada | Testadas | No consta | Predio en Nopala de Villagrán, Hidalgo | No consta | No aplica |
+| N22 | León Orantes (238 CDMX) | Poder del apoderado de la empresa | Testado; Libro 329 | Testada | La empresa (testada) a su apoderado | Es el poder | No aplica | No aplica | No consta |
+| N23 | Ortega Osorio (37 Querétaro) | Convenio modificatorio de convenio de inversión social | 16,954 | Firmado el 13-sep-2023; fecha de escritura no consta | Transportadora y DIF de Huimilpan | No consta | No aplica; Huimilpan | Donación; no modificada por este acto | No consta |
+| N24 | León Orantes | Poder general del representante de la empresa | 27,698, libro 528 | 29-jun-2021 | La transportadora a su representante | Luis Felipe Núñez Domínguez firma la comunicación como representante legal | El Marqués | Donativo de 15,500,000.00 M.N. (acto que acredita) | No consta |
+| N25 | León Orantes | Facultades de representantes | 16,727 | 18-nov-2014 | La transportadora | Lorena Ann Patterson y Robert Edward Jones firman el convenio (no se asigna escritura a cada uno) | No aplica | No aplica | No consta |
+| N26 | León Orantes | Facultades de representantes | 17,741 | 29-jun-2015 | La transportadora | Ídem | No aplica | No aplica | No consta |
+| N27 | Notaría 238 (nombre no dado en el informe) | Acreditación de la sociedad en modelo de contrato | 13,219, folio mercantil 480604-1 | 31-ago-2012 | La transportadora | No consta | No aplica | No aplica | No consta |
+| N28 | Aguilar Molina (174 CDMX) | Fe de hechos: presentación y apertura técnica | No consta | 4-mar-2016 | CFE y tres licitantes | No consta | Licitación LPSTGN-003/15 | No aplica | No aplica |
+| N29 | Aguilar Molina | Fe de hechos: resultado técnico y apertura económica | No consta | 30-mar-2016 | Las mismas | No consta | Ídem | Ofertas en el testimonio | No aplica |
+| N30 | Aguilar Molina | Fe de hechos: fallo | No consta | 8-abr-2016 | Las mismas | No consta | Ídem | No aplica | No aplica |
+| N31 | Zepeda Guerra (16 Querétaro) | Transmisión de áreas de donación al municipio (antecedente) | 38,336 | 8-may-2004 | A favor del Municipio de El Marqués | No interviene | Fraccionamiento Libertadores; del Lote 1, manzana 49, salen 774.00 m²; El Marqués | No consta | No aplica |
+| N32 | Zepeda Guerra | Protocolización de acuerdo de cabildo y otros (antecedente) | 78,234 | 8-ene-2019 | No consta quién la solicitó | No interviene | Mismo lote, 13,696.77 m² | No consta | No aplica |
+| N33 | Titular de la Notaría 9, 7a demarcación, Poza Rica, Ver. (sin nombre) | Contrato de servidumbre y arrendamiento | Testado | Testada | Empresa (testada; inferencia) y titular de parcela | Apoderado, nombre testado | Parcela ejidal; Tuxpan, Veracruz | Testado | No consta |
 
 ### B. Registro y validación agraria
 
@@ -134,6 +217,11 @@ Reglas de lectura: "no consta" = el documento que cita el instrumento no da el d
 | N16 | No consta | No consta | No consta | Posterior a la asamblea (20-jul-2017) |
 | N17-N18 | No leído | No aplica | No aplica | No aplica |
 | N19 | No consta | Certificado parcelario del 22-jul-2025; la sentencia ordena girar oficio con copia del contrato | Expediente 755/2025, Tribunal Unitario Agrario Distrito 53: validado y elevado a cosa juzgada | No consta asamblea (parcela individual). La escritura es de 2025 y la vigencia corre desde 2017 |
+| N20-N22 | Folio mercantil 322,517 de la empresa (sociedad, no el predio) | No consta | Expediente 93/2017, Distrito 42: calificado de legal | No consta |
+| N23-N30 | No consta (N27: folio mercantil 480604-1) | No aplica | No aplica | No aplica |
+| N31 | Folio real 184981/1, 17-nov-2005 | No aplica | No aplica | No aplica |
+| N32 | Folio real 621527/1, 27-ene-2020 | No aplica | No aplica | No aplica |
+| N33 | No consta | Certificado parcelario testado | Expediente 005/2017, Distrito 32: validación | No consta |
 
 Nota: para el Ejido San Pedro (San Diego de la Unión, Guanajuato), D2 cita un acta de asamblea del 5-jun-2017 y ninguna escritura de servidumbre ni notario.
 
@@ -146,9 +234,13 @@ Nota: para el Ejido San Pedro (San Diego de la Unión, Guanajuato), D2 cita un a
 | Bulmaro Ramírez Martínez | "notario 1" | San Luis de la Paz, Gto. | 5 (antecedentes de 2001-2004) | Mismo municipio | No consultado | Ninguno hallado |
 | Daniel Cholula Guasco | "titular" (D2); "notario 2" (D1) | San Juan del Río, Qro. | 2 | A Santa María del Río, S.L.P.: unos 175 km; a San Luis de la Paz: unos 115 km | No consultado | Ninguno hallado |
 | Enrique Javier Olvera Villaseñor | "titular" | Santiago de Querétaro | 1 | A Santa María del Río, S.L.P.: unos 139 km | No consultado | Ninguno hallado |
-| José Adolfo Ortega Osorio | "Notario Público 37" | Santiago de Querétaro | 1 | No calculable: municipio testado; es otro estado (Guanajuato) | No consultado | Ninguno hallado |
+| José Adolfo Ortega Osorio | "Notario Público 37" | Santiago de Querétaro | 2 (N19, N23) | No calculable: municipio testado; es otro estado (Guanajuato) | No consultado | Ninguno hallado |
 | Armando Gálvez Pérez Aragón | "titular" | Ciudad de México | 1 (acto corporativo) | No aplica | No consultado | Ninguno hallado |
-| Alfonso Martín León Orantes | "titular" | Ciudad de México | 1 (acto corporativo) | No aplica | No consultado | Ninguno hallado |
+| Alfonso Martín León Orantes | "titular" | Ciudad de México | 5 corporativos con nombre (N18, N22, N24, N25, N26); N27 solo por número de notaría | No aplica | No consultado | Ninguno hallado |
+| Mario Reyes Retana Popovich | "notario adscrito" | Santiago de Querétaro | 2 (N20, N21) | No calculada | No consultado | Escritura 50,338 (2017), sociedad ajena, en la gaceta de Corregidora |
+| Víctor Rafael Aguilar Molina | "Notario Público No. 174" | Ciudad de México | 3 (N28-N30) | No aplica | No consultado | Ninguno hallado |
+| Sergio Zepeda Guerra | "Notario Titular" | Querétaro | 2 antecedentes (N31, N32) | No calculada | No consultado | Escrituras de 2022-2023 de desarrollos inmobiliarios ajenos en la gaceta de Huimilpan |
+| Sin nombre | Notaría 9 | Poza Rica de Hidalgo, Ver. | 1 (N33, inferencia) | No calculada | No consultado | Ninguno hallado |
 
 Las distancias son aproximadas, entre cabeceras municipales, no al predio. Otorgar una escritura ante notario de otro estado puede ser válido según el acto; el dato solo describe.
 
@@ -164,7 +256,26 @@ Las distancias son aproximadas, entre cabeceras municipales, no al predio. Otorg
 | N17 | D1 línea 65; D2 línea 85; D3 línea 123 | No | Igual; D3 es copia de un tercero | Nada | Libro "3734" (D2) contra "3,634" (D3) | [D1](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) · [D2](http://104.209.210.233/gobmx/2018/4to_T/A73/j/A-09-DSA0126-07-18-DGGPI.pdf) · [D3, copia de tercero](https://de.scribd.com/document/1023357423/755-2025-Gasera-Calificacion-Procedente-Ley-Nueva-de-Hidrocarburos) |
 | N18 | D1 línea 67; D2 línea 87 | No | Igual | Nada | "León Orantes" (D1) contra "León Orante" (D2) | [D1](http://104.209.210.233/gobmx/2018/3er_T/A73/FI_201809/j/A-09-DSA0025-04-18-DGGPI.pdf) · [D2](http://104.209.210.233/gobmx/2018/4to_T/A73/j/A-09-DSA0126-07-18-DGGPI.pdf) |
 | N19 | D3, líneas 85, 232, 275, 329, 345, 366 | No | Copia subida por un tercero, sin cotejar con el tribunal | Número de escritura, ejido, municipio, parcela, superficies, partes, representante | La sentencia llama a la empresa también "Sociedad Anónima de Capital Variable"; los oficios, "S. de R.L. de C.V." | [D3, copia de tercero; no es fuente oficial](https://de.scribd.com/document/1023357423/755-2025-Gasera-Calificacion-Procedente-Ley-Nueva-de-Hidrocarburos) |
+| N20-N22 | Boletín 296, PDF pp. 65, 67 y 68 (líneas 2296-3590 del texto) | No | El autor leyó pasajes de N20 y N21; N22 sin cotejar | Partes, números, fechas, empresa | Atribución a la transportadora por inferencia | [Boletín 296, oficial](https://www.tribunalesagrarios.gob.mx/ta/docs/pub/bol/296.pdf) |
+| N23 | Gaceta de Huimilpan, 31-ene-2025 | No | Agente; sin cotejar por el autor | No observado | La gaceta escribe "16.954" | [Gaceta, oficial](https://huimilpan.gob.mx/ADMINISTRACION24-27/ART67/1TRIM2025/S-AYUNT/67-VIII-1T-2025%20002%20TOMO%20II.pdf) |
+| N24 | La Sombra de Arteaga 25/2022, pp. 8965 y 8968 | No | Agente, sobre la imagen; sin cotejar por el autor | No observado | OCR local erróneo ("21,698") | [Periódico Oficial](https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220425-01.pdf) |
+| N25-N26 | Convenio INEA, p. 3 | No | Texto extraído; sin cotejar por el autor | Nada | Ninguna | [Convenio](https://www.gob.mx/cms/uploads/attachment/file/153507/TRASCANADA_SIN_FIRMAS.pdf) |
+| N27 | Modelo de contrato Tuxpan-Tula, según informe de agente | No | No reabierto; sin cotejar por el autor | No consta | Número 13,219 igual al de una escritura ajena de 2003 (notaría 9 de Querétaro) | [Documento de la empresa](https://www.tcenergia.com/siteassets/es-mx/documents/tc-bases-y-lineamientos-tuxpan-tula.pdf) |
+| N28-N30 | Testimonio del testigo social, PDF pp. 10, 12 y 14 | No | OCR; sin cotejar por el autor | Nada observado | El OCR alterna "Víctor Aguilar Molina" y "Víctor Rafael Aguilar Molina" | [Testimonio](https://www.tm.org.mx/wp-content/uploads/2016/06/Informe-Tula-Villa-de-Reyes.pdf) |
+| N31-N32 | La Sombra de Arteaga 17/2022, p. 4835 | No | Agente, sobre la imagen; sin cotejar por el autor | Nada observado | El OCR de la Gaceta municipal 06/2021 da "18,336" y folio "189851"; la imagen del Periódico Oficial dice 38,336 y 184981 | [Periódico Oficial](https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220317-01.pdf) |
+| N33 | Boletín 296, PDF pp. 44-51 | No | Agente; sin cotejar por el autor | Empresa, parcela, número, nombre de partes | Inferencia sobre la empresa | [Boletín 296, oficial](https://www.tribunalesagrarios.gob.mx/ta/docs/pub/bol/296.pdf) |
 
+### E. Fuente, página, confianza y lectura de N01-N19
+
+| ID | Documento y página | Etiqueta | Quién lo leyó |
+|---|---|---|---|
+| N01-N14 | D1; el texto solo conserva pies de las pp. 3, 5 y 7: N05-N07 antes del pie 3, N08 y N14 antes del 5, el resto entre el 3 y después del 7 (usar las líneas de la tabla D) | [OFICIAL] | Autor, texto extraído |
+| N15-N16 | D2; página no determinable en el texto extraído (líneas 212 y 215) | [OFICIAL] | Autor, texto extraído |
+| N17 | D1 y D2 (líneas 65 y 85); D3 p. 7 | [OFICIAL]; D3 copia de tercero | Autor |
+| N18 | D1 y D2 (líneas 67 y 87) | [OFICIAL] | Autor |
+| N19 | D3, pp. 6 en adelante | [OFICIAL] en copia de tercero, sin cotejar con el tribunal | Autor |
+
+En N20-N33 la etiqueta es [OFICIAL], salvo N27 [EMPRESA]; quién lo leyó está en la tabla D.
 
 Criterio de enlaces: se enlaza el documento oficial que cita el instrumento, no notas de prensa. D1 y D2 están en el servidor de transparencia de la agencia ambiental. D3 es la única fuente no oficial: una copia de la versión pública subida por un tercero; el original debe pedirse al tribunal.
 
@@ -175,13 +286,79 @@ Criterio de enlaces: se enlaza el documento oficial que cita el instrumento, no 
 - **Quién firmó por la empresa en N16 y N18, superficie en N15:** releer D2 completo.
 
 ## Discrepancias detectadas al auditar
-1. **Libro del instrumento 104,521:** "3734" en el oficio 2272/2018 y "3,634" en la sentencia agraria.
+1. **Libro del instrumento 104,521:** "3734" en el oficio 2272/2018; "3,634" en la sentencia 755/2025, en el Boletín 296 (expedientes 93/2017 y 005/2017, este último sin número de instrumento) y en La Sombra de Arteaga núm. 25 de 2022.
 2. **Apellido del notario 238:** "León Orantes" en el oficio 1494/18 y "León Orante" en el 2272/2018.
 3. **Tipo de sociedad de la transportadora:** "S. de R.L. de C.V." en los oficios; la sentencia agraria la llama también "Sociedad Anónima de Capital Variable" y menciona un cambio de razón social (protocolo 32,899).
 4. **Conteo de fes de hechos:** son ocho, siete de un notario y una de otro; versiones anteriores del expediente decían "un mismo notario".
+5. **Escritura de 2004 del lote de El Marqués:** 38,336, folio 184981/1 (imagen del Periódico Oficial) contra "18,336", folio "189851" (OCR de la Gaceta municipal 06/2021).
+6. **Escritura 27,698:** un OCR local decía "21,698, 29 de diciembre"; la imagen dice 27,698 y 29 de junio de 2021.
+7. **Variantes de lectura de nombres:** "Armando Galván" o "Gálvez Víñez" y "León Ocetes" en OCR; son Gálvez Pérez Aragón y León Orantes.
+8. **CFE, fechas de poderes:** la auditoría 502-DE (p. 29) señala que los contratos citan la escritura 52,644 con fecha 20-jun-2014 y la copia dice 16-jun-2014; la celda que abarca a SE-DM-TUVR-003-2016 está combinada (cotejar a la vista).
 
 ## Sin notario identificado
-Contratos de servidumbre y convenios de Villagrán (41 contratos o convenios notariales según el Acta 065), Juventino Rosas, Celaya, Apaseo el Grande, Apaseo el Alto y Salamanca: las actas dicen "ante notario" sin nombrarlo. Búsqueda en curso.
+Actos con escritura o "ante notario" en los que no consta el nombre (sin cotejar por el autor lo que procede de informes de agente).
+
+| Acto | Fecha | Número | Partes | Fuente y página | Etiqueta | Quién lo leyó |
+|---|---|---|---|---|---|---|
+| Villagrán: contratos o convenios notariales (30 de 41) | 30-jun-2017 | No consta | Propietarios (no se nombran) y la empresa | [Acta 065](https://villagrangto.files.wordpress.com/2018/02/acta-65.pdf), punto 10.3, pp. 8-9 | [OFICIAL] | Agente cotejó el PDF; sin cotejar por el autor |
+| Juventino Rosas: convenios ante notario; once pendientes | 29-sep y 30-oct-2017 | No consta | Ejidatarios (no se nombran) y la empresa | Actas [62](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/ACTA62.pdf) (pp. 3-4) y [64](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/ACTA64.pdf) (pp. 11-13) | [OFICIAL] | Autor |
+| Apaseo el Grande: servidumbres (lista en apéndice no publicado) | 17-may-2017 | No consta | No consta | Acta 51; `evidencia/puntos_a_revisar/08_A.md` | [OFICIAL] | Agente |
+| San Luis de la Paz: acuerdos de pobladores "avalado por notarios públicos" | 15-mar-2019 | No consta | Pobladores y la empresa | Zona Franca (nota ya recogida; pendiente de consulta manual) | [PRENSA] | Agente |
+| Huimilpan: convenio original transportadora-DIF | 31-ago-2023 | 16,869 | La empresa y el DIF municipal | [Gaceta de Huimilpan](https://huimilpan.gob.mx/ADMINISTRACION24-27/ART67/1TRIM2025/S-AYUNT/67-VIII-1T-2025%20002%20TOMO%20II.pdf), p. 15 | [OFICIAL] | Agente |
+| Huimilpan: segundo convenio modificatorio | 21-mar-2024 | 18,486 | Las mismas | Misma gaceta | [OFICIAL] | Agente |
+| El Marqués: escritura de venta de 774 m² (1,450,000.00 pesos) | Autorizada 11-nov-2021 | No localizada | Municipio y la transportadora | [Periódico Oficial 17/2022](https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220317-01.pdf), pp. 4831-4855 | [OFICIAL] (la autorización) | Agente |
+| Transformación de la transportadora a sociedad anónima (protocolo ordinario) | 3-may-2024 | 32,899 | La empresa | Sentencia 755/2025 (copia de tercero), p. 7 | [OFICIAL] en copia de tercero | Agente |
+| Poderes de servidores de la CFE (contrato SE-DM-TUVR-003-2016) | 16-jun-2014 | 52,644 | Servidores públicos de la CFE | [ASF 502-DE](https://www.asf.gob.mx/Trans/Informes/IR2018b/Documentos/Auditorias/2018_0502_a.pdf), p. 29 | [OFICIAL] | Agente |
+| Poderes de la CFE, contrato SE-DM-TXTU-004-2015 (otro ducto) | 18-nov-2015 | 14,279 | Ídem | Misma auditoría, p. 29 | [OFICIAL] | Agente |
+| Salamanca: donación de 217.22 m² para el centro comunitario digital de El Divisador (inversión anunciada de la empresa) | ago-2018 | No consta | Municipio (firma el alcalde Antonio Arredondo Muñoz) y organismo estatal | Zona Franca, 4-ago-2018 (pendiente de consulta manual); [boletín estatal](https://boletines.guanajuato.gob.mx/2018/10/04/recibe-inaeba-terreno-en-donacion-para-nuevo-ccd-en-comunidad-salmantina/) ("ya está notariado") | [PRENSA] y [OFICIAL] | Agente |
 
 ## Notarios hallados en actas y gacetas que no tienen relación con el ducto
-Revisados y descartados (17): constan en actas de Apaseo el Grande, Apaseo el Alto, Celaya, Juventino Rosas y Villagrán y en la gaceta de Corregidora por escrituras de predios municipales, fraccionamientos, donaciones al estado o poderes de empresas ajenas.
+Descartados: 43 con nombre. Sustituye el recuento anterior de 17, que no traía nombres. Se obtuvieron por búsqueda automática de "notari" en textos extraídos u OCR (actas, gacetas y boletín), no por lectura completa: la lista puede estar incompleta y los números o nombres pueden traer errores de OCR. Sin cotejar por el autor. "Sin relación" significa que el pasaje no trata del ducto ni de la empresa.
+
+| Notario | Notaría y sede | Dónde | Acto | Razón del descarte |
+|---|---|---|---|---|
+| Jaime de Anda Cabrera | 1, Celaya | Celaya, acta 32/2019 | Escritura 24,954; instrumento 36,825 | Propiedad y condominio de desarrollos |
+| Raúl Vázquez Cossío | 1, Juventino Rosas | Juventino Rosas, actas 32 y 121 | Escritura 3603 (1992) y otra de 2016 | Predios particulares y municipales |
+| José Huerta Aboytes | 2, Juventino Rosas | Juventino Rosas, actas 76 y 165; Villagrán, acta 119 | Escrituras 4154, 12,253, 4007 | Donaciones y parcelas ajenas |
+| Enrique Jiménez Lemus | 3, Celaya | Apaseo el Grande, actas 017 a 098 (2016-2018) | Escrituras 64209, 64210, 70,291, 19,414 | Predios municipales, donación educativa, constitución de constructora |
+| Juan Aboytes Pizano | 4, Juventino Rosas | Juventino Rosas, actas 8, 77, 82, 165 | Escritura 1303 (2006) | Predio municipal donado a una asociación |
+| Esther Miranda Arreguín | 6, Celaya | Celaya, acta 83/2021 | Escritura 2104 | Predio adquirido por el municipio |
+| Héctor Manuel Maldonado Hernández | 8, Celaya | Celaya, acta 55/2020 | Escritura 11,505 | Compraventa entre particulares (uso de suelo ajeno) |
+| Arturo Guerrero Orozco | 9, Celaya | Celaya, acta 40/2019 | Escritura 40,563 | Propiedad de una constructora |
+| Luis Usabiaga Reynoso | 13, Celaya | Celaya, acta 29/2019 | Escritura 1,653 | Comodato y planta de asfalto |
+| Carlos F. Guerra | 13, Celaya | Celaya, acta 015/2019 | Escritura de 1975 | Predio de un desarrollo |
+| Salvador Almeida Álvarez | 18, Celaya | Celaya, acta 41/2019 | Instrumento 18,087 | Adjudicación judicial ajena |
+| F. Roberto Montoya Ramírez | 19, Celaya | Actas de Apaseo el Grande, Apaseo el Alto y Celaya | Escrituras 12,750, 43,689 y otras | Fraccionamientos y predios ajenos |
+| Eugenio Chico González | 20 | Apaseo el Grande, acta 092 | Escritura 6,070 (2004) | Donación al gobierno estatal (salud) |
+| Francisco Alejandro Lara Rodríguez | 21, Celaya | Actas de Celaya (2019) | Instrumento 14,002 y otros | Régimen de condominio |
+| Gustavo Ochoa Rodríguez | 23, Celaya | Apaseo el Grande, acta 048 | Escritura 15,125 (2007) | Donación al gobierno estatal (salud) |
+| Carlos Villalobos Torres | 26, Celaya | Celaya, acta 48/2020 | Ratificación de convenio | Transporte urbano |
+| J. Jesús Estupiñán Cerrillo | 29, Celaya | Actas de Apaseo el Alto y Celaya | Escritura 25,298 y protocolizaciones | Fraccionamientos ajenos |
+| José Guadalupe Sánchez Méndez | 33, Celaya | Celaya, acta 90/2021 | Escritura 5,830 | Afectación vial de predio particular |
+| Emma R. Carmona González | 34, Celaya | Celaya, acta 30/2019 | Escritura 9,777 | Planta de reciclaje |
+| Romualdo Orozco Vargas | 36, Celaya | Celaya, acta 85/2021 | Escritura 5,704 | Campos deportivos; el acta menciona una zona de riesgo por gas natural sin atribuirla a este ducto |
+| Miguel Ángel Chico Herrera | 37 | Apaseo el Grande, acta 017 | Escritura 2997 (1999) | Desafectación de predio municipal |
+| Blanca Elvira Jiménez Gamiño | 47, Celaya | Actas de Apaseo el Alto y Celaya | Protocolizaciones de 2017 | Fraccionamientos ajenos |
+| Carlos Acevedo Quiles | 51, Apaseo el Alto | Apaseo el Alto, acta CXXIII | Escrituras 12,626 a 15,261 | Donaciones de predio ajeno |
+| Ma. Porfiria Irma Gutiérrez Galván | 55, Celaya | Villagrán, acta 121 | Escritura de fusión 11383 | Parque industrial |
+| José Fernando Sánchez Méndez | 56, Celaya | Celaya, acta 019/2019 | Instrumento 2801 (2007) | Predio municipal (Guardia Nacional) |
+| José Francisco Fernández Regalado | 32, León | Apaseo el Alto, acta LXXI | Poderes de 2011 y 2013 | Poderes de empresa de transporte ajena |
+| Francisco González Jáuregui | 15, Querétaro | Apaseo el Alto, acta LXXI | Escritura de 1969 | Constitución de empresa de transporte ajena |
+| Francisco de Asís González Pérez | 15, Querétaro (el OCR también da "14") | Apaseo el Alto, acta CXXIII | Testimonio de 2014 | Acta de una sociedad civil educativa |
+| Alma Delia Alcántara Magos | adscrita a la 18, Querétaro | Gaceta de Corregidora 19/2018 | Escritura 6,034 | Asunto inmobiliario ajeno |
+| Samuel Palacios Alcocer | 27, Querétaro | Ídem | Escritura 2,794 | Poder de particular |
+| Alejandro Gutiérrez Santos | 17, Querétaro | Ídem | Instrumento 28,863 | Poder de particular |
+| José Arana Morán | 14, Querétaro | Ídem | Escrituras 6,620 a 7,921 (1988-1991) | Antecedentes de fraccionamiento |
+| Manuel Cevallos Urueta | 7, Querétaro | Ídem | Escrituras 53,157 y 55,361 | Fraccionamiento |
+| Roberto Loyola Vera | 35, Querétaro | Ídem | Escrituras 6,758 y 6,851 | Fraccionamiento |
+| Rodrigo Díaz Castañares | 6, Querétaro | Ídem | Escritura 32,139 | Sociedad desarrolladora ajena |
+| Jorge García Ramírez | 22 | Ídem | Escritura 31,938 | Asociación de colonos |
+| Juan Carlos Muñoz Ortiz | 32 | Ídem | Escrituras 31,025 y 32,918 | Sociedad desarrolladora ajena |
+| Estela de la Luz Gallegos Barredo | 31, Querétaro | Ídem | Escrituras 60,239 y 64,048 | Sociedades y predios ajenos |
+| Leopoldo Mondragón González | 29, Querétaro | Ídem | Escrituras 11,890, 13,242, 13,346 | Donaciones y fraccionamientos ajenos |
+| Jorge Lois Rodríguez | 9 | Ídem | Escrituras 11,966 a 26,002 (incluye una 13,219 de 2003) | Fraccionamiento ajeno |
+| José María Pacheco | 5, encargado de la 98 | Ídem | Escritura 15,704 (1961) | Constitución de constructora |
+| Roberto Garzón Jiménez | 242, Ciudad de México | Gaceta de Corregidora 19/2018 | Escritura 86,040 | Poder de empresa ajena |
+| María Eugenia Rodríguez Muñoz | 6, Tulancingo, Hidalgo | Boletín 296, expediente 254/2016-14 | Contrato de gas por ducto en Metepec, Hidalgo; volumen 401 | Empresa testada y sin dato que permita atribuirlo a la transportadora; el contrato no se validó |
+
+No contados: notarios sin nombre (adscrito a la Notaría 16 de Querétaro, Notaría 2 del partido de Villagrán, los de expedientes agrarios de Sonora o testados) y Fernando Lugo García Pelayo, titular de la 24 de Querétaro, que no dio fe. Reyes Retana y Zepeda Guerra tienen además escrituras ajenas en las gacetas, pero se cuentan como relacionados.

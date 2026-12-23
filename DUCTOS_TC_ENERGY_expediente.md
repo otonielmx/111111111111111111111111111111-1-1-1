@@ -2125,6 +2125,37 @@ Informe completo con matriz de condicionantes, cronología y tabla por municipio
 - **Fuera de Guanajuato:** la procuraduría federal ambiental reportó en 2018 afectación a manglar por el Sur de Texas–Tuxpan y dio vista a la agencia; no se localizó el resultado ni la versión de la empresa.
 - Los "87 archivos" ambientales no se localizaron: los 87 hallados son actas pendientes de Apaseo el Alto.
 
+### Punto 05-D. El Divisador: minería de datos (reporte de agente; sin cotejar por mí)
+- **No se localizó** comprobante de pago, contrato de obra, inmueble en inventario, inauguración ni operación. No prueba que no exista.
+- [EMPRESA] Informe de responsabilidad 2017, p. 58: "US$2 million in donated equipment" al instituto nacional de educación para adultos para seis estados, incluido Guanajuato. **Habla de equipo, no de edificios ni de El Divisador.** https://www.tcenergy.com/siteassets/es-mx/documents/transcanada-csr-report.pdf
+- [OFICIAL] El instituto estatal listó en 2020 como sedes de examen en Salamanca "Barlovento, CIS Valtierrilla, Plazoleta y El Molinito II", sin El Divisador (lista de sedes, no padrón de centros).
+- [OFICIAL] Directorio de establecimientos del INEGI: de 46 registros con "Divisador", ninguno es centro del instituto estatal.
+- [OFICIAL] Censo 2020: El Divisador, 2,017 habitantes; de 15 años y más, 74 analfabetas y 98 sin escolaridad.
+- Periódico Oficial 2017-2022: sin reversión ni prórroga del predio en los sumarios; sin coincidencias de la empresa ni del monto. **No confundir:** pavimentaciones en El Divisador por $1,550,000 (2017) y $2,100,000 (2018) no son el centro.
+- Universo: 5,076 ejemplares del Periódico Oficial (566,516 páginas; 58 % casi sin texto, sin OCR), 1,223 boletines, 379 páginas de la empresa, 297,110 registros del INEGI.
+- Sin abrir: cuenta pública del instituto estatal, inventario estatal, padrón y gaceta de Salamanca, auditoría estatal.
+- Ambiental, sin relación documentada con el ducto: boletín del 7-mar-2017 reporta una estación de monitoreo de dióxido de azufre en El Divisador.
+
+### Punto 13. El Marqués: pago y valor del predio (reporte de agente; sin cotejar por mí)
+- **El pago de 1,450,000 no consta.** Los analíticos de ingresos 2021 y 2022 dan "Productos" en una sola cifra; los informes de fiscalización de las cuentas 2021-2023 no mencionan la venta ni a la empresa.
+- **Inventario municipal (visto en imagen por el agente):** la fracción de 774 m² seguía como bien del municipio en 2022 (1,250,000) y en el primer semestre de 2023 (1,122,300); ya no está en los cortes de dic-2024, dic-2025 y jun-2026. La baja no prueba pago ni escritura.
+- **Valor catastral 2021:** 1,300 pesos/m² (Periódico Oficial 97, 14-dic-2020, p. 28140). [CÁLCULO] 774 × 1,300 = 1,006,200. [CÁLCULO] Precio del acuerdo, 1,873.39/m² (+44.1 % sobre el catastral); avalúo hacendario, 1,614.99 (+24.2 %); avalúo bajo, 1,343.67 (+3.4 %).
+- **No permite decir "inflado" ni "inferior":** el catastral no es valor comercial y el predio era de equipamiento. Harían falta los avalúos completos, comparables y un perito independiente.
+- **Dos "Dictamen Valor" (pp. 4836-4837):** el del 14-oct-2021 dice que 1,040,000 es congruente con el valor catastral; el del 22-oct-2021 dice que 1,450,000 es congruente, sin mencionar el catastral. El comité aprobó ese mismo día, por unanimidad, con el avalúo más alto, sin explicar la elección en esas páginas.
+- El acuerdo no fija plazo ni forma de pago ni reversión. La votación del cabildo no se registra.
+- Sin localizar: cambio de uso de suelo, licencia, escritura y notario de la venta.
+- **CORRECCIÓN:** el arrendamiento pedido es de **1,801.95 m²** (pp. 4834 y 4840), no 721.90 m² como dicen las secciones 5 septdecies y 5 duovicies.
+
+### Tarea 31. Registros extranjeros de las becas y cuadre (reporte de agente; sin cotejar por mí)
+Tabla por año y por estado: `evidencia/gto_tareas/31_registros_extranjeros_becas.md`.
+- **En lo que se pudo abrir, ningún registro de gobierno extranjero documenta las becas ni los apoyos en México.** Varios registros canadienses (organizaciones benéficas, informes a bolsa, cabildeo, embajada, crédito a la exportación, ombudsperson) estaban bloqueados: no es un "no existe".
+- La ley canadiense de transparencia extractiva no alcanza las becas: cubre pagos a gobiernos ligados a exploración o extracción (leído solo en extracto).
+- Fundación de Estados Unidos: sin donativos a México en las listas de 2016-2018 y 2020-2023; la de 2019 no viene en el PDF. Se disolvió en 2023-2024.
+- [EMPRESA] Único año por país y monto: 2024, 500 becas por 700,000 dólares canadienses. [CÁLCULO del agente] unos 9.36 millones de pesos, compatible con becas de 15,000 a 20,000.
+- La empresa no publica inversión social total de México, solo la global.
+- **Cuadre:** Querétaro cuadra si 389 + 50 (2025) + 44 (2026) = 483. Hidalgo da 531 o 623 acumulados (la diferencia, 92, iguala las becas de 2026; sin verificar). Guanajuato solo tiene 2021: 100 según la empresa, 5 en el boletín estatal.
+- Cifras nacionales: "más de 1,500 becas, más de 28 millones" (feb-2022) y "más de mil, cerca de 30 millones" (may-2022): redondeos distintos, no necesariamente contradictorios. Las notas alternan "desde 2017" y "desde 2018".
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
