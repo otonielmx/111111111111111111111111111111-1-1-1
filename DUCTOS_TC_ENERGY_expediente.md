@@ -1845,6 +1845,15 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - El acta 128 (24-sep-2018) no menciona el ducto (búsqueda de términos sobre OCR).
 - No se halló acusación, auditoría ni resolución sobre este permiso (búsqueda limitada).
 
+## 5 novemseptuagies. Barrido hacia atrás 2018-1998 (reporte de agente; sin cotejar por mí)
+Cronología completa: `evidencia/gto_tareas/26_barrido_2018_1998.md`. Muchas filas son extracto de buscador. Ningún documento revisado señala por corrupción a un funcionario con nombre en relación con estos ductos.
+- **[OFICIAL] Auditoría federal 502 (cuenta 2018):** comunicó a la Auditoría Interna de la CFE, con el oficio DGADDE/474/2019, hallazgos "que pudieran ser constitutivos de responsabilidades administrativas", entre ellos las licitaciones del Tula–Villa de Reyes y del Sur de Texas–Tuxpan. Sin nombres ni desenlace vistos.
+- **[OFICIAL] Misma auditoría (p. 29):** fechas en contratos que no coinciden con las escrituras de poderes, incluidos los contratos SE-DM-TUVR-003-2016 y SE-DM-TXTU-004-2015. Cotejar a la vista: la celda de la tabla está combinada.
+- **[EMPRESA] 7-may-2009:** la empresa dice que en los noventa "construyó" los ductos de El Bajío (214 km), después vendidos.
+- **[OFICIAL] Informe del regulador 1995-2000:** permiso G/045/TRA/98, resolución 219/98, Valtierrilla–Aguascalientes, 203.0 km, inversión de 56.5 millones de dólares.
+- **[EMPRESA] 2016:** conserva el 100 % de sus ductos mexicanos y propone, con Sierra Oil & Gas y Grupo TMM, una terminal de 800 millones de dólares en Tuxpan.
+- Sin actividad mexicana localizada en 2001-2004.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
