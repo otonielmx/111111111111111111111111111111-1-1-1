@@ -1197,6 +1197,18 @@ Informe completo en `evidencia/municipios_gto/villagran_jrosas_informe.md`. **Qu
 - No atribuir a este ducto: un uso de suelo para Los Ramones II y una fuga en La Granja sin operador identificado, vistos solo en resumen de buscador.
 - Informe en `evidencia/municipios_gto/san_diego_union_informe.md`.
 
+## 5 quintricies. Salamanca (reporte de agente, 23-dic-2026; sin cotejar por mí; incompleto)
+Informe en `evidencia/municipios_gto/salamanca_informe.md`. Quedó incompleto por falta de créditos del servicio de extracción.
+
+- **Punto de entrega** [OFICIAL según el agente, pasajes]: el oficio ASEA 1054/2016 describe el ramal de 24 pulgadas y 112.861 km, con estación de entrega a la Termoeléctrica Salamanca (254 MMpcd) y, en el mismo predio, a Cogeneración (110 MMpcd). El oficio 1302/2016 reubicó ese predio.
+- **Central nueva** [OFICIAL según el agente, pasajes]: un documento de la CFE de hacia 2019 dice que la nueva central de ciclo combinado se abastecería por el Ramal Salamanca. No consta que el gas fluya hoy por ahí.
+- **Convenio con el municipio** [PRENSA leída completa por el agente; nota oficial del municipio vista en extracto]: en oct-2023 el alcalde César Prieto firmó un convenio con "TransCanada Energy Corporation" por más de 1.8 millones de pesos para reencarpetar 600 m del camino a El Divisador. Sin firmante de la empresa identificado ni comprobación en cuenta pública. URL: https://www.salamanca.gob.mx/firma-cesar-prieto-convenio-para-obra-de-reencarpetamiento-en-el-camino-al-divisador/
+- **Desfase ducto–central:** ramal en operación en 3T-2023 [EMPRESA, extracto]; central nueva el 14-feb-2025 [OFICIAL: SENER]. **No prueba capacidad pagada sin usar:** la termoeléctrica anterior ya existía y no se sabe por dónde recibía gas.
+- **Auditoría federal 2018-0502, p. 14:** la advertencia sobre cargo fijo irrecuperable pone como ejemplos Morelos y Ramal Empalme, no Salamanca. La 2018-0510 (871,130.0 miles de pesos en 2018) corresponde al contrato completo, no solo al ramal.
+- **Sin hallazgos:** acta de cabildo sobre uso de suelo o permiso, ejidos, amparos, juicios agrarios, informe de auditoría estatal.
+- **Fuga del 11-nov-2026 en La Tinaja:** la mayoría de la prensa la atribuye a un ducto de Cenagas; un diario tituló Pemex. Nada la liga a esta empresa.
+- **Pendiente:** auditorías federales 2017-0519, 2019-0431 y 2020-0476; gaceta de Salamanca; reportes de la empresa; cuentas públicas.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
