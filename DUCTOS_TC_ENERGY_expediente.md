@@ -2193,6 +2193,17 @@ Tabla por año y ducto y tabla de huecos: `evidencia/gto_tareas/38_cfe_cuadre_an
 - [EMPRESA] Factoraje de facturas a la CFE cobrado: 351 millones de dólares canadienses en 2025 y 84 millones al 30-sep-2026.
 - Pendiente manual: notas de arrendamientos y partes relacionadas en los estados financieros de la CFE 2021-2026.
 
+### Tarea 35. Páginas caídas, subdominios y trampas de extracción (reporte de agente; sin cotejar por mí)
+Informe y tablas: `evidencia/gto_tareas/35_caidos_subdominios_trampas.md` y `evidencia/gto_tareas/35_anexos/`.
+- **ADVERTENCIA SOBRE APASEO EL ALTO:** el OCR de 170 de 188 actas es ilegible en más de la mitad de sus páginas (escaneo de lado; girado 270° se lee). **Los "sin mención" o "ningún donativo" sobre esas actas no se sostienen para las páginas ilegibles** mientras no se rehaga el OCR.
+- **Apaseo el Grande:** actas 066 (15-nov-2017) y 071 (20-dic-2017) truncadas, con 0 caracteres; otras 11 con OCR malo.
+- De 1,575 direcciones citadas: 1,028 vivas, 11 movidas, 36 en sitio caído, 3 dadas de baja; el resto no se pudo verificar.
+- El estudio de impacto y el resolutivo 13HI2016G0024 dan 404 en el sitio de la secretaría ambiental; las copias locales coinciden con su huella de custodia.
+- Juventino Rosas: actas 62, 63 y 64 en ruta nueva, idénticas a la copia previa.
+- La nota de la empresa del 19-nov-2021 sobre seguridad en México ahora redirige al índice; sin copia.
+- Trampas: pantalla de verificación en juventinorosas y sji; enlace señuelo en la tesorería de San Luis de la Paz; exclusión de agentes automáticos en aseg.gob.mx, cfenergia, corregidora y jornada. **No volver a automatizar esos sitios.**
+- Las 294 huellas SHA-256 citadas tienen copia local idéntica.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
