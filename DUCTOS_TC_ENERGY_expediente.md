@@ -1787,6 +1787,13 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - **[EMPRESA]** En el tercer trimestre de 2023 la empresa atribuye el retraso del tramo sur a problemas con actores locales.
 - **Solo extractos, sin verificar:** plan de vender participaciones en activos mexicanos; Gregory Romero como vicepresidente para México; nota sobre 15 comunidades de Veracruz (dic-2026).
 
+### Punto 02, Juventino Rosas (agente A)
+- **CORRECCIÓN al expediente (sección 5 quinquinquagies) y a la cronología de firmas:** "Regularizar usos de suelo" es texto fijo del formato municipal; aparece en las 389 filas con objeto lleno de 15 archivos de 2018-2022, para cualquier solicitante. **No permite decir que se regularizó algo propio de la empresa.**
+- El cabildo negó el 29-sep-2017 (unanimidad de 9) y aprobó el 30-oct-2017 (unanimidad de 8), con seis meses para once convenios contados desde que la empresa recibiera el punto certificado (actas 62, pp. 3-4, y 64, pp. 11-13).
+- No consta que los once convenios se firmaran o entregaran, ni cuándo empezó a correr el plazo.
+- Nueve registros a nombre de la transportadora (1-oct-2019 a 16-mar-2021); el formato no trae firmante, monto, folio, superficie ni enlace a la licencia.
+- Versión de la empresa (acta 64): los convenios faltaban porque el poseedor no acreditaba la propiedad.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
