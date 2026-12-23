@@ -1882,6 +1882,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - **Refinería y Ramal Salamanca:** no se halló documento que diga que comparten origen, derecho de vía o interconexión con este ducto, ni que abastezca la refinería.
 - Sin sanciones, incidentes, actas de cabildo ni conflictos localizados; el Periódico Oficial de 1996-2000 no está en línea. La ausencia no prueba nada.
 
+### Punto 07, Celaya (agente B; casi todo [PRENSA], sin cotejar por mí)
+- **Luis Gustavo Báez Vega** dirigía Desarrollo Urbano al menos de marzo de 2017 a julio de 2021. La factibilidad de 2017 y el permiso de ago-2019 habrían pasado por su dirección; **es inferencia: no consta que él firmara nada.**
+- **Posible error en el repositorio:** un medio (18-ene-2021) lo llama "director de Desarrollo Económico"; las demás fuentes lo dan en Desarrollo Urbano. Desarrollo Económico era de Adiel Ramos Horta.
+- Alcaldes: Ramón Lemus Muñoz Ledo (2015 al 10-oct-2018); Elvira Paniagua Rodríguez (2018-2021); Javier Mendoza Márquez (2021-2024). Regidora Martha Norma Hernández Hernández presidía la Comisión de Desarrollo Urbano en 2015-2018. Secretario del ayuntamiento 2018-2021: Roberto Hugo Arias García.
+- La acusación de tala de 2023 no permite saber a qué director alude; no atribuirla.
+- Sin versión de la empresa sobre Celaya, ni observación de auditoría, punto de acuerdo o resolución judicial localizados.
+- Abierto: quién firmó el permiso de 2019, con qué número, condiciones y pago, y en qué sesión de 2017 se votó la factibilidad.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
