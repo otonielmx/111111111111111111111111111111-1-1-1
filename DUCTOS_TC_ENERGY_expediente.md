@@ -2397,6 +2397,7 @@ Fichas, enlaces y huellas SHA-256: `evidencia/gto_tareas/58_sentencias_agrarias.
 - **516 y 533 a 536/2025 (Juventino Rosas según la lista):** su texto describe el gasoducto Tula–Villa de Reyes y el ramal a Salamanca; el nombre de la empresa está testado. 533 a 536: 611.90 m² y franja de 1,751.09 m², 25 años desde el 6-jul-2017; **los cuatro textos visibles son iguales salvo el número: no sumarlos como cuatro parcelas sin cotejar.**
 - **San José Iturbide (1564/2017, 1565/2017, 20/2018):** poblado Álvaro Obregón visible en dos; notario 3 de San Luis de la Paz, Javier Adolfo López Márquez (escrituras 15,986, 15,988 y 16,130).
 - De los 38 expedientes probables: 0 confirmados, 0 descartados.
+- **[COTEJADO POR MÍ 23-dic-2026, en el texto reconocido de la versión pública, no en imagen]:** superficies 3,478.70 y 8,178.21 m²; $13,750,000.00; $15,950,000.00; $12,944,329.67; $5,800,000.00; $10,150,000.00; pago anterior de 787,368.97 con cheque de $543,013.18; la cláusula de pago dice "TGNH"; cláusula décima cuarta: "los montos, términos y condiciones de la contraprestación pactada mediante el presente instrumento no se considerarán como información confidencial".
 - **La sentencia no dice que el pago de 2017 fuera insuficiente ni irregular;** registra que el ejido demandó la nulidad y que las partes transigieron. No estimar ni extrapolar este monto a otras parcelas.
 
 ## 6. Lo que falta
