@@ -1922,6 +1922,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - Sin prensa localizada sobre el donativo, la maquinaria, el asfalto o el contrato de confidencialidad, ni versión de la empresa. Sigue sin constar monto, fecha de entrega ni registro.
 - **Asunto aparte, sin relación visible con el ducto** [PRENSA, 10-mar-2026]: un medio informa de un procedimiento administrativo contra la expresidenta por otro contrato, turnado al tribunal administrativo, sin resolución localizada. No usar como antecedente de este expediente.
 
+### Punto 11, Querétaro estatal (agente A, documento oficial; sin cotejar por mí)
+- No se localizó convenio, monto, ejecutor ni registro contable estatal de los actos del gobernador (becas, cancha de Cazadero, unidad de bomberos). Los índices 2021-2026 del periódico oficial no traen nada del Ejecutivo estatal con la empresa.
+- **Permiso estatal hallado:** cruce en la carretera estatal 413 (Comisión Estatal de Infraestructura, oficios CEI/SCM/712 y 713/2017, 7-jun-2017), citado en la Gaceta 19 de Corregidora. Es anterior a 2022.
+- **El Marqués, leído del periódico oficial núm. 17 (4-mar-2022, pp. 4831-4855):** el 11-nov-2021 se autorizó vender 774 m² a la transportadora en 1,450,000 pesos. No autoriza construir; exige cambio de uso de suelo y licencia, no localizados. https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220317-01.pdf
+- El dictamen anexo trae tres avalúos (1,040,000; 1,450,000; 1,250,000 hacendario) y se usó el más alto. **Leído por OCR: cotejar la imagen antes de citar**, sobre todo los dos "Dictamen Valor" (14 y 22-oct-2021).
+- El 4-mar-2022 es la fecha de publicación de ese acuerdo y también la del agradecimiento al gobernador; **la coincidencia no prueba relación.**
+- Que no aparezcan permisos estatales de 2022-2026 no significa que no existan: varios portales estaban bloqueados.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
