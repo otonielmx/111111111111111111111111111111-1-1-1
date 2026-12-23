@@ -541,7 +541,7 @@ Regla del libro: cada partida lleva fuente; sin monto documentado se escribe "no
 | 5 | Mismo ejido, 2024 | Ruedo y calle | no localizado | TGNH → comunidad | [EMPRESA] | No comprobado su término |
 | 6 | Becarios del estado, 2018-2026 | 483 becas de 20,000 pesos | 8,670,000 acumulado (880,000 en 2026) | TC Energía → estudiantes | [PRENSA] | Entregas en actos públicos; sin padrón ni operador identificado |
 | 7 | Guanajuato y Querétaro, dic-2020 | Despensas | 15,000 dólares para ambos estados | Empleados de la empresa → bancos de alimentos | [EMPRESA] | No asignable a un municipio |
-| 8 | Huimilpan, ago-2023 | Estancia infantil | 3,049,646.49 | TGNH → DIF municipal | Gaceta 31-ene-2025 [OFICIAL] | **Pendiente: rastreo en curso** |
+| 8 | Huimilpan, ago-2023 | Estancia infantil | 3,049,646.49 | TGNH → DIF municipal | Gaceta 31-ene-2025 [OFICIAL] | Entregados 1,500,000 y pagados a la constructora; obra sin evidencia de término (sección 5 octodecies) |
 
 **Conciliación**
 - Declarado a marzo de 2022: unos 60,000,000.
@@ -675,6 +675,52 @@ Costo reportado por los agentes: unos 500 a 620 créditos de Firecrawl (estimado
 - 5º Informe de Gobierno: https://site.legislaturaqueretaro.gob.mx/CloudPLQ/SerPar/Publicaciones/INF-PEEQ.pdf
 
 Costo reportado por el agente: 1,150 a 1,300 créditos de Firecrawl (estimado).
+
+## 5 octodecies. Huimilpan: destino del donativo para la estancia infantil (reporte de agente, 23-dic-2026; pagos de oct y dic-2023 cotejados por mí)
+**Resultado: de los 3,049,646.49 pesos comprometidos, la empresa entregó 1,500,000. El DIF los transfirió completos a la constructora 24 días después. No hay evidencia en línea de que la obra se terminara ni de que llegaran los otros 1,549,646.49.**
+
+**Línea del dinero** [OFICIAL: estados financieros y conciliaciones bancarias del DIF Huimilpan; Gaceta Municipal del 31-ene-2025]
+| Fecha | Movimiento | Monto (pesos) | Fuente |
+|---|---|---|---|
+| 31-ago-2023 | Convenio TGNH–DIF (escritura 16,869) | 3,049,646.49 comprometidos | Gaceta, p. 15 |
+| 12-sep-2023 | TGNH → DIF, transferencia a una cuenta bancaria abierta para la estancia (terminación 3407) | 1,500,000.00 | Conciliación de sep-2023 |
+| 2-oct-2023 | Contrato DIF–Romeher Proyectos y Construcciones, S.A. de C.V. | 4,877,021.37 | Gaceta, p. 16 |
+| 6-oct-2023 | DIF → constructora, "primer pago estancia" (factura 1495); la cuenta queda en 7.92 de intereses | 1,500,000.00 | Conciliación de oct-2023 **(cotejado por mí en el texto OCR)** |
+| 6-dic-2023 | DIF → constructora, "pago parcial 2da ministración" (factura 1502), con recursos propios recibidos un día antes como ampliación de participaciones | 650,000.00 | Conciliación de dic-2023 **(cotejado por mí)** |
+| 15-ene-2024 | DIF → constructora (factura 1505) | 677,374.88 | Conciliación de ene-2024 |
+| **Total pagado a la constructora** | | **2,827,374.88** | [CÁLCULO] |
+| Pendiente según calendario | TGNH: 1,000,000 + 549,646.49; DIF: 500,000 | 2,049,646.49 | Gaceta, p. 17 |
+
+**Peso a peso del dinero de la empresa**
+- Entregado: 1,500,000.00. Salió íntegro a la constructora el 6-oct-2023. Saldo de la cuenta: 7.92 de intereses, luego 10.00.
+- No entregado, según los registros vistos: 1,549,646.49. La cuenta pública del DIF registra "otros ingresos" en 2023 y cero en 2024 y 2025.
+- El gasto se registró en la partida 3821 (gastos de orden social y cultural), no como obra pública.
+
+**Lo que no se sabe**
+- **Si hay obra física y cuánto avance tiene.** El total pagado coincide con el hito de 60 % del calendario, pero eso no prueba avance: el primer pago se hizo 4 días después de firmar el contrato y no se vieron estimaciones de obra. La Gaceta dice que la construcción "se llevó a cabo en la unidad deportiva de la cabecera municipal", sin decir cuánto ni si se concluyó.
+- **Por qué la empresa no entregó el resto.** Su calendario estaba ligado al avance (80 % y 100 %). No hay versión de la empresa.
+- **Qué pasó después de enero de 2025.** El cabildo autorizó por unanimidad (23-ene-2025) un convenio para que Obras Públicas continuara. La estancia no aparece en los programas de obra 2025 ni 2026, ni en el cierre de obra 2024, ni en el informe de gobierno de 2026. No se halló nueva licitación.
+- **Hueco:** el cierre de obra 2025 publicado trae 3 de 5 hojas y la numeración de obras salta. La estancia podría estar en las hojas faltantes.
+- **Fiscalización estatal:** los informes no abrieron (error 404). No se leyó ninguna observación.
+- **Relación con el ducto:** el convenio se describe como inversión social "por única ocasión". No se hallaron permisos del ducto en Huimilpan; las actas 2017-2023 no se leyeron una por una.
+
+**Estado más probable (inferencia, no probado):** la obra se contrató y se pagó hasta el 60 %, la empresa no hizo sus siguientes entregas y el proyecto quedó detenido o sin cierre publicado. La falta de rastro en línea no prueba que el dinero se perdiera ni acredita irregularidad.
+
+**Solicitudes de Transparencia**
+1. **DIF Huimilpan:** convenio con TGNH (escritura 16,869), modificatorios (16,954 y 18,486) y anexos; contrato con la constructora, proyecto, garantías, facturas 1495, 1502 y 1505, estimaciones, bitácora y fotografías. De ago-2023 a la fecha.
+2. **DIF Huimilpan:** estados de la cuenta de la estancia; comunicaciones con TGNH sobre las entregas de 1,000,000 y 549,646.49; acta de suspensión, terminación o finiquito.
+3. **Municipio, Obras Públicas:** convenio firmado con el DIF tras el 23-ene-2025, expediente técnico recibido, avance físico-financiero, nuevo contrato, acta de entrega-recepción o razón de no ejecución.
+4. **Municipio, Finanzas y Obras:** anexos 02, 03 y 07 del cierre de obra 2025 y modificaciones presupuestales 2025-2026 sobre la estancia.
+5. **Entidad Superior de Fiscalización del Estado:** informes del DIF y del municipio, cuentas 2023 a 2025, con observaciones sobre el donativo y la estancia.
+
+**Evidencia guardada** en `evidencia/huimilpan/`: conciliaciones de sep-2023 (sha256 6f80bfc2…ea08a83) y ene-2024 (d0cd3950…f18c9429) en PDF escaneado; texto OCR de oct y dic-2023. Origen: https://dif-huimilpan.gob.mx/pdf/estados-financieros/ (descargadas por el agente; sin registro de encabezados HTTP).
+
+**Fuentes**
+- Gaceta Municipal, 31-ene-2025, pp. 14-19: https://huimilpan.gob.mx/ADMINISTRACION24-27/ART67/1TRIM2025/S-AYUNT/67-VIII-1T-2025%20002%20TOMO%20II.pdf
+- Cuenta pública DIF 2023: https://dif-huimilpan.gob.mx/pdf/CUENTA%20PUBLICA%202023.pdf
+- Programa de obra 2026: https://huimilpan.gob.mx/ADMINISTRACION24-27/ART66/2TRIM2026/S-OBRAS/ART66.XXVII.2T%20POA%2023.03.2026.pdf
+
+Costo reportado por el agente: unos 1,100 créditos de Firecrawl (estimado).
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
