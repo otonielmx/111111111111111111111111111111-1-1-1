@@ -2183,6 +2183,16 @@ Tabla por año y por estado: `evidencia/gto_tareas/31_registros_extranjeros_beca
 - **CORRECCIÓN:** donde el expediente dice "Apaseo el Grande 2018-2021: ninguna mención", la revisión solo cubrió hasta dic-2019.
 - Límites: de 189 actas 2020-2024 de Apaseo el Grande solo se leyeron las páginas 1-2 de cada una (378 de 2,147). `apaseoelalto.gob.mx` estaba bloqueado.
 
+### Tarea 38. CFE: cuadre anual de contratos y pagos 2015-2026 (reporte de agente; sin cotejar por mí)
+Tabla por año y ducto y tabla de huecos: `evidencia/gto_tareas/38_cfe_cuadre_anual.md`.
+- **Pagos oficiales por ducto (auditoría federal) solo de 2016 a 2020.** En 2015 y 2021-2026 no se localizó ninguno.
+- **Total localizado 2016-2020:** 47,800,674.8 miles de pesos = $47,800,674,800 (cuarenta y siete mil ochocientos millones seiscientos setenta y cuatro mil ochocientos pesos). **Es un piso, no el total**, e incluye completo el Sur de Texas, del que el grupo tiene 60 %.
+- Por año, en miles de pesos: 2016, 2,799,746.1; 2017, 1,864,634.5; 2018, 8,391,268.1; 2019, 14,095,192.5 (incluye cargos de 2018); 2020, 20,649,833.6.
+- [CÁLCULO del agente] Cobertura: 29 de 88 casillas año-ducto con dato oficial (33 %); 59 huecos. **No se localizó tarifa contratada por ducto en ningún año.**
+- [EMPRESA] No son pagos de la CFE: cobro programado del arrendamiento, 291, 305, 333 y 1,256 millones de dólares canadienses (2023-2026); ingreso contable por la transportadora, 1,925 millones (2022-2025) y 938 millones (nueve meses de 2026). **No sumar con los pesos.**
+- [EMPRESA] Factoraje de facturas a la CFE cobrado: 351 millones de dólares canadienses en 2025 y 84 millones al 30-sep-2026.
+- Pendiente manual: notas de arrendamientos y partes relacionadas en los estados financieros de la CFE 2021-2026.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
