@@ -2313,6 +2313,15 @@ Tabla: `evidencia/gto_tareas/46_entrega_donaciones.md`.
 - **Empresa:** sin mención de estas donaciones en los informes 2017 y 2025; el de 2018 no localizado.
 - **Manual:** adjudicaciones de 2019 y factura de la Ford; acta de entrega; resguardo o factura del F-450 para ver quién lo donó.
 
+### Tarea 48. Villagrán: sitio nuevo (reporte de agente; sin cotejar por mí)
+Detalle: `evidencia/gto_tareas/48_villagran_sitio_nuevo.md`. Lo descargado no se sube (listas de ayudas con CURP y RFC de particulares).
+- **Sin mención** del gasoducto Tula–Villa de Reyes, la transportadora, TransCanada/TC Energía ni "Huasteca" en lo descargado. No localizado no es incumplido.
+- **Corrección:** la página "Actas de sesiones" tiene pestañas 2024 y 2025 (Centralizada, JUMAPAV, DIF), pero sus 9 botones están vacíos: no publica actas.
+- Las fracciones de licencias, uso de suelo, contratos, convenios, donaciones, ingresos e inventario tampoco enlazan archivos. **No se localizaron refrendos ni permisos de la transportadora** como los de Apaseo el Alto.
+- Lo que sí hay: Transparencia Presupuestaria 2020-2026, 1,059 archivos descargados (2 dan 404), 6,484 páginas. Actas íntegras solo la 017 (27-dic-2024) y la 057 (22-dic-2025), como soporte del presupuesto.
+- Balanzas con "Donativos" e inmuebles anotados "Donacion", sin donante; nada a nombre de la empresa. Otros ductos descartados: Pemex.
+- Sigue sin localizarse la aprobación de 2018; el sitio no tiene cuentas de 2018-2019. Unas 305 páginas quedaron casi sin texto (revisada una muestra de 8).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
