@@ -2032,6 +2032,17 @@ Aparecer en el acto no es señalamiento. No se encontraron datos de irregularida
 - No se revisaron cuentas públicas ni contratos de obra; hay PDF escaneados sin OCR.
 - Inventarios que sí abren: www.celaya.gob.mx/unidad-transparencia/obligaciones/inventario-de-bienes-muebles-e-inmuebles/ y apaseoelgrande.gob.mx/inventarios-2/.
 
+### Tarea 27, segunda pasada. Becas: quién paga y dónde están (reporte de agente; sin cotejar por mí)
+- [EMPRESA] Preguntas frecuentes del programa (marzo 2021): **"no existen terceros involucrados"**, cheque directo al estudiante y revisión por comités internos. Sin fundación. https://www.itcolima.mx/img/relevante/relevante_580_file_20210412_122351.pdf
+- **Ningún documento leído da la razón social que otorga o libra el cheque.**
+- Montos 2021: indígena 20,000, mujeres 20,000, capacitación 15,000 pesos. Bases 2025: 500 becas de 20,000.
+- La plataforma de postulación es de un proveedor de software; el formulario responde 404.
+- Fisco mexicano: ninguna donataria autorizada con nombre de la empresa en los directorios 2018-2026.
+- TC Energy Foundation (Houston): sus declaraciones 2021-2023 ante el fisco estadounidense no muestran pagos a México ni a individuos.
+- [CÁLCULO] El polígono de elegibilidad de la empresa (2018) cubre 40 municipios de Guanajuato, incluidos los nueve del ducto.
+- [CÁLCULO] Un mapa de becarios de la empresa (rotulado 2019; año no confirmado) da 64 de 501 puntos en Guanajuato: San Luis de la Paz 13, León 13, Celaya 8. Los nueve municipios del ducto suman 30; **Villagrán y Juventino Rosas, 0.**
+- **Privacidad:** ese archivo público trae una coordenada por becario, posiblemente domicilio. No se copiaron coordenadas ni se enlaza aquí.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
