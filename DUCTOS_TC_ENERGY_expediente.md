@@ -1937,6 +1937,15 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - **Criterio de acceso:** el archivo de exclusión de Zona Franca prohíbe a estos agentes; desde hoy no se lee ese sitio por ninguna vía. La nota que el expediente cita de ese medio queda como pendiente de consulta manual por el usuario.
 - Pendiente manual: hemerotecas de Zona Franca y Correo 2016-2019, y ediciones impresas de 2018-2019.
 
+### Tarea 27. Becas en Guanajuato y posible fundación (reporte de agente; sin cotejar por mí)
+- **No consta fundación, asociación civil ni fideicomiso** para las becas de México. El otorgante que figura es "TransCanada" / "TC Energía", sin razón social mexicana publicada en lo leído.
+- [EMPRESA] En 2018 la empresa dijo que el programa "es administrado enteramente por TransCanada". https://www.tcenergia.com/noticias/transcanada-expande-su-programa-de-becas-para-ayudar-a-remover-las-barreras-para-continuar-la-educacion/
+- Hay un tercero en la solicitud: una plataforma externa de recepción de propuestas y un formulario de encuestas, ambos bloqueados. **No prueba que administren o paguen el dinero.**
+- Existe una "TC Energy Foundation" (donativo a una universidad de Houston); nada leído la liga con México. El anexo fiscal de donatarias autorizadas de 2026 no contiene a la empresa.
+- **Guanajuato:** solo 2021 tiene cifras: 100 becas, "más de un millón y medio de pesos" [EMPRESA]. El boletín estatal del 5-nov-2021 solo registra 5 becas entregadas en el acto, encabezado por el coordinador estatal de Protección Civil; la empresa añade a su presidenta Jennifer Pierce.
+- Sin localizar: entregas de 2018-2020 y 2022-2026 en el estado, municipios de los becarios y convenios.
+- [EMPRESA] Dato nacional: México 2024, 500 becas por 700,000 dólares canadienses (informe de sostenibilidad 2025, p. 60 del PDF).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
