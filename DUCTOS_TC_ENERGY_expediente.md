@@ -1510,6 +1510,15 @@ Informe completo con cronología, autoridades y pendientes: `evidencia/municipio
 - **Para qué sirve:** existe una versión pública del contrato, ya entregada por transparencia en 2019. Las respuestas entregadas suelen quedar consultables en la plataforma nacional bajo ese folio; no se intentó (bloquea el acceso automatizado).
 - **Acceso:** el servidor de la CFE no envía su certificado intermedio y el emisor solo lo sirve por una vía que la red de la sesión no admite; no se desactivó la verificación. Se leyó con el servicio externo de lectura, con el dominio ya permitido por el usuario.
 
+## 5 sexagies. Contrato SE-DM-TUVR-003-2016 (CFE–transportadora): localizado, no obtenido (agente e intentos míos, 23-dic-2026)
+Informe: `evidencia/guanajuato/Contrato_SE-DM-TUVR-003-2016_informe_busqueda.md`.
+
+- **Copia en línea identificada:** https://www.proyectosmexico.gob.mx/wp-content/uploads/2020/01/Gasoducto-Tula-Villa-de-Reyes-Contrato.pdf (portal federal Proyectos México, de Banobras; la cita un estudio de CFEnergía de 2021, p. 11).
+- **Por qué no se obtuvo:** el portal está en migración ("Estamos trabajando en la migración de nuestro portal") y el archivo responde con error 504. Intentos del 23-dic-2026 con conexión verificada (se completó la cadena del certificado con el intermedio del emisor; no se desactivó la verificación) y con el servicio externo de lectura: mismo error.
+- **Lo que consta por otras fuentes (agente, sin cotejar por mí):** [OFICIAL] firma el 11-abr-2016; versión pública de 1,018 páginas y 72.7 MB, entregada en disco previo pago; Anexos 3 y 14 testados. [OFICIAL, CFEnergía] inicio del servicio 31-ene-2018, desde cuando se paga tarifa fija. [OFICIAL, ASF] caso fortuito desde el 14-dic-2017; la regla de pagos está en la cláusula 22, cuyo texto no se obtuvo. La CFE declaró "inexistente" el convenio de 2019 (nov-2019). Discrepancia entre fuentes: 886 MMpcd y 420 km (empresa, 2016) contra 550 MMpcd y 280 km (CFEnergía).
+- **No obtenidos:** firmantes, eventos críticos, penas y deducciones, terminación, arbitraje, confidencialidad, convenios modificatorios.
+- **Rutas restantes:** reintentar cuando el portal termine su migración; copia archivada del mismo enlace (requiere permiso expreso del usuario); respuesta al folio SAIP-19-0472 en la plataforma nacional, a mano.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
