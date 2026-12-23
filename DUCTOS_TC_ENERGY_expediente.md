@@ -2332,6 +2332,13 @@ Cronología y lista de documentos que solo abren desde los sitios de Salamanca: 
 - **Sin avance:** quién pagó y construyó el centro de El Divisador; acta de la 50.ª sesión; permisos municipales del ramal; contrato o entrega de gas del ramal a la refinería (que la refinería se surte del sistema nacional consta solo en un extracto de informes de CENAGAS, sitio bloqueado).
 - Los PDF descargados traen datos personales: no se copian al repositorio.
 
+### Tarea 51. Ambiental: cumplimiento e inspecciones, tercera pasada (reporte de agente; sin cotejar por mí)
+Detalle: `evidencia/gto_tareas/51_ambiental_cumplimiento.md`; párrafos añadidos a `IMPACTO_AMBIENTAL.md`.
+- **No localizado** ningún documento nuevo que acredite condicionantes, la prórroga de los 16 meses, otros oficios forestales de Guanajuato, inspecciones ni sanciones. No localizado no es incumplido.
+- Las Gacetas de la ASEA abren en www.gob.mx: en 35 números (1-sep-2016 a 4-oct-2018) no aparecen la clave 13HI2016G0024, la transportadora ni el proyecto. Es una muestra y no descarta nada.
+- [OFICIAL] La auditoría federal 272-DS (Cuenta Pública 2020) observó que la ASEA no acreditó controles formalizados, incluido el seguimiento posterior a la evaluación de impacto. Es sobre la agencia, no sobre este ducto; incluye la respuesta de la ASEA.
+- Sin acceso: índice de Gacetas en transparencia.asea.gob.mx (403), datos.gob.mx (403), CONAFOR, INAH y Gaceta de SEMARNAT. No se consultó el registro de derechos de agua de CONAGUA.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

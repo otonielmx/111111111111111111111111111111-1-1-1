@@ -290,3 +290,14 @@ No se redactó ni envió ninguna solicitud.
 **Tomado de informes previos sin reabrir:** puntos del atlas; actas municipales y notas de Grieta, Zona Franca, Correo, AM, SinEmbargo, Lado B; fecha de operación del ramal; referencias de Puerta al Sureste y San Pablito; la fecha del 25-nov-2016 del 1302 y del 23-nov-2018 del 2272.
 
 **Nota:** un reporte previo cita páginas del 1054 con folio impreso (una más que las de aquí).
+
+
+## Tercera pasada, 23-dic-2026 (reporte de agente; sin cotejar)
+
+[NUEVO 3] **Gacetas de la ASEA.** La Gaceta Ecológica de la ASEA se publica en PDF en www.gob.mx. El 23-dic-2026 se revisó el texto de 35 números fechados entre el 1-sep-2016 y el 4-oct-2018; ninguno menciona la clave 13HI2016G0024, a Transportadora de Gas Natural de la Huasteca ni el gasoducto Tula–Villa de Reyes. La muestra es incompleta (no se abrió el índice anual) y en los números vistos a detalle la sección de resolutivos emitidos aparece sin entradas en el texto extraído. No permite afirmar que no hubo prórroga, modificación ni autorizaciones forestales adicionales.
+
+[NUEVO 3] **Seguimiento en la ASEA.** La Auditoría Superior de la Federación, en su auditoría 272-DS (Cuenta Pública 2020, pp. 50-51 y 63), observó que la ASEA no acreditó controles formalizados para su evaluación de impacto ambiental, entre ellos el seguimiento posterior a la evaluación, ni para programar y definir sus inspecciones. La agencia respondió, según el mismo informe, que la evaluación se rige por la LGEEPA y su reglamento, que ya contaba con un manual de procedimientos y que usaba matrices de riesgo. La auditoría es sobre la agencia en general: no examina este gasoducto y no prueba incumplimiento de la empresa.
+
+[NUEVO 3] **Sin cambios en la matriz.** Esta pasada no localizó informes de cumplimiento, garantía, seguro, acuses municipales, informes de rescate o reforestación, prórroga de vigencia, otros oficios forestales de Guanajuato, inspecciones ni sanciones. No localizado no es incumplido.
+
+Detalle: `evidencia/gto_tareas/51_ambiental_cumplimiento.md`.
