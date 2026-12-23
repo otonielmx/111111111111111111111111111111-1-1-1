@@ -479,6 +479,50 @@ Cuatro ductos de la empresa tocan Veracruz. Los conflictos documentados están e
 
 Costo reportado por el agente: unos 140 créditos de Firecrawl (estimado).
 
+## 5 quindecies. Puebla: Tuxpan–Tula en la Sierra Norte (reporte de agente, 23-dic-2026; 2 datos cotejados por mí)
+**Resultado principal: Puebla es donde el ducto tiene el litigio indígena más avanzado.** Hay dos suspensiones definitivas y una sentencia de amparo que ordenó rehacer la evaluación de impacto social. Casi todo viene de prensa basada en boletines de la organización opositora; no se localizaron las sentencias originales.
+
+**Litigios**
+1. **Cuautepec, amparo 1971/2017**, Juzgado Segundo de Distrito. Suspensión definitiva en 2017 y **sentencia del 30-ene-2019 que ampara**: ordena rehacer la evaluación de impacto social por omitir uso de explosivos, patrimonio arqueológico y deforestación. No se halló si hubo revisión ni si quedó firme. [PRENSA: Proceso y La Jornada de Oriente, ambas del mismo boletín: cuentan como una]
+2. **San Pablito (Pahuatlán), amparo 1973/2017-IV**, Juzgado Tercero de Distrito. Suspensión **definitiva** notificada el 29-nov-2017 contra las licencias ambiental y social y la consulta, solo para el territorio de San Pablito. No es sentencia de fondo. [PRENSA: Lado B]
+3. **Chila de Juárez (Honey):** juicio en trámite en dic-2021, según su abogado. Sin número. [PRENSA]
+4. Amparo de 18 comunidades de Puebla e Hidalgo que pide cancelar el ducto (2019). Sin número ni resultado. La organización dijo haber promovido cinco amparos y perdido uno. [PRENSA]
+
+**Consulta indígena: el mismo patrón que en Tula–Villa de Reyes**
+- Resolutivo SENER 100.-DGISOS.411/16 (9-jun-2016): 459 localidades en el área de influencia y 22 municipios en cuatro estados. Señala que **la evaluación de impacto social de TGNH no identificó comunidades indígenas**. [OFICIAL según el agente]
+- La organización opositora sostiene que de 459 localidades solo 15 se consideraron indígenas. [PRENSA]
+- La ASF (auditoría 510, cuenta 2018) registra consultas pendientes en Chila de Juárez, San Pablito y Xochimilco. [OFICIAL]
+- En 2022 la Secretaría de Gobernación reporta una consulta del tramo nuevo: 90 km, 7 comunidades nahuas y totonacas de Xicotepec, Jalpan y Huauchinango, 9 asambleas, 306 personas, "anuencia" y 27 beneficios. Tepapatlaxco había rechazado la ruta en febrero de 2022; no se hallaron las actas. [OFICIAL y PRENSA]
+
+**Cronología breve**
+- Jun-2017: El Coyolito (Francisco Z. Mena) bloquea obras por daños a caminos y terrenos. [PRENSA]
+- Ago-2018: Chila de Juárez expulsa a personal de la SENER y de la empresa. Opositores denunciaron amenazas atribuidas a enviados de autoridades; fuentes anónimas, sin respuesta ni resolución conocida. [PRENSA]
+- Nov-2018: la empresa anuncia suspensión y habla de costos municipales discrecionales y peticiones que llamó "extorsión". [PRENSA]
+- Ene-2020: el presidente López Obrador promete en San Pablito no cruzar los cerros sagrados. Es un compromiso político, no un fallo. [PRENSA]
+- Ene-feb 2022: nueva ruta por Xicotepec y Huauchinango.
+- **2023: la CRE aprueba la modificación del permiso G/19897/TRA/2017 con la resolución RES/1586/2023; el 29-abr-2024 su órgano de gobierno enlista un proyecto para rectificarla.** [OFICIAL, **cotejado por mí**: orden del día de la CRE, punto XIX; PDF en `evidencia/sener/CRE_orden_del_dia_2024-04-29.pdf`]
+
+**Qué aporta esto a la duda de los permisos (sección 5 duodecies)**
+La RES/1586/2023 es la primera resolución localizada que modifica el G/19897 después de la alianza de 2022. No tengo su texto: puede ser el cambio de ruta de Tuxpan–Tula, la incorporación de otros tramos, o ambas. **Es el documento a pedir a la Comisión Nacional de Energía**, junto con la CNE/RES/050/2025.
+
+**Corrección que propuso el agente y que no procede**
+Dijo que la ASF fecha el caso fortuito de Tuxpan–Tula el 27-oct-2017. Cotejé la auditoría 441: el texto dice que "de los gasoductos Tula - Villa de Reyes y Tuxpan - Tula, el 14 de diciembre de 2017, CFEnergía reconoció el Caso Fortuito". Se mantiene el 14-dic-2017 para ambos; ver nota al pie de esta sección si la tabla de la auditoría da otra fecha.
+
+**Huecos:** sentencias originales, firmeza de la de Cuautepec, manifestación ambiental del trazo nuevo, texto de RES/1586/2023, montos pagados a ejidatarios, declaraciones de gobernadores, y qué pasó de 2023 a 2026. No se halló recomendación de la CNDH.
+
+**Fuentes principales**
+- SENER, resolutivo: https://www.gob.mx/cms/uploads/attachment/file/202154/Resolutivo_Gasoducto_Tuxpan-Tula.pdf
+- SENER, actas de consulta: https://www.gob.mx/sener/acciones-y-programas/conoce-la-informacion-previa-a-la-construccion-del-gasoducto-tuxpan-tula
+- CRE, orden del día 29-abr-2024: https://www.gob.mx/cms/uploads/attachment/file/912393/Orden_del_d_a._Sesi_n_Ordinaria_29_de_abril_de_2024_VR.pdf
+- Lado B, 5-dic-2017: https://www.ladobe.com.mx/2017/12/otorgan-a-san-pablito-pahuatlan-amparo-que-suspende-construccion-de-gasoducto-en-su-territorio/
+- Proceso, 11-feb-2019: https://www.proceso.com.mx/571364/comunidad-indigena-gana-amparo-contra-gasoducto-tuxpan-tula
+- La Jornada de Oriente, 15-ago-2018: https://www.lajornadadeoriente.com.mx/puebla/denuncian-amenazas/
+- Lado B, 8-feb-2022: https://www.ladobe.com.mx/2022/02/poca-informacion-y-preocupacion-sobre-el-nuevo-trazo-del-gasoducto-tuxpan-tula/
+- Ojarasca, 9-dic-2022: https://ojarasca.jornada.com.mx/2022/12/09/continua-y-se-expande-el-gasoducto-tuxpan-tula-hacia-la-puerta-del-sureste-9448.html
+- Expansión, 16-dic-2025: https://expansion.mx/empresas/2025/12/16/comunidades-ultima-palabra-gasoductos-proyectos-energeticos
+
+Costo reportado por el agente: unos 65 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
