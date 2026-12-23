@@ -1854,6 +1854,21 @@ Cronología completa: `evidencia/gto_tareas/26_barrido_2018_1998.md`. Muchas fil
 - **[EMPRESA] 2016:** conserva el 100 % de sus ductos mexicanos y propone, con Sierra Oil & Gas y Grupo TMM, una terminal de 800 millones de dólares en Tuxpan.
 - Sin actividad mexicana localizada en 2001-2004.
 
+### Punto 09, San Luis de la Paz (agente A, documento oficial; sin cotejar por mí)
+- **Camión 391** (código 1300712, modelo 2018, $1,796,255.17): el inventario municipal lo anota "en instalaciones del servicio de limpia 24/03/2026" (corte de marzo de 2026) y "en instalaciones de la empresa de recolección de basura" (cortes de junio y septiembre de 2026). No nombra la empresa.
+- **Periódico Oficial 122, 3.ª parte, 19-jun-2025, pp. 144-148:** el 12-jun-2025 (Acta 23/2025, unanimidad) se concesionó la recolección por 15 años a Efficiency Matters Corporation. Prevé entregar bienes municipales, pero no enumera camiones y el título no está publicado. **No consta que el 391 esté incluido.** https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoId/17630
+- **Ambulancia 392** (código 1900314, $1,110,000.00): sigue inscrita a septiembre de 2026, sin área, resguardante ni donante.
+- Hay otros dos compactadores, 418 (modelo 2020) y 419 (modelo 2019), de $3,687,315.00 cada uno, sin donante. Que sean los del 2-may-2019 es solo hipótesis.
+- Faltan: acta del 10-abr-2018, convenio, facturas, el segundo camión ofrecido, resguardo de la ambulancia y el título de concesión con anexos.
+
+### Tarea 13. Juicios y amparos en Guanajuato (reporte de agente; sin cotejar por mí)
+- Ninguna resolución nueva leída. La única sigue siendo la agraria 755/2025 (califica de legal la servidumbre, 30-ene-2026).
+- **Descartado:** el amparo 1602/2019 (Diario Oficial, 5-abr-2021) es de Puebla, entre particulares, sin relación con la empresa.
+- El juicio agrario 339/2019 es del Distrito 10; parece del Estado de México (inferencia, solo extracto).
+- **Pista nueva [PRENSA, solo extracto, sin fecha ni expediente ni nombre de empresa]:** ejidatarios de El Sabino y San Nicolás (Apaseo el Alto) protestaron en el tribunal agrario de Celaya por un ducto de gas y falta de pago. Ambos ejidos ya figuraban como cruce probable.
+- P-6841/2018 y 1009/2023: las fichas indican que promueve la empresa, no una comunidad. Sin acto reclamado ni sentido.
+- Sin hallazgo en 103 boletines agrarios (270 a 373). No se localizaron amparos de ejidos o comunidades; eso no prueba que no existan.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
