@@ -77,7 +77,7 @@ Fuente leída completa: Natural Gas Intelligence, 21-oct-1998. [SECUNDARIA, pren
 **Qué significa:** TransCanada tiene dos etapas en Guanajuato. La primera es el ducto Salamanca–Aguascalientes de 1998, que ya no es suyo. La segunda es el ramal El Sauz–Salamanca, en operación desde 2023. El "Gasoductos del Bajío" de la tabla anterior sería el mismo sistema de 1998 con otro dueño.
 
 ## 5 ter. Pistas sobre el permiso y el trazo actual
-- La convocatoria de temporada abierta de TGNH (septiembre de 2022) describe el sistema como **Tuxpan–Villa de Reyes, con los ramales Chile Frío y Salamanca**. No la leí. [SIN VERIFICAR] https://www.gob.mx/cms/uploads/attachment/file/759061/Convocatoria_de_Temporada_Abierta_septiembre_2022.pdf
+- La convocatoria de temporada abierta de TGNH (septiembre de 2022) describe el sistema como **Tuxpan–Villa de Reyes, con los ramales Chile Frío y Salamanca**. No la leí. [SIN VERIFICAR] **[CORREGIDO 23-dic-2026: ya leída por un agente; es de la Extensión Sureste, no de Guanajuato. Ver Tarea 54.]** https://www.gob.mx/cms/uploads/attachment/file/759061/Convocatoria_de_Temporada_Abierta_septiembre_2022.pdf
 - Un aviso del DOF menciona el permiso **G/160/TRA/2004** de TGNH y su modificación para un ducto ligado al suministro de centrales de la CFE. No está confirmado que cubra Tula–Villa de Reyes. [SIN VERIFICAR] https://dof.gob.mx/nota_detalle_popup.php?codigo=2120565 y https://dof.gob.mx/nota_detalle_popup.php?codigo=5743567
 - Proyectos México da una inversión estimada de 10,692.2 millones de pesos y fin de contrato en 2043. [SIN VERIFICAR]
 - No apareció la manifestación de impacto ambiental. Sigue sin lista de municipios de Guanajuato.
@@ -2348,6 +2348,17 @@ Tablas: `evidencia/gto_tareas/53_cfe_y_competidores.md`. Nada de esto indica col
 - **Licitaciones que el grupo no ganó:** El Encino–La Laguna, Waha–Presidio, Waha–San Elizario, Samalayuca–Sásabe y Villa de Reyes–Aguascalientes–Guadalajara (esta solo por extractos).
 - **Competidores en Guanajuato:** Engie (TAG Sur; Gasoductos del Bajío según el repositorio), CENAGAS y ocho listas de distribuidores del Bajío; dos trazos sin verificar.
 - **Sin localizar:** pago por ducto 2015 y 2021-2026; tarifa contractual; licitantes de Tamazunchale, Topolobampo y Mazatlán.
+
+### Tarea 54. Derecho de vía: 21 expedientes agrarios en Guanajuato nombran a la transportadora (reporte de agente; sin cotejar por mí)
+Tabla por municipio y enlaces a ocho sentencias: `evidencia/gto_tareas/54_derecho_de_via_gto.md`. Fuente: buscador público de acuerdos de los tribunales agrarios, distritos 11 (Guanajuato) y 53 (Celaya), 2016-2026: https://www.tribunalesunitarios.gob.mx/pagina_tsa/index_buscador_acuerdos.cfm
+- **[OFICIAL] La transportadora consta en 21 expedientes [CÁLCULO]:** San José Iturbide 7, San Luis de la Paz/Allende 5, Apaseo el Grande 5, Apaseo el Alto 2, Salamanca 2. Incluye el 755/2025.
+- **38 expedientes más son probables por inferencia** (misma redacción, fechas y numeración consecutiva, sin nombrar empresa), entre ellos de Celaya y Juventino Rosas. [SIN VERIFICAR]: no atribuir.
+- **Litigios:** Apaseo el Grande 582/2019 (sentencia 29-ago-2025; amparo directo 691/2025), 271/2025 y 290/2025; Apaseo el Alto 626/2024 (órgano de representación ejidal contra la empresa; medida precautoria; caducidad).
+- El 755/2025, con municipio testado en la sentencia, figura en la lista de acuerdos como de Apaseo el Alto.
+- **No atribuir:** Juventino Rosas 515 a 536/2025 (seis servidumbres sin empresa nombrada); Apaseo el Alto 408 y 409/2025 (ejido contra parte no visible, CFE como tercera); "Gasoducto de Cortazar" es otra empresa.
+- [EMPRESA PÚBLICA, documento de análisis de 2021] 1,666 ha para todo el sistema, no solo Guanajuato.
+- **Sin montos, superficies ni nombres de ejido.** Los PDF de las sentencias están en doctransp.tribunalesagrarios.gob.mx (bloqueado). No obtenidos: texto del permiso G/19897, tabuladores de valor, dictámenes de contraprestación ni boletín del INAH de 2018.
+- Los acuerdos descargados pueden traer nombres de particulares: no se copian al repositorio.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
