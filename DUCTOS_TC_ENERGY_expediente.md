@@ -823,6 +823,52 @@ Fuentes: https://www.tcenergia.com/noticias/2022-02-22-tc-energia-abre-la-convoc
 
 Costo reportado por el agente: 2,000 a 2,500 créditos de Firecrawl (estimado), casi todo en los índices del periódico oficial.
 
+## 5 unvicies. San Luis de la Paz, a fondo (reporte de agente, 23-dic-2026; sin cotejar por mí salvo la nota de 2018)
+**Hallazgo principal: el inventario municipal al 31-dic-2021 registra una ambulancia Ford Transit 2018 (unidad 392, 1,110,000.00 pesos) y un camión recolector International 2018 (unidad 391, 1,796,255.17 pesos).** El inventario no dice que sean donados ni menciona a TGNH; que el año modelo coincida no prueba su origen. Si fueran los bienes de la donación, sumarían 2,906,255.17 pesos [CÁLCULO, condicional]. [OFICIAL según el agente: relación de bienes muebles 2021 de la Tesorería municipal]
+
+**Cronología**
+- 30-sep-2016: aprobación ambiental federal. 20-feb-2017: la SENER declara no procedente la consulta indígena. [OFICIAL]
+- 10-abr-2018: el cabildo acepta la donación ofrecida (dos recolectores y una ambulancia). [PRENSA]
+- 26-abr-2018: protesta de habitantes de San Rafael de la Curva en el ayuntamiento. [PRENSA]
+- Hacia el 25-may-2018: se reportan entregados la ambulancia, equipo deportivo y tubería, gestionados por el alcalde de entonces. [PRENSA]
+- **15-mar-2019 (dato nuevo):** Desarrollo Urbano municipal declara que la empresa cumple los requisitos, que la obra no se dará por terminada sin reforestación, y que los campesinos cercanos tienen acuerdos particulares avalados por notarios. [PRENSA: Zona Franca]
+- 4-5 nov-2021: la empresa capacita a protección civil, incluida la de San Luis de la Paz, y dona **al gobierno estatal** un camión de ataque rápido de 3,050,000 pesos. [OFICIAL: boletín del gobierno de Guanajuato]
+- 3T-2022: entra en operación comercial el tramo norte. [EMPRESA]
+
+**Libros del municipio** [OFICIAL según el agente: Tesorería municipal]
+- "Donaciones de capital": saldo de 3,201,283.00 pesos al cierre de 2018 y 4,116,135.17 adicionales en 2019. **Sin desglose por donante; no pueden atribuirse a TGNH.**
+- Cobro por licencia o uso de suelo del ducto: no localizado. Los derechos totales de 2019 fueron 13,161,372.37 pesos, sin desglose. El portal no muestra ingresos de 2018.
+- Solo hay un recolector modelo 2018; otros dos son modelos 2019 y 2020 (3,687,315.00 cada uno), sin donante indicado. La tubería y el equipo deportivo no tienen registro identificable.
+- Auditoría estatal, cuenta 2018: 6 observaciones no solventadas y 3 recomendaciones no atendidas; ningún título menciona el ducto ni la donación. Se leyó el dictamen del Congreso, no el informe completo. Cuenta 2019: no localizada.
+
+**Trazo y comunidad indígena**
+- El municipio está en la línea principal, entre San José Iturbide y San Diego de la Unión. Kilómetros y ejidos: no localizados.
+- **Misión de Chichimecas** (pueblo chichimeca jonaz): ni el resolutivo de la SENER ni el estudio alojado por la CFE la mencionan en lo leído. El resolutivo habla de 174 localidades con población indígena sin nombrarlas. **No se puede afirmar si fue evaluada**; hace falta la evaluación de impacto social completa.
+- **No confundir:** por el municipio pasa también otro gasoducto, Los Ramones II Sur, de otra empresa, que en 2017 reportó inversión social en la zona.
+
+**Estado del conflicto**
+- Sin notas posteriores a marzo de 2019, ni amparos, quejas o expedientes agrarios o ambientales localizados. La búsqueda fue limitada; eso no prueba que se resolviera.
+- Pagos a campesinos: dos versiones sin montos. En 2018 un sacerdote señaló pagos a discreción de la empresa y nada a posesionarios sin título; en 2019 el municipio habló de acuerdos notariados.
+- Reforestación: era condición pendiente en 2019; no se sabe si se cumplió.
+- Versión de la empresa sobre el municipio o la ambulancia: no localizada.
+
+**Contradicciones**
+- En 2018 un regidor dijo que el Ayuntamiento no sabía del ducto, mientras Desarrollo Urbano decía que la empresa cumplía las normas.
+- Se ofrecieron dos recolectores y una ambulancia; la prensa reporta entregados ambulancia, equipo deportivo y tubería; el inventario muestra un recolector 2018.
+- Un titular de otro medio dice "a cambio de"; el texto no lo demuestra.
+
+**Faltan:** acta del 10-abr-2018, convenio de donación, licencia y recibo de derechos, y las pólizas de alta de las unidades 391 y 392 (ahí consta si fueron donadas y por quién).
+
+**Fuentes**
+- Inventario 2021: https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/2022/11/1.RELACION-BIENES-MUEBLES-INMUEBLES-ANUAL-2021.xlsx
+- Variación de la hacienda pública 2019: https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/2023/12/3.Estado_Variacion_Hacienda_Publica_ANUAL_2019.pdf
+- Ingresos 2019: https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/2023/12/1.Estado-Analitico-Ingresos_ANUAL_2019.pdf
+- Zona Franca, 15-mar-2019: https://zonafranca.mx/politica-sociedad/avanza-proyecto-de-gasoducto-en-san-luis-de-la-paz-conservacion-ecologica-es-prioridad-municipio/
+- Gobierno de Guanajuato, 5-nov-2021: https://boletines.guanajuato.gob.mx/2021/11/05/clausura-la-coordinacion-estatal-de-proteccion-civil-el-curso-de-capacitacion-para-el-manejo-de-emergencias-en-gasoductos/
+- Dictamen de la cuenta pública 2018: https://congreso-gto.s3.amazonaws.com/uploads/dictamen/archivo/3984/620.pdf
+
+Costo reportado por el agente: unos 80 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
