@@ -1500,6 +1500,16 @@ Informe completo con cronología, autoridades y pendientes: `evidencia/municipio
 - **Contradicciones:** distancia (menos de 100 m según vecinos; 50 m según el municipio); quién objetaba ("algunos ejidatarios" según el municipio; comunidad escolar y vecinos de cuatro comunidades según la prensa); avance en 2021 ("70%" y a la vez 15 a 17 de 18.5 km).
 - **Pendientes para abrir a mano:** seis notas de El Sol del Bajío (fechas, demanda y una nota vecina sobre "13 manifestantes" que no consta que sea de Plancarte); un acta del Comité de Transparencia de la CFE del 2-abr-2019 que menciona el ejido San Miguel Octopan (no se sabe si trata del gasoducto; el control automático de la sesión no permitió abrirla y no se insistió).
 
+## 5 novoquinquagies. Acta XIII del Comité de Transparencia de la CFE, 2-abr-2019 (leída por mí en texto extraído por reconocimiento; 220 páginas)
+**Fuente** [OFICIAL]: https://www.cfe.gob.mx/transparencia_etica/transparencia/Actas%20de%20Comit%20Transparencia/13%20D%C3%A9cima%20tercera2abril2019.pdf. Texto en `evidencia/guanajuato/CFE_ComiteTransparencia_Acta13_2019-04-02_texto.md`. Cotejar contra el PDF antes de citar.
+
+- **Pista descartada:** las menciones del ejido San Miguel Octopan y Anexos (Celaya) son de avalúos de 2011 por derecho de vía de líneas aéreas de transmisión eléctrica. No tratan del gasoducto.
+- **Hallazgo útil, folio SAIP-19-0472 (22-feb-2019):** un particular pidió bases, modelos y contratos de los gasoductos contratados por la CFE de 2005 a 2019. La Unidad de Gasoductos respondió que entrega en versión pública 13 contratos (517 MB), entre ellos "08 Contrato SE_DM_TUVR_003_2016 Ver Pub TCAN" (Tula-Villa de Reyes), y las bases de licitación (2.27 GB).
+- **Anexos entregados íntegros:** entre otros, Anexo 1 "Autorizaciones Gubernamentales", Anexo 4 "Lista y Fecha de Eventos Críticos, Penas Convencionales y Deducciones" y Anexo 7 "Programa de Entregas".
+- **Anexos testados:** "Anexo 3 Tarifa, Tablas de Pago" y "Anexo 14 Proposición Económica", clasificados como información reservada y confidencial por secreto comercial.
+- **Para qué sirve:** existe una versión pública del contrato, ya entregada por transparencia en 2019. Las respuestas entregadas suelen quedar consultables en la plataforma nacional bajo ese folio; no se intentó (bloquea el acceso automatizado).
+- **Acceso:** el servidor de la CFE no envía su certificado intermedio y el emisor solo lo sirve por una vía que la red de la sesión no admite; no se desactivó la verificación. Se leyó con el servicio externo de lectura, con el dominio ya permitido por el usuario.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
