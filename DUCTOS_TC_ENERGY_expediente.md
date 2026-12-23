@@ -2339,6 +2339,16 @@ Detalle: `evidencia/gto_tareas/51_ambiental_cumplimiento.md`; párrafos añadido
 - [OFICIAL] La auditoría federal 272-DS (Cuenta Pública 2020) observó que la ASEA no acreditó controles formalizados, incluido el seguimiento posterior a la evaluación de impacto. Es sobre la agencia, no sobre este ducto; incluye la respuesta de la ASEA.
 - Sin acceso: índice de Gacetas en transparencia.asea.gob.mx (403), datos.gob.mx (403), CONAFOR, INAH y Gaceta de SEMARNAT. No se consultó el registro de derechos de agua de CONAGUA.
 
+### Tarea 53. CFE año por año y competidores, segunda pasada (reporte de agente; sin cotejar por mí)
+Tablas: `evidencia/gto_tareas/53_cfe_y_competidores.md`. Nada de esto indica colusión ni irregularidad.
+- **Pago oficial por ducto:** solo 2016-2020 (auditoría federal), 47,800,674.8 miles de pesos, piso. **Tula–Villa de Reyes: 871,130.0 (2018), 525,954.4 (2019) y 1,026,610.1 (2020) miles de pesos.**
+- **[OFICIAL, notas de CFE en la bolsa] Pagos de TODOS sus arrendamientos 2019-2025:** suma 358,220,795 miles de pesos [CÁLCULO]; 52,810,978 en los nueve meses de 2026. **No es solo gas ni pago a TC.**
+- Activo "Gasoductos" de CFE (todos los transportistas, costo bruto): de 315,882,435 (2018) a 903,128,258 (2025) miles de pesos.
+- [EMPRESA] TC publica resultado operativo comparable por ducto de 2015 a los nueve meses de 2026 (dato de empresa, no pago).
+- **Licitaciones que el grupo no ganó:** El Encino–La Laguna, Waha–Presidio, Waha–San Elizario, Samalayuca–Sásabe y Villa de Reyes–Aguascalientes–Guadalajara (esta solo por extractos).
+- **Competidores en Guanajuato:** Engie (TAG Sur; Gasoductos del Bajío según el repositorio), CENAGAS y ocho listas de distribuidores del Bajío; dos trazos sin verificar.
+- **Sin localizar:** pago por ducto 2015 y 2021-2026; tarifa contractual; licitantes de Tamazunchale, Topolobampo y Mazatlán.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
