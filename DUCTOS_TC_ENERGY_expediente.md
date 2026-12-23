@@ -530,7 +530,7 @@ Costo reportado por el agente: unos 65 créditos de Firecrawl (estimado).
 Regla del libro: cada partida lleva fuente; sin monto documentado se escribe "no localizado" y no se estima. "No comprobado" significa que no encontré el documento en línea, **no** que el dinero o el bien se haya perdido. Los reportes son de agentes; lo cotejado por mí se indica.
 
 ### A. Querétaro: contra los 60 millones declarados
-**Declaración de la empresa** [PRENSA, **cotejado por mí**: Energía Hoy, 4-mar-2022]: "alrededor de 60 millones de pesos en acciones sociales en seis municipios: Corregidora, Pedro Escobedo, El Marqués, Querétaro, Huimilpan y San Juan del Río". La misma nota da 3.5 millones como valor de la unidad de emergencias donada ese día, y habla aparte de un programa de becas de "más de 28 millones de pesos" desde 2018 para unos 1,500 jóvenes (la nota no dice si esa cifra es nacional). Tequisquiapan no figura.
+**Declaración de la empresa** [PRENSA, **cotejado por mí**: Energía Hoy, 4-mar-2022]: "alrededor de 60 millones de pesos en acciones sociales en seis municipios: Corregidora, Pedro Escobedo, El Marqués, Querétaro, Huimilpan y San Juan del Río". La misma nota da 3.5 millones como valor de la unidad de emergencias donada ese día, y habla aparte de un programa de becas de "más de 28 millones de pesos" desde 2018 para unos 1,500 jóvenes (es la cifra nacional: ver sección 5 vicies). Tequisquiapan no figura.
 
 | # | Municipio y fecha | Qué | Monto (pesos) | De → a | Documento | Destino final |
 |---|---|---|---|---|---|---|
@@ -787,6 +787,41 @@ Fuente: Gaceta Municipal "La Pirámide" núm. 19, 31-jul-2018, p. 115 y siguient
 - **Representación:** la solicitud la firma una representante legal con poder del 11-ene-2018.
 
 **Lo que sigue faltando en Corregidora:** la licencia municipal que debía emitirse, el monto de derechos pagado, el acta de la sesión con la votación nominal, y si hubo donativos (la empresa incluye a Corregidora entre los seis municipios de sus 60 millones).
+
+## 5 vicies. Cuadre de los 60 millones de Querétaro: lado de la empresa, el estado y las bases de datos (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**No apareció el desglose. La cifra de 60 millones solo existe en la nota del 4-mar-2022; no se halló versión anterior ni posterior, boletín estatal ni reparto por municipio o por rubro.**
+
+**Dos correcciones a secciones anteriores**
+- **Los "más de 28 millones" en becas son la cifra nacional, no de Querétaro.** La empresa escribió el 22-feb-2022: "Desde el 2018... más de 1,500 becas, con un valor de más de $28 millones", para México. [EMPRESA]
+- **La pista de Huimilpan en el índice 2022 del periódico oficial se descarta:** esa entrada es la donación de un particular al municipio para una calle y no menciona a TGNH. La entrada de TGNH en ese índice es la compra del predio en El Marqués (La Sombra de Arteaga núm. 17, 4-mar-2022, p. 4831 y ss.).
+
+**Cuadre**
+| Concepto | Pesos |
+|---|---|
+| Declarado (4-mar-2022) | unos 60,000,000 |
+| Con monto y fecha anteriores a la declaración: unidad de emergencias | 3,500,000 |
+| **Sin desglose público** | **unos 56,500,000** |
+| Escenario más favorable, no confirmado: sumar todas las becas del estado hasta 2026 (8,670,000) y todo el donativo de alimentos compartido con Guanajuato (unos 307,500) | 12,480,000 |
+| Sin desglose aun en ese escenario | al menos unos 47,500,000 |
+
+El escenario favorable es un techo: las becas incluyen años posteriores a 2022 y la propia nota las menciona como programa aparte. Pagos a ejidos, obra propia o derechos de vía podrían explicar parte, pero ningún documento lo dice. Nada de esto prueba desvío ni irregularidad.
+
+**Lo que se revisó**
+- **Empresa:** el reporte de sustentabilidad da inversión comunitaria global (25.7, 32.1, 32.3 y 26.5 millones de 2018 a 2021, en la moneda del reporte) sin desglose de México en las 120 de 388 páginas leídas. Noticias del sitio leídas por título, no todas.
+- **SENER, oficio 117.-DGISOS.100/2017:** no fija montos ni porcentajes. Sí obliga a informes **anuales** del plan de gestión social durante toda la vida del proyecto, con evidencia documental y fotográfica, y dice que la empresa "deberá hacer públicos los informes". **No se encontraron publicados.**
+- **Vehículo de las becas:** no se identificó fundación, asociación ni fideicomiso; las notas solo nombran a la empresa.
+- **Gobierno estatal:** sin convenios con la empresa en los índices 2016-2023 del periódico oficial (los índices pueden no nombrar a la contraparte).
+- **Bases de datos:** la biblioteca de Firecrawl no tiene proveedor de la Plataforma Nacional de Transparencia ni de donatarias del SAT. **La plataforma no se consultó**, así que no hay un "cero" de donativos registrado ahí.
+- **Canadá:** no se halló reporte de pagos a gobiernos de la matriz; la norma canadiense no necesariamente obliga a un transportista de gas.
+
+**Qué cerraría el cuadre**
+1. Los informes anuales del Plan de Gestión Social 2017-2022, que TGNH debe entregar a la SENER.
+2. La relación contable de los 60 millones (beneficiario, fecha, concepto, municipio), que solo tiene la empresa.
+3. El acuerdo completo y la escritura del predio de El Marqués.
+
+Fuentes: https://www.tcenergia.com/noticias/2022-02-22-tc-energia-abre-la-convocatoria-para-su-programa-de-becas-2022/ ; https://vlex.com.mx/vid/acuerdo-autoriza-desincorporacion-predio-897481764 ; https://www.tcenergy.com/siteassets/pdfs/sustainability/sustainability-report/2022/tce-esg-combined.pdf ; https://codigoqro.mx/nota/local/2025/08/26/entregan-becas-tc-energi-construyendo-comunidades-solidas-2025
+
+Costo reportado por el agente: 2,000 a 2,500 créditos de Firecrawl (estimado), casi todo en los índices del periódico oficial.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
