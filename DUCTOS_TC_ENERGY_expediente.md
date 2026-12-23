@@ -2069,6 +2069,15 @@ Una declaración patrimonial no es señalamiento. Solo versión pública oficial
 - No localizado: convenio, firmante, acta que lo autorice, póliza del ingreso, contrato, contratista ni acta de entrega.
 - **Documento a conseguir:** acta de la 50.ª sesión ordinaria de Salamanca (6-oct-2023), que debe explicar el aumento.
 
+### Tarea 10. San Luis de la Paz: camión y ambulancia donados (reporte de agente; sin cotejar por mí)
+- [OFICIAL, leído por el agente] Camión código 1300712 ($1,796,255.17) y ambulancia código 1900314 ($1,110,000.00) **siguen inventariados al 30-sep-2026, sin baja.** Hay cortes de 2021 a 2026; no de 2018-2020. Las relaciones no traen área ni resguardante.
+- [OFICIAL] En 2026 el camión aparece "EN INSTALACIONES DE LA EMPRESA DE RECOLECCIÓN DE BASURA" (2.º y 3.er trimestre; en el 1.º, "del servicio de limpia", 24-mar-2026). La ambulancia no tiene anotación.
+- [PRENSA] El 12-jun-2025 el ayuntamiento aprobó concesionar la recolección por 15 años a Efficiency Matters Corporation S.A. de C.V.; un medio da 630 pesos por tonelada y unos 2.7 millones al mes.
+- **Inferencia, no dato:** que "la empresa de recolección" del inventario sea esa concesionaria. No se vio título de concesión, comodato ni acta. **Ningún documento liga camión, ambulancia o concesión con la transportadora.**
+- En 164 contratos de adquisiciones (escaneados; solo se leyó la página 1) no aparece mantenimiento ni la concesión.
+- **Corrección:** hay inventarios hasta 2026 (no solo 2021-2022) y los contratos están en un segundo portal, transparencia.sanluisdelapaz.gob.mx.
+- Pendiente: 79 archivos de Tesorería (mostró página de verificación; no se rodeó) y 12 relaciones de bienes. Manual: acta y título de concesión (si se entregaron camiones), acta del 10-abr-2018, convenio de donación y pólizas de alta.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
