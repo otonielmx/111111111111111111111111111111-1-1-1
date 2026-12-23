@@ -1384,6 +1384,14 @@ Informe del agente: `evidencia/municipios_gto/salamanca_celaya_informe_2.md`.
 - **Conflicto de Plancarte y demanda contra líderes:** sin juzgado, expediente ni resolución localizados.
 - **Salamanca:** los sitios municipales estaban bloqueados por la red; se permitieron el 23-dic-2026 y hay un agente revisándolos.
 
+## 5 octoquadragies. Salamanca: los sitios municipales no abren; terreno donado para el centro digital (23-dic-2026)
+Informe del agente: `evidencia/municipios_gto/salamanca_informe_3.md`.
+- **Sitios del municipio:** aun permitidos en la red, los tres (principal, gaceta y transparencia) no respondieron: conexión cortada y error 502. Causa no establecida. Actas, gaceta, convenios y cuenta pública municipales abiertos: cero.
+- **Terreno de 120 m2** [OFICIAL, boletín estatal del 4-oct-2018, leído por mí]: el instituto estatal de educación para adultos "recibió del Municipio de Salamanca, la donación de un terreno de 120 m2 en el que se edificará un nuevo y equipado Centro Comunitario Digital". Presidente municipal: Antonio Arredondo. https://boletines.guanajuato.gob.mx/2018/10/04/recibe-inaeba-terreno-en-donacion-para-nuevo-ccd-en-comunidad-salmantina/
+- **Convenio de 2023 (camino a El Divisador):** sigue sin acta, texto, monto exacto, registro del ingreso ni constancia de terminación.
+- **¿Es el mismo recurso que el de 2017?** No se puede establecer: coinciden la cifra aproximada y la zona; difieren el año, el destino y la contraparte.
+- **Ejidos de Salamanca:** ningún documento localizado que los ligue al ducto (búsqueda de términos; sin revisar registro agrario ni tribunales).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
