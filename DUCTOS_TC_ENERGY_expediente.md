@@ -1679,6 +1679,14 @@ Informes completos en `evidencia/gto_tareas/`.
 - **Cuidado:** las 41 servidumbres sin mediación que cita la auditoría 510-DE son de Samalayuca–Sásabe, no de este ducto.
 - **Bloqueados:** sitios del instituto de avalúos, de la secretaría agraria y de la procuraduría agraria.
 
+### Tarea 06. Licencias del tramo norte (reporte de agente, incompleto; sin cotejar por mí)
+- **Cero licencias o permisos municipales localizados** a nombre de la transportadora en San José Iturbide, San Luis de la Paz y San Diego de la Unión. No prueba que no existan.
+- **San José Iturbide:** el "contrato de confidencialidad" (Acta 47, p. 7) y el convenio siguen sin texto; lo de 2018 y 2022 son autorizaciones de cabildo, no convenios firmados.
+- **San Diego de la Unión:** ningún acta, licencia ni convenio municipal; solo la asamblea del Ejido San Pedro (5-jun-2017), sin pago consignado en el oficio.
+- **San Luis de la Paz:** en el portal de tesorería (4,011 enlaces, filtrados solo por nombre de archivo) no aparece la empresa.
+- **Dato añadido:** el Ing. David Rivera Bello, director general en la agencia ambiental, firma las autorizaciones forestales 1494/18 y 2272/2018 (federales, no municipales).
+- **Bloqueados:** los cuatro sitios de San Diego de la Unión, japasp.gob.mx y normatividadestatalymunicipal.guanajuato.gob.mx; el portal de transparencia de San José Iturbide se corta.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
