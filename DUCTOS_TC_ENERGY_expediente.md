@@ -1651,6 +1651,17 @@ Detalle: `mapas/VERIFICACION_mapas.md`. **Ninguna capa queda verificada contra o
 - **Paquete para teléfono:** `mapas/google_my_maps/` (9 archivos).
 - **Licencia:** la capa estatal no declara licencia; confirmar antes de redistribuir.
 
+## 5 quaterseptuagies. Guanajuato: resultados por tarea (reportes de agentes, 23-dic-2026; sin cotejar por mí salvo que se diga)
+Informes completos en `evidencia/gto_tareas/`.
+
+### Tarea 01. Quién negoció los derechos de vía
+- **No se halló empresa gestora, despacho, valuador ni gestor social contratado para Guanajuato.** No prueba que no los hubiera.
+- **Única comparecencia con nombres** [OFICIAL, Acta 64 de Juventino Rosas, 30-oct-2017]: Dante Bueno (Coordinador de Permisos), Javier Duarte (Gerente de Construcción) y Lucia Becerra (Gestor de Permisos). No consta si eran personal de la transportadora o de un contratista.
+- **Apoderadas y apoderados:** María del Carmen Muñiz García (2016; dictamen de Apaseo el Grande del 17-may-2017); Verónica Muñiz García y Héctor Soberano de la Rosa (expediente forestal de San Luis de la Paz, 2018). Figurar como apoderado no acredita haber negociado terrenos.
+- **Apaseo el Alto, 31-mar-2017:** una regidora dijo haberse reunido antes con "la representante legal", sin nombrarla.
+- **Sin acta con comparecencia** en lo obtenido: Celaya, Salamanca, San Diego de la Unión y San Luis de la Paz.
+- **Sin abrir (bloqueados):** páginas de tres empresas gestoras de tierras que salieron en búsqueda (bladvisers, dalandservices, valegal); no hay dato de que trabajaran en este ducto.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
