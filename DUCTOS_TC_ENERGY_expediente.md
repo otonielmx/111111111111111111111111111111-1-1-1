@@ -1898,6 +1898,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - No se localizó la entrega al municipio de ninguna condición ni la licencia de construcción. Las licencias publicadas van de 2023 a 2026 y no mencionan a la empresa. Sin respuesta ni cambio de trazo localizados por el pozo.
 - Sin revisar: 119 de 127 actas de 2018-2021 y el segundo informe de gobierno. Que no aparezca en línea no prueba incumplimiento.
 
+### Punto 03, San José Iturbide (agente A, documento oficial; sin cotejar por mí)
+- **13-nov-2018 (Acta 5):** el cabildo autoriza al alcalde Genaro Martín Zúñiga Soto a recibir inversión social de la transportadora y a firmar convenios. La votación suma 9 y el pase de lista marca 8 presentes; el acta no lo explica.
+- **Ago-2019 (Actas 46 y 47):** regidores preguntan por maquinaria y asfalto donados. El alcalde dice que hay un "contrato de confidencialidad" y que puede mostrar el convenio, pero no entregar copias.
+- **27-jul-2022 (Acta 35):** la alcaldesa Cindy Abril Arvizu Hernández pide recibir un donativo que la administración anterior no ejecutó y confirma que es por el permiso de paso. No constan monto, bienes ni entrega.
+- **Nuevo:** en la contabilidad municipal publicada de 2024 y 2025 no aparecen la empresa ni el gasoducto.
+- **Hueco principal:** no se localizaron los auxiliares contables municipales de ago-2022 a 2023, cuando debió entrar el donativo.
+- Sin localizar: convenio, contrato de confidencialidad, reserva del Comité de Transparencia, monto y destino. Sin versión de la empresa.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
