@@ -1373,6 +1373,17 @@ Informes: `agua_municipal_informe.md`, `iturbide_sandiego_informe_2.md`.
 - **San Diego de la Unión:** cuenta pública 2018-2021 (25 archivos) sin mención de la empresa ni del ducto (búsqueda de términos). Actas 2016-2021 no están en línea.
 - **San José Iturbide:** el sitio municipal no estaba permitido; se permitió el 23-dic-2026 y hay un agente leyendo las actas.
 
+## 5 septquadragies. Auditoría federal 2020: pagos del ducto depositados en un juzgado; Celaya y Salamanca (23-dic-2026)
+Informe del agente: `evidencia/municipios_gto/salamanca_celaya_informe_2.md`.
+
+- **Leído por mí** [OFICIAL, Auditoría Superior de la Federación, auditoría 2020-0476, p. 23 según el agente]: "Los pagos del gasoducto Tula-Villa de Reyes por 1,026,610.1 miles de pesos se realizaron en el Juzgado Décimo Cuarto de Distrito en Materia Civil, por encontrarse en medidas cautelares, no obstante que se encuentra en caso fortuito o de fuerza mayor." Son $1,026,610,100.00 (mil veintiséis millones seiscientos diez mil cien pesos). Es cifra del contrato completo, no del ramal.
+- **Sin cotejar por mí** [OFICIAL según el agente, auditoría 2019-0441, pp. 6-18]: cargo fijo 2019 de 525,954.4 miles de pesos; avance de 91.8%; caso fortuito desde el 14-dic-2017 por demora del instituto de antropología.
+- Las auditorías 2017-0519 y 2019-0431 solo tratan la central eléctrica de Salamanca; ninguna nombra el "ramal Salamanca".
+- [EMPRESA, 8-nov-2023, sin cotejar]: puso en servicio comercial el ramal lateral, "serving power generation in the state of Guanajuato".
+- **Celaya:** 72 actas de 2019-2021 revisadas por términos, ninguna trata el ducto. Faltan las 1-11 y 23 de 2019, todo 2016-2018 y lo posterior a mar-2021. El permiso de hacia ago-2019 no apareció. Cuenta pública 2017-2019 (parcial): sin mención; los ingresos van por rubro, así que no descarta pagos.
+- **Conflicto de Plancarte y demanda contra líderes:** sin juzgado, expediente ni resolución localizados.
+- **Salamanca:** los sitios municipales estaban bloqueados por la red; se permitieron el 23-dic-2026 y hay un agente revisándolos.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
