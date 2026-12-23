@@ -2360,6 +2360,19 @@ Tabla por municipio y enlaces a ocho sentencias: `evidencia/gto_tareas/54_derech
 - **Sin montos, superficies ni nombres de ejido.** Los PDF de las sentencias están en doctransp.tribunalesagrarios.gob.mx (bloqueado). No obtenidos: texto del permiso G/19897, tabuladores de valor, dictámenes de contraprestación ni boletín del INAH de 2018.
 - Los acuerdos descargados pueden traer nombres de particulares: no se copian al repositorio.
 
+### Tarea 50. Refrendos y permisos en los demás municipios (reporte de agente; sin cotejar por mí)
+Matriz municipio × año 2017-2026: `evidencia/gto_tareas/50_refrendos_municipios.md`.
+- **No localizados** refrendos ni permisos de construcción con monto como los de Apaseo el Alto en los municipios revisados. No localizado no es incumplido.
+- **Celaya [OFICIAL]:** permiso de poda, expediente 136/2024 (12-jun-2024), 21 árboles, $222.93, sin factura, a nombre de "trasportadora de gas natural de la huasteca" (así escrito). Habla de una línea eléctrica de baja tensión y no menciona el gasoducto. https://drive.google.com/file/d/1o5KQ38rzPcF1K6uaufkaKkGxYUBwKapt/view
+- Celaya (licencias, ingresos, donaciones, convenios, condonaciones) y Apaseo el Grande: nada más a nombre de la empresa. San Luis de la Paz: sin coincidencias en ingresos y movimientos 2022-2026; cinco archivos ilegibles o truncados y balanzas con error 404.
+- Inaccesibles: San Diego de la Unión, Doctor Mora, San Miguel de Allende, Comonfort y Dolores Hidalgo. No consultados: Salamanca y San José Iturbide.
+- Leyes de ingresos: sin cuota de "refrendo de uso de suelo" ni de ductos en lo revisado; solo de permiso de uso de suelo. No se calcularon montos.
+
+### Tarea 52. Becas y notarios de Guanajuato, tercera pasada (reporte de agente; sin cotejar por mí)
+Detalle: `evidencia/gto_tareas/52_becas_y_notarios.md`. **Sin hallazgo nuevo de fondo.**
+- **Becas:** no localizados la persona moral que paga, convenio con el instituto estatal de becas ni reglas de operación. El Periódico Oficial 2015-2026 (8,591 ejemplares; 54 % de las páginas sin texto) no liga estas becas.
+- **Notarios:** ninguna fila nueva para los ocho municipios. Los permisos legibles de Apaseo el Alto no citan escritura de poder ni notario; el refrendo de 2022 deja esa casilla en "***". El acta notarial de Valtierrilla (2001) es de pozos de CFE, ajena al ducto.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
