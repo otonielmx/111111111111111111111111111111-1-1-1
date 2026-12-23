@@ -2322,6 +2322,16 @@ Detalle: `evidencia/gto_tareas/48_villagran_sitio_nuevo.md`. Lo descargado no se
 - Balanzas con "Donativos" e inmuebles anotados "Donacion", sin donante; nada a nombre de la empresa. Otros ductos descartados: Pemex.
 - Sigue sin localizarse la aprobación de 2018; el sitio no tiene cuentas de 2018-2019. Unas 305 páginas quedaron casi sin texto (revisada una muestra de 8).
 
+### Tarea 49. Salamanca: central de CFE, ramal y refinería (reporte de agente; sin cotejar por mí; OCR por cotejar antes de publicar)
+Cronología y lista de documentos que solo abren desde los sitios de Salamanca: `evidencia/gto_tareas/49_salamanca_zona.md`. Fuente nueva: la agencia japonesa de seguro de exportación NEXI (proyecto 23-022) publica la MIA, la evaluación social y los resolutivos de la central.
+- **[OFICIAL] SEMARNAT, oficio SGPA/DGIRA/DG/05382 (12-jul-2019):** la central de ciclo combinado Salamanca se abastece desde la estación "del transportista TGNH" ("construida y en operación"); 137.95 MMPCD a plena carga.
+- **[OFICIAL] Evaluación de impacto social de CFE:** suministro por el Ramal Salamanca, 119 MMPCD; estación de hasta 245 MMPCD. Entonces las unidades 3 y 4 recibían gas de "PEMEX (CENAGAS)".
+- 2022: operación dual gas-diésel autorizada y ampliación de 30 meses del plazo de obra.
+- NEXI (29-mar-2024): seguro a un préstamo de aproximadamente 112 millones de dólares para turbinas y generadores.
+- Temporada abierta de la transportadora de feb-2017 con Salamanca en la ruta; aviso de tarifas en el DOF (2020) bajo el permiso G/19897/TRA/2017.
+- **Sin avance:** quién pagó y construyó el centro de El Divisador; acta de la 50.ª sesión; permisos municipales del ramal; contrato o entrega de gas del ramal a la refinería (que la refinería se surte del sistema nacional consta solo en un extracto de informes de CENAGAS, sitio bloqueado).
+- Los PDF descargados traen datos personales: no se copian al repositorio.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
