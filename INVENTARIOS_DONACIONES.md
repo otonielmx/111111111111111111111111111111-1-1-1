@@ -74,3 +74,21 @@
 5. El Marqués: relaciones de muebles 2019-2022.
 
 Descargas: /tmp/claude-0/s/835588926057/scratchpad/gto35/41_dl/
+
+## Actualización 23-dic-2026: Apaseo el Alto (reportes de agentes, sin cotejar)
+Sustituye "sin poder revisar". El sitio que abre es apaseoelaltogto.gob.mx.
+- **Autorización:** Acta CV, 23-mar-2018, p. 4: el cabildo autoriza recibir de la transportadora "dos sillas de ruedas, cinco andaderas y una ambulancia". https://drive.google.com/file/d/1lsDmFkXRorDbAzUTc8C1OqRJocpe49mH/view
+- **Acta CXXV, 3-sep-2018:** "gestión para la donación" de la ambulancia, $1,300,000.00.
+
+| Corte | Ambulancia donada | Ambulancia Ford 2019 (no dice donada) |
+|---|---|---|
+| 2017 | inventario no publicado | - |
+| 2018 (3T y 4T) | no aparece | no aparece |
+| 2019 (1T a 3T) | no aparece | no aparece |
+| 2019 (4T) | no aparece | código 5411411000127, $1,159,000 |
+| 2020 a 2022 | no aparece | $1,159,000 |
+| 2023 | no aparece | $424,966.67 |
+| 2024 | no aparece | $193,166.67 |
+| 2025 y 2026 | no aparece | $0 |
+
+El informe de gobierno de 2019 llama "adquirida" a la ambulancia de $1,159,000.00. Sillas de ruedas y andaderas: sin alta localizada (pueden haberse entregado a personas). "No aparece" no es "no existe". Enlaces por corte en `evidencia/gto_tareas/42_apaseo_el_alto_sitio.md`.
