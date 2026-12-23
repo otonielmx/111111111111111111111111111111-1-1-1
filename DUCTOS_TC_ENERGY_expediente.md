@@ -1946,6 +1946,13 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - Sin localizar: entregas de 2018-2020 y 2022-2026 en el estado, municipios de los becarios y convenios.
 - [EMPRESA] Dato nacional: México 2024, 500 becas por 700,000 dólares canadienses (informe de sostenibilidad 2025, p. 60 del PDF).
 
+### Punto 04, Apaseo el Alto (agente A, acta leída en imagen; sin cotejar por mí)
+- **CORRECCIÓN confirmada (Acta LXIII, pp. 14-15):** "esta empresa cumplió con todo" lo dijo el arquitecto Juan Manuel Ramírez Gutiérrez, director de Desarrollo Urbano, no el alcalde. El alcalde Miguel Ángel Sánchez Escutia dijo que la empresa "hasta donde entiendo cumple con todo".
+- El arquitecto citó el dictamen arqueológico, el resolutivo ambiental y el de Protección Civil, y reconoció que "por error no les anexamos esos documentos" a los regidores (p. 14), afirmando tenerlos completos.
+- Voto 8 a 2 confirmado. En contra: Ramírez Zetina (expediente incompleto) y Ortiz Mandujano (aviso tardío).
+- No se localizaron el dictamen arqueológico, el resolutivo de Protección Civil, licencias posteriores ni derechos cobrados. Sin acuse del resumen de riesgo que pedía el resolutivo ambiental.
+- **El texto por OCR de esa acta en el repositorio está corrompido en ese pasaje y no debe citarse.**
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
