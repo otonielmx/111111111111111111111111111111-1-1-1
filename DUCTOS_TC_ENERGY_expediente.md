@@ -2014,6 +2014,15 @@ Cronología y rutas manuales: `evidencia/puntos_a_revisar/05_C_tramite_estatal.m
 - La ley patrimonial estatal vigente es de 2022 y no rige 2017-2018; no se obtuvo el texto de la anterior.
 - A mano: inventario estatal de terrenos y edificios, cuenta pública del instituto estatal 2018-2020 y directorio de plazas comunitarias.
 
+### Punto 08-B. Apaseo el Grande: integrantes del ayuntamiento (reporte de agente; sin cotejar por mí)
+Aparecer en el acto no es señalamiento. No se encontraron datos de irregularidad atribuida a ninguna persona; eso tampoco prueba que no la haya.
+- Periodo de los diez integrantes: 10-oct-2015 a 9-oct-2018 (acta de instalación; año final por cotejar en imagen).
+- Licencias revisadas solo en 2018, posteriores al voto de 2017: Licea (8 a 27-feb y 29-abr a 2-jul) y Jiménez Mata, vocal de la comisión (30-abr a 28-jun).
+- Francisco Isaías Lemus Muñoz Ledo, presidente de la comisión, fue diputado federal de 2003 a 2006 (Sistema de Información Legislativa).
+- Licea, que votó en contra, fue después director municipal de Educación (2020) y de Desarrollo Agropecuario (2025-2026) [PRENSA].
+- Partidos del alcalde y de su sucesor: [SIN VERIFICAR].
+- Sin localizar: prensa sobre la factibilidad o el pozo de Jocoqui, versión de la empresa, sentencia. **Pregunta abierta:** qué se respondió a los usuarios del pozo y quién dio por cumplidas las condiciones antes de la obra.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
