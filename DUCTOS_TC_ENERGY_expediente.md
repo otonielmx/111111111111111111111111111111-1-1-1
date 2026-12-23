@@ -1769,6 +1769,15 @@ Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamien
 - Del gobernador de Querétaro solo hay extractos de prensa no abierta sobre sus declaraciones; no se usan como dato. Ningún extracto menciona relación con energéticas, constructoras o la transportadora.
 - Los portales (plataforma nacional, sistema de Querétaro) se permitieron después; segunda pasada en curso.
 
+## 5 septseptuagies. Barrido hacia atrás 2022-2019 (reporte de agente; sin cotejar por mí)
+Cronología completa: `evidencia/gto_tareas/25_barrido_2022_2019.md`. Barrido no exhaustivo; prensa local de Guanajuato no revisada mes por mes. Nada localizado acusa a la empresa ni condena a un funcionario por sus ductos.
+- **[SIN VERIFICAR, solo extractos de prensa]** La CFE denunció a tres exgerentes por transporte de gas en Tuxpan–Tula; no fueron vinculados a proceso (14-may-2022, confirmado 16-mar-2023). Sin nombres.
+- **Declaración política** del director de la CFE (11-feb-2019, gob.mx): lista de nueve exfuncionarios con puesto y sexenio; ninguno ligado a TransCanada (uno con IEnova, su socia en Sur de Texas).
+- **Empresa (4-ago-2022):** los arbitrajes se cierran con retorno sobre y del capital ya invertido; la CFE asume tierras, comunidades y permisos.
+- **Fiscal [EMPRESA]:** arreglo con el SAT por los ejercicios 2013-2021 por 153 millones de dólares, leído en el informe de la empresa (antes estaba sin verificar); provisión de 2022 de 163 millones de dólares canadienses ligada a TGNH.
+- **19-feb-2019:** reunión del director de la CFE con Robert E. Jones, presidente de TransCanada en México. Ago-2019: 2,000 millones de dólares del ahorro se atribuyeron a Sur de Texas.
+- **Sin hallazgos:** agencia ambiental, incidentes, Salamanca; cinco auditorías federales de 2021-2022 revisadas no mencionan estos ductos.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
