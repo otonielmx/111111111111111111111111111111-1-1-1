@@ -1209,6 +1209,48 @@ Informe en `evidencia/municipios_gto/salamanca_informe.md`. Quedó incompleto po
 - **Fuga del 11-nov-2026 en La Tinaja:** la mayoría de la prensa la atribuye a un ducto de Cenagas; un diario tituló Pemex. Nada la liga a esta empresa.
 - **Pendiente:** auditorías federales 2017-0519, 2019-0431 y 2020-0476; gaceta de Salamanca; reportes de la empresa; cuentas públicas.
 
+## 5 sextricies. Capas de mapa: trazo de ductos y ejidos (generadas por agentes, 23-dic-2026; revisé que abren, no cada coordenada)
+**Archivos:** `mapas/ductos/` (trazo, 452 elementos, seis capas por nivel de precisión) y `mapas/ejidos/` (614 núcleos agrarios: 608 ejidos y 6 comunidades; un KML para Guanajuato y otro para los demás estados; tabla `ejidos_corredor.csv`). Cada carpeta trae un LEEME con fuentes, huecos y pasos para Google My Maps.
+
+**Fuentes:** vértices y puntos de los oficios ASEA 1054/2016 y 1302/2016 (trazo autorizado en 2016, no la obra construida) y OpenStreetMap; perímetros del Registro Agrario republicados por SEMARNAT, sin fecha de corte declarada. No son deslinde legal.
+
+**Cómo leer el cruce:** "sí" = el ejido lo toca un tramo con vértices oficiales u OpenStreetMap. "Probable" = solo lo toca la recta entre puntos oficiales, que se aparta del trazo real unos 225 m en mediana y más de 1.2 km en el 10% de los casos.
+
+**Guanajuato, troncal (cruce "sí")**
+| Municipio | Ejidos |
+|---|---|
+| San José Iturbide | Álvaro Obregón, La Fragua, San Diego |
+| San Luis de la Paz | El Vergel o Vergel de Guadalupe, Pozo Hondo, Pozos, San Luis de la Paz |
+| San Diego de la Unión | San Pedro (coincide con el oficio de ASEA de 2018) |
+
+**Guanajuato, ramal Salamanca (todo "probable": no está documentado qué ejido cruza)**
+| Municipio | Ejidos con cruce probable |
+|---|---|
+| Apaseo el Alto | El Sabino, Estancia de Espejo, San Antonio Calichar, San Bartolomé Aguascalientes, San Nicolás y su anexo San Vicente |
+| Apaseo el Grande | El Jocoqui, El Nacimiento, El Vicario, San Pedro Tenango el Nuevo, Villa de Apaseo |
+| Celaya | Molina, Moralitos, Plancarte, Plancarte Segregación San Miguel Octopan, Roque, San Isidro de Elguera, San Miguel Octopan y anexos, Tenería del Santuario, Yustis |
+| Juventino Rosas | Las Palomas, Rancho Viejo, San Antonio de las Maravillas, San Antonio de los Morales |
+| Villagrán | Colonia 18 de Marzo, El Caracol, Mexicanos, Sarabia |
+| Salamanca | Cerro Gordo, San Isidro Cerro Gordo, San Rafael Cerro Gordo, Valtierrilla |
+
+Plancarte y Tenería del Santuario coinciden con las comunidades que la prensa reporta en conflicto en Celaya.
+
+**Totales del corredor:** 56 cruzan, 41 probable, 39 a menos de 500 m, 478 sin cruce.
+
+**Límites:** el ramal tiene unos 19 km sin línea, donde "sin cruce" no descarta nada; Tierra Nueva (S.L.P.) quedó sin datos; los conteos pueden estar incompletos por variantes de nombre de municipio; el datum de los oficios es un supuesto. El trazo exacto del ramal estaría en el estudio de impacto ambiental 13HI2016G0024, que no se ha podido abrir.
+
+## 5 septricies. Celaya, segunda pasada (reporte de agente, sin cotejar por mí; incompleto)
+Informe en `evidencia/municipios_gto/celaya_informe.md`.
+- [PRENSA, AM, 24-abr-2018] Vecinos de Plancarte rechazaban el ducto a menos de 100 m de una secundaria y un preescolar.
+- [PRENSA, 22-oct-2019] El director de Desarrollo Urbano dijo que el permiso municipal se entregó "hace dos meses" (hacia ago-2019), con distancia exigida de 50 m. El permiso no se localizó.
+- [PRENSA] Obra detenida desde el 18-oct-2019 por Plancarte, Tenería del Santuario, San Luis Rey y La Trinidad.
+- [PRENSA, solo extracto] Más de 90 días de plantón y demanda de la empresa contra líderes del movimiento, sin juzgado ni expediente.
+- [PRENSA, Correo, 18-ene-2021] El director de Desarrollo Económico, Gustavo Báez Vega, dio por resuelto el problema; 15 a 17 de 18.5 km construidos. No se sabe cómo se resolvió.
+- [OFICIAL] Actas 28/2019, 33/2019 y 46/2020: sin mención del ducto. Faltan las demás.
+- [OFICIAL] SENER (20-feb-2017): La Bajada de Chihuahuita, a unos 20 m del eje del ducto.
+- [SIN VERIFICAR] Amparo P-6841/2018 ante juez de Celaya, sin comunidad identificada.
+- Sin pago, donativo ni derecho cobrado que nombre a la empresa; cuentas públicas y auditoría estatal sin abrir.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

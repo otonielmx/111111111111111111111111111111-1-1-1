@@ -1,0 +1,615 @@
+﻿estado,municipio,nombre,tipo,clave_unica_ran,programa_certificacion,superficie_ha_calculada,cruza_ducto,tramo,metros_cruce_estimados,metros_pi_oficial,metros_recta_puntos_oficiales,metros_osm,distancia_min_m,precision_cruce,en_lista_corredor
+Guanajuato,Apaseo el Alto,APASEO EL ALTO,Ejido,1114109621774278,Procede,2309.1,no,,0,0,0,0,1382,,True
+Guanajuato,Apaseo el Alto,BARAJAS Y SUS ANEXOS CORRAL DE PIEDRA Y EL ARBOL,Ejido,1114109621774297,Procede,923.0,no,,0,0,0,0,8986,,True
+Guanajuato,Apaseo el Alto,CERRO PRIETO,Ejido,1114109621774352,Procede,267.7,no,,0,0,0,0,11950,,True
+Guanajuato,Apaseo el Alto,COL.EMILIANO ZAPATA,Ejido,1114109621774391,Procede,191.6,no,,0,0,0,0,1846,,True
+Guanajuato,Apaseo el Alto,EL ESPEJO,Ejido,1114109621774446,Procede,175.7,no,,0,0,0,0,6682,,True
+Guanajuato,Apaseo el Alto,EL REJALGAR,Ejido,1114109621774775,Procede,621.7,no,,0,0,0,0,6162,,True
+Guanajuato,Apaseo el Alto,EL SABINO,Ejido,1114109621774465,Procede,1108.9,probable,ramal Salamanca,281,0,281,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Alto,ESTANCIA DE ESPEJO,Ejido,1114109621774502,Procede,673.7,probable,ramal Salamanca,185,0,185,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Alto,LA CUEVA,Ejido,1114109621774408,Procede,1251.9,no,,0,0,0,0,7203,,True
+Guanajuato,Apaseo el Alto,LA CUEVITA,Ejido,1114109621774521,Procede,1011.9,no,,0,0,0,0,14227,,True
+Guanajuato,Apaseo el Alto,LA LUISIADA,Ejido,1114109621774559,Procede,405.6,no,,0,0,0,0,7323,,True
+Guanajuato,Apaseo el Alto,LA PRESITA,Ejido,1114109621774577,Procede,524.4,no,,0,0,0,0,3077,,True
+Guanajuato,Apaseo el Alto,LAS CANOAS,Ejido,1114109621774334,Procede,1187.8,no,,0,0,0,0,5149,,True
+Guanajuato,Apaseo el Alto,LOS GALVANES,Ejido,1114109621774615,Procede,145.2,no,,0,0,0,0,18098,,True
+Guanajuato,Apaseo el Alto,LUIS DONALDO COLOSIO,Ejido,1118022044923721,Procede,199.5,no,,0,0,0,0,4525,,True
+Guanajuato,Apaseo el Alto,MANDUJANO,Ejido,1114109621774633,Procede,362.7,no,,0,0,0,0,2910,,True
+Guanajuato,Apaseo el Alto,OJO DE AGUA,Ejido,1114109621774727,Procede,1414.2,no,,0,0,0,0,10182,,True
+Guanajuato,Apaseo el Alto,OJO DE AGUA DE ESPEJO,Ejido,1114109621774690,Procede,271.9,no,,0,0,0,0,1950,,True
+Guanajuato,Apaseo el Alto,PAREDONES,Ejido,1114109621774745,Procede,1034.5,no,,0,0,0,0,8820,,True
+Guanajuato,Apaseo el Alto,SAN ANTONIO CALICHAR,Ejido,1114109621774802,Procede,1184.2,probable,ramal Salamanca,3837,0,3837,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Alto,SAN BARTOLO ATEPEHUACAN,Ejido,1114109621774671,Procede,546.1,no,,0,0,0,0,4908,,True
+Guanajuato,Apaseo el Alto,SAN BARTOLOME AGUASCALIENTES,Ejido,1114109621774831,Procede,1395.1,probable,ramal Salamanca,3537,0,3537,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Alto,SAN ISIDRO DE GAMBOA,Ejido,1122079770592940,Procede,1232.6,no,,0,0,0,0,6282,,True
+Guanajuato,Apaseo el Alto,SAN ISIDRO DEL LLANITO,Ejido,1114109621774857,Procede,280.4,no,,0,0,0,0,3607,,True
+Guanajuato,Apaseo el Alto,SAN JUAN DEL LLANITO,Ejido,1114109621774886,Procede,700.0,no,,0,0,0,0,1033,,True
+Guanajuato,Apaseo el Alto,SAN NICOLAS Y SU ANEXO SAN VICENTE,Ejido,1114109621774924,Procede,554.8,probable,ramal Salamanca,487,0,487,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Grande,AMECHE,Ejido,1114109621775054,Procede,729.1,a menos de 500 m,ramal Salamanca,0,0,0,0,289,,True
+Guanajuato,Apaseo el Grande,CALERAS DE AMECHE,Ejido,1114109621775148,Procede,758.6,no,,0,0,0,0,3389,,True
+Guanajuato,Apaseo el Grande,COACHITI,Ejido,1114109621775166,Procede,1031.6,no,,0,0,0,0,3363,,True
+Guanajuato,Apaseo el Grande,CONGREGACION DE TENANGO EL NUEVO,Ejido,1114109621775203,Procede,414.6,no,,0,0,0,0,1750,,True
+Guanajuato,Apaseo el Grande,EL CASTILLO,Ejido,1114109621775222,Procede,357.9,no,,0,0,0,0,8305,,True
+Guanajuato,Apaseo el Grande,EL JOCOQUI,Ejido,1114109621775446,Procede,1441.6,probable,ramal Salamanca,850,0,850,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Grande,EL NACIMIENTO,Ejido,1114109621775259,Procede,308.2,probable,ramal Salamanca,1496,0,1496,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Grande,EL PE�ON,Ejido,1114109621775277,Procede,468.6,no,,0,0,0,0,4735,,True
+Guanajuato,Apaseo el Grande,EL TESORO,Ejido,1114109621775315,Procede,204.3,no,,0,0,0,0,2852,,True
+Guanajuato,Apaseo el Grande,EL TUNAL,Ejido,1114109621775333,Procede,377.0,no,,0,0,0,0,1431,,True
+Guanajuato,Apaseo el Grande,EL VICARIO,Ejido,1114109621775371,Procede,990.0,probable,ramal Salamanca,168,0,168,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Grande,EMILIANO ZAPATA,Ejido,11005E2406046330,Fanar,437.0,no,,0,0,0,0,14621,,True
+Guanajuato,Apaseo el Grande,GUADALUPE DEL MONTE,Ejido,1114109621775390,Procede,354.8,no,,0,0,0,0,539,,True
+Guanajuato,Apaseo el Grande,IXTLA,Ejido,1114109621775427,Procede,1726.3,no,,0,0,0,0,10908,,True
+Guanajuato,Apaseo el Grande,LA NORITA,Ejido,1122079770616992,Procede,1171.3,no,,0,0,0,0,4372,,True
+Guanajuato,Apaseo el Grande,LA PALMA,Ejido,1114109621775501,Procede,635.8,no,,0,0,0,0,5360,,True
+Guanajuato,Apaseo el Grande,MAGDALENA DE LAS SALINAS,Ejido,1114109621775530,Procede,320.8,no,,0,0,0,0,1087,,True
+Guanajuato,Apaseo el Grande,MINITAS,Ejido,1114109621775547,Procede,217.1,no,,0,0,0,0,2360,,True
+Guanajuato,Apaseo el Grande,OBRAJUELO,Ejido,1114109621775594,Procede,480.5,no,,0,0,0,0,8454,,True
+Guanajuato,Apaseo el Grande,OJO DE AGUA,Ejido,1114109621775632,Procede,858.3,no,,0,0,0,0,7654,,True
+Guanajuato,Apaseo el Grande,OJO ZARCO,Ejido,1114109621775650,Procede,957.1,no,,0,0,0,0,7657,,True
+Guanajuato,Apaseo el Grande,PUNTA DE OBRAJUELO,Ejido,1114109621775688,Procede,571.1,no,,0,0,0,0,6761,,True
+Guanajuato,Apaseo el Grande,RANCHO NUEVO SEGREGACION DE SAN  MIGUEL OCTOPAN,Ejido,1114109621775706,Procede,954.2,no,,0,0,0,0,4622,,True
+Guanajuato,Apaseo el Grande,RANCHO VIEJO,Ejido,1114109621775744,FANAR,406.7,no,,0,0,0,0,8497,,True
+Guanajuato,Apaseo el Grande,SAN CRISTOBAL,Ejido,1114109621775762,Procede,656.7,a menos de 500 m,ramal Salamanca,0,0,0,0,223,,True
+Guanajuato,Apaseo el Grande,SAN JOSE DE VIBORILLAS,Ejido,1114109621775817,Procede,465.9,no,,0,0,0,0,2539,,True
+Guanajuato,Apaseo el Grande,SAN JOSE DEL AGUA AZUL,Ejido,1114109621775800,Procede,1637.7,no,,0,0,0,0,3695,,True
+Guanajuato,Apaseo el Grande,SAN PEDRO TENANGO EL NUEVO,Ejido,1114109621775856,Procede,802.2,probable,ramal Salamanca,1945,0,1945,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Apaseo el Grande,SAN PEDRO TENANGO EL VIEJO,Ejido,1114109621775874,Procede,1540.1,a menos de 500 m,ramal Salamanca,0,0,0,0,20,,True
+Guanajuato,Apaseo el Grande,SAN RAMON,Ejido,1114109621775911,Procede,167.9,no,,0,0,0,0,1233,,True
+Guanajuato,Apaseo el Grande,SANTA MARIA NATIVITAS,Ejido,1114109621775930,Procede,423.6,no,,0,0,0,0,2578,,True
+Guanajuato,Apaseo el Grande,SEGREGACION EL NACIMIENTO,Ejido,1122079770650605,Procede,150.2,a menos de 500 m,ramal Salamanca,0,0,0,0,380,,True
+Guanajuato,Apaseo el Grande,TIERRA BLANCA,Ejido,1114109621776024,FANAR,639.7,no,,0,0,0,0,12684,,True
+Guanajuato,Apaseo el Grande,TLALPAN,Ejido,1114109621776042,Procede,442.4,a menos de 500 m,ramal Salamanca,0,0,0,0,158,,True
+Guanajuato,Apaseo el Grande,VILLA DE APASEO,Ejido,1114109621775091,Procede,2361.5,probable,ramal Salamanca,982,0,982,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,CAMARGO,Ejido,1114109621776453,Procede,359.2,no,,0,0,0,0,1418,,True
+Guanajuato,Celaya,CIUDAD DE CELAYA,Ejido,1114109621776471,Procede,952.1,no,,0,0,0,0,6848,,True
+Guanajuato,Celaya,EL SAUZ,Ejido,1114109621776526,Procede,1368.3,no,,0,0,0,0,15480,,True
+Guanajuato,Celaya,ELGUERA,Ejido,1114109621776553,Procede,275.0,no,,0,0,0,0,1658,,True
+Guanajuato,Celaya,GASCA,Ejido,1114109621776572,FANAR,266.7,no,,0,0,0,0,3749,,True
+Guanajuato,Celaya,JAUREGUI,Ejido,1114109621776600,Procede,412.7,no,,0,0,0,0,870,,True
+Guanajuato,Celaya,LA CONCEPCION,Ejido,1114109621776619,Procede,247.9,no,,0,0,0,0,2758,,True
+Guanajuato,Celaya,LA LAJA,Ejido,1114109621776656,Procede,535.5,no,,0,0,0,0,6051,,True
+Guanajuato,Celaya,LOS GALVANES,Ejido,1114109621776674,Procede,3158.0,no,,0,0,0,0,5197,,True
+Guanajuato,Celaya,MENDOZA,Ejido,1114109621776712,Procede,100.0,no,,0,0,0,0,2111,,True
+Guanajuato,Celaya,MENDOZA (SEGREGACION SAN MIGUEL OCTOPAN),Ejido,1114109621776730,Procede,101.6,no,,0,0,0,0,1488,,True
+Guanajuato,Celaya,MOLINA,Ejido,1114109621776786,Procede,208.0,probable,ramal Salamanca,1294,0,1294,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,MORALITOS,Ejido,1114109621776823,Procede,317.3,probable,ramal Salamanca,654,0,654,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,MU�IZ,Ejido,1124079771979521,Procede,88.9,no,,0,0,0,0,1919,,True
+Guanajuato,Celaya,PLANCARTE,Ejido,1114109621776842,Procede,362.3,probable,ramal Salamanca,1462,0,1462,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,PLANCARTE SEGREGACION SAN MIGUEL OCTOPAN,Ejido,1114109621776880,Procede,241.0,probable,ramal Salamanca,1472,0,1472,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,PRESA BLANCA,Ejido,1114109621776898,Procede,378.1,no,,0,0,0,0,3685,,True
+Guanajuato,Celaya,PRIMERA FRACCION DE LA HACIENDA DE CRESPO,Ejido,1114109621776936,Procede,471.8,no,,0,0,0,0,8127,,True
+Guanajuato,Celaya,RINCON DE TAMAYO,Ejido,1114109621776954,Procede,2091.8,no,,0,0,0,0,7595,,True
+Guanajuato,Celaya,ROQUE,Ejido,1114109621776981,Procede,1187.9,probable,ramal Salamanca,2560,0,2560,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,ROQUE II,Ejido,1114109621777009,Procede,337.1,a menos de 500 m,ramal Salamanca,0,0,0,0,155,,True
+Guanajuato,Celaya,SAN ANTONIO ESPINOZA,Ejido,1114109621777047,Procede,336.4,no,,0,0,0,0,6591,,True
+Guanajuato,Celaya,SAN ANTONIO GALLARDO,Ejido,1114109621777065,Procede,350.6,no,,0,0,0,0,4839,,True
+Guanajuato,Celaya,SAN CAYETANO,Ejido,1114109621777103,Procede,232.6,a menos de 500 m,ramal Salamanca,0,0,0,0,346,,True
+Guanajuato,Celaya,SAN ELIAS,Ejido,1114109621777193,Procede,1195.4,no,,0,0,0,0,3340,,True
+Guanajuato,Celaya,SAN ISIDRO DE ELGUERA,Ejido,1114109621777212,Procede,241.6,probable,ramal Salamanca,674,0,674,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,SAN JOSE DE GUANAJUATO,Ejido,1114109621777249,Procede,448.5,a menos de 500 m,ramal Salamanca,0,0,0,0,258,,True
+Guanajuato,Celaya,SAN JUAN DE LA VEGA,Ejido,1114109621777268,Procede,2155.8,no,,0,0,0,0,1418,,True
+Guanajuato,Celaya,SAN LORENZO O SANTA ANA,Ejido,1114109621777305,Procede,503.3,no,,0,0,0,0,9180,,True
+Guanajuato,Celaya,SAN LUIS REY,Ejido,1114109621777323,Procede,185.7,no,,0,0,0,0,617,,True
+Guanajuato,Celaya,SAN MIGUEL OCTOPAN Y ANEXOS,Ejido,1114109621777361,Procede,1090.7,probable,ramal Salamanca,2565,0,2565,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,SAN NICOLAS DE PARRA,Ejido,1114109621777416,Procede,227.5,no,,0,0,0,0,7622,,True
+Guanajuato,Celaya,SAN NICOLAS ESQUIROS,Ejido,1114109621777379,Procede,1021.6,no,,0,0,0,0,4899,,True
+Guanajuato,Celaya,SANTA MARIA DEL REFUGIO,Ejido,1114109621777472,Procede,890.8,no,,0,0,0,0,8576,,True
+Guanajuato,Celaya,SANTA MARIA SEG. DE SAN MIGUEL OCTOPAN,Ejido,1114109621777491,Procede,281.9,no,,0,0,0,0,1422,,True
+Guanajuato,Celaya,SANTA RITA,Ejido,1114109621777529,Procede,598.9,a menos de 500 m,ramal Salamanca,0,0,0,0,94,,True
+Guanajuato,Celaya,SANTA TERESA,Ejido,1114109621777547,Procede,445.9,no,,0,0,0,0,1770,,True
+Guanajuato,Celaya,SILVA,Ejido,1114109621777585,Procede,194.5,no,,0,0,0,0,2014,,True
+Guanajuato,Celaya,TENERIA DEL SANTUARIO,Ejido,1114109621777603,Procede,1028.7,probable,ramal Salamanca,1098,0,1098,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Celaya,TROJES Y MAYORAZGO,Ejido,1114109621777641,Procede,401.6,no,,0,0,0,0,4394,,True
+Guanajuato,Celaya,YUSTIS,Ejido,1114109621777659,Procede,758.2,probable,ramal Salamanca,1349,0,1349,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Salamanca,BARRIO DE SAN PEDRO,Ejido,1114109621796671,Procede,155.5,no,,0,0,0,0,1045,,True
+Guanajuato,Salamanca,BARRIO DE SAN ROQUE,Ejido,1114109621796698,Procede,194.9,no,,0,0,0,0,5754,,True
+Guanajuato,Salamanca,BARRON,Ejido,1114109621796717,Procede,1405.8,no,,0,0,0,0,8470,,True
+Guanajuato,Salamanca,BUENAVISTA DE VALTIERRA,Ejido,1114109621796735,Procede,1303.2,no,,0,0,0,0,10812,,True
+Guanajuato,Salamanca,CALLEJONES,Ejido,1114109621796754,Procede,354.2,no,,0,0,0,0,6314,,True
+Guanajuato,Salamanca,CARDENAS,Ejido,1114109621796772,Procede,188.4,no,,0,0,0,0,4019,,True
+Guanajuato,Salamanca,CERRO BLANCO,Ejido,1114109621796799,Procede,373.5,no,,0,0,0,0,7846,,True
+Guanajuato,Salamanca,CERRO GORDO,Ejido,1114109621796816,Procede,1819.4,probable,ramal Salamanca,400,0,400,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Salamanca,EL ANCON,Ejido,1114109621796853,Procede,438.8,no,,0,0,0,0,6959,,True
+Guanajuato,Salamanca,EL CHIQUIADOR,Ejido,1114109621796871,Procede,492.3,no,,0,0,0,0,11100,,True
+Guanajuato,Salamanca,EL HUARICHO,Ejido,11027E2804060002,Procede,1471.6,no,,0,0,0,0,13982,,True
+Guanajuato,Salamanca,EL NACIMIENTO,Ejido,1114109621796890,Procede,620.1,no,,0,0,0,0,6384,,True
+Guanajuato,Salamanca,FRANCISCO DE LA VEGA BRAHN,Ejido,11027E2806120005,FANAR,165.4,no,,0,0,0,0,8874,,True
+Guanajuato,Salamanca,GRANADOS,Ejido,1114109621796934,Procede,552.3,no,,0,0,0,0,10451,,True
+Guanajuato,Salamanca,HACIENDA DE LA MANGA,Ejido,1114109621796953,Procede,95.2,no,,0,0,0,0,3001,,True
+Guanajuato,Salamanca,HACIENDA DE MENDOZA,Ejido,1114109621796972,Procede,1071.3,no,,0,0,0,0,10775,,True
+Guanajuato,Salamanca,LA CAL,Ejido,1114109621796991,Procede,408.2,no,,0,0,0,0,1437,,True
+Guanajuato,Salamanca,LA CAPILLA,Ejido,1114109621797018,Procede,592.3,no,,0,0,0,0,9231,,True
+Guanajuato,Salamanca,LA HACIENDITA,Ejido,1114109621797036,Procede,439.0,no,,0,0,0,0,11434,,True
+Guanajuato,Salamanca,LA PALMA,Ejido,1114109621797274,Procede,620.7,no,,0,0,0,0,7324,,True
+Guanajuato,Salamanca,LA TINAJA,Ejido,1114109621797054,Procede,184.5,no,,0,0,0,0,8204,,True
+Guanajuato,Salamanca,LABOR DE VALTIERRA,Ejido,1114109621797072,Procede,928.5,no,,0,0,0,0,12808,,True
+Guanajuato,Salamanca,LAS ADJUNTAS,Ejido,1114109621797090,Procede,81.7,no,,0,0,0,0,2684,,True
+Guanajuato,Salamanca,LAS LIEBRES,Ejido,1114109621797556,Procede,572.2,no,,0,0,0,0,6316,,True
+Guanajuato,Salamanca,LOMA DE FLORES,Ejido,1114109621797118,Procede,680.1,no,,0,0,0,0,12573,,True
+Guanajuato,Salamanca,LOMA PELADA,Ejido,1114109621796835,Procede,913.2,no,,0,0,0,0,10676,,True
+Guanajuato,Salamanca,LOS AGUILARES,Ejido,1114109621797136,Procede,214.8,a menos de 500 m,ramal Salamanca,0,0,0,0,50,,True
+Guanajuato,Salamanca,LOS LOBOS,Ejido,1114109621797173,Procede,743.2,no,,0,0,0,0,8563,,True
+Guanajuato,Salamanca,LOS LOQUITOS (EL GALLO),Ejido,1114109621797191,Procede,463.6,no,,0,0,0,0,5209,,True
+Guanajuato,Salamanca,LOS RAZOS,Ejido,1114109621797208,Procede,978.6,no,,0,0,0,0,7143,,True
+Guanajuato,Salamanca,MENDOZA,Ejido,1114109621797237,Procede,595.1,no,,0,0,0,0,12040,,True
+Guanajuato,Salamanca,NUEVA LOMA DE FLORES,Ejido,1114109621797255,Procede,245.8,no,,0,0,0,0,14436,,True
+Guanajuato,Salamanca,NUEVO LOS HERNANDEZ,Ejido,11027E0903060002,Procede,571.8,no,,0,0,0,0,14546,,True
+Guanajuato,Salamanca,PALO BLANCO,Ejido,1114109621797292,Procede,431.9,no,,0,0,0,0,4802,,True
+Guanajuato,Salamanca,PERICO DE VAZQUEZ,Ejido,1114109621797310,Procede,244.6,no,,0,0,0,0,8619,,True
+Guanajuato,Salamanca,RANCHO DE TERREROS O EL TERRERO,Ejido,1114109621796917,Procede,146.0,no,,0,0,0,0,10801,,True
+Guanajuato,Salamanca,SAN BERNARDO,Ejido,1114109621797337,Procede,270.2,no,,0,0,0,0,10673,,True
+Guanajuato,Salamanca,SAN ISIDRO CERRO GORDO,Ejido,1114109621797355,Procede,985.5,probable,ramal Salamanca,368,0,368,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Salamanca,SAN JOSE DE MARA�ON,Ejido,1114109621797373,Procede,217.7,no,,0,0,0,0,14184,,True
+Guanajuato,Salamanca,SAN JOSE DE MENDOZA,Ejido,1114109621797391,Procede,352.6,no,,0,0,0,0,11209,,True
+Guanajuato,Salamanca,SAN JOSE TEMASCATIO,Ejido,1114109621797410,FANAR,401.5,no,,0,0,0,0,15983,,True
+Guanajuato,Salamanca,SAN JOSE TEMASCATIO UNO,Ejido,11027E1708180002,FANAR,96.7,no,,0,0,0,0,15909,,True
+Guanajuato,Salamanca,SAN JOSE ULAPA,Ejido,1114109621797428,Procede,201.0,no,,0,0,0,0,4697,,True
+Guanajuato,Salamanca,SAN JUAN DE RAZOS,Ejido,1114109621797455,Procede,385.5,no,,0,0,0,0,4654,,True
+Guanajuato,Salamanca,SAN JUAN TEMASCATIO,Ejido,1114109621797472,Procede,936.4,no,,0,0,0,0,14306,,True
+Guanajuato,Salamanca,SAN RAFAEL CERRO GORDO,Ejido,1114109621797493,Procede,573.8,probable,ramal Salamanca,1765,0,1765,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Salamanca,SAN RAFAEL URUETARO,Ejido,1114109621797511,Procede,112.1,no,,0,0,0,0,6403,,True
+Guanajuato,Salamanca,SANTA MARIA NATIVITAS,Ejido,1118022048325461,Procede,272.1,no,,0,0,0,0,8822,,True
+Guanajuato,Salamanca,SANTA MARIA NATIVITAS EL ANCON,Ejido,1118022048008299,Procede,337.2,no,,0,0,0,0,7643,,True
+Guanajuato,Salamanca,SANTO DOMINGO,Ejido,1122079769780871,FANAR,141.2,no,,0,0,0,0,9372,,True
+Guanajuato,Salamanca,SAUZ DE CRUCES,Ejido,1122079769744397,FANAR,302.7,no,,0,0,0,0,9047,,True
+Guanajuato,Salamanca,SOTELO,Ejido,1114109621797529,Procede,597.9,no,,0,0,0,0,11537,,True
+Guanajuato,Salamanca,VALTIERRA,Ejido,1114109621797574,Procede,1268.3,no,,0,0,0,0,13778,,True
+Guanajuato,Salamanca,VALTIERRA,Comunidad,1114109621796653,Procede,62.9,no,,0,0,0,0,11393,,True
+Guanajuato,Salamanca,VALTIERRILLA,Ejido,1114109621797591,Procede,279.2,probable,ramal Salamanca,702,0,702,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,San Diego de la Unión,COLECTIVO LA GRANJA,Ejido,11029E2406046241,FANAR,776.2,no,,0,0,0,0,4819,,True
+Guanajuato,San Diego de la Unión,DESMONTES,Ejido,1114109621799028,Procede,1027.9,no,,0,0,0,0,19347,,True
+Guanajuato,San Diego de la Unión,EL BARRENO,Ejido,1114109621799045,Procede,690.4,no,,0,0,0,0,17684,,True
+Guanajuato,San Diego de la Unión,EL CARABINO,Ejido,1122079769100097,Procede,178.5,no,,0,0,0,0,9341,,True
+Guanajuato,San Diego de la Unión,EL CATALAN,Ejido,1114109621799073,Procede,478.5,no,,0,0,0,0,12396,,True
+Guanajuato,San Diego de la Unión,EL COLORADO,Ejido,1114109621799091,Procede,927.0,no,,0,0,0,0,7822,,True
+Guanajuato,San Diego de la Unión,EL MEZQUITAL,Ejido,1114109621799110,Procede,609.1,no,,0,0,0,0,7163,,True
+Guanajuato,San Diego de la Unión,EL REDONDO Y ROSALITO,Ejido,1114109621799128,Procede,1030.3,no,,0,0,0,0,13251,,True
+Guanajuato,San Diego de la Unión,EL VENADITO Y EL VARAL,Ejido,1114109621799146,Procede,629.7,no,,0,0,0,0,11693,,True
+Guanajuato,San Diego de la Unión,HACIENDA DE JESUS,Ejido,1114109621799173,Procede,685.8,no,,0,0,0,0,14491,,True
+Guanajuato,San Diego de la Unión,HACIENDA DE MONJAS Y ANEXOS,Ejido,1114109621799191,Procede,5738.2,no,,0,0,0,0,29396,,True
+Guanajuato,San Diego de la Unión,LA GRANJA Y LA CABA�A DEL REY,Ejido,1122079769053449,Procede,545.7,no,,0,0,0,0,5317,,True
+Guanajuato,San Diego de la Unión,LA SAUCEDA,Ejido,1114109621799227,Procede,1616.6,no,,0,0,0,0,1874,,True
+Guanajuato,San Diego de la Unión,LAS CABRAS,Ejido,1114109621799009,FANAR,2515.3,no,,0,0,0,0,23475,,True
+Guanajuato,San Diego de la Unión,LIBERACION,Ejido,1114109621799246,Procede,1192.1,no,,0,0,0,0,13873,,True
+Guanajuato,San Diego de la Unión,LOS RODRIGUEZ,Ejido,1114109621799265,Procede,586.2,no,,0,0,0,0,13087,,True
+Guanajuato,San Diego de la Unión,N.C.P.E. CANDIDO NAVARRO,Ejido,1114109621799283,Procede,104.2,no,,0,0,0,0,4556,,True
+Guanajuato,San Diego de la Unión,NORIA DE ALDAY,Ejido,1114109621799301,Procede,715.1,no,,0,0,0,0,11395,,True
+Guanajuato,San Diego de la Unión,OJUELOS,Ejido,1114109621799320,Procede,1184.7,no,,0,0,0,0,16468,,True
+Guanajuato,San Diego de la Unión,POZO ADEMADO,Ejido,1114109621799347,Procede,636.6,no,,0,0,0,0,16483,,True
+Guanajuato,San Diego de la Unión,POZO ADEMADO UNO,Ejido,1114109621799364,Procede,107.6,no,,0,0,0,0,19953,,True
+Guanajuato,San Diego de la Unión,PRESA DE SAN ROQUE,Ejido,1114109621799383,Procede,941.6,no,,0,0,0,0,9572,,True
+Guanajuato,San Diego de la Unión,PRESITA Y PROVIDENCIA,Ejido,1114109621799209,Procede,822.6,no,,0,0,0,0,12596,,True
+Guanajuato,San Diego de la Unión,RANCHITO DE LOS HERNANDEZ,Ejido,1114109621799401,Procede,782.3,no,,0,0,0,0,7501,,True
+Guanajuato,San Diego de la Unión,RANCHO DE OVEJAS,Ejido,1114109621799419,Procede,770.6,no,,0,0,0,0,22168,,True
+Guanajuato,San Diego de la Unión,RANCHO DEL VINO,Ejido,1114109621799447,Procede,685.7,no,,0,0,0,0,13897,,True
+Guanajuato,San Diego de la Unión,REFORMA AGRARIA,Ejido,11029E0606110001,FANAR,412.4,no,,0,0,0,0,4823,,True
+Guanajuato,San Diego de la Unión,SAN ANTONIO,Ejido,1114109621799464,Procede,781.4,no,,0,0,0,0,21972,,True
+Guanajuato,San Diego de la Unión,SAN DIEGO DE LA UNION,Ejido,1114109621799481,Procede,5441.3,no,,0,0,0,0,9561,,True
+Guanajuato,San Diego de la Unión,SAN JUAN,Ejido,1114109621799501,Procede,7817.5,no,,0,0,0,0,11762,,True
+Guanajuato,San Diego de la Unión,SAN PEDRO,Ejido,1114109621799520,FANAR,2796.1,sí,troncal,8471,8471,0,8479,0,vértices PI oficiales,True
+Guanajuato,San Diego de la Unión,SAN RAFAEL Y SAN FRANCISCO,Ejido,1114109621799548,Procede,800.2,no,,0,0,0,0,13248,,True
+Guanajuato,San Diego de la Unión,SANTA ANITA,Ejido,1114109621799565,Procede,741.7,no,,0,0,0,0,15384,,True
+Guanajuato,San Diego de la Unión,TEPOZAN Y SALITRILLO,Ejido,1114109621799584,Procede,622.7,no,,0,0,0,0,11240,,True
+Guanajuato,San Diego de la Unión,VILLANUEVA,Ejido,1114109621799603,Procede,810.3,no,,0,0,0,0,15977,,True
+Guanajuato,San José Iturbide,ALVARO OBREGON,Ejido,1114109621801683,Procede,7754.5,sí,troncal,8597,0,5863,7387,0,coinciden OSM y puntos oficiales (aproximado),True
+Guanajuato,San José Iturbide,LA FRAGUA,Ejido,1114109621801710,Procede,1238.5,sí,troncal,2391,0,249,2231,0,coinciden OSM y puntos oficiales (aproximado),True
+Guanajuato,San José Iturbide,SAN DIEGO,Ejido,1114109621801728,Procede,1455.6,sí,troncal,1393,0,1986,1345,0,coinciden OSM y puntos oficiales (aproximado),True
+Guanajuato,San Luis de la Paz,COVADONGA,Ejido,1122079769168915,Procede,169.2,no,,0,0,0,0,7672,,True
+Guanajuato,San Luis de la Paz,EL CHUPADERO,Ejido,1122079769223322,Procede,3082.8,no,,0,0,0,0,2719,,True
+Guanajuato,San Luis de la Paz,EL VARAL,Ejido,1114109621801746,Procede,2395.7,no,,0,0,0,0,2062,,True
+Guanajuato,San Luis de la Paz,EL VERGEL O VERGEL DE GUADALUPE,Ejido,1122079769256873,Procede,3774.1,sí,troncal,4386,4114,419,4546,0,vértices PI oficiales,True
+Guanajuato,San Luis de la Paz,HACIENDA DE ORTEGA,Ejido,1114109621801783,Procede,5442.4,no,,0,0,0,0,8812,,True
+Guanajuato,San Luis de la Paz,JOFRE,Ejido,1114109621801801,Procede,2093.3,no,,0,0,0,0,4378,,True
+Guanajuato,San Luis de la Paz,LA CEBADA,Ejido,1131079860152589,FANAR,1117.6,no,,0,0,0,0,1064,,True
+Guanajuato,San Luis de la Paz,LA HUERTA,Ejido,1114109621800276,Procede,554.2,no,,0,0,0,0,3574,,True
+Guanajuato,San Luis de la Paz,LA SALITRERA DE GUADALUPE,Ejido,11033E1902090001,FANAR,1072.8,no,,0,0,0,0,10019,,True
+Guanajuato,San Luis de la Paz,MANZANARES,Ejido,1114109621801864,Procede,687.1,no,,0,0,0,0,14351,,True
+Guanajuato,San Luis de la Paz,MESA DE ESCALANTE,Ejido,1114109621801882,Procede,300.3,no,,0,0,0,0,10987,,True
+Guanajuato,San Luis de la Paz,MISION DE CHICHIMECAS,Ejido,1114109621801900,Procede,3671.6,no,,0,0,0,0,5602,,True
+Guanajuato,San Luis de la Paz,MISION DE CHICHIMECAS,Comunidad,11033C0203050002,Procede,544.9,no,,0,0,0,0,6131,,True
+Guanajuato,San Luis de la Paz,POZO HONDO,Ejido,1114109621801919,Procede,1814.0,sí,troncal,2554,0,0,2554,0,solo OSM (aproximado),True
+Guanajuato,San Luis de la Paz,POZOS,Ejido,1114109621801937,Procede,1470.5,sí,troncal,2091,0,140,1951,0,coinciden OSM y puntos oficiales (aproximado),True
+Guanajuato,San Luis de la Paz,SAN ISIDRO,Ejido,1114109621801955,Procede,2450.8,no,,0,0,0,0,6431,,True
+Guanajuato,San Luis de la Paz,SAN LUIS DE LA PAZ,Ejido,1114109621801982,Procede,813.3,sí,troncal,2993,0,0,2993,0,solo OSM (aproximado),True
+Guanajuato,San Luis de la Paz,SANTA ANA Y LOBOS,Ejido,1114109621802000,Procede,917.4,no,,0,0,0,0,2351,,True
+Guanajuato,San Luis de la Paz,SANTA ANA Y LOBOS CASCO DE LA HACIENDA,Ejido,1131079860303039,Procede,1057.3,no,,0,0,0,0,3168,,True
+Guanajuato,San Luis de la Paz,VERGEL DE BERNALEJO,Comunidad,11033C0202050001,Procede,4909.6,no,,0,0,0,0,23583,,True
+Guanajuato,Santa Cruz de Juventino Rosas,22 DE MAYO,Ejido,11035E0604090001,FANAR,573.0,no,,0,0,0,0,6062,,True
+Guanajuato,Santa Cruz de Juventino Rosas,CERRITO DE GASCA,Ejido,1114109621802203,Procede,654.2,no,,0,0,0,0,2337,,True
+Guanajuato,Santa Cruz de Juventino Rosas,EL CARMEN DE ARRIBA,Ejido,11035E2610050002,Procede,159.8,no,,0,0,0,0,11520,,True
+Guanajuato,Santa Cruz de Juventino Rosas,EL JARALILLO,Ejido,1114109621802221,Procede,1122.4,no,,0,0,0,0,10156,,True
+Guanajuato,Santa Cruz de Juventino Rosas,EL NARANJILLO,Ejido,1114109621802240,Procede,2948.2,no,,0,0,0,0,13286,,True
+Guanajuato,Santa Cruz de Juventino Rosas,EL ROSILLO,Ejido,1114109621802258,Procede,725.7,no,,0,0,0,0,5390,,True
+Guanajuato,Santa Cruz de Juventino Rosas,FRANCO,Ejido,1114109621802277,Procede,447.6,no,,0,0,0,0,1438,,True
+Guanajuato,Santa Cruz de Juventino Rosas,INSURGENTE PIPILA,Ejido,1118039871461213,Procede,665.7,no,,0,0,0,0,8005,,True
+Guanajuato,Santa Cruz de Juventino Rosas,JUVENTINO ROSAS,Ejido,1114109621802303,Procede,5521.1,no,,0,0,0,0,3237,,True
+Guanajuato,Santa Cruz de Juventino Rosas,LA HUERTA,Ejido,11035E1205060007,Procede,701.1,no,,0,0,0,0,19055,,True
+Guanajuato,Santa Cruz de Juventino Rosas,LA PROVEEDORA,Ejido,1114109621802377,Procede,343.1,no,,0,0,0,0,1380,,True
+Guanajuato,Santa Cruz de Juventino Rosas,LAGUNA DE GUADALUPE,Ejido,1114109621802321,Procede,799.6,no,,0,0,0,0,17485,,True
+Guanajuato,Santa Cruz de Juventino Rosas,LAS PALOMAS,Ejido,1114109621802339,Procede,681.8,probable,ramal Salamanca,1264,0,1264,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Santa Cruz de Juventino Rosas,MANANTIALES,Ejido,1114109621802512,Procede,266.6,a menos de 500 m,ramal Salamanca,0,0,0,0,198,,True
+Guanajuato,Santa Cruz de Juventino Rosas,NUEVO EJIDO SAN JOSE DE LAS PILAS,Ejido,1105051944831538,Procede,199.3,no,,0,0,0,0,7066,,True
+Guanajuato,Santa Cruz de Juventino Rosas,RANCHO VIEJO,Ejido,1123079739926031,Procede,176.7,probable,ramal Salamanca,5,0,5,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Santa Cruz de Juventino Rosas,RINCON DE CENTENO,Ejido,1114109621802412,Procede,2500.9,no,,0,0,0,0,3370,,True
+Guanajuato,Santa Cruz de Juventino Rosas,SAN ANTONIO DE LAS MARAVILLAS,Ejido,1114109621802431,Procede,183.5,probable,ramal Salamanca,1773,0,1773,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Santa Cruz de Juventino Rosas,SAN ANTONIO DE LOS MORALES,Ejido,1114109621802449,Procede,770.8,probable,ramal Salamanca,753,0,753,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Santa Cruz de Juventino Rosas,SAN DIEGO DE LOS DOLORES,Ejido,1114109621802475,Procede,1568.2,no,,0,0,0,0,13071,,True
+Guanajuato,Santa Cruz de Juventino Rosas,SAN JOSE DE LAS PILAS,Ejido,1114109621802493,Procede,802.8,no,,0,0,0,0,6394,,True
+Guanajuato,Santa Cruz de Juventino Rosas,SAN JUAN DE LA CRUZ Y RINCON DE CENTENO,Ejido,1114109621802530,Procede,540.3,no,,0,0,0,0,3030,,True
+Guanajuato,Santa Cruz de Juventino Rosas,SAN NICOLAS - EMILIANO ZAPATA,Ejido,1114109621802548,Procede,760.1,no,,0,0,0,0,4268,,True
+Guanajuato,Santa Cruz de Juventino Rosas,SANTA MARIA DE GUADALUPE,Ejido,1106051934619536,Procede,281.2,no,,0,0,0,0,821,,True
+Guanajuato,Santa Cruz de Juventino Rosas,SANTIAGO CUENDA,Ejido,1114109621802575,Procede,1084.4,a menos de 500 m,ramal Salamanca,0,0,0,0,243,,True
+Guanajuato,Santa Cruz de Juventino Rosas,VALENCIA,Ejido,1114109621802594,Procede,458.2,no,,0,0,0,0,8208,,True
+Guanajuato,Santa Cruz de Juventino Rosas,VICTORINO ZARATE GUTIERREZ,Ejido,11035E0807130003,FANAR,140.9,no,,0,0,0,0,2816,,True
+Guanajuato,Villagrán,CERRITO DE YERBAS,Ejido,1114109621808579,Procede,538.9,no,,0,0,0,0,3850,,True
+Guanajuato,Villagrán,CHUCHITLAN,Ejido,1114109621808597,Procede,654.7,no,,0,0,0,0,2193,,True
+Guanajuato,Villagrán,COLONIA 18 DE MARZO,Ejido,1114109621808635,Procede,768.3,probable,ramal Salamanca,2388,0,2388,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Villagrán,EL CARACOL,Ejido,1114109621808653,Procede,477.7,probable,ramal Salamanca,2537,0,2537,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Villagrán,LA PERLA DE TOLENTINO,Ejido,11044E2406046106,Procede,198.9,no,,0,0,0,0,2174,,True
+Guanajuato,Villagrán,LA VENTA,Ejido,1114109621808690,Procede,392.7,no,,0,0,0,0,1158,,True
+Guanajuato,Villagrán,LOS ANGELES,Ejido,11044E0812040017,Procede,595.8,no,,0,0,0,0,1520,,True
+Guanajuato,Villagrán,MEXICANOS,Ejido,1114109621808709,Procede,1894.2,probable,ramal Salamanca,736,0,736,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Villagrán,SAN SALVADOR TORRECILLAS,Ejido,1114109621808736,Procede,797.7,a menos de 500 m,ramal Salamanca,0,0,0,0,138,,True
+Guanajuato,Villagrán,SANTA ROSA,Ejido,1114109621808764,Procede,645.2,no,,0,0,0,0,1779,,True
+Guanajuato,Villagrán,SARABIA,Ejido,1114109621808802,Procede,2714.6,probable,ramal Salamanca,1767,0,1767,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Guanajuato,Villagrán,VILLAGRAN,Ejido,1114109621808821,Procede,1999.9,no,,0,0,0,0,3413,,True
+Estado de México,Jilotepec,AGUA ESCONDIDA,Ejido,1514109621937527,Procede,136.7,no,,0,0,0,0,15018,,True
+Estado de México,Jilotepec,ALDAMA,Ejido,1514109621937546,Procede,1568.5,no,,0,0,0,0,16594,,True
+Estado de México,Jilotepec,CANALEJAS,Ejido,1514109621937601,Procede,2363.7,no,,0,0,0,0,20139,,True
+Estado de México,Jilotepec,COSCOMATE DEL PROGRESO,Comunidad,15045C1812030010,FANAR,977.3,no,,0,0,0,0,17947,,True
+Estado de México,Jilotepec,DEXCANI EL ALTO,Ejido,1514109621937695,Procede,826.5,no,,0,0,0,0,23844,,True
+Estado de México,Jilotepec,DEXCANI EL BAJO,Ejido,1514109621937713,Procede,77.9,no,,0,0,0,0,9062,,True
+Estado de México,Jilotepec,DOLORES DEDENI,Ejido,1514109621937751,Procede,266.4,no,,0,0,0,0,13441,,True
+Estado de México,Jilotepec,DOXHICHO,Ejido,1514109621937770,Procede,797.8,no,,0,0,0,0,20943,,True
+Estado de México,Jilotepec,EL CAPULIN,Ejido,1514109621937807,Procede,546.0,no,,0,0,0,0,2985,,True
+Estado de México,Jilotepec,EL DURAZNO,Ejido,1514109621937825,Procede,493.0,no,,0,0,0,0,24263,,True
+Estado de México,Jilotepec,EL PROGRESO COSCOMATE,Ejido,1514109621937657,Procede,660.2,no,,0,0,0,0,18416,,True
+Estado de México,Jilotepec,EL ROSAL,Ejido,1514109621937853,Procede,1223.9,no,,0,0,0,0,7718,,True
+Estado de México,Jilotepec,JILOTEPEC,Ejido,1514109621937871,Procede,1179.3,no,,0,0,0,0,8997,,True
+Estado de México,Jilotepec,LA COMUNIDAD,Ejido,1514109621937899,Procede,453.4,no,,0,0,0,0,12573,,True
+Estado de México,Jilotepec,LAS MANZANAS,Ejido,1514109621937918,Procede,754.2,no,,0,0,0,0,23171,,True
+Estado de México,Jilotepec,MAGUAY,Ejido,1514109621937956,Procede,177.9,no,,0,0,0,0,13441,,True
+Estado de México,Jilotepec,MATAXHI Y SU BARRIO SAN IGNACIO,Ejido,1514109621937973,Procede,47.2,no,,0,0,0,0,12151,,True
+Estado de México,Jilotepec,RANCHERIA DE BUENAVISTA,Ejido,1514109621937583,Procede,840.7,no,,0,0,0,0,2852,,True
+Estado de México,Jilotepec,SAN JUAN BAUTISTA ATENQUI O  ACAZUCHITLAN,Ejido,1514109621938011,Procede,1375.6,sí,troncal,1748,1748,0,1767,0,vértices PI oficiales,True
+Estado de México,Jilotepec,SAN LORENZO NENAMICOYAN,Ejido,1514109621938030,Procede,1175.5,no,,0,0,0,0,1620,,True
+Estado de México,Jilotepec,SAN LORENZO OCTEYUCO,Ejido,1514109621938068,Procede,1224.2,no,,0,0,0,0,20664,,True
+Estado de México,Jilotepec,SAN MARTIN TUCHICUITLAPILCO,Ejido,1514109621938086,Procede,1491.4,no,,0,0,0,0,13467,,True
+Estado de México,Jilotepec,SAN MIGUEL DE LA VICTORIA Y SU RANCHERIA ANEXO DE PALO ALTO,Ejido,1514109621938124,Procede,1554.1,no,,0,0,0,0,6751,,True
+Estado de México,Jilotepec,SAN PABLO HUANTEPEC,Ejido,1514109621938142,Procede,1046.3,no,,0,0,0,0,9745,,True
+Estado de México,Jilotepec,SAN SEBASTIAN DE JUAREZ,Ejido,1514109621938181,Procede,3008.3,sí,troncal,4916,4086,0,1532,0,vértices PI oficiales,True
+Estado de México,Jilotepec,SANTA CRUZ DEXCANI EL ALTO,Comunidad,1514109621937490,Procede,1470.3,no,,0,0,0,0,14711,,True
+Estado de México,Jilotepec,SANTA MARIA MAGDALENA CALPULALPAN,Ejido,1514109621938198,Procede,2943.8,no,,0,0,0,0,10978,,True
+Estado de México,Jilotepec,SANTIAGO OXTHOC,Ejido,1514109621938240,Procede,1552.3,sí,troncal,3609,3609,0,0,0,vértices PI oficiales,True
+Estado de México,Jilotepec,TECOLAPA,Ejido,1514109621938277,Procede,151.1,no,,0,0,0,0,6941,,True
+Estado de México,Jilotepec,XHIMOJAY,Ejido,1514109621938296,Procede,1047.8,no,,0,0,0,0,24853,,True
+Estado de México,Jilotepec,XHISDA,Ejido,1514109621938334,Procede,55.7,no,,0,0,0,0,9749,,True
+Estado de México,Jilotepec,XHIXHATA Y HUERTAS,Ejido,1514109621938351,Procede,658.2,no,,0,0,0,0,9226,,True
+Hidalgo,Huichapan,BONDOJITO,Ejido,1314109621859587,Procede,1921.0,no,,0,0,0,0,17153,,True
+Hidalgo,Huichapan,BOYE,Ejido,1314109621859615,Procede,426.6,no,,0,0,0,0,18398,,True
+Hidalgo,Huichapan,COMODEJE,Ejido,1314109621859652,Procede,700.8,no,,0,0,0,0,21313,,True
+Hidalgo,Huichapan,DANDHO,Ejido,1314109621859671,Procede,1781.7,no,,0,0,0,0,12775,,True
+Hidalgo,Huichapan,DANTZIBOJAY,Ejido,1314109621859708,Procede,1062.9,no,,0,0,0,0,22676,,True
+Hidalgo,Huichapan,DONGOTEAY,Ejido,1314109621859726,Procede,801.8,no,,0,0,0,0,12137,,True
+Hidalgo,Huichapan,DOTHI,Ejido,1314109621859764,Procede,505.0,no,,0,0,0,0,17358,,True
+Hidalgo,Huichapan,EL APARTADERO,Ejido,1314109621859782,Procede,475.5,no,,0,0,0,0,26748,,True
+Hidalgo,Huichapan,EL ASTILLERO,Ejido,1314109621859820,Procede,921.0,no,,0,0,0,0,12364,,True
+Hidalgo,Huichapan,EL CAJON,Ejido,1314109621859838,Procede,724.8,no,,0,0,0,0,16064,,True
+Hidalgo,Huichapan,EL CARMEN,Ejido,1314109621859875,Procede,1332.2,sí,troncal,550,550,0,552,0,vértices PI oficiales,True
+Hidalgo,Huichapan,EL PEDREGOSO,Ejido,1314109621860220,Procede,631.1,no,,0,0,0,0,8519,,True
+Hidalgo,Huichapan,EL TENDIDO,Ejido,1314109621859931,Procede,314.6,no,,0,0,0,0,26977,,True
+Hidalgo,Huichapan,HUICHAPAN,Ejido,1314109621859949,Procede,1234.5,no,,0,0,0,0,4720,,True
+Hidalgo,Huichapan,HUIXCAZDHA,Ejido,1314109621859987,Procede,482.9,no,,0,0,0,0,7345,,True
+Hidalgo,Huichapan,JONACAPA,Ejido,1314109621860005,Procede,1914.0,no,,0,0,0,0,23275,,True
+Hidalgo,Huichapan,LA CRUZ,Ejido,1314109621860043,Procede,815.2,no,,0,0,0,0,11269,,True
+Hidalgo,Huichapan,LA ESPERANZA (ANTES SAUCILLO),Ejido,1314109621860061,Procede,464.5,no,,0,0,0,0,8326,,True
+Hidalgo,Huichapan,LA SABINITA,Ejido,1314109621860099,Procede,2308.4,no,,0,0,0,0,11540,,True
+Hidalgo,Huichapan,LLANO LARGO,Ejido,1314109621860118,Procede,2439.9,a menos de 500 m,troncal,0,0,0,0,177,,True
+Hidalgo,Huichapan,MAMITHI,Ejido,1314109621860156,Procede,1283.1,no,,0,0,0,0,13943,,True
+Hidalgo,Huichapan,MANEY,Ejido,1314109621860174,Procede,585.3,no,,0,0,0,0,12979,,True
+Hidalgo,Huichapan,MAXTHA,Ejido,1314109621860202,Procede,942.1,no,,0,0,0,0,19915,,True
+Hidalgo,Huichapan,MINTHO,Ejido,1324039738977599,Procede,937.5,no,,0,0,0,0,17342,,True
+Hidalgo,Huichapan,SABINA GRANDE,Ejido,1314109621860249,Procede,618.7,no,,0,0,0,0,16206,,True
+Hidalgo,Huichapan,SAN JOSE ATLAN,Ejido,1314109621860267,Procede,1884.7,no,,0,0,0,0,5009,,True
+Hidalgo,Huichapan,TAGUI,Ejido,1314109621860305,Procede,172.8,no,,0,0,0,0,19564,,True
+Hidalgo,Huichapan,TAXQUI,Ejido,1314109621860323,Procede,348.3,no,,0,0,0,0,21096,,True
+Hidalgo,Huichapan,TLAXCALILLA,Ejido,1314109621860360,Procede,7169.8,no,,0,0,0,0,4491,,True
+Hidalgo,Huichapan,VITEJE,Ejido,1314109621860379,Procede,660.3,no,,0,0,0,0,10806,,True
+Hidalgo,Huichapan,XAJAY,Ejido,1314109621860416,Procede,904.1,no,,0,0,0,0,4277,,True
+Hidalgo,Huichapan,YONTHE,Ejido,1314109621860435,Procede,290.8,no,,0,0,0,0,19460,,True
+Hidalgo,Huichapan,ZAMORANO,Ejido,1314109621860472,Procede,186.3,no,,0,0,0,0,22384,,True
+Hidalgo,Huichapan,ZEQUETEJE,Ejido,1314109621860490,Procede,1250.3,no,,0,0,0,0,16212,,True
+Hidalgo,Huichapan,ZOTHE,Ejido,1314109621860528,Procede,1775.6,no,,0,0,0,0,10204,,True
+Hidalgo,Nopala de Villagrán,BATHA Y BARRIOS,Ejido,1314109621864701,Procede,1740.7,sí,troncal,4100,4100,0,4093,0,vértices PI oficiales,True
+Hidalgo,Nopala de Villagrán,CASAS VIEJAS,Ejido,13044E0302050001,Procede,569.4,no,,0,0,0,0,767,,True
+Hidalgo,Nopala de Villagrán,DA�U,Ejido,1314109621864729,Procede,1631.9,sí,troncal,1851,1851,0,1878,0,vértices PI oficiales,True
+Hidalgo,Nopala de Villagrán,EL JAGUEY,Ejido,1314109621864748,Procede,2164.5,no,,0,0,0,0,5332,,True
+Hidalgo,Nopala de Villagrán,EL MANGUI,Ejido,1314109621864785,Procede,236.7,no,,0,0,0,0,1001,,True
+Hidalgo,Nopala de Villagrán,LA PALMA,Ejido,1314109621864803,Procede,376.2,sí,troncal,720,720,0,753,0,vértices PI oficiales,True
+Hidalgo,Nopala de Villagrán,NOPALA DE VILLAGRAN,Ejido,1314109621864841,Procede,2902.1,a menos de 500 m,troncal,0,0,0,0,190,,True
+Hidalgo,Nopala de Villagrán,SAN LORENZO EL CHICO,Ejido,1314109621864859,Procede,508.1,a menos de 500 m,troncal,0,0,0,0,184,,True
+Hidalgo,Nopala de Villagrán,SAN SEBASTIAN TENOXTITLAN,Ejido,1314109621864896,Procede,2792.3,no,,0,0,0,0,590,,True
+Hidalgo,Tula de Allende,BOMINTZHA,Ejido,1314109621877182,Procede,1472.9,no,,0,0,0,0,2832,,True
+Hidalgo,Tula de Allende,EL LLANO,Ejido,1314109621877219,Procede,519.5,probable,troncal,2304,0,2304,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Hidalgo,Tula de Allende,HUERTO NANTZA,Ejido,1314109621877266,Procede,945.8,a menos de 500 m,troncal,0,0,0,0,30,,True
+Hidalgo,Tula de Allende,IGNACIO ZARAGOZA,Ejido,1314109621877237,Procede,647.2,a menos de 500 m,troncal,0,0,0,0,493,,True
+Hidalgo,Tula de Allende,MICHIMALOYA,Ejido,1314109621877283,Procede,2058.5,sí,troncal,4298,0,3098,1445,0,coinciden OSM y puntos oficiales (aproximado),True
+Hidalgo,Tula de Allende,PUEBLO NUEVO DE JASSO,Ejido,1314109621877312,Procede,552.6,no,,0,0,0,0,9041,,True
+Hidalgo,Tula de Allende,SAN ANDRES,Ejido,1314109621877330,Procede,554.1,no,,0,0,0,0,1409,,True
+Hidalgo,Tula de Allende,SAN ANTONIO TULA,Ejido,1314109621877368,Procede,124.8,a menos de 500 m,troncal,0,0,0,0,176,,True
+Hidalgo,Tula de Allende,SAN FRANCISCO BOJAY,Ejido,1314109621877385,Procede,678.5,probable,troncal,3669,0,3669,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Hidalgo,Tula de Allende,SAN LORENZO,Ejido,1314109621877424,Procede,422.0,no,,0,0,0,0,3156,,True
+Hidalgo,Tula de Allende,SAN LUCAS TEACALCO,Ejido,1314109621877441,Procede,390.5,no,,0,0,0,0,9961,,True
+Hidalgo,Tula de Allende,SAN MIGUEL DE LAS PIEDRAS,Ejido,1314109621877497,Procede,64.3,no,,0,0,0,0,732,,True
+Hidalgo,Tula de Allende,SAN MIGUEL DE LAS PIEDRAS II,Ejido,1317051934805014,Procede,1341.5,sí,troncal,3302,2766,206,2737,0,vértices PI oficiales,True
+Hidalgo,Tula de Allende,SAN MIGUEL VINDHO,Ejido,1314109621877534,Procede,746.1,no,,0,0,0,0,7931,,True
+Hidalgo,Tula de Allende,SAN PEDRITO ALPUYECA,Ejido,1314109621877553,PROCEDE,347.1,no,,0,0,0,0,1463,,True
+Hidalgo,Tula de Allende,SANTA ANA AHUEHUEPAN,Ejido,1314109621877591,FANAR,1741.2,a menos de 500 m,troncal,0,0,0,0,373,,True
+Hidalgo,Tula de Allende,SANTA MARIA ILUCAN,Ejido,1314109621877609,Procede,1015.8,no,,0,0,0,0,8017,,True
+Hidalgo,Tula de Allende,SANTA MARIA MACUA,Comunidad,1314109621877125,FANAR,975.3,a menos de 500 m,troncal,0,0,0,0,334,,True
+Hidalgo,Tula de Allende,SANTA MARIA MACUA,Ejido,1314109621877647,FANAR,3051.1,sí,troncal,5745,5268,0,4835,0,vértices PI oficiales,True
+Hidalgo,Tula de Allende,SANTA MARIA MICHIMALTONGO,Ejido,1314109621877665,Procede,112.4,no,,0,0,0,0,4983,,True
+Hidalgo,Tula de Allende,SANTA MARIA MICHIMALTONGO II,Ejido,1317051936252652,Procede,243.0,sí,troncal,194,0,0,194,0,solo OSM (aproximado),True
+Hidalgo,Tula de Allende,TULA DE ALLENDE,Ejido,1314109621877702,Procede,2575.1,probable,troncal,3571,0,3571,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Hidalgo,Tula de Allende,XIJAY,Ejido,1314109621877721,Procede,183.1,no,,0,0,0,0,4815,,True
+Hidalgo,Tula de Allende,XITEJE,Ejido,1314109621877758,Procede,259.4,no,,0,0,0,0,562,,True
+Hidalgo,Tula de Allende,XITEJE DE ZAPATA,Ejido,1317051936860525,Procede,466.4,a menos de 500 m,troncal,0,0,0,0,51,,True
+Hidalgo,Tula de Allende,XOCHITLAN,Ejido,1314109621877776,Procede,1409.6,no,,0,0,0,0,1434,,True
+Querétaro,Colón,AJUCHITLAN Y EL ROSARIO,Ejido,2214109622146555,Procede,2958.3,no,,0,0,0,0,20070,,True
+Querétaro,Colón,BLANCO SEGUNDO,Ejido,2214109622146667,Procede,364.8,no,,0,0,0,0,10513,,True
+Querétaro,Colón,EL BLANCO,Ejido,2214109622146629,Procede,2077.7,no,,0,0,0,0,10321,,True
+Querétaro,Colón,EL CARRIZAL,Ejido,2214109622146685,Procede,2129.8,no,,0,0,0,0,26589,,True
+Querétaro,Colón,EL COYOTE,Ejido,2214109622146722,Procede,3065.6,no,,0,0,0,0,12521,,True
+Querétaro,Colón,EL ESTANCO,Ejido,2214109622146741,Procede,202.7,no,,0,0,0,0,9610,,True
+Querétaro,Colón,EL GALLO,Ejido,2214109622146778,Procede,895.2,no,,0,0,0,0,17738,,True
+Querétaro,Colón,EL LINDERO,Ejido,2214109622146797,Procede,2210.0,no,,0,0,0,0,24961,,True
+Querétaro,Colón,EL POLEO,Ejido,2214109622146835,Procede,1108.9,no,,0,0,0,0,27993,,True
+Querétaro,Colón,EL POTRERO,Ejido,2214109622147283,Procede,692.2,no,,0,0,0,0,24402,,True
+Querétaro,Colón,EL ZAMORANO,Ejido,2214109622147636,Procede,4066.0,no,,0,0,0,0,16874,,True
+Querétaro,Colón,FUENTEÑO,Ejido,2221022045459819,Procede,3110.5,no,,0,0,0,0,23451,,True
+Querétaro,Colón,GALERAS,Ejido,2214109622146891,Procede,1719.9,no,,0,0,0,0,6173,,True
+Querétaro,Colón,LA CARBONERA,Ejido,2214109622146909,Procede,619.7,no,,0,0,0,0,14957,,True
+Querétaro,Colón,LA ESPERANZA,Ejido,2214109622146946,Procede,3452.3,no,,0,0,0,0,10709,,True
+Querétaro,Colón,LA ZORRA,Ejido,2214109622146965,Procede,1085.1,no,,0,0,0,0,13770,,True
+Querétaro,Colón,LOS ALAMOS,Ejido,2214109622147003,Procede,1087.2,no,,0,0,0,0,16750,,True
+Querétaro,Colón,LOS BENITOS,Ejido,2214109622147021,Procede,49.8,no,,0,0,0,0,29634,,True
+Querétaro,Colón,LOS QUIOTES,Ejido,2214109622147049,Procede,857.1,no,,0,0,0,0,20574,,True
+Querétaro,Colón,LOS TRIGOS,Ejido,2214109622147067,Procede,2653.6,no,,0,0,0,0,15192,,True
+Querétaro,Colón,NORIA DE CUBOS,Ejido,2214109622147095,Procede,860.6,no,,0,0,0,0,9866,,True
+Querétaro,Colón,PALO SECO,Ejido,2214109622147114,Procede,379.5,no,,0,0,0,0,18278,,True
+Querétaro,Colón,PATRIA,Ejido,2214109622146574,Procede,3765.2,no,,0,0,0,0,18397,,True
+Querétaro,Colón,PEÑA BLANCA,Ejido,2214109622147152,Procede,888.1,no,,0,0,0,0,27503,,True
+Querétaro,Colón,PEÑA COLORADA,Ejido,2214109622147170,Procede,962.7,no,,0,0,0,0,12557,,True
+Querétaro,Colón,PEÑA COLORADA (A),Ejido,2214109622147208,Procede,351.4,no,,0,0,0,0,12180,,True
+Querétaro,Colón,PEÑUELA,Ejido,2214109622147227,Procede,2122.8,no,,0,0,0,0,7797,,True
+Querétaro,Colón,PIEDRAS NEGRAS,Ejido,2214109622147264,Procede,289.4,no,,0,0,0,0,22229,,True
+Querétaro,Colón,PUERTA DE ENMEDIO,Ejido,2214109622147320,Procede,1190.5,no,,0,0,0,0,15055,,True
+Querétaro,Colón,PUERTA DEL MEZOTE,Ejido,2214109622147338,Procede,1354.9,no,,0,0,0,0,11383,,True
+Querétaro,Colón,PURISIMA DE CUBOS,Ejido,2214109622147376,Procede,521.8,no,,0,0,0,0,8276,,True
+Querétaro,Colón,SAN FRANCISCO,Ejido,2214109622147432,Procede,231.5,no,,0,0,0,0,7590,,True
+Querétaro,Colón,SAN ILDEFONSO,Ejido,2214109622147450,Procede,507.5,no,,0,0,0,0,2345,,True
+Querétaro,Colón,SAN MARTIN,Ejido,2214109622147488,Procede,918.0,no,,0,0,0,0,28144,,True
+Querétaro,Colón,SAN VICENTE EL ALTO,Ejido,2214109622147506,Procede,495.7,no,,0,0,0,0,4906,,True
+Querétaro,Colón,SANTA MARIA DE GUADALUPE,Ejido,2214109622147544,Procede,348.2,no,,0,0,0,0,24864,,True
+Querétaro,Colón,SANTA MARIA NATIVITAS,Ejido,2214109622147394,Procede,95.0,no,,0,0,0,0,6752,,True
+Querétaro,Colón,SANTA ROSA,Ejido,2214109622147562,Procede,1553.5,no,,0,0,0,0,19991,,True
+Querétaro,Colón,SORIANO Y LOS QUIOTES,Ejido,2214109622147590,Procede,713.3,no,,0,0,0,0,18704,,True
+Querétaro,Colón,VIBORILLAS,Ejido,2214109622147608,Procede,886.8,no,,0,0,0,0,3355,,True
+Querétaro,Colón,VILLA DE COLON,Ejido,2214109622146611,Procede,2925.3,no,,0,0,0,0,18728,,True
+Querétaro,Corregidora,BRAVO,Ejido,2214109622147748,Procede,173.2,no,,0,0,0,0,4721,,True
+Querétaro,Corregidora,CHARCO BLANCO,Ejido,2214109622147766,Procede,2064.1,no,,0,0,0,0,1045,,True
+Querétaro,Corregidora,EL JARAL,Ejido,2214109622147803,Procede,1351.6,no,,0,0,0,0,3948,,True
+Querétaro,Corregidora,EL PUEBLITO,Ejido,2214109622147822,Procede,947.7,no,,0,0,0,0,8335,,True
+Querétaro,Corregidora,EL ROMERAL,Ejido,2214109622147859,Procede,165.1,no,,0,0,0,0,6193,,True
+Querétaro,Corregidora,LA CUEVA,Ejido,2214109622147877,Procede,3275.3,probable,ramal Salamanca,1502,0,1502,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,Corregidora,LA NEGRETA,Ejido,2214109622147915,Procede,1026.4,no,,0,0,0,0,4716,,True
+Querétaro,Corregidora,LOMA DE SAN ISIDRO,Ejido,2214109622147971,Procede,406.4,no,,0,0,0,0,557,,True
+Querétaro,Corregidora,LOS ANGELES,Ejido,2214109622147989,Procede,1251.6,no,,0,0,0,0,3692,,True
+Querétaro,Corregidora,LOS OLVERA,Ejido,2214109622148027,Procede,703.5,no,,0,0,0,0,7549,,True
+Querétaro,Corregidora,LOURDES,Ejido,2214109622148046,Procede,1336.6,no,,0,0,0,0,1555,,True
+Querétaro,Corregidora,PITA,Ejido,2214109622148083,Procede,275.5,probable,ramal Salamanca,119,0,119,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,Corregidora,PUERTA DE SAN RAFAEL,Ejido,2214109622148101,Procede,560.9,a menos de 500 m,ramal Salamanca,0,0,0,0,222,,True
+Querétaro,Corregidora,PURISIMA DE SAN RAFAEL,Ejido,2214109622148129,Procede,403.0,a menos de 500 m,ramal Salamanca,0,0,0,0,329,,True
+Querétaro,Corregidora,SAN FRANCISCO,Ejido,2214109622148147,Procede,293.0,no,,0,0,0,0,4218,,True
+Querétaro,Corregidora,SAN ISIDRO,Ejido,2214109622148165,Procede,1075.1,no,,0,0,0,0,1346,,True
+Querétaro,Corregidora,SAN RAFAEL,Ejido,2214109622148183,Procede,447.1,probable,ramal Salamanca,869,0,869,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,El Marqués,15 DE MAYO,Ejido,22011E3005070001,Procede,53.6,no,,0,0,0,0,2499,,True
+Querétaro,El Marqués,AGUA AZUL,Ejido,2214109622149113,Procede,553.0,no,,0,0,0,0,1492,,True
+Querétaro,El Marqués,ALFAJAYUCAN,Ejido,2214109622149151,Procede,4851.4,no,,0,0,0,0,8567,,True
+Querétaro,El Marqués,AMASCALA,Ejido,2214109622149169,Procede,1846.7,no,,0,0,0,0,2153,,True
+Querétaro,El Marqués,AMAZCALA,Ejido,2214109622149207,Procede,1929.1,no,,0,0,0,0,4356,,True
+Querétaro,El Marqués,ATONGO,Ejido,2214109622149226,Procede,1045.3,no,,0,0,0,0,7709,,True
+Querétaro,El Marqués,ATONGO B,Ejido,2214109622149264,Procede,1320.1,no,,0,0,0,0,8257,,True
+Querétaro,El Marqués,CALAMANDA,Ejido,2214109622149450,Procede,946.2,sí,troncal,1747,0,1321,505,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,El Marqués,CERRITO COLORADO,Ejido,2214109622149489,Procede,174.6,sí,troncal,1400,0,0,1400,0,solo OSM (aproximado),True
+Querétaro,El Marqués,CHICHIMEQUILLAS,Ejido,2214109622149507,Procede,1612.8,sí,troncal,3075,0,303,3075,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,El Marqués,CILERIO ESPARZA - LA LABORCILLA,Ejido,22011E0502090001,FANAR,1954.0,no,,0,0,0,0,6183,,True
+Querétaro,El Marqués,COYOTILLOS,Ejido,2214109622149535,Procede,474.5,a menos de 500 m,troncal,0,0,0,0,125,,True
+Querétaro,El Marqués,EL COLORADO,Ejido,2214109622149563,Procede,822.1,no,,0,0,0,0,1009,,True
+Querétaro,El Marqués,EL COYME,Ejido,2214109622149591,Procede,148.6,sí,troncal,556,0,0,556,0,solo OSM (aproximado),True
+Querétaro,El Marqués,EL LOBO,Ejido,2214109622149617,Procede,1821.6,no,,0,0,0,0,8026,,True
+Querétaro,El Marqués,EL PARAISO,Ejido,2214109622149646,Procede,371.8,sí,troncal,1796,0,0,1796,0,solo OSM (aproximado),True
+Querétaro,El Marqués,EMILIANO ZAPATA - LA LABORCILLA,Ejido,22011E0502090002,FANAR,698.5,no,,0,0,0,0,8656,,True
+Querétaro,El Marqués,GUADALUPE LA VENTA,Ejido,2214109622149684,Procede,637.8,no,,0,0,0,0,1738,,True
+Querétaro,El Marqués,JESUS MARIA,Ejido,2214109622149702,Procede,845.0,sí,troncal,3124,0,0,3124,0,solo OSM (aproximado),True
+Querétaro,El Marqués,"JOSEFA VERGARA, ANTES SALDARRIAGA",Ejido,2214109622140018,Procede,613.6,a menos de 500 m,troncal,0,0,0,0,25,,True
+Querétaro,El Marqués,"LA CAÑADA, HOY VILLA DEL MARQUES DEL AGUILA",Ejido,2214109622149739,Procede,2603.6,no,,0,0,0,0,3072,,True
+Querétaro,El Marqués,LA LABORCILLA,Ejido,2214109622149758,Procede,32.5,no,,0,0,0,0,6205,,True
+Querétaro,El Marqués,LA LOMA,Ejido,2214109622149795,Procede,478.7,sí,troncal,823,0,0,823,0,solo OSM (aproximado),True
+Querétaro,El Marqués,LA MACHORRA,Ejido,2214109622149851,Procede,1236.9,no,,0,0,0,0,3848,,True
+Querétaro,El Marqués,LAS CRUCES,Ejido,22011E1705050004,Procede,783.4,sí,troncal,21,0,0,21,0,solo OSM (aproximado),True
+Querétaro,El Marqués,LOBILLOS,Ejido,22011E1209080001,FANAR,202.5,no,,0,0,0,0,6347,,True
+Querétaro,El Marqués,LOMA DE LA GRIEGA,Ejido,2214109622149814,Procede,554.5,a menos de 500 m,troncal,0,0,0,0,365,,True
+Querétaro,El Marqués,LOS PILARES,Ejido,22011E2311090002,FANAR,13.2,no,,0,0,0,0,13062,,True
+Querétaro,El Marqués,NAVAJAS,Ejido,2214109622149907,Procede,1525.5,no,,0,0,0,0,1140,,True
+Querétaro,El Marqués,PALO ALTO,Ejido,2214109622149925,Procede,1452.3,sí,troncal,4527,0,3223,3969,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,El Marqués,PRESA DE RAYAS,Ejido,2214109622149962,Procede,1454.6,no,,0,0,0,0,10567,,True
+Querétaro,El Marqués,RAYAS,Ejido,2214109622149981,Procede,705.1,no,,0,0,0,0,9740,,True
+Querétaro,El Marqués,SAN FRANCISCO LA GRIEGA,Ejido,2214109622150037,Procede,1606.7,a menos de 500 m,troncal,0,0,0,0,126,,True
+Querétaro,El Marqués,SAN RAFAEL,Ejido,2214109622150092,Procede,752.0,no,,0,0,0,0,5806,,True
+Querétaro,El Marqués,SAN RAFAEL DE LA PURISIMA,Ejido,2214109622150131,Procede,360.8,no,,0,0,0,0,7346,,True
+Querétaro,El Marqués,SAN VICENTE FERRER,Ejido,2214109622150149,Procede,1500.3,probable,troncal,415,0,2044,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,El Marqués,SANTA CRUZ,Ejido,2214109622150187,Procede,886.6,sí,troncal,4015,0,0,4015,0,solo OSM (aproximado),True
+Querétaro,El Marqués,SANTA CRUZ MONTE HERMOSO,Ejido,22011E1705050005,Procede,570.3,a menos de 500 m,troncal,0,0,0,0,5,,True
+Querétaro,El Marqués,SANTA MARIA BEGOÑA,Ejido,2214109622150206,Procede,1073.9,sí,troncal,2260,0,0,2260,0,solo OSM (aproximado),True
+Querétaro,El Marqués,SANTA MARIA DE LOS BAÑOS,Ejido,2214109622150243,FANAR,2012.8,no,,0,0,0,0,2113,,True
+Querétaro,El Marqués,TIERRA BLANCA,Ejido,2214109622150300,Procede,3045.3,sí,troncal,8140,0,5631,8140,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Huimilpan,APAPATARO,Ejido,2214109622148398,Procede,420.6,probable,ramal Salamanca,1158,0,1158,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,Huimilpan,CARRANZA,Ejido,2214109622148416,Procede,49.7,a menos de 500 m,ramal Salamanca,0,0,0,0,335,,True
+Querétaro,Huimilpan,EL CENTENARIO,Ejido,22008E1705050006,Procede,574.5,no,,0,0,0,0,3709,,True
+Querétaro,Huimilpan,EL GRANJENO,Ejido,2214109622148454,Procede,1366.5,a menos de 500 m,ramal Salamanca,0,0,0,0,125,,True
+Querétaro,Huimilpan,EL MILAGRO,Ejido,2214109622148471,Procede,368.8,a menos de 500 m,ramal Salamanca,0,0,0,0,345,,True
+Querétaro,Huimilpan,EMILIANO ZAPATA,Ejido,2214109622148528,Procede,44.2,no,,0,0,0,0,1262,,True
+Querétaro,Huimilpan,HUIMILPAN,Ejido,2214109622148565,Procede,3463.3,no,,0,0,0,0,7063,,True
+Querétaro,Huimilpan,LA NORIA Y LA GALERA,Ejido,2214109622148584,Procede,183.1,no,,0,0,0,0,704,,True
+Querétaro,Huimilpan,LA TINAJA,Ejido,2214109622148622,Procede,369.9,no,,0,0,0,0,1589,,True
+Querétaro,Huimilpan,LAGUNILLAS,Ejido,2214109622148640,Procede,1453.4,probable,ramal Salamanca,5327,0,5327,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,Huimilpan,LOS CUES,Ejido,2214109622148667,Procede,820.5,no,,0,0,0,0,827,,True
+Querétaro,Huimilpan,LOS MARTINEZ Y ANEXOS,Ejido,2214109622148695,Procede,4260.6,no,,0,0,0,0,3940,,True
+Querétaro,Huimilpan,SAN ANTONIO LA  GALERA,Ejido,2214109622148733,Procede,622.7,no,,0,0,0,0,1097,,True
+Querétaro,Huimilpan,SANTA TERESA,Ejido,2214109622148751,Procede,879.3,no,,0,0,0,0,1510,,True
+Querétaro,Huimilpan,VEGIL Y SUS ANEXOS LAS TAPONAS Y EL GRANJENO,Ejido,2214109622148779,Procede,1655.8,probable,ramal Salamanca,217,0,217,0,0,solo unión recta de puntos oficiales (muy aproximado; desviación mediana ~225 m y hasta >1 km frente a OSM/PI donde pudo compararse),True
+Querétaro,Pedro Escobedo,AHORCADO,Ejido,2214109622150439,Procede,1561.7,no,,0,0,0,0,2121,,True
+Querétaro,Pedro Escobedo,DOLORES DE AJUCHITLANCITO,Ejido,2214109622150374,Procede,1218.5,a menos de 500 m,ramal Salamanca,0,0,0,0,216,,True
+Querétaro,Pedro Escobedo,EL MUERTO-IGNACIO PEREZ,Ejido,2214109622150513,Procede,928.3,no,,0,0,0,0,5033,,True
+Querétaro,Pedro Escobedo,EL SAUZ,Ejido,2214109622150401,Procede,2096.5,sí,troncal,247,0,811,247,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Pedro Escobedo,ESCOLASTICAS,Ejido,2214109622150457,Procede,2431.2,no,,0,0,0,0,516,,True
+Querétaro,Pedro Escobedo,GUADALUPE SEPTIEN,Ejido,2214109622150495,Procede,541.4,no,,0,0,0,0,4780,,True
+Querétaro,Pedro Escobedo,LA D,Ejido,2214109622150550,Procede,2810.7,sí,troncal y ramal Salamanca,3431,0,3189,3357,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Pedro Escobedo,LA PALMA,Ejido,2214109622150606,Procede,1552.2,sí,troncal y ramal Salamanca,2103,0,907,2103,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Pedro Escobedo,LA VENTA DE AJUCHITLANCITO,Ejido,2214109622150624,Procede,1031.1,sí,troncal y ramal Salamanca,3503,0,2775,1525,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Pedro Escobedo,LIRA,Ejido,2214109622150569,Procede,2483.3,sí,troncal y ramal Salamanca,11234,0,4770,7024,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Pedro Escobedo,LOS ALVAREZ,Ejido,2214109622150662,Procede,305.9,no,,0,0,0,0,4014,,True
+Querétaro,Pedro Escobedo,NORIA NUEVA,Ejido,2214109622150680,Procede,582.0,no,,0,0,0,0,7150,,True
+Querétaro,Pedro Escobedo,PEDRO ESCOBEDO,Ejido,2214109622150718,Procede,764.9,no,,0,0,0,0,1666,,True
+Querétaro,Pedro Escobedo,QUINTANARES,Ejido,2214109622150736,Procede,319.8,no,,0,0,0,0,4807,,True
+Querétaro,Pedro Escobedo,SAN CIRILO,Ejido,2214109622150773,Procede,1214.1,no,,0,0,0,0,2524,,True
+Querétaro,Pedro Escobedo,SAN CLEMENTE,Ejido,2214109622150792,Procede,1129.7,no,,0,0,0,0,5124,,True
+Querétaro,Pedro Escobedo,SANFANDILA,Ejido,2214109622150829,Procede,1042.9,a menos de 500 m,troncal,0,0,0,0,118,,True
+Querétaro,Pedro Escobedo,SANTIAGO ATEPETLAC,Ejido,2214109622150847,Procede,261.4,no,,0,0,0,0,2302,,True
+Querétaro,Querétaro,BOLAÑOS,Ejido,2214109622151303,Procede,276.9,no,,0,0,0,0,7255,,True
+Querétaro,Querétaro,BUENAVISTA,Ejido,2214109622151331,Procede,4466.7,no,,0,0,0,0,4254,,True
+Querétaro,Querétaro,CASA BLANCA,Ejido,2214109622151368,Procede,544.4,no,,0,0,0,0,8838,,True
+Querétaro,Querétaro,CHARAPE DE LOS PELONES,Ejido,2219069746285414,Procede,385.2,no,,0,0,0,0,3141,,True
+Querétaro,Querétaro,CHARAPE Y LA JOYA,Ejido,2214109622151387,Procede,1400.4,no,,0,0,0,0,13319,,True
+Querétaro,Querétaro,EL GACHUPIN,Ejido,2214109622151424,Procede,584.2,no,,0,0,0,0,13324,,True
+Querétaro,Querétaro,EL NABO,Ejido,2214109622151442,Procede,1851.4,no,,0,0,0,0,9852,,True
+Querétaro,Querétaro,EL POZO,Ejido,2214109622151481,Procede,603.6,no,,0,0,0,0,3367,,True
+Querétaro,Querétaro,EL RETABLO,Ejido,2214109622151498,Procede,216.5,no,,0,0,0,0,8682,,True
+Querétaro,Querétaro,EL SALITRE,Ejido,2214109622151536,Procede,686.4,no,,0,0,0,0,6922,,True
+Querétaro,Querétaro,EL ZAPOTE,Ejido,2214109622151555,Procede,1268.1,no,,0,0,0,0,14502,,True
+Querétaro,Querétaro,GABRIEL LEYVA-SANTA CATARINA,Ejido,2214109622151610,Procede,1550.9,sí,troncal,292,0,388,292,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Querétaro,JOFRE,Ejido,22014E0409060008,Procede,124.8,a menos de 500 m,troncal,0,0,0,0,74,,True
+Querétaro,Querétaro,JOFRITO,Ejido,2214109622151648,Procede,1008.9,sí,troncal,1961,0,1640,1394,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Querétaro,JURICA,Ejido,2214109622151666,Procede,1065.5,no,,0,0,0,0,8228,,True
+Querétaro,Querétaro,LA BARRETA,Ejido,2214109622151694,Procede,1443.0,no,,0,0,0,0,11194,,True
+Querétaro,Querétaro,LA ESTACADA,Ejido,2214109622151712,Procede,969.1,sí,troncal,2365,0,0,2365,0,solo OSM (aproximado),True
+Querétaro,Querétaro,LA LUZ II,Ejido,2219069746205365,Procede,116.7,no,,0,0,0,0,3298,,True
+Querétaro,Querétaro,LA PURISIMA,Ejido,2214109622151759,Procede,293.1,no,,0,0,0,0,4701,,True
+Querétaro,Querétaro,LA SOLANA,Ejido,2214109622151797,Procede,161.4,no,,0,0,0,0,1755,,True
+Querétaro,Querétaro,LA TINAJA,Ejido,2214109622151815,Procede,1114.0,no,,0,0,0,0,16603,,True
+Querétaro,Querétaro,MENCHACA,Ejido,2214109622151842,Procede,626.4,no,,0,0,0,0,5880,,True
+Querétaro,Querétaro,MOMPANI,Ejido,2214109622151869,Procede,1145.1,no,,0,0,0,0,12935,,True
+Querétaro,Querétaro,MONTENEGRO,Ejido,2214109622151907,Procede,1557.8,sí,troncal,624,0,516,624,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,Querétaro,PIE DE GALLO,Ejido,2214109622151926,Procede,2986.5,no,,0,0,0,0,6044,,True
+Querétaro,Querétaro,PINTO Y PINTILLO,Ejido,2214109622151963,Procede,340.6,sí,troncal,276,0,0,276,0,solo OSM (aproximado),True
+Querétaro,Querétaro,PRESA DE SANTA CATARINA,Ejido,2214109622151981,Procede,135.8,no,,0,0,0,0,4864,,True
+Querétaro,Querétaro,SAN ANTONIO DE LA PUNTA,Ejido,2214109622152019,Procede,338.1,no,,0,0,0,0,11340,,True
+Querétaro,Querétaro,SAN ISIDRO EL ALTO,Ejido,2214109622152037,Procede,461.7,no,,0,0,0,0,14632,,True
+Querétaro,Querétaro,SAN ISIDRO EL VIEJO,Ejido,2214109622152075,Procede,624.9,no,,0,0,0,0,10324,,True
+Querétaro,Querétaro,SAN JOSE BUENAVISTA,Ejido,2214109622152093,Procede,454.7,no,,0,0,0,0,3107,,True
+Querétaro,Querétaro,SAN JOSE EL ALTO,Ejido,2214109622152131,Procede,1556.0,sí,troncal,613,0,0,613,0,solo OSM (aproximado),True
+Querétaro,Querétaro,SAN MIGUEL CARRILLO,Ejido,2214109622151592,Procede,965.5,no,,0,0,0,0,13028,,True
+Querétaro,Querétaro,SAN MIGUELITO,Ejido,2214109622152150,Procede,2233.2,no,,0,0,0,0,10717,,True
+Querétaro,Querétaro,SAN PABLO,Ejido,2214109622152188,Procede,982.9,no,,0,0,0,0,8798,,True
+Querétaro,Querétaro,SAN PEDRITO EL ALTO,Ejido,2214109622152205,Procede,200.5,no,,0,0,0,0,4495,,True
+Querétaro,Querétaro,SAN PEDRO MARTIR,Ejido,2214109622152234,FANAR,57.5,no,,0,0,0,0,16758,,True
+Querétaro,Querétaro,SANTA MARIA MAGDALENA,Ejido,2214109622152252,Procede,883.1,no,,0,0,0,0,10497,,True
+Querétaro,Querétaro,SANTA ROSA JAUREGUI,Ejido,2214109622152298,Procede,3687.3,no,,0,0,0,0,3748,,True
+Querétaro,Querétaro,TLACOTE EL ALTO,Ejido,2214109622152336,Procede,858.0,no,,0,0,0,0,16153,,True
+Querétaro,Querétaro,TLACOTE EL BAJO,Ejido,2214109622152354,Procede,1380.6,no,,0,0,0,0,14776,,True
+Querétaro,San Juan del Río,ARCILA,Ejido,2214109622152521,Procede,1725.7,sí,troncal,4410,0,2307,4410,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,San Juan del Río,BANTHI,Ejido,2214109622152560,Procede,814.5,no,,0,0,0,0,4313,,True
+Querétaro,San Juan del Río,BARRANCA DE COCHEROS,Ejido,2214109622152578,Procede,756.8,no,,0,0,0,0,4261,,True
+Querétaro,San Juan del Río,BUENAVISTA,Ejido,2214109622152615,Procede,685.5,no,,0,0,0,0,682,,True
+Querétaro,San Juan del Río,CAZADERO,Ejido,2214109622152792,Procede,2625.3,sí,troncal,5832,5832,0,5836,0,vértices PI oficiales,True
+Querétaro,San Juan del Río,CERRO GORDO,Ejido,2214109622152634,Procede,1290.5,no,,0,0,0,0,3186,,True
+Querétaro,San Juan del Río,CHINTEPEC Y EL ORGANAL,Ejido,2214109622152672,Procede,695.5,no,,0,0,0,0,3650,,True
+Querétaro,San Juan del Río,DOLORES DE ENMEDIO,Ejido,2214109622152690,Procede,1661.8,no,,0,0,0,0,1676,,True
+Querétaro,San Juan del Río,DOLORES GODOY,Ejido,2214109622152728,Procede,473.7,sí,troncal,4670,3153,1737,4753,0,vértices PI oficiales,True
+Querétaro,San Juan del Río,EL CARRIZO,Ejido,2214109622152774,Procede,218.3,no,,0,0,0,0,7690,,True
+Querétaro,San Juan del Río,EL CHAPARRO,Ejido,2214109622152820,Procede,649.9,no,,0,0,0,0,3926,,True
+Querétaro,San Juan del Río,EL COTO,Ejido,2214109622152838,Procede,1329.1,no,,0,0,0,0,1705,,True
+Querétaro,San Juan del Río,EL JAZMIN,Ejido,2214109622152876,Procede,849.2,sí,troncal,1567,0,1674,1567,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,San Juan del Río,EL MIRADOR,Ejido,2214109622152894,Procede,727.3,no,,0,0,0,0,7902,,True
+Querétaro,San Juan del Río,EL ROSARIO,Ejido,2214109622152932,Procede,697.3,no,,0,0,0,0,631,,True
+Querétaro,San Juan del Río,EL SABINO,Ejido,2214109622152950,Procede,405.1,sí,troncal,1960,0,648,1468,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,San Juan del Río,EL SITIO,Ejido,2214109622152987,Procede,2578.7,no,,0,0,0,0,1837,,True
+Querétaro,San Juan del Río,ESPIRITU SANTO,Ejido,2214109622153006,Procede,448.5,no,,0,0,0,0,4985,,True
+Querétaro,San Juan del Río,ESTANCIA DE SANTA LUCIA,Ejido,2214109622153043,Procede,1324.8,no,,0,0,0,0,7713,,True
+Querétaro,San Juan del Río,GALINDO,Ejido,2214109622153061,Procede,1970.3,a menos de 500 m,troncal,0,0,0,0,66,,True
+Querétaro,San Juan del Río,LA CUEVA,Ejido,2214109622153717,Procede,1320.2,a menos de 500 m,troncal,0,0,0,0,11,,True
+Querétaro,San Juan del Río,LA ESTANCIA,Ejido,2214109622153099,Procede,1370.7,no,,0,0,0,0,1663,,True
+Querétaro,San Juan del Río,LA LABORCILLA,Ejido,2214109622153117,Procede,637.4,no,,0,0,0,0,11565,,True
+Querétaro,San Juan del Río,LA LLAVE,Ejido,2214109622153155,Procede,1430.5,no,,0,0,0,0,8407,,True
+Querétaro,San Juan del Río,LA VALLA,Ejido,2214109622153174,Procede,1363.6,no,,0,0,0,0,8397,,True
+Querétaro,San Juan del Río,LAS PALOMAS,Ejido,2214109622153904,FANAR,1043.1,no,,0,0,0,0,900,,True
+Querétaro,San Juan del Río,MORELOS,Ejido,2214109622153212,Procede,1142.3,no,,0,0,0,0,10680,,True
+Querétaro,San Juan del Río,OJO DE AGUA,Ejido,2214109622153270,Procede,616.4,sí,troncal,1769,0,1762,1769,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,San Juan del Río,PALMA DE ROMERO,Ejido,2214109622153308,Procede,558.0,sí,troncal,1954,1656,0,1718,0,vértices PI oficiales,True
+Querétaro,San Juan del Río,PALMILLAS,Ejido,2214109622153326,Procede,245.7,no,,0,0,0,0,1086,,True
+Querétaro,San Juan del Río,PASO DE MATA,Ejido,2214109622153364,Procede,1815.2,sí,troncal,568,568,0,567,0,vértices PI oficiales,True
+Querétaro,San Juan del Río,PERALES,Ejido,2214109622153382,Procede,927.0,no,,0,0,0,0,5437,,True
+Querétaro,San Juan del Río,POTRERILLOS,Ejido,2214109622153419,Procede,821.0,no,,0,0,0,0,4074,,True
+Querétaro,San Juan del Río,POTRERO NUEVO,Ejido,2214109622153438,Procede,3253.6,no,,0,0,0,0,700,,True
+Querétaro,San Juan del Río,PUERTA DE ALEGRIAS,Ejido,2214109622153476,Procede,1896.0,no,,0,0,0,0,2213,,True
+Querétaro,San Juan del Río,PUERTA DE PALMILLAS,Ejido,2214109622153493,Procede,1231.1,sí,troncal,1878,1878,0,1885,0,vértices PI oficiales,True
+Querétaro,San Juan del Río,RANCHERIA DE ENMEDIO,Ejido,2214109622153532,Procede,310.3,no,,0,0,0,0,2432,,True
+Querétaro,San Juan del Río,SAN ANTONIO ZATLAUCO,Ejido,2214109622153550,Procede,104.0,no,,0,0,0,0,12553,,True
+Querétaro,San Juan del Río,SAN ISIDRO,Ejido,2214109622153587,Procede,1580.5,no,,0,0,0,0,6288,,True
+Querétaro,San Juan del Río,SAN JUAN DEL RIO,Ejido,2214109622153606,Procede,1896.7,sí,troncal,804,0,856,804,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,San Juan del Río,SAN MIGUEL,Ejido,2214109622153643,Procede,974.0,sí,troncal,718,0,457,718,0,coinciden OSM y puntos oficiales (aproximado),True
+Querétaro,San Juan del Río,SAN PEDRO AHUACATLAN,Ejido,2214109622153662,Procede,854.6,no,,0,0,0,0,7594,,True
+Querétaro,San Juan del Río,SAN SEBASTIAN DE LAS BARRANCAS,Ejido,2214109622153699,Procede,2248.7,a menos de 500 m,troncal,0,0,0,0,500,,True
+Querétaro,San Juan del Río,SANTA CRUZ ESCANDON,Ejido,2214109622153746,Procede,173.8,no,,0,0,0,0,6978,,True
+Querétaro,San Juan del Río,SANTA LUCIA,Ejido,2214109622153763,Procede,898.1,no,,0,0,0,0,4446,,True
+Querétaro,San Juan del Río,SANTA MATILDE,Ejido,2214109622153792,Procede,121.2,no,,0,0,0,0,5716,,True
+Querétaro,San Juan del Río,SANTA MATILDE IXTACALCO,Ejido,2214109622153810,Procede,393.6,no,,0,0,0,0,6185,,True
+Querétaro,San Juan del Río,SANTA RITA,Ejido,2214109622153848,Procede,951.4,no,,0,0,0,0,1282,,True
+Querétaro,San Juan del Río,SANTA ROSA XAJAY,Ejido,2214109622153866,Procede,3289.9,no,,0,0,0,0,8174,,True
+Querétaro,San Juan del Río,TUNA MANSA,Ejido,2214109622153922,Procede,1605.2,no,,0,0,0,0,4505,,True
+Querétaro,San Juan del Río,VAQUERIAS,Ejido,2214109622153959,Procede,2748.4,no,,0,0,0,0,3055,,True
+Querétaro,San Juan del Río,VISTHA,Ejido,2214109622153978,Procede,505.7,no,,0,0,0,0,9802,,True
+San Luis Potosí,Santa María del Río,BADILLO,Ejido,2414109622184977,Procede,3018.9,no,,0,0,0,0,17622,,True
+San Luis Potosí,Santa María del Río,EL CARMEN,Ejido,2414109622185015,Procede,3755.4,no,,0,0,0,0,2194,,True
+San Luis Potosí,Santa María del Río,EL FUERTE,Ejido,2414109622185033,Procede,3997.2,no,,0,0,0,0,4290,,True
+San Luis Potosí,Santa María del Río,EL PALMARITO,Ejido,2414109622185071,Procede,3514.8,no,,0,0,0,0,11778,,True
+San Luis Potosí,Santa María del Río,EL TULE,Ejido,2414109622185090,Procede,2778.0,no,,0,0,0,0,4065,,True
+San Luis Potosí,Santa María del Río,ESTANCIA DE ATOTONILCO,Ejido,2414109622185127,Procede,5146.4,no,,0,0,0,0,825,,True
+San Luis Potosí,Santa María del Río,LA ENRAMADA Y ANEXOS,Ejido,2414109622185145,Procede,1834.8,no,,0,0,0,0,4793,,True
+San Luis Potosí,Santa María del Río,PITAHAYA,Ejido,2414109622185174,Procede,1997.5,a menos de 500 m,troncal,0,0,0,0,70,,True
+San Luis Potosí,Santa María del Río,SAN ISIDRO Y ANEXOS,Ejido,2414109622185192,Procede,4850.4,no,,0,0,0,0,50030,,True
+San Luis Potosí,Santa María del Río,SANTA BARBARA,Ejido,24032E2008040020,FANAR,3861.4,sí,troncal,3873,3873,0,3893,0,vértices PI oficiales,True
+San Luis Potosí,Santa María del Río,SANTA LUCIA,Ejido,2414109622185220,Procede,1162.2,no,,0,0,0,0,7787,,True
+San Luis Potosí,Santa María del Río,SANTO DOMINGO,Ejido,2414109622185238,Procede,980.5,no,,0,0,0,0,5565,,True
+San Luis Potosí,Santa María del Río,VILLELA Y ANEXOS,Ejido,2414109622185276,Procede,7129.5,sí,troncal,4691,4691,0,4688,0,vértices PI oficiales,True
+San Luis Potosí,Villa de Reyes,ALBERTO CARRERA TORRES,Ejido,2414109622196376,Procede,2015.6,no,,0,0,0,0,15598,,True
+San Luis Potosí,Villa de Reyes,BLEDOS,Ejido,2414109622196414,Procede,22153.4,no,,0,0,0,0,15372,,True
+San Luis Potosí,Villa de Reyes,CARRANCO,Ejido,2414109622196432,Procede,4228.2,no,,0,0,0,0,21426,,True
+San Luis Potosí,Villa de Reyes,CASCO DE LA HACIENDA DE PARDO,Ejido,24050E0912040001,Procede,6562.6,sí,troncal,9739,8962,0,9378,0,vértices PI oficiales,True
+San Luis Potosí,Villa de Reyes,EL SOCAVON,Ejido,2414109622196889,Procede,6001.1,no,,0,0,0,0,718,,True
+San Luis Potosí,Villa de Reyes,EMILIANO ZAPATA-JESUS MARIA,Ejido,2414109622196470,Procede,10134.4,no,,0,0,0,0,4241,,True
+San Luis Potosí,Villa de Reyes,ESTANCIA DE CALDERON,Ejido,2414109622196488,Procede,3837.4,no,,0,0,0,0,14408,,True
+San Luis Potosí,Villa de Reyes,ESTANCIA DE MACHADO,Ejido,2414109622196516,Procede,1519.5,no,,0,0,0,0,5119,,True
+San Luis Potosí,Villa de Reyes,ESTANCIA DE PALOMAS,Ejido,2414109622196544,Procede,1388.5,no,,0,0,0,0,8169,,True
+San Luis Potosí,Villa de Reyes,ESTANCIA DE SAN MIGUEL,Ejido,2414109622196572,Procede,2279.6,no,,0,0,0,0,7859,,True
+San Luis Potosí,Villa de Reyes,ESTANCIA DEL ROSARIO,Ejido,2414109622196610,Procede,5780.3,no,,0,0,0,0,7354,,True
+San Luis Potosí,Villa de Reyes,ESTANCIA DEL SAUCILLO,Ejido,2414109622196628,Procede,3311.7,no,,0,0,0,0,10647,,True
+San Luis Potosí,Villa de Reyes,GOGORRON,Ejido,2414109622196665,Procede,5660.7,no,,0,0,0,0,1862,,True
+San Luis Potosí,Villa de Reyes,GUADIANA,Ejido,2414109622196684,Procede,927.3,no,,0,0,0,0,12607,,True
+San Luis Potosí,Villa de Reyes,LA NUEVA VENTILLA,Ejido,2414109622196721,Procede,207.2,no,,0,0,0,0,22779,,True
+San Luis Potosí,Villa de Reyes,LAGUNA DE SAN VICENTE,Ejido,2414109622196777,Procede,4987.3,no,,0,0,0,0,1093,,True
+San Luis Potosí,Villa de Reyes,OJO DE GATO,Ejido,2414109622196795,Procede,1532.7,no,,0,0,0,0,6976,,True
+San Luis Potosí,Villa de Reyes,RODRIGO,Ejido,2414109622196851,Procede,3062.4,no,,0,0,0,0,5297,,True
+San Luis Potosí,Villa de Reyes,TEJOCOTE,Ejido,2414109622196908,Procede,2067.7,no,,0,0,0,0,10269,,True
+San Luis Potosí,Villa de Reyes,VILLA DE REYES,Ejido,2414109622196945,Procede,5111.7,no,,0,0,0,0,6271,,True
