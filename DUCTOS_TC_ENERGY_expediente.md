@@ -2221,6 +2221,16 @@ Tabla por municipio y año: `evidencia/gto_tareas/08_ingresos_municipales.md`. L
 - Predial: ningún documento dice que el ducto pague o esté exento. La regla de Celaya 2023 sobre derecho de vía habla de ductos de Pemex.
 - Discrepancia: Juventino Rosas 2020 tiene dos cifras de derechos recaudados que no coinciden.
 
+### Tarea 23. Periódico Oficial de Guanajuato y Diario Oficial, revisión sistemática 2015-2026 (reporte de agente; sin cotejar por mí)
+- Método: 8,591 ejemplares del Periódico Oficial 2015-2026 bajados por su API (no tiene buscador de texto); el Diario Oficial se buscó por texto completo.
+- **Periódico Oficial:** la empresa solo aparece por nombre en listas de tarifas (números 135/2020, 222/2021, 177/2023 y 156/2025). Ningún acto ni edicto localizado de los nueve municipios la nombra; "Ramal Salamanca" no aparece.
+- **Nuevo, sin relación establecida con el ducto:** un plano del Parque Industrial Colinas de León II (Periódico Oficial 157, 7-ago-2026, p. 54) rotula "TRANSCANADA 100,000.000 m2". Falta el Registro Público para saber qué es; **no atribuir**.
+- **Diario Oficial:** tarifas del permiso G/19897 de 2019 a 2025, convocatoria de la CFE de 2015, y un caso antidumping con la transportadora como importadora. Sin decretos ni edictos sobre el ducto.
+- Plan de la secretaría de energía del 7-sep-2026 (p. 108): "Re-Tula - Villa de Reyes Sur" (Hidalgo y Querétaro, 110 km), en planeación.
+- **A cotejar:** los avisos del 7-jun-2023 y del 29-jul-2025 salen con distinto apoderado firmante en el Periódico Oficial y en el Diario Oficial.
+- Pendiente resuelto: el amparo 1602/2019 es un edicto de Puebla que no menciona a la transportadora.
+- **Límite:** 54 % de las páginas del Periódico Oficial no tienen texto (cerca de 80 % en 2015-2016) y solo se pasó OCR a 592: la ausencia no prueba que no exista.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
