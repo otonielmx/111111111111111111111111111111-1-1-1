@@ -347,6 +347,49 @@ De 782 localidades (743 rurales y 39 urbanas): Guanajuato 47.5 %, Querétaro 35 
 
 Costo reportado por el agente: 100 a 120 créditos de Firecrawl (estimado).
 
+## 5 duodecies. Querétaro (reporte de agente, 23-dic-2026; permiso cotejado por mí)
+**Resultado principal: no se hallaron conflictos, amparos, sanciones ni incidentes atribuibles a estos ductos en los seis municipios de Querétaro.** Es el resultado de estas búsquedas, no prueba de que no existan. Lo que sí aparece es un patrón de **donativos y obra social de la empresa a municipios**, documentado en gacetas municipales.
+
+**Corrección de permisos** [OFICIAL, **cotejado por mí** en la tabla de la SENER de abril de 2018; PDF en `evidencia/sener/`, SHA-256 `d1393144ec06825e643bd6129985336bc605375c8e075f4f43195cf74870da83`]
+- En 2018, **Tula–Villa de Reyes tenía el permiso G/19988/TRA/2017** (otorgado el 31-mar-2017, 30 años) y **Tuxpan–Tula el G/19897/TRA/2017**.
+- En 2025 el DOF publica las tarifas de los seis tramos, incluido Tula–Villa de Reyes, bajo el G/19897. **Interpretación mía:** los permisos se integraron en uno después de la alianza de 2022; falta la resolución que lo hizo. Corrige la sección 5 quater, donde dije que un solo permiso cubría todo sin matizar la fecha.
+- La misma tabla da para Tula–Villa de Reyes: 418 km, 886 millones de pies cúbicos diarios, **554 millones de dólares de inversión** y operación estimada en julio de 2018. Eso explica la cifra de 554 millones que no cuadraba: es inversión estimada, no el monto de la oferta (336.8 millones).
+
+**Donativos y obra social a municipios** [OFICIAL: gacetas municipales, según el agente]
+- **Pedro Escobedo, 14-nov-2013:** el cabildo aprueba por unanimidad el cambio de uso de suelo para Tamazunchale–El Sauz, con un ramal de 16 pulgadas y 1,207 m a la central El Sauz.
+- **El Marqués, 16-may-2018:** el municipio acepta un donativo en especie de TGNH: 1,000 estufas ecológicas y 12 arcotechos, como "inversión social".
+- **Huimilpan, ago-2023:** convenio TGNH–DIF municipal; donativo de 3,049,646.49 pesos para una estancia infantil de 4,877,021.37 pesos. Segundo convenio modificatorio el 21-mar-2024. El DIF informó que no tiene facultades para ejecutar obra pública y en enero de 2025 el cabildo la pasó a Obras Públicas. No se sabe si se concluyó.
+- **San Juan del Río (Cazadero), jul-2024:** la empresa dice haber acordado con el consejo ejidal una cancha, un ruedo y una calle; la inauguró el gobernador Mauricio Kuri. [EMPRESA]
+- **Oct-2026:** Kuri y la empresa entregan 44 becas. [PRENSA]
+- Cifras de la empresa (2022): 146 km en Querétaro, más de 7,000 millones de pesos de inversión y unos 60 millones en acciones sociales en los seis municipios. Sin contrastar.
+- **Punto a revisar, sin conclusión:** los donativos a El Marqués y Pedro Escobedo coinciden en el tiempo con trámites municipales del ducto. Hay que leer las gacetas completas para ver si el donativo y la licencia se votaron juntos o por separado, y si se registraron como ingreso.
+
+**Otros datos**
+- Tamazunchale–El Sauz suma 34.35 km en Querétaro (San Juan del Río, **Tequisquiapan** y Pedro Escobedo) de 228.78 km. En San Juan del Río toca tres reservas de expansión urbana y en Tequisquiapan suelo de preservación ecológica y agrícola, según el resumen ambiental de la propia empresa (2012).
+- Arqueología: no se halló el lugar ni el desenlace de los hallazgos de 2013 ni de 2017-2018 en Querétaro; el informe del INAH no se pudo abrir.
+- Tramo Sur: ninguna fuente lo explica desde Querétaro. CFEnergía ubica la oposición en Tula, Hidalgo. No atribuirlo a actores queretanos.
+- Jennifer Pierce (TC Energía, 2022) agradeció a Kuri "el constante respaldo" a la construcción. [PRENSA]
+- Longitud: 420 km (empresa), 418 (SENER), 297 (acuerdo de El Marqués), 295 (ASF 2018).
+
+**Pistas sin verificar**
+- Estudio de cambio de uso de suelo de Tula–Villa de Reyes en Querétaro (2020, 314 páginas; el agente leyó 8): https://apps1.semarnat.gob.mx:8443/dgiraDocs/documentos/qro/estudios/2020/22QE2020H0034.pdf **Prioritario: debe traer predios y ejidos.**
+- Calificación de servidumbre a favor de TGNH en un Tribunal Agrario (Distrito 53, expediente 755/2025), al parecer de Guanajuato; solo se vio un resumen en un sitio de terceros. [SIN VERIFICAR]
+
+**Minería de datos:** compras federales, 0 en tres búsquedas; boletines de SENER y RAN, 0; datos.gob.mx, acceso denegado.
+
+**Fuentes**
+- SENER, estatus de gasoductos (abr-2018): https://www.gob.mx/cms/uploads/attachment/file/314344/Estatus_de_gasoductos_abril_2018.pdf
+- Permiso G/19988/TRA/2017: https://drive.cne.gob.mx/Drive/ObtenerPermiso/?id=MDU0ZDcwMDUtNDE2MS00YTBjLTIyNDYxLTNhYWNlOTQxZTVhMQ==
+- Gaceta Pedro Escobedo (nov-2013): https://pedroescobedo.gob.mx/wp-content/uploads/2019/01/GACETA-NOVIEMBRE-2013.pdf
+- Gaceta El Marqués (18-may-2018): https://elmarques.gob.mx/wp-content/uploads/2020/11/Gaceta_75_2015-2018.pdf
+- Gaceta Huimilpan (31-ene-2025): https://huimilpan.gob.mx/ADMINISTRACION24-27/ART67/1TRIM2025/S-AYUNT/67-VIII-1T-2025%20002%20TOMO%20II.pdf
+- Resumen ambiental Tamazunchale–El Sauz (2012): http://sinat.semarnat.gob.mx/dgiraDocs/documentos/hgo/resumenes/2012/13HI2012G0001.pdf
+- TC Energía, Cazadero (22-jul-2024): https://www.tcenergia.com/noticias/2024-07-22-tc-energia-construye-campo-de-los-suenos-en-cazadero-queretar/
+- Energía Hoy (4-mar-2022): https://energiahoy.com/oil-gas/tc-energia-capacita-sobre-manejo-de-emergencias-en-gasoductos/
+- Amanecer Querétaro (8-oct-2026): https://amanecerqro.com/becas-tc-energia-queretaro-educacion/
+
+Costo reportado por el agente: unos 350 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
