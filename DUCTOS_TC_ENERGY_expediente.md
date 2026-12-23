@@ -1574,6 +1574,18 @@ Informe: `evidencia/guanajuato/aseguradoras_afianzadoras_informe.md`.
 - **No atribuir al ducto:** un crédito de Bancomext corresponde a otro gasoducto; Dorama, AXA y Comercial América aparecen por un desarrollador inmobiliario de Corregidora.
 - **No localizado:** banco de la carta de crédito, aseguradoras, afianzadoras, reaseguradoras, sumas aseguradas, vigencias, fianzas de contratistas, reclamaciones, ejecución de garantías ni prenda sobre el ducto.
 
+## 5 sexsexagies. Red corporativa, competidores y personas (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Informe con tablas y enlaces: `evidencia/guanajuato/red_corporativa_informe.md`. Nada de lo siguiente acredita irregularidad.
+
+- **Filiales:** una lista de la empresa para revisión de conflictos (sin fecha ni porcentajes) nombra 14 subsidiarias mexicanas de propiedad total, además de la transportadora y la sociedad del ducto marino, y posibles tenedoras en Canadá y Europa. **La cadena de tenencia no se pudo establecer.**
+- **Competidores en Tuxpan–Tula (5 propuestas, según estudio de CFEnergía):** la transportadora; IEnova; Carso con Promotora del Desarrollo de América Latina; Sacyr con Invex e Hidrocarburos Apollo; Enagás con Elecnor.
+- **Competidores en Tula–Villa de Reyes:** la transportadora, Enagás e IEnova. IEnova compitió contra TC Energy en ambas licitaciones y después fue su socia (40 %) en Sur de Texas–Tuxpan, donde notas de prensa (solo extractos) reportan una única oferta.
+- **Paso entre empresa y gobierno:** en fuentes abiertas no se hallaron exfuncionarios entre directivos o apoderados de TC Energy en México, ni el caso inverso. No se revisaron declaraciones patrimoniales ni redes profesionales (bloqueadas), así que no es concluyente.
+- **Proveedores:** la manifestación de impacto ambiental del Tula–Villa de Reyes la firmó E3 Estrategias Ecológicas Empresariales. No se hallaron gestores de derecho de vía, valuadores ni empresas de seguridad.
+- **Señales, sin conclusión:** según la fecha del RFC societario, la sociedad del ducto El Oro–Mazatlán (sep-2012) y la del ducto marino (mar-2016) se registraron entre la convocatoria y el contrato, algo habitual en sociedades creadas para un proyecto. Una auditoría federal lista a la transportadora, con otros transportistas, sin registro de aportaciones al Infonavit en 2018, lo que puede deberse a que no tenga trabajadores propios.
+- **Dudas:** dos escrituras distintas acreditan a la transportadora (104,521 de 2004 y 13,219 de 2012). Un nombre del registro canadiense de cabildeo es solo posible homónimo.
+- **No revisado:** lista 69-B del SAT y directorio de sancionados (no abrieron); Registro Público de Comercio (pide cuenta). No haber revisado no equivale a que no aparezcan.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
