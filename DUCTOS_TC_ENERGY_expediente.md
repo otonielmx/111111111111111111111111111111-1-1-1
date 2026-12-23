@@ -1586,6 +1586,18 @@ Informe con tablas y enlaces: `evidencia/guanajuato/red_corporativa_informe.md`.
 - **Dudas:** dos escrituras distintas acreditan a la transportadora (104,521 de 2004 y 13,219 de 2012). Un nombre del registro canadiense de cabildeo es solo posible homónimo.
 - **No revisado:** lista 69-B del SAT y directorio de sancionados (no abrieron); Registro Público de Comercio (pide cuenta). No haber revisado no equivale a que no aparezcan.
 
+## 5 septsexagies. Marcas registradas (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Informe con la lista de expedientes: `evidencia/guanajuato/marcas_registradas_informe.md`. Fuente: buscador MARCia del instituto de propiedad industrial [OFICIAL]. Ficha por expediente: https://marcia.impi.gob.mx/marcas/search/details/<id>. Un registro de marca no implica irregularidad.
+
+- **Titular único del grupo:** TransCanada PipeLines Limited, con 124 expedientes: 115 con registro (61 vigentes por fecha; 54 con fecha de terminación pasada sin renovación visible, aunque la ficha dice "registrado"), 6 abandonados y 3 en trámite.
+- **Sin expedientes como titular:** TC Energy Corporation, TransCanada Corporation, TC Energía Mexicana, la transportadora, la sociedad del ducto marino, Energía Occidente de México y TransCanada del Bajío (búsqueda por nombre aproximada).
+- **Denominaciones:** TC ENERGIA (13), TRANSCANADA (8), TC PLUS, TCE, TGNH, TC MÁS (registrada 2025-2026, clases 35, 37 y 40), Valentis, Vectura Energy y nombres de filiales. No aparecen a su nombre "TC ENERGY", Puerta al Sureste, Sur de Texas–Tuxpan ni Tula–Villa de Reyes.
+- **Huasteca:** los registros de 2015 vencían el 18-sep-2025; hay 3 solicitudes nuevas del 22-sep-2025 en trámite (expedientes 3468862 a 3468864).
+- **TC ENERGIA y TCE de 2016:** fecha de terminación 17-oct-2026, ya pasada, sin renovación visible. No se determinó plazo de gracia ni efecto legal.
+- **Energía Mayakan:** 18 expedientes; el registro no muestra vínculo con TC Energy. No sumarla como filial sin otra fuente.
+- **Terceros sin relación acreditada:** T&C Energy Services; "Puerta al Sureste" de otro titular; "Mayakan" de otro titular.
+- **Límites:** las fichas no muestran apoderado, oposiciones ni litigios. La base mundial pide captcha y la gaceta detecta navegador automatizado: quedan como consulta manual. El buscador anuncia su cierre el 31-dic-2026.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
