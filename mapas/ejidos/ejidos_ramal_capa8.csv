@@ -1,0 +1,66 @@
+﻿estado,municipio,nombre,tipo,clave_unica_ran,estado_anterior,tramo_anterior,estado_capa8,segunda_fuente,m_asea_concuerda_atlas,m_asea_sin_contraste,m_asea_difiere_atlas,m_atlas_relleno,m_interpolado,m_atlas_completo,distancia_min_m
+Guanajuato,Apaseo el Alto,EL SABINO,Ejido,1114109621774465,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,281,0,0,657,0,892,0
+Guanajuato,Apaseo el Alto,ESTANCIA DE ESPEJO,Ejido,1114109621774502,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,0,185,0,0,107,1728,0
+Guanajuato,Apaseo el Alto,SAN ANTONIO CALICHAR,Ejido,1114109621774802,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1724,621,1492,0,0,3654,0
+Guanajuato,Apaseo el Alto,SAN BARTOLOME AGUASCALIENTES,Ejido,1114109621774831,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,3537,0,0,1591,0,5052,0
+Guanajuato,Apaseo el Alto,SAN NICOLAS Y SU ANEXO SAN VICENTE,Ejido,1114109621774924,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,487,0,0,0,0,434,0
+Guanajuato,Apaseo el Grande,AMECHE,Ejido,1114109621775054,a menos de 500 m,ramal Salamanca,cruce solo por atlas estatal (relleno de hueco),atlas estatal GTO,0,0,0,2129,0,2129,0
+Guanajuato,Apaseo el Grande,EL JOCOQUI,Ejido,1114109621775446,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,347,0,503,0,0,1511,0
+Guanajuato,Apaseo el Grande,EL NACIMIENTO,Ejido,1114109621775259,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1496,0,0,0,0,1539,0
+Guanajuato,Apaseo el Grande,EL VICARIO,Ejido,1114109621775371,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,168,0,0,0,0,0,0
+Guanajuato,Apaseo el Grande,MAGDALENA DE LAS SALINAS,Ejido,1114109621775530,no,,solo lo cruza la linea del atlas donde difiere de ASEA,atlas estatal GTO,0,0,0,0,0,2664,0
+Guanajuato,Apaseo el Grande,SAN CRISTOBAL,Ejido,1114109621775762,a menos de 500 m,ramal Salamanca,cruce solo por atlas estatal (relleno de hueco),atlas estatal GTO,0,0,0,1806,0,1806,0
+Guanajuato,Apaseo el Grande,SAN PEDRO TENANGO EL NUEVO,Ejido,1114109621775856,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1945,0,0,142,0,1995,0
+Guanajuato,Apaseo el Grande,SAN PEDRO TENANGO EL VIEJO,Ejido,1114109621775874,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,20
+Guanajuato,Apaseo el Grande,SEGREGACION EL NACIMIENTO,Ejido,1122079770650605,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,299
+Guanajuato,Apaseo el Grande,TLALPAN,Ejido,1114109621776042,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,71
+Guanajuato,Apaseo el Grande,VILLA DE APASEO,Ejido,1114109621775091,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,982,0,0,2405,0,3349,0
+Guanajuato,Celaya,MOLINA,Ejido,1114109621776786,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,0,0,1294,0,0,570,0
+Guanajuato,Celaya,MORALITOS,Ejido,1114109621776823,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,0,0,654,0,0,1345,0
+Guanajuato,Celaya,PLANCARTE,Ejido,1114109621776842,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,749,0,713,0,0,1588,0
+Guanajuato,Celaya,PLANCARTE SEGREGACION SAN MIGUEL OCTOPAN,Ejido,1114109621776880,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1472,0,0,0,0,1249,0
+Guanajuato,Celaya,ROQUE,Ejido,1114109621776981,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1848,0,712,0,0,3284,0
+Guanajuato,Celaya,ROQUE II,Ejido,1114109621777009,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,81
+Guanajuato,Celaya,SAN CAYETANO,Ejido,1114109621777103,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,315
+Guanajuato,Celaya,SAN ISIDRO DE ELGUERA,Ejido,1114109621777212,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,0,0,674,0,0,622,0
+Guanajuato,Celaya,SAN JOSE DE GUANAJUATO,Ejido,1114109621777249,a menos de 500 m,ramal Salamanca,solo lo cruza la linea del atlas donde difiere de ASEA,atlas estatal GTO,0,0,0,0,0,2122,0
+Guanajuato,Celaya,SAN MIGUEL OCTOPAN Y ANEXOS,Ejido,1114109621777361,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,8,0,2557,0,0,2156,0
+Guanajuato,Celaya,SANTA RITA,Ejido,1114109621777529,a menos de 500 m,ramal Salamanca,solo lo cruza la linea del atlas donde difiere de ASEA,atlas estatal GTO,0,0,0,0,0,3034,0
+Guanajuato,Celaya,TENERIA DEL SANTUARIO,Ejido,1114109621777603,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,0,1098,0,0,0,0
+Guanajuato,Celaya,YUSTIS,Ejido,1114109621777659,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,718,0,631,0,0,1580,0
+Guanajuato,Salamanca,CERRO GORDO,Ejido,1114109621796816,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,159,0,241,0,0,383,0
+Guanajuato,Salamanca,LOS AGUILARES,Ejido,1114109621797136,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,50
+Guanajuato,Salamanca,SAN ISIDRO CERRO GORDO,Ejido,1114109621797355,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,368,0,0,0,0,372,0
+Guanajuato,Salamanca,SAN RAFAEL CERRO GORDO,Ejido,1114109621797493,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,0,0,1765,0,0,1717,0
+Guanajuato,Salamanca,VALTIERRILLA,Ejido,1114109621797591,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,0,702,0,0,0,0
+Guanajuato,Santa Cruz de Juventino Rosas,FRANCO,Ejido,1114109621802277,no,,solo lo toca el relleno interpolado (sin fuente),,0,0,0,0,1769,0,0
+Guanajuato,Santa Cruz de Juventino Rosas,LAS PALOMAS,Ejido,1114109621802339,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,576,0,688,0,0,1535,0
+Guanajuato,Santa Cruz de Juventino Rosas,MANANTIALES,Ejido,1114109621802512,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,198
+Guanajuato,Santa Cruz de Juventino Rosas,RANCHO VIEJO,Ejido,1123079739926031,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,0,0,5,0,777,903,0
+Guanajuato,Santa Cruz de Juventino Rosas,SAN ANTONIO DE LAS MARAVILLAS,Ejido,1114109621802431,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,0,1773,0,0,0,0
+Guanajuato,Santa Cruz de Juventino Rosas,SAN ANTONIO DE LOS MORALES,Ejido,1114109621802449,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,753,0,0,0,2927,2857,0
+Guanajuato,Santa Cruz de Juventino Rosas,SANTIAGO CUENDA,Ejido,1114109621802575,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,163
+Guanajuato,Villagrán,COLONIA 18 DE MARZO,Ejido,1114109621808635,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1222,0,1166,0,0,2026,0
+Guanajuato,Villagrán,EL CARACOL,Ejido,1114109621808653,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1181,0,1356,0,0,3145,0
+Guanajuato,Villagrán,MEXICANOS,Ejido,1114109621808709,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,736,0,0,0,0,0,0
+Guanajuato,Villagrán,SAN SALVADOR TORRECILLAS,Ejido,1114109621808736,a menos de 500 m,ramal Salamanca,solo lo cruza la linea del atlas donde difiere de ASEA,atlas estatal GTO,0,0,0,0,0,380,0
+Guanajuato,Villagrán,SARABIA,Ejido,1114109621808802,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",atlas estatal GTO,1767,0,0,0,0,1965,0
+Querétaro,Corregidora,CHARCO BLANCO,Ejido,2214109622147766,no,,documentado en gaceta municipal; el trazo no lo toca,gaceta Corregidora 19/2018,0,0,0,0,0,0,4
+Querétaro,Corregidora,LA CUEVA,Ejido,2214109622147877,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",gaceta Corregidora 19/2018,0,1502,0,0,4648,0,0
+Querétaro,Corregidora,LOMA DE SAN ISIDRO,Ejido,2214109622147971,no,,documentado en gaceta municipal; el trazo no lo toca,gaceta Corregidora 19/2018,0,0,0,0,0,0,557
+Querétaro,Corregidora,PITA,Ejido,2214109622148083,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,119,0,0,0,0,0
+Querétaro,Corregidora,PUERTA DE SAN RAFAEL,Ejido,2214109622148101,a menos de 500 m,ramal Salamanca,documentado en gaceta municipal; el trazo no lo toca,gaceta Corregidora 19/2018,0,0,0,0,0,0,222
+Querétaro,Corregidora,PURISIMA DE SAN RAFAEL,Ejido,2214109622148129,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,329
+Querétaro,Corregidora,SAN ISIDRO,Ejido,2214109622148165,no,,documentado en gaceta municipal; el trazo no lo toca,gaceta Corregidora 19/2018,0,0,0,0,0,0,1346
+Querétaro,Corregidora,SAN RAFAEL,Ejido,2214109622148183,probable,ramal Salamanca,"cruce con fuente, confirmado por segunda fuente",gaceta Corregidora 19/2018,0,869,0,0,0,0,0
+Querétaro,Huimilpan,APAPATARO,Ejido,2214109622148398,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,1158,0,0,0,0,0
+Querétaro,Huimilpan,CARRANZA,Ejido,2214109622148416,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,335
+Querétaro,Huimilpan,EL GRANJENO,Ejido,2214109622148454,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,125
+Querétaro,Huimilpan,EL MILAGRO,Ejido,2214109622148471,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,345
+Querétaro,Huimilpan,LAGUNILLAS,Ejido,2214109622148640,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,5327,0,0,2077,0,0
+Querétaro,Huimilpan,VEGIL Y SUS ANEXOS LAS TAPONAS Y EL GRANJENO,Ejido,2214109622148779,probable,ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,217,0,0,0,0,0
+Querétaro,Pedro Escobedo,DOLORES DE AJUCHITLANCITO,Ejido,2214109622150374,a menos de 500 m,ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,216
+Querétaro,Pedro Escobedo,LA D,Ejido,2214109622150550,sí,troncal y ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,724,0,0,0,0,0
+Querétaro,Pedro Escobedo,LA PALMA,Ejido,2214109622150606,sí,troncal y ramal Salamanca,sin cruce (a menos de 500 m),,0,0,0,0,0,0,331
+Querétaro,Pedro Escobedo,LA VENTA DE AJUCHITLANCITO,Ejido,2214109622150624,sí,troncal y ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,1772,0,0,0,0,0
+Querétaro,Pedro Escobedo,LIRA,Ejido,2214109622150569,sí,troncal y ramal Salamanca,cruce solo por puntos ASEA (diseño 2016),,0,2970,0,0,0,0,0

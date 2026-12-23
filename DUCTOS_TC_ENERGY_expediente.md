@@ -1419,6 +1419,36 @@ Informe del agente: `evidencia/municipios_gto/periodico_empresa_informe.md`. Tex
 - **Periódico Oficial 2016-2024** (agente): 6,600 ejemplares; 54% de las páginas son imagen sin texto, revisadas solo por sumario. La empresa aparece por nombre únicamente en listas de tarifas (7-jul-2020, 8-nov-2021, 5-sep-2023); ningún acto municipal la nombra.
 - **SinEmbargo 28-may-2018** [PRENSA, agente]: además de ambulancia, equipo deportivo y tubería, refiere dos camiones recolectores ofrecidos a San Luis de la Paz.
 
+## 5 duoquinquagies. Ramal Salamanca: trazo continuo (capa 8) y polígonos forestales (capa 7) (reportes de agentes, 23-dic-2026)
+Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson`, `mapas/ductos/LEEME_ramal_completo.md`, `mapas/ejidos/ejidos_ramal_capa8.csv`; `mapas/ductos/capas/7_poligonos_forestales_SLPaz_ASEA1494-18.kml/.geojson`.
+
+- **Capa 8, de extremo a extremo (KP 0 a 112.861):** 92.23 km de puntos oficiales de 2016 unidos con recta; 9.68 km tomados de una capa estatal de Guanajuato publicada en línea; **12.31 km interpolados sin fuente**. Total 114.21 km (1.2 % sobre la longitud nominal). No es un levantamiento.
+- **Advertencia sobre la capa estatal:** sus metadatos no declaran institución ni licencia; revisar antes de publicar.
+- **Dónde no se sabe qué se construyó:** en 25.3 km los puntos oficiales y la capa estatal difieren más de 300 m, hasta 2.8 km en Celaya (KP 63 a 73).
+- **Huecos sin fuente:** KP 14.3-16.4 (Huimilpan), 32.3-37.2 (Corregidora y límite con Apaseo el Alto; la recta probablemente está mal colocada) y 84.6-90.1.
+- **Controles de longitud:** Juventino Rosas 17.03 km contra 17.16 del acta; Villagrán 3.71 contra 3.36; Corregidora 10.93 contra 11.83.
+- **Ejidos:** de 37 "probables", 30 quedan respaldados por una segunda fuente y 7 solo por los puntos de 2016 (Tenería del Santuario, Valtierrilla, San Antonio de las Maravillas, La Pita, Apapátaro, Lagunillas, Vegil).
+- **Fuentes que la red bloqueó:** OpenStreetMap (consulta directa), el rastreador internacional de gasoductos, el gestor federal de ductos, el regulador de energía, mapas de sociedad civil, el instituto de planeación estatal, el atlas nacional de riesgos y las imágenes satelitales.
+- **Capa 7:** 10 polígonos forestales del oficio ASEA 1494/18 en San Luis de la Paz ("Datum WGS84, Zona 14"), 67 vértices, 4.424124 ha calculadas contra 4.4241 autorizadas, a 51 m o menos del trazo.
+
+## 5 terquinquagies. Convenio nacional de la empresa con el instituto de educación para adultos, 10-jun-2016 (cláusulas leídas por mí en el texto extraído)
+**Fuente** [OFICIAL]: https://www.gob.mx/cms/uploads/attachment/file/153507/TRASCANADA_SIN_FIRMAS.pdf (11 páginas, versión sin firmas). Texto en `evidencia/guanajuato/Convenio_INEA_TGNH_2016-06-10_texto.md`. Informes: `divisador_informe.md`, `donativos_estado_informe.md`.
+
+- **Partes:** el instituto nacional y Transportadora de Gas Natural de la Huasteca ("LA HUASTECA").
+- **Objeto:** bases de colaboración para ofrecer servicios educativos a colaboradores de la empresa, sus familias y "personas de las comunidades en los que LA HUASTECA tiene presencia".
+- **Donativos:** la empresa se compromete a "gestionar donativos en especie, que determine LA HUASTECA, para las Plazas Comunitarias en las localidades donde ésta tenga presencia", transmitidos al instituto nacional o a los institutos estatales. No fija monto, estados ni obras.
+- **Cláusula novena, confidencialidad:** la información intercambiada "se considera estrictamente reservada y se prohíbe su divulgación a terceros con cualquier carácter, hasta por el tiempo de doce años, excepto en los casos y condiciones que establezca la Ley".
+- **Cláusula décima primera:** anticorrupción.
+- [OFICIAL, agente] El instituto celebró la firma con la Secretaría de Educación el 14-sep-2016 (seis estados, Guanajuato incluido) y el 30-ene-2018 reportó una aportación en especie "equivalente a dos millones de dólares" para seis estados, sin desglose para Guanajuato.
+- **Nota:** es el segundo instrumento de la empresa con cláusula de reserva documentado; el otro es el "contrato de confidencialidad" citado por el alcalde de San José Iturbide (sección 5 novoquadragies), cuyo texto no se ha localizado.
+
+## 5 quaterquinquagies. Cierres parciales: San José Iturbide, El Divisador, camión estatal, San Luis de la Paz, actas de los Apaseos (agentes)
+- **San José Iturbide, convenio y contrato de confidencialidad:** no localizados (`sji_convenio_informe.md`). El portal de transparencia del municipio (dominio propio) no respondió aun permitido en la red; la plataforma nacional bloquea el acceso automatizado. Según el agente, el asfalto del Acta 50 es una donación de la Secretaría de Infraestructura estatal, no de la empresa (sin cotejar por mí); la pregunta de la regidora en el Acta 47 sí atribuye el asfalto a la empresa.
+- **El Divisador:** no se localizó inauguración, operación, costo ni reversión del centro digital. Convenio de 2023 [PRENSA]: firmó el alcalde César Prieto, "más de un millón ochocientos mil pesos", 600 m, fin previsto en enero de 2024; sin monto exacto ni constancia de terminación. El ramal termina junto a la central eléctrica; no hay polígono de la localidad para afirmar que el ducto la cruza.
+- **Camión de 2021:** sin convenio, factura, serie ni alta en inventario; la diferencia entre $3,050,000.00 y 3.2 millones sigue sin explicación. [EMPRESA] 2021: 100 becas en Guanajuato por "más de un millón y medio de pesos".
+- **San Luis de la Paz** (`san_luis_de_la_paz_informe_2.md`): [PRENSA, SinEmbargo 28-may-2018] el director de Desarrollo Urbano Gustavo Mares señaló que la empresa cumplía normas; el regidor Roberto Carlos Terán Ramos se disculpó porque el Ayuntamiento no conocía el asunto. [PRENSA, Zona Franca 15-mar-2019] la directora Maribel Hernández alude a un "contrato previo" que condiciona la terminación a la reparación ecológica. Actas, convenio, licencia e inventario no obtenidos: los cuatro sitios municipales están bloqueados por la red.
+- **Actas de los Apaseos, búsqueda final:** reconocimiento de texto terminado en 263 archivos (256 por reconocimiento óptico, 7 con texto nativo); cadena de custodia en `evidencia/actas_apaseos/`. El ducto o la empresa aparecen solo en las tres actas ya conocidas. Apaseo el Grande 2018-2021 (75 archivos): ninguna mención.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
