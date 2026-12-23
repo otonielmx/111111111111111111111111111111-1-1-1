@@ -1274,6 +1274,17 @@ Textos en `evidencia/municipios_gto/` (OCR: cotejar citas contra el PDF antes de
 
 **Pendiente:** en Apaseo el Alto se leyeron 70 actas y faltan 87 archivos de 2015-2018 y todo 2018-2021; en Apaseo el Grande se leyeron 62 y falta 2019-2021. "Sin mención" en las demás es por búsqueda de términos, no lectura íntegra.
 
+## 5 novotricies. Estudio de impacto ambiental 13HI2016G0024 (descargado y leído por OCR, 23-dic-2026)
+Cadena de custodia, huellas y texto en `evidencia/mia/`. Versión pública de 682 páginas, sin capa de texto; todo lo citado viene de OCR y debe cotejarse contra la página.
+
+- **Inversión declarada** [OFICIAL, p. 29]: "$12,158,901,900.00 (doce mil ciento cincuenta y ocho millones novecientos un mil novecientos pesos 00/100 M.N)", al tipo de cambio de $18.5067 del 8-jun-2016.
+- **Dimensiones** [OFICIAL, pp. 29-30]: ducto principal de 36", 885 MMpcd, 297.669 km; ramal Salamanca de 24", 364 MMpcd, 112.861 km. Franja de desarrollo de 10 m más 20 m de afectación temporal.
+- **Municipios** [OFICIAL, p. 27]: 21. Ramal: Pedro Escobedo, Huimilpan, Corregidora, Apaseo el Alto, Apaseo el Grande, Celaya, Juventino Rosas, Villagrán y Salamanca.
+- **Otros datos** [OFICIAL]: vida útil estimada de 25 años; 900 trabajadores; 91 caminos de acceso a rehabilitar; 39 cruces de caminos a cielo abierto y 48 cruces con líneas de transmisión en el ducto principal.
+- **Coordenadas tachadas** [OFICIAL-observación mía]: las tablas de puntos de inflexión del ducto principal, del ramal Salamanca y de las instalaciones (pp. 7-13) y las de caminos y cruces (pp. 40-41, 59-61, 64, 67-68) están cubiertas con la leyenda "Coordenadas protegidas artículo 113 fracción I de la LGTAIP y artículo 110 fracción I de la LFTAIP". El negro está fundido en la imagen: no hay dato debajo que recuperar.
+- **Ejidos** [observación mía]: el estudio no trae lista de ejidos, núcleos agrarios, propietarios ni número de predios. Las palabras "tenencia", "indemnización" y "arrendamiento" no aparecen; "ejidatarios" solo aparece al hablar de residuos vegetales (p. 121). No describe consulta a comunidades.
+- **Consecuencia:** el estudio no resuelve qué ejidos cruza el ramal. La vía que queda son las coordenadas que la ASEA sí publicó en sus oficios 1054/2016 y 1302/2016 (ya usadas en `mapas/`).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
