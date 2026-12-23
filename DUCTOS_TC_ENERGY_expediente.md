@@ -2005,6 +2005,15 @@ Cronología completa, tabla "dicho por la CFE / la empresa / la auditoría" y pe
 - Se corrigieron cuatro pasajes cuya redacción ("becas del estado", "convenios y padrón" bajo Gobierno de Querétaro) podía leerse como si el estado las operara, y el total de 8,670,000, que era un error aritmético.
 - Sigue abierto: razón social mexicana que paga, si hay convenio con alguna dependencia y quién aloja las solicitudes.
 
+### Punto 05-C. El Divisador: trámite desde el Gobierno del Estado (reporte de agente; sin cotejar por mí)
+Cronología y rutas manuales: `evidencia/puntos_a_revisar/05_C_tramite_estatal.md`.
+- **El trámite no se puede reconstruir completo:** llega hasta la escritura (ago-2018, solo prensa) y la entrega simbólica (4-oct-2018, boletín).
+- No se localizaron: adhesión del instituto estatal, oficio de petición del terreno, aceptación o inventario estatal, contrato de obra, registro de los 1.8 millones, inauguración, operación ni reversión. No prueba que no existan.
+- **Convenio nacional del 10-jun-2016** (sin monto ni sedes): prevé donativos **en especie, gratuitos**, al instituto nacional o al estatal (cláusula 4.ª h) y adhesión por convenio aparte (cláusula 6.ª). **No prevé construir ni dar dinero.**
+- Superficie: el boletín de 2017 pide mínimo 120 m², el cabildo publica 217.22 m² y en 2018 boletín y alcalde repiten 120; sin explicación.
+- La ley patrimonial estatal vigente es de 2022 y no rige 2017-2018; no se obtuvo el texto de la anterior.
+- A mano: inventario estatal de terrenos y edificios, cuenta pública del instituto estatal 2018-2020 y directorio de plazas comunitarias.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
