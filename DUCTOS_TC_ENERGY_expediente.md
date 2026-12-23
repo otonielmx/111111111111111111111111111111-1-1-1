@@ -1869,6 +1869,19 @@ Cronología completa: `evidencia/gto_tareas/26_barrido_2018_1998.md`. Muchas fil
 - P-6841/2018 y 1009/2023: las fichas indican que promueve la empresa, no una comunidad. Sin acto reclamado ni sentido.
 - Sin hallazgo en 103 boletines agrarios (270 a 373). No se localizaron amparos de ejidos o comunidades; eso no prueba que no existan.
 
+## 5 octogies. TransCanada del Bajío / Gasoductos del Bajío, 1998-2026 (reporte de agente; sin cotejar por mí)
+Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
+- **[OFICIAL, Diario Oficial 19-oct-1998] Permiso G/045/TRA/98** (resolución 219/98, 7-oct-1998), 30 años. Lo solicitó en mayo de 1998 un consorcio de Nova Gas International, TransCanada PipeLines y Gutsa.
+- 203 km (doscientos tres kilómetros); 2.55 millones de m³ diarios (dos millones quinientos cincuenta mil); inversión prevista de 56.46 millones de dólares (cincuenta y seis millones cuatrocientos sesenta mil dólares).
+- **Nace en la estación Valtierrilla**, a unos 6.5 km de Salamanca, sobre el ducto de 36 pulgadas de Pemex; va a Silao, León, Lagos de Moreno, Encarnación de Díaz y la planta Nissan.
+- Inicio de operaciones: 4-abr-2001. La resolución 169/2001 (25-sep-2001) lo renombra Gasoductos del Bajío.
+- Compitieron por el corredor: Midcoast del Bajío (G/058/TRA/99) y TGT de México, de Techint (G/068/TRA/99).
+- **Venta:** la comisión de competencia autorizó el 29-mar-2001 a GDF International y Mexique Investissements. Los cerca de 150 millones de dólares por cuatro activos son dato de [PRENSA]. No se estableció qué pasó con el 5 % de Gutsa.
+- Entregas (Diario Oficial 17-jun-2014): estaciones Salamanca y Mazda, Irapuato, Silao, León y Aguascalientes, entre otras.
+- Auditoría federal 2017: contrato vigente de 89,960 GJ diarios. Ingreso requerido 2026: 287,045,356.61 pesos (doscientos ochenta y siete millones cuarenta y cinco mil trescientos cincuenta y seis pesos 61/100).
+- **Refinería y Ramal Salamanca:** no se halló documento que diga que comparten origen, derecho de vía o interconexión con este ducto, ni que abastezca la refinería.
+- Sin sanciones, incidentes, actas de cabildo ni conflictos localizados; el Periódico Oficial de 1996-2000 no está en línea. La ausencia no prueba nada.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
