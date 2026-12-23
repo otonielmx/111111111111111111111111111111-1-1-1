@@ -1519,6 +1519,8 @@ Informe: `evidencia/guanajuato/Contrato_SE-DM-TUVR-003-2016_informe_busqueda.md`
 - **No obtenidos:** firmantes, eventos críticos, penas y deducciones, terminación, arbitraje, confidencialidad, convenios modificatorios.
 - **Rutas restantes:** reintentar cuando el portal termine su migración; copia archivada del mismo enlace (requiere permiso expreso del usuario); respuesta al folio SAIP-19-0472 en la plataforma nacional, a mano.
 
+- **Búsqueda ampliada del contrato (23-dic-2026, hecha por mí):** tres búsquedas más por nombre de archivo, número de contrato y cláusulas: ninguna otra copia en línea. Todo el portal Proyectos México responde con error 504 (también sus fichas y su listado). Su contenido provisional está en un sitio de Banobras: el índice abre, pero el listado "En operación" responde "Sorry, the link has expired". web.archive.org: la red de la sesión lo bloquea y la herramienta de la sesión no permite añadirlo; no se buscó otra vía.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
