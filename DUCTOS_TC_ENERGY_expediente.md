@@ -1687,6 +1687,27 @@ Informes completos en `evidencia/gto_tareas/`.
 - **Dato añadido:** el Ing. David Rivera Bello, director general en la agencia ambiental, firma las autorizaciones forestales 1494/18 y 2272/2018 (federales, no municipales).
 - **Bloqueados:** los cuatro sitios de San Diego de la Unión, japasp.gob.mx y normatividadestatalymunicipal.guanajuato.gob.mx; el portal de transparencia de San José Iturbide se corta.
 
+### Tarea 22. Quién construyó (reporte de agente; sin cotejar por mí)
+- **Constructor:** solo el estudio de CFEnergía (p. 10) nombra a Bonatti para este ducto, en futuro y sin razón social, tramo ni monto. Sin confirmación independiente.
+- El mismo estudio nombra a SCI México (inspección de soldaduras) y a "KEM-GIA Constructora (Kiewit)" para ensayos no destructivos. Duda: otra fuente sitúa a KEM-GIA en las estaciones de compresión (San Luis Potosí), no en el ducto.
+- **Plan de 2016 (estudio ambiental, no obra comprobada):** unas 900 personas, sin campamentos, tres áreas de patios con ubicación testada.
+- Responsable técnico forestal de la sección 3-2 (San Luis de la Paz): Ing. Rafael Sánchez Concha.
+- **No localizados:** empresas locales de Guanajuato, proveedor de tubería, contratos colectivos de obra, accidentes, adeudos ni demandas.
+- Ajeno a este ducto: la empresa reporta un arbitraje en Canadá con una filial de Bonatti (informe anual 2023, p. 224).
+
+## 5 quinseptuagies. Las 14 subsidiarias mexicanas (reporte de agente; sin cotejar por mí)
+Informe: `evidencia/guanajuato/subsidiarias_informe.md`. Nada de lo hallado acredita irregularidad.
+- **Quién emplea al personal:** los contratos colectivos hallados son de EOM Services Company (sola o con TGNH, Monarca o Infraestructura Marina del Golfo), todos con el SUTERM, en San Luis Potosí, Chihuahua, Sinaloa, Tamaulipas y Colima. No prueba que emplee a todo el personal.
+- **Guanajuato/Salamanca:** registro EMII-2025-19286 del centro laboral federal, de EOM Services, para el Tula–Villa de Reyes con el ramal Salamanca (113 km, estaciones Salamanca 1 y 2), estado registrado Querétaro, puesto "celadores". https://centrolaboral.gob.mx/listado-cct-nuevos-reforma/
+- **Permisos:** la resolución RES/232/2022 lista cinco permisos de transporte y uno de comercialización (Producción de Energía Mexicana); confirma que TGN del Noroeste pasó a ser Monarca (5-sep-2016).
+- **Competencia económica:** resolución CNT-045-2023 (14-dic-2023) autorizó que la CFE adquiera capital de TGNH; porcentaje testado.
+- **Infonavit:** según la auditoría federal, TGNH, Monarca/Noroeste e Infraestructura Marina del Golfo sin cumplimiento patronal en 2018 (510-DE, p. 41) y 2019 (441-DE, p. 26).
+- **Nueve sociedades** solo constan en la lista de la empresa: TCEM Services, TCEM Technical Services, Infraestructura TCEM, TC Desarrollo Energético, TC Infraestructura Marina, TC TransEnergía, Kestrel, Petrel y Tanager.
+- **Homónimo a no sumar:** "Gas Natural del Noroeste, S.A. de C.V.".
+- **Sin establecer:** matriz inmediata de cada una; escritura y notario (salvo TGNH); listas de sancionados y 69-B no consultadas.
+- **Dato descartado por mí:** un contrato de 2007 que solo salía en un sitio secundario que después mostró verificación contra bots; no se usa.
+- **Pendiente de más valor:** folleto bursátil de Esentia (nombra a TC Energía Mexicana) y textos de los contratos colectivos; ambos sitios bloqueados.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
