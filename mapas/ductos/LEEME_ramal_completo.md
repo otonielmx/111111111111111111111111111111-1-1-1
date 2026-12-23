@@ -1,44 +1,58 @@
 # Ramal Salamanca: trazo continuo (capa 8)
 
-Elaborado el 23-dic-2026; revisado con imagen satelital el mismo día. Archivos: `capas/8_ramal_salamanca_completo.kml` y `.geojson` (versión previa: `8_ramal_salamanca_completo_v1.*`).
+Elaborado el 23-dic-2026; revisado con imagen satelital el mismo día. Archivos: `capas/8_ramal_salamanca_completo.kml` y `.geojson` (versiones previas: `8_ramal_salamanca_completo_v1.*` y `_v2.*`).
 
 **Advertencias.** No es un levantamiento ni un plano de obra terminada. No sirve para excavar, para linderos ni para afirmar que una parcela está o no afectada. Antes de excavar se pide localización en campo al operador. Las capas 1 a 7 no se modificaron.
 
-## Resultado por clase de fuente
+## Resultado por clase de fuente (versión 3)
 
-| Clase | km | v1 | Qué es |
+| Clase | km | % | v2 (km) | Qué es |
+|---|---|---|---|---|
+| oficial_puntos_recta | 78.48 | 67.3 | 89.15 | Puntos ASEA (diseño 2016) unidos con recta |
+| atlas_riesgos_estatal | 15.94 | 13.7 | 14.52 | Capa estatal de Guanajuato (sin institución ni licencia declaradas) |
+| imagen_satelital_interpretada | 9.75 | 8.4 | 0.56 | Franja digitalizada sobre imagen. **No es oficial** |
+| interpolado_sin_fuente | 12.45 | 10.7 | 12.45 | Recta de relleno o empalme, sin fuente |
+| oficial_vertices_PI (trazo exacto) | 0 | 0 | 0 | No existe para el ramal en lo consultado |
+| **Total** | **116.63** | 100 | 116.68 | Nominal 112.861 km: sobran 3.8 km (3.3 %) |
+
+Además hay 4.23 km de "variante sur" (franjas vistas en imagen) que van en la capa pero no se suman.
+
+Cambios en v3: se sustituyó la recta ASEA por la franja vista en s 2.0-7.75, 10.6-13.55 y 18.4-18.85 km, y por la capa estatal en s 46.3-47.8 km (coincide con la franja). Los extremos que no se tocan quedan separados (de 4 a 98 m); no se unieron con líneas inventadas. **Corrección:** v2 decía que la franja coincidía con los puntos ASEA hacia KP 2-4 y 12-14; en arbolado la obra zigzaguea y se separa hasta 467 m de la recta.
+
+## Revisión de imagen por tramos de 5 km
+
+`s` es la distancia sobre la línea v2 (no es el cadenamiento KP). Imagen: Esri World Imagery (Vantor), fecha consultada en el punto medio de cada tramo. "no" significa que no se distingue franja, no que no haya ducto.
+
+| s (km) | Franja visible | Desviación respecto de v2 | Fecha de imagen |
 |---|---|---|---|
-| oficial_puntos_recta | 89.15 | 92.23 | Puntos ASEA (diseño 2016) unidos con recta |
-| atlas_riesgos_estatal | 14.52 | 9.68 | Capa estatal de Guanajuato (sin institución ni licencia declaradas) |
-| imagen_satelital_interpretada | 0.56 | 0 | Franja digitalizada sobre imagen. **No es oficial** |
-| interpolado_sin_fuente | 12.45 | 12.31 | Recta de relleno o empalme, sin fuente |
-| **Total** | **116.68** | 114.21 | Nominal 112.861 km: sobran 3.8 km (3.4 %) |
+| 0-5 | sí, 2.0-5.0 km (0-2 en cultivo no) | media 191 m, máx. 467 m | 2024-01-26 |
+| 5-10 | sí, 5.0-7.75; 7.75-10 en cultivo no | media 79, máx. 321 m | 2024-01-26 |
+| 10-15 | sí, 10.6-13.55; 13.6-14.45 sobre la línea | media 26, máx. 125 m | 2024-01-26 |
+| 15-20 | parcial: 17.6-18.2 (franja previa) y 18.4-18.85 (tenue) | hasta unos 90 m | 2024-01-26 |
+| 20-25 | no | - | 2024-01-26 |
+| 25-30 | no | - | 2024-01-26 |
+| 30-35 | no | - | 2024-01-26 |
+| 35-40 | parcial: 38.9-40 sobre el atlas | sobre la línea | 2024-01-26 |
+| 40-45 | parcial: 40-41.4 sobre el atlas | sobre la línea | 2024-01-26 |
+| 45-50 | parcial: 46.3-47.8 sobre el atlas; 48.3-48.6 tenue | la recta ASEA se separaba hasta unos 130 m | 2024-01-26 |
+| 50-55 | parcial: tenue 50-53.2; clara 53.3-55 | sobre la línea | 2026-02-17 |
+| 55-60 | no | - | 2025-05-19 |
+| 60-65 | parcial: 60.75-63.3; tenue 64.2-64.8 | sobre la línea | 2026-03-20 |
+| 65-70 | no | - | 2026-03-20 |
+| 70-75 | no | - | 2026-04-08 |
+| 75-80 | no | - | 2026-04-08 |
+| 80-85 | no | - | 2026-04-21 |
+| 85-90 | no | - | 2026-04-19 |
+| 90-95 | no | - | 2026-03-27 |
+| 95-100 | no | - | 2026-03-27 |
+| 100-105 | no | - | 2025-03-13 |
+| 105-110 | no | - | 2026-01-30 |
+| 110-115 | no | - | 2026-01-30 |
+| 115-116.6 | no (termina en estación de medición) | - | 2026-01-30 |
 
-El exceso creció porque el conector de KP 32.3 baja hasta el inicio de la capa estatal y luego sube. Es señal de que la recta ASEA y la capa estatal no describen el mismo recorrido ahí.
+Huecos: KP 14.3-16.4 (Huimilpan), 32.3 al inicio de la capa estatal (Corregidora, 4.57 km), 84.6-90.1 (Juventino Rosas) y el conflicto de Celaya (KP 63-73): la imagen no muestra franja continua en ninguno. En KP 25-37 se miraron además vistas a zoom 16-17 sobre la recta y el atlas, sin franja atribuible.
 
-Además hay **4.23 km de "variante sur"** (franjas vistas en imagen) que van en la capa pero **no se suman** al trazo.
-
-## Qué mostró la imagen
-
-- **Extremos:** el inicio (Querétaro) y el final (Salamanca, junto a la central eléctrica) caen dentro de instalaciones de medición cercadas. Confianza alta en esos dos puntos.
-- **Arbolado:** donde el ducto cruza monte se ve un desmonte de 35 a 45 m. Coincide con los puntos ASEA hacia KP 2-4 y 12-14. En parcelas cultivadas casi nunca se distingue.
-- **KP 37-39.5 (Apaseo el Alto):** la franja sigue en partes la capa estatal y no los puntos ASEA 2016 (hasta 357 m). Se cambió a la capa estatal.
-- **KP 17.3-17.9 (Huimilpan):** franja hasta unos 90 m al norte de la recta; digitalizada.
-- **KP 25-37 (Huimilpan y Corregidora):** no se vio franja sobre la recta ASEA en las partes revisadas, ni donde cruza arbolado. Hay franjas 2 a 4 km al sur: variante A (desmonte en arbolado, confianza media), B (clara en su extremo poniente, dudosa en el resto, donde puede ser un camino; baja) y corredores tenues más al poniente (C y D, baja; D atraviesa un fraccionamiento y podría ser de otra obra). Las variantes tocan polígonos de Charco Blanco, San Rafael, San Isidro y Loma de San Isidro, que la Gaceta 19/2018 de Corregidora lista y el trazo ASEA no. Es un indicio fuerte, no una prueba: las franjas no se pudieron enlazar entre sí ni con puntos conocidos.
-- **Celaya, KP 63-73:** **la imagen no confirma ni los puntos ASEA 2016 ni la capa estatal.** Se conservan los puntos ASEA y el conflicto sigue abierto.
-- **Juventino Rosas, KP 84.6-90.1:** sin franja distinguible; sigue interpolado.
-- **KP 14.3-16.4:** sin franja distinguible con continuidad; sigue interpolado.
-
-Alcance de la revisión: huecos, Celaya, Corregidora y extremos. Los demás tramos no se revisaron de forma sistemática.
-
-## Huecos sin fuente
-
-| KP | km | Observación |
-|---|---|---|
-| 14.3-16.4 | 2.08 | Huimilpan |
-| 32.3 al inicio de la capa estatal | 4.57 | Corregidora. Probablemente mal colocado; ver variante sur |
-| 84.6-90.1 | 5.47 | Juventino Rosas. La capa estatal pasa cerca pero no empalma |
-| empalmes cortos | 0.34 | Junto a KP 17 y 39.5 |
+El conector de KP 32.3 baja hasta el inicio de la capa estatal y luego sube: la recta ASEA y la capa estatal probablemente no describen el mismo recorrido ahí. Las variantes sur (no oficiales) tocan Charco Blanco, San Rafael, San Isidro y Loma de San Isidro; son un indicio, no una prueba.
 
 ## Desacuerdos entre fuentes
 
@@ -46,44 +60,51 @@ El mayor sigue siendo Celaya (KP 63.4-73.0, hasta 2.8 km). El diseño es de 2016
 
 ## Tramos
 
-`s/d`: sin cadenamiento, porque la geometría no sale de los puntos ASEA.
+`s/d`: sin cadenamiento (geometría que no sale de los puntos ASEA, o corte de una recta).
 
 | # | KP | km | Clase | Contraste con la imagen | Municipios (km) |
 |---|---|---|---|---|---|
-| 1 | 0.0-14.3 | 14.76 | oficial_puntos_recta | parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue | Huimilpan 3.82, Pedro Escobedo 10.93 |
-| 2 | 14.3-16.4 | 2.08 | interpolado_sin_fuente | franja no distinguible con claridad en las vistas revisadas; sigue interpolado | Huimilpan 2.08 |
-| 3 | 16.4-17.2 | 0.69 | oficial_puntos_recta | franja no distinguible con claridad en las vistas revisadas | Huimilpan 0.69 |
-| 4 | 17.2-17.3 | 0.11 | interpolado_sin_fuente | no revisado de forma sistemática | Huimilpan 0.11 |
-| 5 | 17.3-17.9 | 0.56 | imagen_satelital_interpretada | franja vista (2024-01-26, confianza medio) | Huimilpan 0.56 |
-| 6 | 17.9-18.0 | 0.16 | interpolado_sin_fuente | no revisado de forma sistemática | Huimilpan 0.16 |
-| 7 | 18.0-32.3 | 14.26 | oficial_puntos_recta | no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur | Corregidora 6.29, Huimilpan 7.97 |
-| 8 | 32.3-s/d | 4.57 | interpolado_sin_fuente | no revisado de forma sistemática | Corregidora 4.56 |
-| 9 | s/d-s/d | 1.78 | atlas_riesgos_estatal | franja no distinguible con claridad en las vistas revisadas | Apaseo el Alto 1.78 |
-| 10 | s/d-39.5 | 3.06 | atlas_riesgos_estatal | confirmada en partes (arbolado): la franja sigue la capa estatal y no los puntos ASEA 2016 (hasta 357 m) | Apaseo el Alto 3.06 |
-| 11 | 39.5-39.5 | 0.06 | interpolado_sin_fuente | no revisado de forma sistemática | Apaseo el Alto 0.06 |
-| 12 | 39.5-45.3 | 5.75 | oficial_puntos_recta | no revisado de forma sistemática | Apaseo el Alto 5.75 |
-| 13 | 45.3-47.6 | 2.56 | atlas_riesgos_estatal | no revisado de forma sistemática | Apaseo el Alto 2.55 |
-| 14 | 47.6-47.9 | 0.28 | oficial_puntos_recta | no revisado de forma sistemática | Apaseo el Alto 0.28 |
-| 15 | 47.9-52.1 | 4.58 | atlas_riesgos_estatal | no revisado de forma sistemática | Apaseo el Alto 0.35, Apaseo el Grande 4.23 |
-| 16 | 52.1-57.4 | 5.44 | oficial_puntos_recta | no revisado de forma sistemática | Apaseo el Grande 5.44 |
-| 17 | 57.4-59.9 | 2.55 | atlas_riesgos_estatal | no revisado de forma sistemática | Apaseo el Grande 2.55 |
-| 18 | 59.9-61.0 | 1.23 | oficial_puntos_recta | no revisado de forma sistemática | Apaseo el Grande 1.23 |
-| 19 | 61.0-62.4 | 1.48 | oficial_puntos_recta | no revisado de forma sistemática | Apaseo el Grande 1.48 |
-| 20 | 62.4-63.4 | 1.01 | oficial_puntos_recta | no revisado de forma sistemática | Apaseo el Grande 1.01 |
-| 21 | 63.4-73.0 | 9.81 | oficial_puntos_recta | franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya | Apaseo el Grande 0.50, Celaya 9.31 |
-| 22 | 73.0-79.5 | 6.74 | oficial_puntos_recta | franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya | Celaya 6.74 |
-| 23 | 79.5-84.6 | 5.05 | oficial_puntos_recta | no revisado de forma sistemática | Celaya 2.56, Santa Cruz de Juventino Rosas 2.49 |
-| 24 | 84.6-90.1 | 5.47 | interpolado_sin_fuente | franja no distinguible con claridad en las vistas revisadas; sigue interpolado | Santa Cruz de Juventino Rosas 5.47 |
-| 25 | 90.1-91.3 | 1.27 | oficial_puntos_recta | no revisado de forma sistemática | Santa Cruz de Juventino Rosas 1.27 |
-| 26 | 91.3-93.0 | 1.58 | oficial_puntos_recta | no revisado de forma sistemática | Santa Cruz de Juventino Rosas 0.76, Villagrán 0.82 |
-| 27 | 93.0-94.1 | 1.18 | oficial_puntos_recta | no revisado de forma sistemática | Villagrán 1.18 |
-| 28 | 94.1-95.7 | 1.70 | oficial_puntos_recta | no revisado de forma sistemática | Santa Cruz de Juventino Rosas 1.17, Villagrán 0.53 |
-| 29 | 95.7-106.9 | 11.38 | oficial_puntos_recta | no revisado de forma sistemática | Salamanca 4.33, Santa Cruz de Juventino Rosas 5.87, Villagrán 1.18 |
-| 30 | 106.9-110.0 | 3.11 | oficial_puntos_recta | no revisado de forma sistemática | Salamanca 3.11 |
-| 31 | 110.0-111.3 | 1.31 | oficial_puntos_recta | no revisado de forma sistemática | Salamanca 1.31 |
-| 32 | 111.3-112.9 | 1.12 | oficial_puntos_recta | extremo final dentro de instalacion de medicion cercada junto a la central electrica (confirma el punto, no el recorrido) | Salamanca 1.12 |
+| 1 | 0.0-s/d | 2.00 | oficial_puntos_recta | parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue | Pedro Escobedo 2.00 |
+| 2 | s/d-s/d | 5.91 | imagen_satelital_interpretada | es la propia franja | Pedro Escobedo 5.91 |
+| 3 | s/d-s/d | 2.83 | oficial_puntos_recta | parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue | Pedro Escobedo 2.83 |
+| 4 | s/d-s/d | 2.82 | imagen_satelital_interpretada | es la propia franja | Huimilpan 2.47, Pedro Escobedo 0.34 |
+| 5 | s/d-14.3 | 1.19 | oficial_puntos_recta | parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue | Huimilpan 1.19 |
+| 6 | 14.3-16.4 | 2.08 | interpolado_sin_fuente | franja no distinguible con claridad en las vistas revisadas; sigue interpolado | Huimilpan 2.08 |
+| 7 | 16.4-17.2 | 0.69 | oficial_puntos_recta | franja no distinguible con claridad en las vistas revisadas | Huimilpan 0.69 |
+| 8 | 17.2-17.3 | 0.11 | interpolado_sin_fuente |  | Huimilpan 0.11 |
+| 9 | 17.3-17.9 | 0.56 | imagen_satelital_interpretada |  | Huimilpan 0.56 |
+| 10 | 17.9-18.0 | 0.16 | interpolado_sin_fuente |  | Huimilpan 0.16 |
+| 11 | 18.0-s/d | 0.05 | oficial_puntos_recta | no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur | Huimilpan 0.05 |
+| 12 | s/d-s/d | 0.46 | imagen_satelital_interpretada | es la propia franja | Huimilpan 0.46 |
+| 13 | s/d-32.3 | 13.74 | oficial_puntos_recta | no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur | Corregidora 6.29, Huimilpan 7.45 |
+| 14 | 32.3-s/d | 4.57 | interpolado_sin_fuente |  | Corregidora 4.56 |
+| 15 | s/d-s/d | 1.78 | atlas_riesgos_estatal | franja no distinguible con claridad en las vistas revisadas | Apaseo el Alto 1.78 |
+| 16 | s/d-39.5 | 3.06 | atlas_riesgos_estatal | confirmada en partes (arbolado): la franja sigue la capa estatal y no los puntos ASEA 2016 (hasta 357 m) | Apaseo el Alto 3.06 |
+| 17 | 39.5-39.5 | 0.06 | interpolado_sin_fuente |  | Apaseo el Alto 0.06 |
+| 18 | 39.5-s/d | 4.29 | oficial_puntos_recta |  | Apaseo el Alto 4.29 |
+| 19 | s/d-s/d | 1.42 | atlas_riesgos_estatal | coincide con la franja (s 46.3-47.8 km) | Apaseo el Alto 1.42 |
+| 20 | 45.3-47.6 | 2.56 | atlas_riesgos_estatal |  | Apaseo el Alto 2.55 |
+| 21 | 47.6-47.9 | 0.28 | oficial_puntos_recta |  | Apaseo el Alto 0.28 |
+| 22 | 47.9-52.1 | 4.58 | atlas_riesgos_estatal |  | Apaseo el Alto 0.35, Apaseo el Grande 4.23 |
+| 23 | 52.1-57.4 | 5.44 | oficial_puntos_recta |  | Apaseo el Grande 5.44 |
+| 24 | 57.4-59.9 | 2.55 | atlas_riesgos_estatal |  | Apaseo el Grande 2.55 |
+| 25 | 59.9-61.0 | 1.23 | oficial_puntos_recta |  | Apaseo el Grande 1.23 |
+| 26 | 61.0-62.4 | 1.48 | oficial_puntos_recta |  | Apaseo el Grande 1.48 |
+| 27 | 62.4-63.4 | 1.01 | oficial_puntos_recta |  | Apaseo el Grande 1.01 |
+| 28 | 63.4-73.0 | 9.81 | oficial_puntos_recta | franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya | Apaseo el Grande 0.50, Celaya 9.31 |
+| 29 | 73.0-79.5 | 6.74 | oficial_puntos_recta | franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya | Celaya 6.74 |
+| 30 | 79.5-84.6 | 5.05 | oficial_puntos_recta |  | Celaya 2.56, Santa Cruz de Juventino Rosas 2.49 |
+| 31 | 84.6-90.1 | 5.47 | interpolado_sin_fuente | franja no distinguible con claridad en las vistas revisadas; sigue interpolado | Santa Cruz de Juventino Rosas 5.47 |
+| 32 | 90.1-91.3 | 1.27 | oficial_puntos_recta |  | Santa Cruz de Juventino Rosas 1.27 |
+| 33 | 91.3-93.0 | 1.58 | oficial_puntos_recta |  | Santa Cruz de Juventino Rosas 0.76, Villagrán 0.82 |
+| 34 | 93.0-94.1 | 1.18 | oficial_puntos_recta |  | Villagrán 1.18 |
+| 35 | 94.1-95.7 | 1.70 | oficial_puntos_recta |  | Santa Cruz de Juventino Rosas 1.17, Villagrán 0.53 |
+| 36 | 95.7-106.9 | 11.38 | oficial_puntos_recta |  | Salamanca 4.33, Santa Cruz de Juventino Rosas 5.87, Villagrán 1.18 |
+| 37 | 106.9-110.0 | 3.11 | oficial_puntos_recta |  | Salamanca 3.11 |
+| 38 | 110.0-111.3 | 1.31 | oficial_puntos_recta |  | Salamanca 1.31 |
+| 39 | 111.3-112.9 | 1.12 | oficial_puntos_recta | extremo final dentro de instalacion de medicion cercada junto a la central electrica (confirma el punto, no el recorrido) | Salamanca 1.12 |
 
-Los municipios se calcularon con los límites de OpenStreetMap (no son los oficiales de INEGI).
+Los municipios se calcularon con los límites de OpenStreetMap (no son los oficiales de INEGI: inegi.org.mx está bloqueado para esta sesión). La tabla de control municipal de abajo se calculó con v2.
 
 ## Puntos de control con documentos municipales
 
@@ -96,7 +117,7 @@ Los municipios se calcularon con los límites de OpenStreetMap (no son los ofici
 
 La coincidencia de longitudes no valida la posición. Las cifras municipales son de proyecto, no de obra terminada.
 
-## Ejidos (`../ejidos/ejidos_ramal_capa8.csv`)
+## Ejidos (`../ejidos/ejidos_gto_cruce_v3.csv`; el `ejidos_ramal_capa8.csv` es de v1-v2)
 
 Cruce geométrico contra `ejidos_base_todos.geojson`. Columnas nuevas: `m_imagen` y `m_variante_sur_no_sumada`. "Segunda fuente" del atlas significa que toca el mismo polígono, no que confirme la posición.
 

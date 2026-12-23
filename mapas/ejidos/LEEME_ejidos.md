@@ -85,3 +85,9 @@ Pendiente:
 - Contraste con el original del RAN: https://datos.ran.gob.mx/filescd/dgcat/ran_da_dgcat_poligonos_nucleos_agrarios_shp_gto.zip (y _qro, _slp, _hgo, _mex).
   Ficha: https://www.historico.datos.gob.mx/busca/dataset/datos-geograficos-perimetrales-de-los-nucleos-agrarios-certificados-por-estado--formato-shape
 - Límites municipales del INEGI (Marco Geoestadístico) para verificar la asignación municipal.
+
+## Cruce v3 de Guanajuato (23-dic-2026)
+
+`ejidos_gto_cruce_v3.csv`: los 354 polígonos de Guanajuato de la base, contra la capa 8 (v3) y la capa 9. Sin nombres de ejidatarios ni propietarios. Categoría (la primera que aplique): trazo oficial exacto PI 2; puntos de diseño con recta 30; interpolado 1; solo atlas estatal 3; solo OpenStreetMap 6; solo imagen 0; a menos de 500 m sin cruce 11; sin cruce 301. La columna `m_linea_atlas_completa_referencia` muestra 4 núcleos que solo toca la línea completa del atlas donde difiere de ASEA (no está en la capa). Las longitudes por fuente pueden traslaparse.
+
+No se pudo contrastar contra el RAN: ran.gob.mx y www.ran.gob.mx cortan la conexión, y phina y datos.ran responden 403. **El cruce no sirve para afirmar que una parcela está afectada, ni para excavar.**

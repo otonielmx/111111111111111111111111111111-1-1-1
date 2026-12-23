@@ -1570,7 +1570,7 @@ Informe: `evidencia/guanajuato/aseguradoras_afianzadoras_informe.md`.
 - **Depósitos al Fondo Forestal Mexicano** (no son fianzas): $177,326.39 y $111,124.31.
 - **Garantes nombrados** [EMPRESA]: en el ducto marino Sur de Texas–Tuxpan, IEnova y TC Energy otorgaron garantía y carta de crédito, sin nombrar banco (parte de TC: 78 millones de dólares canadienses a 2025). La matriz garantiza una línea de crédito de 5,000 millones de pesos de su filial mexicana, sin nombrar bancos. TC Energy tiene una aseguradora cautiva, sin nombre ni póliza ligada a México.
 - **Celaya** [PRENSA]: el municipio pedía póliza de fianza de responsabilidad civil.
-- **Pistas [SIN VERIFICAR], solo de extractos:** póliza 58842 a nombre de la transportadora (servidor de la agencia ambiental); fianza 1055-08140-8 (El Marqués); fianza 2186559, no confirmada como de la transportadora.
+- **Pistas [SIN VERIFICAR], solo de extractos:** póliza 58842 a nombre de la transportadora (servidor de la agencia ambiental); fianza 1055-08140-8 (El Marqués; **descartada: es de un fraccionamiento**, ver 5 septuagies); fianza 2186559, no confirmada como de la transportadora.
 - **No atribuir al ducto:** un crédito de Bancomext corresponde a otro gasoducto; Dorama, AXA y Comercial América aparecen por un desarrollador inmobiliario de Corregidora.
 - **No localizado:** banco de la carta de crédito, aseguradoras, afianzadoras, reaseguradoras, sumas aseguradas, vigencias, fianzas de contratistas, reclamaciones, ejecución de garantías ni prenda sobre el ducto.
 
@@ -1597,6 +1597,59 @@ Informe con la lista de expedientes: `evidencia/guanajuato/marcas_registradas_in
 - **Energía Mayakan:** 18 expedientes; el registro no muestra vínculo con TC Energy. No sumarla como filial sin otra fuente.
 - **Terceros sin relación acreditada:** T&C Energy Services; "Puerta al Sureste" de otro titular; "Mayakan" de otro titular.
 - **Límites:** las fichas no muestran apoderado, oposiciones ni litigios. La base mundial pide captcha y la gaceta detecta navegador automatizado: quedan como consulta manual. El buscador anuncia su cierre el 31-dic-2026.
+
+## 5 octosexagies. Licitación y oferta: respaldo oficial (cotejado por mí en la página 15, 23-dic-2026)
+Fuente [OFICIAL, testigo social]: informe de Transparencia Mexicana sobre la licitación del Tula–Villa de Reyes, https://www.tm.org.mx/wp-content/uploads/2016/06/Informe-Tula-Villa-de-Reyes.pdf ; texto en `evidencia/guanajuato/testigo_social/`.
+
+- **Número de licitación: LPSTGN-003/15.** La LPSTGN-004/15 corresponde a Villa de Reyes–Aguascalientes–Guadalajara. Corrige las menciones anteriores a "004-15".
+- **Licitantes:** la transportadora, Enagás Internacional y Gasoducto de Aguaprieta (IEnova), esta última descalificada. Fallo: 8-abr-2016.
+- **Ofertas (p. 15, en dólares):** transportadora, inversión estimada 554,086,160 y valor presente 336,791,032.67 (trescientos treinta y seis millones setecientos noventa y un mil treinta y dos dólares 67/100); Enagás, 668,539,499 y valor presente 418,442,376.86.
+- La cifra de 336.8 millones deja de depender de prensa: tiene respaldo del testigo social. Acta de fallo y bases: no localizadas.
+
+## 5 novemsexagies. Tarifas máximas publicadas (reporte de agente; sin cotejar por mí)
+Listas en el Diario Oficial para el segmento Tula–Villa de Reyes (capacidad / uso / interrumpible; pesos por gigajoule por día en capacidad; son máximos regulados, no la tarifa pactada con la CFE):
+- 2019: 3.30264 / 0.00021 / 3.26982 (https://sidof.segob.gob.mx/notas/5550975)
+- 2020: 3.39606 / 0.00022 / 3.36231 (https://sidof.segob.gob.mx/notas/5592099)
+- 2023: 8.8396 / 0.0000 / 8.7512 (https://sidof.segob.gob.mx/notas/5698724)
+- 2025: 9.7555 / 0.00 / 9.6579, "pesos de marzo 2025" (https://sidof.segob.gob.mx/notas/5768086)
+- **Duda de permiso:** un PDF público nombra el permiso de este ducto como G/19988/TRA/2017, mientras las listas de tarifas van bajo el G/19897/TRA/2017 (ver sección sobre la integración de permisos).
+
+## 5 septuagies. Correcciones y otros documentos bajados (reporte de agente)
+Informe: `evidencia/guanajuato/pendientes_bajados_informe.md`.
+- **CORRECCIÓN: la fianza 1055-08140-8 no es del gasoducto.** Corresponde a un fraccionamiento de El Marqués; no nombra afianzadora (Gaceta municipal núm. 6, tomo I, 2018-2021, p. 16). Se retira como pista.
+- **El Marqués:** esa misma gaceta (pp. 3-4) publica donaciones de la transportadora autorizadas por el cabildo (acuerdo AC/009/2018-2019, 22-nov-2018).
+- **Boletines agrarios:** revisados 288-293, 299, 301-315 y 317-325; sin sentencias nuevas sobre el ducto. Con los ya vistos, el único caso sigue siendo el del boletín 296.
+- **Hidalgo:** el periódico oficial lista avisos de la transportadora de 2019 a 2025; los ejemplares están tras una página de verificación (consulta manual).
+- **Renegociación de 2019:** la prensa da ahorros de 3,741, 4,342 o 4,500 millones de dólares según quién declara.
+
+## 5 unseptuagies. Salamanca: refinería, centrales y zona (reporte de agente; sin cotejar por mí)
+Informe: `evidencia/municipios_gto/salamanca_refineria_informe.md`.
+- **A quién entrega el ramal:** el lateral entró en servicio en agosto de 2023 y la empresa solo menciona entregas a centrales eléctricas. **No se halló entrega del ramal a la refinería de Pemex, al sistema nacional ni a industria.**
+- **Cogeneración Salamanca Fase I (CFE, vapor para la refinería)** [OFICIAL]: monto autorizado 505.3 millones de dólares (quinientos cinco millones trescientos mil); acumulado a 2021, 393.7 millones (trescientos noventa y tres millones setecientos mil); avance físico 100 %. Flujo en operación negativo en 2020 (-1,270.0 millones de pesos) y 2021 (-2,406.4 millones de pesos).
+- **Ciclo combinado Salamanca** (927.10 MW): inaugurado el 1-mar-2025. Salamanca II: 498 MW netos, 537 millones de dólares (quinientos treinta y siete millones). Presidencia y CFE difieren sobre cuándo se sustituye del todo la termoeléctrica.
+- **Contaminación** [OFICIAL estatal, dic-2020]: la secretaría de medio ambiente estatal atribuyó a la refinería de Pemex 94.7 % del dióxido de azufre de Salamanca y a la termoeléctrica de la CFE 4.6 %; en 2021 denunció el regreso al combustóleo. **Nada de lo leído atribuye contaminación al gasoducto.**
+- **Promesa del gas:** según el programa de calidad del aire, la central ya operaba con 100 % gas en 2012, antes del ramal. No hay serie de dióxido de azufre posterior a 2022 que permita medir el efecto del ramal.
+- **Sanciones y remediación:** dos sanciones de la agencia ambiental a la refinería en 2016 por 6.3 millones de pesos (seis millones trescientos mil); ex planta Tekchem, remediación dada por cumplida el 23-sep-2024, 210 millones de pesos (doscientos diez millones).
+- **Predio de El Divisador:** el acuerdo de 217.22 m² no menciona a TransCanada en las páginas publicadas; la diferencia con los 120 m² del boletín sigue sin explicación.
+- **Sin revisar:** derechos humanos, acuífero y atlas de riesgo; constructor y contrato de la cogeneración.
+
+## 5 duoseptuagies. Contratado contra cumplido, año por año (reporte de agente; sin cotejar por mí)
+Registro completo: `CONTRATADO_VS_CUMPLIDO.md` (2004-2026 sin saltos, 9 contratos, 207 filas). Cifras de la CFE en miles de pesos. Los contratos prevén pago por fuerza mayor; nada de lo siguiente implica por sí mismo pago indebido.
+- **Auditorías federales que revisaron estos contratos:** 492-DE (cuenta 2016), 519-DE (2017), 502-DE y 510-DE (2018), 441-DE (2019), 476-DE (2020). No se halló auditoría sobre ellos en 2012-2015 ni en 2021-2025.
+- **Cargo fijo registrado sin servicio** [CÁLCULO del agente]: Tula–Villa de Reyes 2018-2020, 2,423,694.5; Topolobampo 2016-2017, 2,076,083.3 (la auditoría dijo que el de 2016 "no procedía"; la CFE invocó la cláusula 9.1(c)); Sur de Texas 2018, 1,092,987.1; Tuxpan–Tula 2018-2019, 855,863.4.
+- **Diferencia de conciliación** CFE–transportista en Topolobampo 2017: 717,912.7 (no es pago sin servicio).
+- **Retraso** [CÁLCULO]: Tuxpan–Tula 3,195 días y tramo sur del Tula–Villa de Reyes 3,164 días al 30-sep-2026; los contratos se renegociaron en 2022.
+- **Años sin pagos localizados:** 2004-2013, 2015 y 2021-2026.
+- **Límite:** los informes se leyeron por extractos, no íntegros.
+
+## 5 terseptuagies. Mapas: verificación (reporte de agente)
+Detalle: `mapas/VERIFICACION_mapas.md`. **Ninguna capa queda verificada contra obra construida: no se hallaron planos de obra terminada.**
+- **Ramal (capa 8, versión 3), 116.63 km:** puntos de diseño 67.3 %, capa estatal 13.7 %, imagen satelital interpretada 8.4 %, sin fuente 10.7 %. En zonas arboladas la obra se aparta hasta 467 m de la recta de diseño.
+- **Ducto principal (capa 9, nueva), 316.95 km:** vértices oficiales 40.8 %, OpenStreetMap 57.3 %, puntos con recta 1.9 %. Excede en 15.7 km la longitud oficial (301.252 km): no usar para medir.
+- **Ejidos de Guanajuato (354 núcleos):** 2 cruzan con trazo oficial exacto, 30 con puntos de diseño, 3 con capa estatal, 6 con OpenStreetMap, 1 con tramo interpolado, 11 a menos de 500 m, 301 sin cruce.
+- **Sin resolver:** huecos de Huimilpan, Corregidora y Juventino Rosas, y el conflicto de Celaya.
+- **Paquete para teléfono:** `mapas/google_my_maps/` (9 archivos).
+- **Licencia:** la capa estatal no declara licencia; confirmar antes de redistribuir.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.

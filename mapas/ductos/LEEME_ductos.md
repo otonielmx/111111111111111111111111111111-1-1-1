@@ -62,3 +62,17 @@ Si My Maps no respeta colores, cambiarlos en "Estilo uniforme" de cada capa.
 - Overpass API, dio error 502 (serviría para buscar más vías, incluido el Ramal): https://overpass-api.de/api/interpreter
 - Sin revisar a fondo (posibles cambios posteriores del trazo): https://www.cfenergia.com/wp-content/uploads/2023/04/Conflictos-econo%CC%81micos-ambientales-sociales-y-culturales-entorno-al-Gasoducto-Tula-Villa-de-Reyes-.pdf
 - Sin abrir (referencia esquemática): https://www.gem.wiki/Tula-Villa_de_Reyes_Gas_Pipeline
+
+## Capa 9: ducto principal compuesto (23-dic-2026)
+
+`capas/9_ducto_principal_compuesto.{kml,geojson}`. Orden de preferencia: vértices PI oficiales; donde no los hay, OpenStreetMap (ODbL, © colaboradores de OpenStreetMap); en los huecos de Tula, puntos oficiales unidos con recta. Total 316.95 km: PI 129.29 (40.8 %), OSM 181.66 (57.3 %), puntos con recta 6.0 (1.9 %).
+
+- Primeros 18 km: se usan las vías OSM nuevas 1479105811 y 1528372937 (sin nombre ni sustancia; la atribución es por posición, con franja visible a lo largo de parte de ellas). Los vértices ASEA de ese tramo quedan a una mediana de 313 m.
+- Los dos cortes de OSM (6.5 y 0.9 km) y los 20 cortes de la carpeta 2 quedan cubiertos por PI u OSM.
+- Contraste: PI contra OSM, mediana 7 y 6 m; vértices de diseño del tramo central contra OSM, mediana 233 m.
+- La longitud supera en 15.7 km a la oficial modificada (301.252 km, oficio 1302/2016). No se explicó la diferencia; no usar la capa para medir.
+- Los empalmes entre fuentes distintas no se unieron (separaciones de 170 m a 1.2 km junto a Tula y en el extremo norte).
+
+## Archivo para teléfono
+
+`../google_my_maps/`: nueve KML numerados en orden de uso, con la fuente y el nivel de confianza en cada elemento. Ver `../VERIFICACION_mapas.md`.

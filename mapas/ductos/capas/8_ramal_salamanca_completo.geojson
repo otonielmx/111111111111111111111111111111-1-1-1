@@ -1,1 +1,2671 @@
-{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 01 (oficial_puntos_recta)", "tramo": 1, "clase": "oficial_puntos_recta", "confianza": "media: trazo de diseño 2016, sin segunda fuente que lo confirme", "contraste_atlas": "sin capa del atlas en esta zona", "kp_ini": 0.0, "kp_fin": 14.32, "km": 14.755, "municipios": {"Huimilpan": 3.82, "Pedro Escobedo": 10.93}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "fecha_imagen": "2024-01-31 (inicio) / 2024-01-26", "contraste_imagen": "parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.1482069, 20.4545512], [-100.1536456, 20.4555519], [-100.1604208, 20.4564942], [-100.1602764, 20.4572006], [-100.162724, 20.4578554], [-100.1649805, 20.4583953], [-100.1663186, 20.4591774], [-100.1672306, 20.4595897], [-100.1816519, 20.4634654], [-100.1863607, 20.4614705], [-100.1867876, 20.4615135], [-100.1892449, 20.4624839], [-100.1956562, 20.462357], [-100.1962744, 20.4623977], [-100.1975217, 20.4625194], [-100.2061392, 20.4630721], [-100.2090708, 20.4638306], [-100.2100401, 20.4639541], [-100.2201399, 20.4650315], [-100.2356645, 20.4644209], [-100.2401268, 20.4653881], [-100.2442966, 20.4654151], [-100.2533926, 20.4675307], [-100.2542595, 20.4654793], [-100.2557942, 20.4659513], [-100.2562526, 20.4661245], [-100.2623061, 20.4684104], [-100.2684717, 20.4715903], [-100.2729265, 20.4732238], [-100.2738185, 20.4733374], [-100.2796345, 20.4731553], [-100.2818398, 20.4730863], [-100.2829258, 20.4730523]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 02 (interpolado_sin_fuente)", "tramo": 2, "clase": "interpolado_sin_fuente", "confianza": "NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza", "contraste_atlas": "sin fuente", "kp_ini": 14.32, "kp_fin": 16.42, "km": 2.077, "municipios": {"Huimilpan": 2.08}, "fuente": "Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km", "url": "", "consulta": "2026-12-23", "separacion_max_atlas_m": null, "separacion_max_gem_m": 921, "fecha_imagen": "2024-01-26", "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas; sigue interpolado", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.2829258, 20.4730523], [-100.3023205, 20.4688149]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 03 (oficial_puntos_recta)", "tramo": 3, "clase": "oficial_puntos_recta", "confianza": "media: trazo de diseño 2016, sin segunda fuente que lo confirme", "contraste_atlas": "sin capa del atlas en esta zona", "kp_ini": 16.42, "kp_fin": 17.2, "km": 0.69, "municipios": {"Huimilpan": 0.69}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas", "fecha_imagen": "2024-01-26", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.3023205, 20.4688149], [-100.3087311, 20.4673015]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "interpolado_sin_fuente", "confianza": "NINGUNA: recta de relleno, sin fuente", "kp_ini": 17.2, "kp_fin": 17.3, "km": 0.112, "municipios": {"Huimilpan": 0.11}, "fuente": "Sin fuente: recta de empalme o relleno", "url": "", "consulta": "2026-12-23", "nota": "empalme corto entre punto ASEA y franja vista", "contraste_atlas": "sin fuente", "tramo": 4, "name": "Ramal Salamanca 04 (interpolado_sin_fuente)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.3087311, 20.4673015], [-100.309542, 20.467958]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "imagen_satelital_interpretada", "confianza": "medio", "kp_ini": 17.3, "kp_fin": 17.9, "km": 0.561, "municipios": {"Huimilpan": 0.56}, "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer", "consulta": "2026-12-23", "fecha_imagen": "2024-01-26", "contraste_atlas": "sin capa del atlas en esta zona", "nota": "franja clara hasta unos 90 m al norte de la recta ASEA", "tramo": 5, "name": "Ramal Salamanca 05 (imagen_satelital_interpretada)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.309542, 20.467958], [-100.311688, 20.467556], [-100.313298, 20.467104], [-100.314692, 20.466551]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "interpolado_sin_fuente", "confianza": "NINGUNA: recta de relleno, sin fuente", "kp_ini": 17.9, "kp_fin": 18.0, "km": 0.162, "municipios": {"Huimilpan": 0.16}, "fuente": "Sin fuente: recta de empalme o relleno", "url": "", "consulta": "2026-12-23", "nota": "empalme corto entre franja vista y punto ASEA", "contraste_atlas": "sin fuente", "tramo": 6, "name": "Ramal Salamanca 06 (interpolado_sin_fuente)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.314692, 20.466551], [-100.3160129, 20.465784]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 07 (oficial_puntos_recta)", "tramo": 7, "clase": "oficial_puntos_recta", "confianza": "baja: la imagen no muestra obra sobre esta recta", "contraste_atlas": "sin capa del atlas en esta zona", "kp_ini": 18.0, "kp_fin": 32.28, "km": 14.261, "municipios": {"Corregidora": 6.29, "Huimilpan": 7.97}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "contraste_imagen": "no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur", "fecha_imagen": "2024-01-26", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.3160129, 20.465784], [-100.3188758, 20.4663058], [-100.3292189, 20.4651984], [-100.3300674, 20.4655095], [-100.3347933, 20.4667301], [-100.3348141, 20.4669145], [-100.3380067, 20.4679258], [-100.3381675, 20.4676855], [-100.3397873, 20.4668296], [-100.3399299, 20.4666899], [-100.3400432, 20.4665741], [-100.3440762, 20.4659352], [-100.348504, 20.4659023], [-100.352071, 20.4664348], [-100.3602934, 20.4651253], [-100.3653204, 20.4608451], [-100.3749251, 20.456504], [-100.3773787, 20.4554709], [-100.3823241, 20.453559], [-100.3867883, 20.4521117], [-100.3883805, 20.4521075], [-100.3921149, 20.4514615], [-100.3954664, 20.4504461], [-100.3956417, 20.4503951], [-100.4007272, 20.4507582], [-100.4021999, 20.4508783], [-100.4058256, 20.4511742], [-100.4128361, 20.4517464], [-100.4129679, 20.4517568], [-100.4207813, 20.4523938], [-100.431839, 20.4534015], [-100.4329169, 20.4533962], [-100.4376968, 20.4538376], [-100.4398069, 20.4541417], [-100.4470103, 20.4555301]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "interpolado_sin_fuente", "confianza": "NINGUNA: recta de relleno, sin fuente", "kp_ini": 32.28, "kp_fin": null, "km": 4.565, "municipios": {"Corregidora": 4.56}, "fuente": "Sin fuente: recta de empalme o relleno", "url": "", "consulta": "2026-12-23", "nota": "conector sin fuente del ultimo punto ASEA al inicio de la capa estatal; la posicion real probablemente va mas al sur (ver variante_sur)", "contraste_atlas": "sin fuente", "tramo": 8, "name": "Ramal Salamanca 08 (interpolado_sin_fuente)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.4470103, 20.4555301], [-100.4895147, 20.4457744]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "atlas_riesgos_estatal", "confianza": "media-baja: capa estatal simplificada, sin confirmacion de imagen", "kp_ini": null, "kp_fin": null, "km": 1.779, "municipios": {"Apaseo el Alto": 1.78}, "fuente": "Capa estatal \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4", "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0", "consulta": "2026-12-23", "contraste_atlas": "capa estatal", "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas", "fecha_imagen": "2024-01-26", "tramo": 9, "name": "Ramal Salamanca 09 (atlas_riesgos_estatal)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.4895147, 20.4457744], [-100.4918345, 20.4480336], [-100.4921488, 20.4492456], [-100.4931487, 20.4534572], [-100.4951333, 20.4563962], [-100.4979814, 20.4591913]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "atlas_riesgos_estatal", "confianza": "media: capa estatal; franja vista junto a ella en partes arboladas", "kp_ini": null, "kp_fin": 39.5, "km": 3.064, "municipios": {"Apaseo el Alto": 3.06}, "fuente": "Capa estatal \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4", "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0", "consulta": "2026-12-23", "contraste_atlas": "capa estatal", "contraste_imagen": "confirmada en partes (arbolado): la franja sigue la capa estatal y no los puntos ASEA 2016 (hasta 357 m)", "fecha_imagen": "2024-01-26", "tramo": 10, "name": "Ramal Salamanca 10 (atlas_riesgos_estatal)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.4979814, 20.4591913], [-100.4979966, 20.4621531], [-100.4990419, 20.4704248], [-100.4997539, 20.4764089], [-100.5000418, 20.4770755], [-100.5004963, 20.4775149], [-100.5035717, 20.4784693], [-100.5097376, 20.4798782]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "interpolado_sin_fuente", "confianza": "NINGUNA: recta de relleno, sin fuente", "kp_ini": 39.5, "kp_fin": 39.5, "km": 0.061, "municipios": {"Apaseo el Alto": 0.06}, "fuente": "Sin fuente: recta de empalme o relleno", "url": "", "consulta": "2026-12-23", "nota": "empalme corto capa estatal - punto ASEA", "contraste_atlas": "sin fuente", "tramo": 11, "name": "Ramal Salamanca 11 (interpolado_sin_fuente)", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.5097376, 20.4798782], [-100.5091982, 20.4800964]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 12 (oficial_puntos_recta)", "tramo": 12, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 39.48, "kp_fin": 45.26, "km": 5.748, "municipios": {"Apaseo el Alto": 5.75}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 124, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.5091982, 20.4800964], [-100.5137824, 20.4814956], [-100.515958, 20.4821595], [-100.5298827, 20.4842992], [-100.5298922, 20.4843302], [-100.5360461, 20.4850873], [-100.5372697, 20.4852379], [-100.5388573, 20.4854331], [-100.5496233, 20.4867569], [-100.5510889, 20.4867298], [-100.5563651, 20.4890728], [-100.5625735, 20.4913376]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 13 (atlas_riesgos_estatal)", "tramo": 13, "clase": "atlas_riesgos_estatal", "confianza": "media-baja: digitalizacion simplificada; sin levantamiento", "contraste_atlas": "relleno de hueco", "kp_ini": 45.26, "kp_fin": 47.6, "km": 2.555, "municipios": {"Apaseo el Alto": 2.55}, "fuente": "Capa \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 124 m)", "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0", "consulta": "2026-12-23", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.5625735, 20.4913376], [-100.5626266, 20.4902187], [-100.564943, 20.4903164], [-100.5669061, 20.491915], [-100.5683917, 20.4934419], [-100.5797698, 20.4998175], [-100.5823115, 20.5011883], [-100.5823005, 20.5012066]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 14 (oficial_puntos_recta)", "tramo": 14, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 47.6, "kp_fin": 47.88, "km": 0.281, "municipios": {"Apaseo el Alto": 0.28}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 38, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.5823005, 20.5012066], [-100.5846058, 20.5025166]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 15 (atlas_riesgos_estatal)", "tramo": 15, "clase": "atlas_riesgos_estatal", "confianza": "media-baja: digitalizacion simplificada; sin levantamiento", "contraste_atlas": "relleno de hueco", "kp_ini": 47.88, "kp_fin": 52.1, "km": 4.577, "municipios": {"Apaseo el Alto": 0.35, "Apaseo el Grande": 4.23}, "fuente": "Capa \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 85 m)", "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0", "consulta": "2026-12-23", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.5846058, 20.5025166], [-100.5843174, 20.5027328], [-100.5851224, 20.5036859], [-100.58691, 20.5090792], [-100.5877281, 20.5112608], [-100.5963856, 20.5149417], [-100.6046512, 20.5199178], [-100.6059132, 20.5207272], [-100.6067724, 20.5210889], [-100.6094024, 20.5245453], [-100.6154021, 20.5272936], [-100.6157569, 20.5266062]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 16 (oficial_puntos_recta)", "tramo": 16, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 52.1, "kp_fin": 57.35, "km": 5.444, "municipios": {"Apaseo el Grande": 5.44}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 292, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.6157569, 20.5266062], [-100.6167455, 20.5274371], [-100.616457, 20.528105], [-100.6196212, 20.5321594], [-100.6231104, 20.5323413], [-100.6325725, 20.5387878], [-100.632678, 20.5388412], [-100.6395093, 20.5445074], [-100.6407255, 20.5454548], [-100.6436989, 20.5448413], [-100.6456317, 20.5477581], [-100.6493852, 20.5492122], [-100.6537606, 20.5513583], [-100.6539753, 20.551424], [-100.6554824, 20.5534562], [-100.6556657, 20.5536281]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 17 (atlas_riesgos_estatal)", "tramo": 17, "clase": "atlas_riesgos_estatal", "confianza": "media-baja: digitalizacion simplificada; sin levantamiento", "contraste_atlas": "relleno de hueco", "kp_ini": 57.35, "kp_fin": 59.85, "km": 2.547, "municipios": {"Apaseo el Grande": 2.55}, "fuente": "Capa \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 17 m)", "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0", "consulta": "2026-12-23", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.6556657, 20.5536281], [-100.6555266, 20.5537063], [-100.6561527, 20.5546938], [-100.6683802, 20.5630266], [-100.6750731, 20.5668592], [-100.6750112, 20.5669552]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 18 (oficial_puntos_recta)", "tramo": 18, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 59.85, "kp_fin": 60.95, "km": 1.23, "municipios": {"Apaseo el Grande": 1.23}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 196, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.6750112, 20.5669552], [-100.67645, 20.5697155], [-100.6782604, 20.5686688], [-100.6816138, 20.5709937], [-100.6837051, 20.5714278], [-100.6837909, 20.5714784]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 19 (oficial_puntos_recta)", "tramo": 19, "clase": "oficial_puntos_recta", "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016", "contraste_atlas": "difiere", "kp_ini": 60.95, "kp_fin": 62.43, "km": 1.475, "municipios": {"Apaseo el Grande": 1.48}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 473, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.6837909, 20.5714784], [-100.6912458, 20.5732334], [-100.6975609, 20.5745428]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 20 (oficial_puntos_recta)", "tramo": 20, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 62.43, "kp_fin": 63.43, "km": 1.007, "municipios": {"Apaseo el Grande": 1.01}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 214, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.6975609, 20.5745428], [-100.7034665, 20.575884], [-100.7069632, 20.5766422]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 21 (oficial_puntos_recta)", "tramo": 21, "clase": "oficial_puntos_recta", "confianza": "baja: fuentes en conflicto y la imagen no decide", "contraste_atlas": "difiere", "kp_ini": 63.43, "kp_fin": 73.03, "km": 9.812, "municipios": {"Apaseo el Grande": 0.5, "Celaya": 9.31}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 2787, "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya", "fecha_imagen": "2026-04-08", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.7069632, 20.5766422], [-100.7109859, 20.5775145], [-100.7173696, 20.5788983], [-100.7259829, 20.580308], [-100.7343286, 20.5816498], [-100.7358241, 20.5830517], [-100.7398014, 20.5824335], [-100.7503622, 20.5846425], [-100.762742, 20.5835773], [-100.7634777, 20.583526], [-100.7650117, 20.5834193], [-100.7670502, 20.5832773], [-100.7724088, 20.5828683], [-100.7804269, 20.5836675], [-100.7805933, 20.5824376], [-100.7811496, 20.5825829], [-100.7865112, 20.5838107], [-100.7865232, 20.5837866], [-100.794435, 20.5835829], [-100.7946528, 20.5842793], [-100.794712, 20.5842935], [-100.7976026, 20.5842687]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 22 (oficial_puntos_recta)", "tramo": 22, "clase": "oficial_puntos_recta", "confianza": "baja: fuentes en conflicto y la imagen no decide", "contraste_atlas": "concuerda", "kp_ini": 73.03, "kp_fin": 79.52, "km": 6.743, "municipios": {"Celaya": 6.74}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 205, "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya", "fecha_imagen": "2026-04-08", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.7976026, 20.5842687], [-100.7995783, 20.5846834], [-100.7997099, 20.5846495], [-100.803948, 20.587377], [-100.8098434, 20.5911971], [-100.8101586, 20.5913307], [-100.8103199, 20.5914123], [-100.8141251, 20.5921233], [-100.8141689, 20.5915247], [-100.814167, 20.5921045], [-100.815326, 20.591967], [-100.8310821, 20.590279], [-100.8311843, 20.589911], [-100.832911, 20.5900403], [-100.8513585, 20.5883867], [-100.8521536, 20.5892284], [-100.8528895, 20.5892572], [-100.8533163, 20.5883974], [-100.8572003, 20.5889678]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 23 (oficial_puntos_recta)", "tramo": 23, "clase": "oficial_puntos_recta", "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016", "contraste_atlas": "difiere", "kp_ini": 79.52, "kp_fin": 84.63, "km": 5.051, "municipios": {"Celaya": 2.56, "Santa Cruz de Juventino Rosas": 2.49}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 1290, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.8572003, 20.5889678], [-100.8736763, 20.5880641], [-100.8817443, 20.5856871], [-100.8936171, 20.5847026], [-100.8973976, 20.585081], [-100.9035827, 20.5854707], [-100.9051504, 20.5855256]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 24 (interpolado_sin_fuente)", "tramo": 24, "clase": "interpolado_sin_fuente", "confianza": "NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza", "contraste_atlas": "sin fuente", "kp_ini": 84.63, "kp_fin": 90.12, "km": 5.473, "municipios": {"Santa Cruz de Juventino Rosas": 5.47}, "fuente": "Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km", "url": "", "consulta": "2026-12-23", "separacion_max_atlas_m": 1162, "separacion_max_gem_m": 546, "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas; sigue interpolado", "fecha_imagen": "2026-03-27", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.9051504, 20.5855256], [-100.936608, 20.5844559], [-100.9574326, 20.5817961]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 25 (oficial_puntos_recta)", "tramo": 25, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 90.12, "kp_fin": 91.34, "km": 1.273, "municipios": {"Santa Cruz de Juventino Rosas": 1.27}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 215, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.9574326, 20.5817961], [-100.961065, 20.5815476], [-100.9627077, 20.5806734], [-100.9643994, 20.5813152], [-100.967644, 20.580275], [-100.9689719, 20.5807689]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 26 (oficial_puntos_recta)", "tramo": 26, "clase": "oficial_puntos_recta", "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016", "contraste_atlas": "difiere", "kp_ini": 91.34, "kp_fin": 93.03, "km": 1.577, "municipios": {"Santa Cruz de Juventino Rosas": 0.76, "Villagrán": 0.82}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 512, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.9689719, 20.5807689], [-100.9729249, 20.5790673], [-100.9755603, 20.5777385], [-100.9832071, 20.5763199]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 27 (oficial_puntos_recta)", "tramo": 27, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 93.03, "kp_fin": 94.13, "km": 1.181, "municipios": {"Villagrán": 1.18}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 185, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.9832071, 20.5763199], [-100.984513, 20.5782139], [-100.9927481, 20.5749561]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 28 (oficial_puntos_recta)", "tramo": 28, "clase": "oficial_puntos_recta", "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016", "contraste_atlas": "difiere", "kp_ini": 94.13, "kp_fin": 95.69, "km": 1.7, "municipios": {"Santa Cruz de Juventino Rosas": 1.17, "Villagrán": 0.53}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 442, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-100.9927481, 20.5749561], [-100.9947457, 20.5725693], [-101.0030021, 20.5731551], [-101.0077413, 20.573864]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 29 (oficial_puntos_recta)", "tramo": 29, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 95.69, "kp_fin": 106.91, "km": 11.379, "municipios": {"Salamanca": 4.33, "Santa Cruz de Juventino Rosas": 5.87, "Villagrán": 1.18}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 291, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-101.0077413, 20.573864], [-101.0116208, 20.5742086], [-101.0161493, 20.5746106], [-101.0203779, 20.5750357], [-101.0265891, 20.5761452], [-101.0271951, 20.5757358], [-101.0387664, 20.5769295], [-101.0434389, 20.5774197], [-101.0467011, 20.5777126], [-101.0497472, 20.5780795], [-101.0526208, 20.5772658], [-101.0555068, 20.5783107], [-101.0571431, 20.5774607], [-101.0573163, 20.5780305], [-101.0658453, 20.5764061], [-101.0659274, 20.5766295], [-101.0775589, 20.5752339], [-101.081066, 20.5751737], [-101.0846267, 20.575103], [-101.0886513, 20.5750059], [-101.0907517, 20.5749594], [-101.095996, 20.5748808], [-101.0960092, 20.5748429], [-101.1015097, 20.5747208], [-101.1031847, 20.5746836], [-101.1117883, 20.5744976], [-101.1145825, 20.5744417], [-101.1149386, 20.574434]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 30 (oficial_puntos_recta)", "tramo": 30, "clase": "oficial_puntos_recta", "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016", "contraste_atlas": "difiere", "kp_ini": 106.91, "kp_fin": 109.99, "km": 3.114, "municipios": {"Salamanca": 3.11}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 440, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-101.1149386, 20.574434], [-101.1174555, 20.574384], [-101.1174836, 20.5742824], [-101.1176468, 20.5743802], [-101.1236252, 20.5742602], [-101.1255998, 20.5742205], [-101.1297385, 20.5741367], [-101.1321691, 20.5741093], [-101.134308, 20.5738119], [-101.1353463, 20.5739539], [-101.1362735, 20.5738568], [-101.1365361, 20.5737388], [-101.1365568, 20.573827], [-101.1407186, 20.5735107], [-101.144068, 20.5730369], [-101.1444394, 20.5732342]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 31 (oficial_puntos_recta)", "tramo": 31, "clase": "oficial_puntos_recta", "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos", "contraste_atlas": "concuerda", "kp_ini": 109.99, "kp_fin": 111.33, "km": 1.309, "municipios": {"Salamanca": 1.31}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 277, "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-101.1444394, 20.5732342], [-101.1487869, 20.5733735], [-101.1543824, 20.5726629], [-101.1549996, 20.5715059], [-101.1560954, 20.5710882]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "name": "Ramal Salamanca 32 (oficial_puntos_recta)", "tramo": 32, "clase": "oficial_puntos_recta", "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016", "contraste_atlas": "difiere", "kp_ini": 111.33, "kp_fin": 112.86, "km": 1.12, "municipios": {"Salamanca": 1.12}, "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)", "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf", "consulta": "2026-12-23", "separacion_max_atlas_m": 785, "contraste_imagen": "extremo final dentro de instalacion de medicion cercada junto a la central electrica (confirma el punto, no el recorrido)", "fecha_imagen": "2026-01-30", "rol": "trazo"}, "geometry": {"type": "LineString", "coordinates": [[-101.1560954, 20.5710882], [-101.1598387, 20.570254], [-101.1613357, 20.57024], [-101.1661096, 20.5706183], [-101.1665367, 20.5702128]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "imagen_satelital_interpretada", "confianza": "medio", "kp_ini": null, "kp_fin": null, "km": 0.312, "municipios": {"Huimilpan": 0.31}, "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer", "consulta": "2026-12-23", "fecha_imagen": "2024-01-26", "rol": "variante_sur_no_sumada", "contraste_atlas": "sin capa del atlas en esta zona", "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada", "name": "Variante sur A (medio, no sumada)"}, "geometry": {"type": "LineString", "coordinates": [[-100.375986, 20.449452], [-100.377778, 20.4472]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "imagen_satelital_interpretada", "confianza": "bajo", "kp_ini": null, "kp_fin": null, "km": 1.515, "municipios": {"Corregidora": 1.32, "Huimilpan": 0.19}, "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer", "consulta": "2026-12-23", "fecha_imagen": "2025-12-11", "rol": "variante_sur_no_sumada", "contraste_atlas": "sin capa del atlas en esta zona", "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada", "name": "Variante sur B (bajo, no sumada)"}, "geometry": {"type": "LineString", "coordinates": [[-100.385535, 20.437328], [-100.388968, 20.435961], [-100.389086, 20.43584], [-100.391124, 20.434402], [-100.392466, 20.433095], [-100.39445, 20.43214], [-100.395738, 20.431849], [-100.396703, 20.431688], [-100.397991, 20.430783]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "imagen_satelital_interpretada", "confianza": "bajo", "kp_ini": null, "kp_fin": null, "km": 0.815, "municipios": {"Corregidora": 0.81}, "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer", "consulta": "2026-12-23", "fecha_imagen": "2024-01-26", "rol": "variante_sur_no_sumada", "contraste_atlas": "sin capa del atlas en esta zona", "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada", "name": "Variante sur C (bajo, no sumada)"}, "geometry": {"type": "LineString", "coordinates": [[-100.422871, 20.434845], [-100.423729, 20.435448], [-100.425553, 20.436102], [-100.427592, 20.436453], [-100.430167, 20.437258]]}}, {"type": "Feature", "properties": {"capa": "8 Ramal Salamanca completo", "clase": "imagen_satelital_interpretada", "confianza": "bajo", "kp_ini": null, "kp_fin": null, "km": 1.586, "municipios": {"Corregidora": 1.59}, "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer", "consulta": "2026-12-23", "fecha_imagen": "2024-01-26", "rol": "variante_sur_no_sumada", "contraste_atlas": "sin capa del atlas en esta zona", "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada", "name": "Variante sur D (bajo, no sumada)"}, "geometry": {"type": "LineString", "coordinates": [[-100.437505, 20.439138], [-100.439758, 20.440063], [-100.441797, 20.440746], [-100.443192, 20.4414], [-100.445015, 20.442355], [-100.447161, 20.44326], [-100.449092, 20.443863], [-100.451453, 20.444767]]}}]}
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 01 (oficial_puntos_recta)",
+    "tramo": 1,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media: trazo de diseño 2016, sin segunda fuente que lo confirme",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "kp_ini": 0.0,
+    "kp_fin": null,
+    "km": 2.001,
+    "municipios": {
+     "Pedro Escobedo": 2.0
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-31 (inicio) / 2024-01-26",
+    "contraste_imagen": "parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue",
+    "rol": "trazo",
+    "recortado": "si: parte sustituida por franja o capa estatal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.148207,
+      20.454551
+     ],
+     [
+      -100.153646,
+      20.455552
+     ],
+     [
+      -100.160421,
+      20.456494
+     ],
+     [
+      -100.160276,
+      20.457201
+     ],
+     [
+      -100.162724,
+      20.457855
+     ],
+     [
+      -100.16498,
+      20.458395
+     ],
+     [
+      -100.165956,
+      20.458965
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "rol": "trazo",
+    "consulta": "2026-12-23",
+    "kp_ini": null,
+    "kp_fin": null,
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "media: desmonte continuo y nitido en arbolado",
+    "fuente": "Interpretacion propia de la franja de obra en Esri World Imagery (Vantor, 2024-01-26); NO es oficial; precision orientativa del orden de 20 m",
+    "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "fecha_imagen": "2024-01-26",
+    "contraste_imagen": "es la propia franja",
+    "nota": "franja en zigzag, hasta 467 m de la recta ASEA",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "tramo": 2,
+    "km": 5.911,
+    "municipios": {
+     "Pedro Escobedo": 5.91
+    },
+    "name": "Ramal Salamanca 02 (imagen_satelital_interpretada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.16613,
+      20.4587
+     ],
+     [
+      -100.16731,
+      20.458901
+     ],
+     [
+      -100.168726,
+      20.459042
+     ],
+     [
+      -100.170872,
+      20.459303
+     ],
+     [
+      -100.171945,
+      20.459444
+     ],
+     [
+      -100.173662,
+      20.459746
+     ],
+     [
+      -100.17452,
+      20.459806
+     ],
+     [
+      -100.175378,
+      20.459665
+     ],
+     [
+      -100.17731,
+      20.459364
+     ],
+     [
+      -100.180099,
+      20.458901
+     ],
+     [
+      -100.180957,
+      20.458901
+     ],
+     [
+      -100.181601,
+      20.459062
+     ],
+     [
+      -100.182889,
+      20.459364
+     ],
+     [
+      -100.184283,
+      20.459726
+     ],
+     [
+      -100.185785,
+      20.459947
+     ],
+     [
+      -100.186429,
+      20.460268
+     ],
+     [
+      -100.186965,
+      20.460671
+     ],
+     [
+      -100.187609,
+      20.461133
+     ],
+     [
+      -100.188253,
+      20.461535
+     ],
+     [
+      -100.189111,
+      20.461937
+     ],
+     [
+      -100.189755,
+      20.461937
+     ],
+     [
+      -100.190399,
+      20.461837
+     ],
+     [
+      -100.191042,
+      20.461877
+     ],
+     [
+      -100.191901,
+      20.462058
+     ],
+     [
+      -100.192974,
+      20.462158
+     ],
+     [
+      -100.194476,
+      20.462279
+     ],
+     [
+      -100.195763,
+      20.461917
+     ],
+     [
+      -100.19748,
+      20.461233
+     ],
+     [
+      -100.199196,
+      20.46057
+     ],
+     [
+      -100.200484,
+      20.459967
+     ],
+     [
+      -100.20102,
+      20.459826
+     ],
+     [
+      -100.201557,
+      20.459967
+     ],
+     [
+      -100.201986,
+      20.460369
+     ],
+     [
+      -100.202415,
+      20.460771
+     ],
+     [
+      -100.202587,
+      20.460831
+     ],
+     [
+      -100.203123,
+      20.461535
+     ],
+     [
+      -100.203874,
+      20.462399
+     ],
+     [
+      -100.204518,
+      20.463083
+     ],
+     [
+      -100.205269,
+      20.463344
+     ],
+     [
+      -100.206556,
+      20.463505
+     ],
+     [
+      -100.208058,
+      20.463746
+     ],
+     [
+      -100.209131,
+      20.463847
+     ],
+     [
+      -100.210097,
+      20.464028
+     ],
+     [
+      -100.211942,
+      20.464269
+     ],
+     [
+      -100.214088,
+      20.464591
+     ],
+     [
+      -100.216169,
+      20.464731
+     ],
+     [
+      -100.218315,
+      20.464933
+     ],
+     [
+      -100.219603,
+      20.465033
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 03 (oficial_puntos_recta)",
+    "tramo": 3,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media: trazo de diseño 2016, sin segunda fuente que lo confirme",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "kp_ini": null,
+    "kp_fin": null,
+    "km": 2.833,
+    "municipios": {
+     "Pedro Escobedo": 2.83
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-31 (inicio) / 2024-01-26",
+    "contraste_imagen": "parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue",
+    "rol": "trazo",
+    "recortado": "si: parte sustituida por franja o capa estatal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.21961,
+      20.464975
+     ],
+     [
+      -100.22014,
+      20.465031
+     ],
+     [
+      -100.235665,
+      20.464421
+     ],
+     [
+      -100.240127,
+      20.465388
+     ],
+     [
+      -100.244297,
+      20.465415
+     ],
+     [
+      -100.246564,
+      20.465943
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "rol": "trazo",
+    "consulta": "2026-12-23",
+    "kp_ini": null,
+    "kp_fin": null,
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "media: desmonte continuo y nitido en arbolado",
+    "fuente": "Interpretacion propia de la franja de obra en Esri World Imagery (Vantor, 2024-01-26); NO es oficial; precision orientativa del orden de 20 m",
+    "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "fecha_imagen": "2024-01-26",
+    "contraste_imagen": "es la propia franja",
+    "nota": "franja hasta 125 m de la recta ASEA",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "tramo": 4,
+    "km": 2.819,
+    "municipios": {
+     "Huimilpan": 2.47,
+     "Pedro Escobedo": 0.34
+    },
+    "name": "Ramal Salamanca 04 (imagen_satelital_interpretada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.246339,
+      20.466802
+     ],
+     [
+      -100.247626,
+      20.466782
+     ],
+     [
+      -100.249128,
+      20.466621
+     ],
+     [
+      -100.251274,
+      20.46632
+     ],
+     [
+      -100.25342,
+      20.466058
+     ],
+     [
+      -100.255351,
+      20.465817
+     ],
+     [
+      -100.256639,
+      20.466239
+     ],
+     [
+      -100.258784,
+      20.467063
+     ],
+     [
+      -100.262003,
+      20.46827
+     ],
+     [
+      -100.265222,
+      20.469677
+     ],
+     [
+      -100.268548,
+      20.471285
+     ],
+     [
+      -100.270371,
+      20.47227
+     ],
+     [
+      -100.271659,
+      20.472793
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 05 (oficial_puntos_recta)",
+    "tramo": 5,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media: trazo de diseño 2016, sin segunda fuente que lo confirme",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "kp_ini": null,
+    "kp_fin": 14.32,
+    "km": 1.185,
+    "municipios": {
+     "Huimilpan": 1.19
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-31 (inicio) / 2024-01-26",
+    "contraste_imagen": "parcial: inicio en estacion de medicion cercada; franja visible y coincidente en arbolado (aprox. KP 2-4 y 12-14); en cultivo no se distingue",
+    "rol": "trazo",
+    "recortado": "si: parte sustituida por franja o capa estatal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.271671,
+      20.472764
+     ],
+     [
+      -100.272926,
+      20.473224
+     ],
+     [
+      -100.273819,
+      20.473337
+     ],
+     [
+      -100.279635,
+      20.473155
+     ],
+     [
+      -100.28184,
+      20.473086
+     ],
+     [
+      -100.282926,
+      20.473052
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 06 (interpolado_sin_fuente)",
+    "tramo": 6,
+    "clase": "interpolado_sin_fuente",
+    "confianza": "NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza",
+    "contraste_atlas": "sin fuente",
+    "kp_ini": 14.32,
+    "kp_fin": 16.42,
+    "km": 2.077,
+    "municipios": {
+     "Huimilpan": 2.08
+    },
+    "fuente": "Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km",
+    "url": "",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": null,
+    "separacion_max_gem_m": 921,
+    "fecha_imagen": "2024-01-26",
+    "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas; sigue interpolado",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.282926,
+      20.473052
+     ],
+     [
+      -100.30232,
+      20.468815
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 07 (oficial_puntos_recta)",
+    "tramo": 7,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media: trazo de diseño 2016, sin segunda fuente que lo confirme",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "kp_ini": 16.42,
+    "kp_fin": 17.2,
+    "km": 0.69,
+    "municipios": {
+     "Huimilpan": 0.69
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas",
+    "fecha_imagen": "2024-01-26",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.30232,
+      20.468815
+     ],
+     [
+      -100.308731,
+      20.467302
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "interpolado_sin_fuente",
+    "confianza": "NINGUNA: recta de relleno, sin fuente",
+    "kp_ini": 17.2,
+    "kp_fin": 17.3,
+    "km": 0.112,
+    "municipios": {
+     "Huimilpan": 0.11
+    },
+    "fuente": "Sin fuente: recta de empalme o relleno",
+    "url": "",
+    "consulta": "2026-12-23",
+    "nota": "empalme corto entre punto ASEA y franja vista",
+    "contraste_atlas": "sin fuente",
+    "tramo": 8,
+    "name": "Ramal Salamanca 08 (interpolado_sin_fuente)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.308731,
+      20.467302
+     ],
+     [
+      -100.309542,
+      20.467958
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "medio",
+    "kp_ini": 17.3,
+    "kp_fin": 17.9,
+    "km": 0.561,
+    "municipios": {
+     "Huimilpan": 0.56
+    },
+    "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-26",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "nota": "franja clara hasta unos 90 m al norte de la recta ASEA",
+    "tramo": 9,
+    "name": "Ramal Salamanca 09 (imagen_satelital_interpretada)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.309542,
+      20.467958
+     ],
+     [
+      -100.311688,
+      20.467556
+     ],
+     [
+      -100.313298,
+      20.467104
+     ],
+     [
+      -100.314692,
+      20.466551
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "interpolado_sin_fuente",
+    "confianza": "NINGUNA: recta de relleno, sin fuente",
+    "kp_ini": 17.9,
+    "kp_fin": 18.0,
+    "km": 0.162,
+    "municipios": {
+     "Huimilpan": 0.16
+    },
+    "fuente": "Sin fuente: recta de empalme o relleno",
+    "url": "",
+    "consulta": "2026-12-23",
+    "nota": "empalme corto entre franja vista y punto ASEA",
+    "contraste_atlas": "sin fuente",
+    "tramo": 10,
+    "name": "Ramal Salamanca 10 (interpolado_sin_fuente)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.314692,
+      20.466551
+     ],
+     [
+      -100.316013,
+      20.465784
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 11 (oficial_puntos_recta)",
+    "tramo": 11,
+    "clase": "oficial_puntos_recta",
+    "confianza": "baja: la imagen no muestra obra sobre esta recta",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "kp_ini": 18.0,
+    "kp_fin": null,
+    "km": 0.047,
+    "municipios": {
+     "Huimilpan": 0.05
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "contraste_imagen": "no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur",
+    "fecha_imagen": "2024-01-26",
+    "rol": "trazo",
+    "recortado": "si: parte sustituida por franja o capa estatal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.316013,
+      20.465784
+     ],
+     [
+      -100.316459,
+      20.465865
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "rol": "trazo",
+    "consulta": "2026-12-23",
+    "kp_ini": null,
+    "kp_fin": null,
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "baja: banda tenue en bosque, vegetacion recuperada",
+    "fuente": "Interpretacion propia de la franja de obra en Esri World Imagery (Vantor, 2024-01-26); NO es oficial; precision orientativa del orden de 20 m",
+    "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+    "fecha_imagen": "2024-01-26",
+    "contraste_imagen": "es la propia franja",
+    "nota": "banda unos 60 m al sur de la recta ASEA",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "tramo": 12,
+    "km": 0.463,
+    "municipios": {
+     "Huimilpan": 0.46
+    },
+    "name": "Ramal Salamanca 12 (imagen_satelital_interpretada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.316473,
+      20.465797
+     ],
+     [
+      -100.317492,
+      20.465676
+     ],
+     [
+      -100.318565,
+      20.465536
+     ],
+     [
+      -100.319638,
+      20.465415
+     ],
+     [
+      -100.320872,
+      20.465254
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 13 (oficial_puntos_recta)",
+    "tramo": 13,
+    "clase": "oficial_puntos_recta",
+    "confianza": "baja: la imagen no muestra obra sobre esta recta",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "kp_ini": null,
+    "kp_fin": 32.28,
+    "km": 13.737,
+    "municipios": {
+     "Corregidora": 6.29,
+     "Huimilpan": 7.45
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "contraste_imagen": "no se ve franja en la parte revisada (aprox. KP 25-32), incluso donde la recta cruza arbolado sin desmonte: el diseño 2016 podria no ser lo construido; ver variante_sur",
+    "fecha_imagen": "2024-01-26",
+    "rol": "trazo",
+    "recortado": "si: parte sustituida por franja o capa estatal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.320972,
+      20.466081
+     ],
+     [
+      -100.329219,
+      20.465198
+     ],
+     [
+      -100.330067,
+      20.465509
+     ],
+     [
+      -100.334793,
+      20.46673
+     ],
+     [
+      -100.334814,
+      20.466914
+     ],
+     [
+      -100.338007,
+      20.467926
+     ],
+     [
+      -100.338167,
+      20.467686
+     ],
+     [
+      -100.339787,
+      20.46683
+     ],
+     [
+      -100.33993,
+      20.46669
+     ],
+     [
+      -100.340043,
+      20.466574
+     ],
+     [
+      -100.344076,
+      20.465935
+     ],
+     [
+      -100.348504,
+      20.465902
+     ],
+     [
+      -100.352071,
+      20.466435
+     ],
+     [
+      -100.360293,
+      20.465125
+     ],
+     [
+      -100.36532,
+      20.460845
+     ],
+     [
+      -100.374925,
+      20.456504
+     ],
+     [
+      -100.377379,
+      20.455471
+     ],
+     [
+      -100.382324,
+      20.453559
+     ],
+     [
+      -100.386788,
+      20.452112
+     ],
+     [
+      -100.38838,
+      20.452107
+     ],
+     [
+      -100.392115,
+      20.451461
+     ],
+     [
+      -100.395466,
+      20.450446
+     ],
+     [
+      -100.395642,
+      20.450395
+     ],
+     [
+      -100.400727,
+      20.450758
+     ],
+     [
+      -100.4022,
+      20.450878
+     ],
+     [
+      -100.405826,
+      20.451174
+     ],
+     [
+      -100.412836,
+      20.451746
+     ],
+     [
+      -100.412968,
+      20.451757
+     ],
+     [
+      -100.420781,
+      20.452394
+     ],
+     [
+      -100.431839,
+      20.453401
+     ],
+     [
+      -100.432917,
+      20.453396
+     ],
+     [
+      -100.437697,
+      20.453838
+     ],
+     [
+      -100.439807,
+      20.454142
+     ],
+     [
+      -100.44701,
+      20.45553
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "interpolado_sin_fuente",
+    "confianza": "NINGUNA: recta de relleno, sin fuente",
+    "kp_ini": 32.28,
+    "kp_fin": null,
+    "km": 4.565,
+    "municipios": {
+     "Corregidora": 4.56
+    },
+    "fuente": "Sin fuente: recta de empalme o relleno",
+    "url": "",
+    "consulta": "2026-12-23",
+    "nota": "conector sin fuente del ultimo punto ASEA al inicio de la capa estatal; la posicion real probablemente va mas al sur (ver variante_sur)",
+    "contraste_atlas": "sin fuente",
+    "tramo": 14,
+    "name": "Ramal Salamanca 14 (interpolado_sin_fuente)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.44701,
+      20.45553
+     ],
+     [
+      -100.489515,
+      20.445774
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "atlas_riesgos_estatal",
+    "confianza": "media-baja: capa estatal simplificada, sin confirmacion de imagen",
+    "kp_ini": null,
+    "kp_fin": null,
+    "km": 1.779,
+    "municipios": {
+     "Apaseo el Alto": 1.78
+    },
+    "fuente": "Capa estatal \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4",
+    "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0",
+    "consulta": "2026-12-23",
+    "contraste_atlas": "capa estatal",
+    "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas",
+    "fecha_imagen": "2024-01-26",
+    "tramo": 15,
+    "name": "Ramal Salamanca 15 (atlas_riesgos_estatal)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.489515,
+      20.445774
+     ],
+     [
+      -100.491834,
+      20.448034
+     ],
+     [
+      -100.492149,
+      20.449246
+     ],
+     [
+      -100.493149,
+      20.453457
+     ],
+     [
+      -100.495133,
+      20.456396
+     ],
+     [
+      -100.497981,
+      20.459191
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "atlas_riesgos_estatal",
+    "confianza": "media: capa estatal; franja vista junto a ella en partes arboladas",
+    "kp_ini": null,
+    "kp_fin": 39.5,
+    "km": 3.064,
+    "municipios": {
+     "Apaseo el Alto": 3.06
+    },
+    "fuente": "Capa estatal \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4",
+    "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0",
+    "consulta": "2026-12-23",
+    "contraste_atlas": "capa estatal",
+    "contraste_imagen": "confirmada en partes (arbolado): la franja sigue la capa estatal y no los puntos ASEA 2016 (hasta 357 m)",
+    "fecha_imagen": "2024-01-26",
+    "tramo": 16,
+    "name": "Ramal Salamanca 16 (atlas_riesgos_estatal)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.497981,
+      20.459191
+     ],
+     [
+      -100.497997,
+      20.462153
+     ],
+     [
+      -100.499042,
+      20.470425
+     ],
+     [
+      -100.499754,
+      20.476409
+     ],
+     [
+      -100.500042,
+      20.477076
+     ],
+     [
+      -100.500496,
+      20.477515
+     ],
+     [
+      -100.503572,
+      20.478469
+     ],
+     [
+      -100.509738,
+      20.479878
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "interpolado_sin_fuente",
+    "confianza": "NINGUNA: recta de relleno, sin fuente",
+    "kp_ini": 39.5,
+    "kp_fin": 39.5,
+    "km": 0.061,
+    "municipios": {
+     "Apaseo el Alto": 0.06
+    },
+    "fuente": "Sin fuente: recta de empalme o relleno",
+    "url": "",
+    "consulta": "2026-12-23",
+    "nota": "empalme corto capa estatal - punto ASEA",
+    "contraste_atlas": "sin fuente",
+    "tramo": 17,
+    "name": "Ramal Salamanca 17 (interpolado_sin_fuente)",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.509738,
+      20.479878
+     ],
+     [
+      -100.509198,
+      20.480096
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 18 (oficial_puntos_recta)",
+    "tramo": 18,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 39.48,
+    "kp_fin": null,
+    "km": 4.291,
+    "municipios": {
+     "Apaseo el Alto": 4.29
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 124,
+    "rol": "trazo",
+    "recortado": "si: parte sustituida por franja o capa estatal"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.509198,
+      20.480096
+     ],
+     [
+      -100.513782,
+      20.481496
+     ],
+     [
+      -100.515958,
+      20.48216
+     ],
+     [
+      -100.529883,
+      20.484299
+     ],
+     [
+      -100.529892,
+      20.48433
+     ],
+     [
+      -100.536046,
+      20.485087
+     ],
+     [
+      -100.53727,
+      20.485238
+     ],
+     [
+      -100.538857,
+      20.485433
+     ],
+     [
+      -100.549603,
+      20.486754
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "rol": "trazo",
+    "consulta": "2026-12-23",
+    "kp_ini": null,
+    "kp_fin": null,
+    "clase": "atlas_riesgos_estatal",
+    "confianza": "media-alta: capa estatal que coincide con franja visible en imagen",
+    "fuente": "Capa estatal \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4",
+    "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0",
+    "fecha_imagen": "2024-01-26",
+    "contraste_imagen": "coincide con la franja (s 46.3-47.8 km)",
+    "contraste_atlas": "capa estatal",
+    "tramo": 19,
+    "km": 1.421,
+    "municipios": {
+     "Apaseo el Alto": 1.42
+    },
+    "name": "Ramal Salamanca 19 (atlas_riesgos_estatal)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.549601,
+      20.486765
+     ],
+     [
+      -100.549649,
+      20.486771
+     ],
+     [
+      -100.558474,
+      20.490044
+     ],
+     [
+      -100.562556,
+      20.490216
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 20 (atlas_riesgos_estatal)",
+    "tramo": 20,
+    "clase": "atlas_riesgos_estatal",
+    "confianza": "media-baja: digitalizacion simplificada; sin levantamiento",
+    "contraste_atlas": "relleno de hueco",
+    "kp_ini": 45.26,
+    "kp_fin": 47.6,
+    "km": 2.555,
+    "municipios": {
+     "Apaseo el Alto": 2.55
+    },
+    "fuente": "Capa \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 124 m)",
+    "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0",
+    "consulta": "2026-12-23",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.562573,
+      20.491338
+     ],
+     [
+      -100.562627,
+      20.490219
+     ],
+     [
+      -100.564943,
+      20.490316
+     ],
+     [
+      -100.566906,
+      20.491915
+     ],
+     [
+      -100.568392,
+      20.493442
+     ],
+     [
+      -100.57977,
+      20.499817
+     ],
+     [
+      -100.582312,
+      20.501188
+     ],
+     [
+      -100.582301,
+      20.501207
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 21 (oficial_puntos_recta)",
+    "tramo": 21,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 47.6,
+    "kp_fin": 47.88,
+    "km": 0.281,
+    "municipios": {
+     "Apaseo el Alto": 0.28
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 38,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.582301,
+      20.501207
+     ],
+     [
+      -100.584606,
+      20.502517
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 22 (atlas_riesgos_estatal)",
+    "tramo": 22,
+    "clase": "atlas_riesgos_estatal",
+    "confianza": "media-baja: digitalizacion simplificada; sin levantamiento",
+    "contraste_atlas": "relleno de hueco",
+    "kp_ini": 47.88,
+    "kp_fin": 52.1,
+    "km": 4.578,
+    "municipios": {
+     "Apaseo el Alto": 0.35,
+     "Apaseo el Grande": 4.23
+    },
+    "fuente": "Capa \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 85 m)",
+    "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0",
+    "consulta": "2026-12-23",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.584606,
+      20.502517
+     ],
+     [
+      -100.584317,
+      20.502733
+     ],
+     [
+      -100.585122,
+      20.503686
+     ],
+     [
+      -100.58691,
+      20.509079
+     ],
+     [
+      -100.587728,
+      20.511261
+     ],
+     [
+      -100.596386,
+      20.514942
+     ],
+     [
+      -100.604651,
+      20.519918
+     ],
+     [
+      -100.605913,
+      20.520727
+     ],
+     [
+      -100.606772,
+      20.521089
+     ],
+     [
+      -100.609402,
+      20.524545
+     ],
+     [
+      -100.615402,
+      20.527294
+     ],
+     [
+      -100.615757,
+      20.526606
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 23 (oficial_puntos_recta)",
+    "tramo": 23,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 52.1,
+    "kp_fin": 57.35,
+    "km": 5.444,
+    "municipios": {
+     "Apaseo el Grande": 5.44
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 292,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.615757,
+      20.526606
+     ],
+     [
+      -100.616745,
+      20.527437
+     ],
+     [
+      -100.616457,
+      20.528105
+     ],
+     [
+      -100.619621,
+      20.532159
+     ],
+     [
+      -100.62311,
+      20.532341
+     ],
+     [
+      -100.632572,
+      20.538788
+     ],
+     [
+      -100.632678,
+      20.538841
+     ],
+     [
+      -100.639509,
+      20.544507
+     ],
+     [
+      -100.640726,
+      20.545455
+     ],
+     [
+      -100.643699,
+      20.544841
+     ],
+     [
+      -100.645632,
+      20.547758
+     ],
+     [
+      -100.649385,
+      20.549212
+     ],
+     [
+      -100.653761,
+      20.551358
+     ],
+     [
+      -100.653975,
+      20.551424
+     ],
+     [
+      -100.655482,
+      20.553456
+     ],
+     [
+      -100.655666,
+      20.553628
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 24 (atlas_riesgos_estatal)",
+    "tramo": 24,
+    "clase": "atlas_riesgos_estatal",
+    "confianza": "media-baja: digitalizacion simplificada; sin levantamiento",
+    "contraste_atlas": "relleno de hueco",
+    "kp_ini": 57.35,
+    "kp_fin": 59.85,
+    "km": 2.547,
+    "municipios": {
+     "Apaseo el Grande": 2.55
+    },
+    "fuente": "Capa \"Transporte por Ductos Gas Natural\" (Guanajuato), ArcGIS Online, objeto 4; fuente declarada por la capa: CFE y verificacion de señalamientos en Google Maps; extremos unidos a los puntos ASEA (separacion max. 17 m)",
+    "url": "https://services9.arcgis.com/MiPNygm1rIJLIzzO/arcgis/rest/services/Transporte_por_Ductos_Gas_Natural/FeatureServer/0",
+    "consulta": "2026-12-23",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.655666,
+      20.553628
+     ],
+     [
+      -100.655527,
+      20.553706
+     ],
+     [
+      -100.656153,
+      20.554694
+     ],
+     [
+      -100.66838,
+      20.563027
+     ],
+     [
+      -100.675073,
+      20.566859
+     ],
+     [
+      -100.675011,
+      20.566955
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 25 (oficial_puntos_recta)",
+    "tramo": 25,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 59.85,
+    "kp_fin": 60.95,
+    "km": 1.23,
+    "municipios": {
+     "Apaseo el Grande": 1.23
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 196,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.675011,
+      20.566955
+     ],
+     [
+      -100.67645,
+      20.569716
+     ],
+     [
+      -100.67826,
+      20.568669
+     ],
+     [
+      -100.681614,
+      20.570994
+     ],
+     [
+      -100.683705,
+      20.571428
+     ],
+     [
+      -100.683791,
+      20.571478
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 26 (oficial_puntos_recta)",
+    "tramo": 26,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016",
+    "contraste_atlas": "difiere",
+    "kp_ini": 60.95,
+    "kp_fin": 62.43,
+    "km": 1.475,
+    "municipios": {
+     "Apaseo el Grande": 1.48
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 473,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.683791,
+      20.571478
+     ],
+     [
+      -100.691246,
+      20.573233
+     ],
+     [
+      -100.697561,
+      20.574543
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 27 (oficial_puntos_recta)",
+    "tramo": 27,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 62.43,
+    "kp_fin": 63.43,
+    "km": 1.007,
+    "municipios": {
+     "Apaseo el Grande": 1.01
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 214,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.697561,
+      20.574543
+     ],
+     [
+      -100.703467,
+      20.575884
+     ],
+     [
+      -100.706963,
+      20.576642
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 28 (oficial_puntos_recta)",
+    "tramo": 28,
+    "clase": "oficial_puntos_recta",
+    "confianza": "baja: fuentes en conflicto y la imagen no decide",
+    "contraste_atlas": "difiere",
+    "kp_ini": 63.43,
+    "kp_fin": 73.03,
+    "km": 9.812,
+    "municipios": {
+     "Apaseo el Grande": 0.5,
+     "Celaya": 9.31
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 2787,
+    "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya",
+    "fecha_imagen": "2026-04-08",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.706963,
+      20.576642
+     ],
+     [
+      -100.710986,
+      20.577514
+     ],
+     [
+      -100.71737,
+      20.578898
+     ],
+     [
+      -100.725983,
+      20.580308
+     ],
+     [
+      -100.734329,
+      20.58165
+     ],
+     [
+      -100.735824,
+      20.583052
+     ],
+     [
+      -100.739801,
+      20.582434
+     ],
+     [
+      -100.750362,
+      20.584643
+     ],
+     [
+      -100.762742,
+      20.583577
+     ],
+     [
+      -100.763478,
+      20.583526
+     ],
+     [
+      -100.765012,
+      20.583419
+     ],
+     [
+      -100.76705,
+      20.583277
+     ],
+     [
+      -100.772409,
+      20.582868
+     ],
+     [
+      -100.780427,
+      20.583668
+     ],
+     [
+      -100.780593,
+      20.582438
+     ],
+     [
+      -100.78115,
+      20.582583
+     ],
+     [
+      -100.786511,
+      20.583811
+     ],
+     [
+      -100.786523,
+      20.583787
+     ],
+     [
+      -100.794435,
+      20.583583
+     ],
+     [
+      -100.794653,
+      20.584279
+     ],
+     [
+      -100.794712,
+      20.584294
+     ],
+     [
+      -100.797603,
+      20.584269
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 29 (oficial_puntos_recta)",
+    "tramo": 29,
+    "clase": "oficial_puntos_recta",
+    "confianza": "baja: fuentes en conflicto y la imagen no decide",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 73.03,
+    "kp_fin": 79.52,
+    "km": 6.742,
+    "municipios": {
+     "Celaya": 6.74
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 205,
+    "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas ni en la recta ASEA ni en la capa estatal: la imagen no resuelve el conflicto de Celaya",
+    "fecha_imagen": "2026-04-08",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.797603,
+      20.584269
+     ],
+     [
+      -100.799578,
+      20.584683
+     ],
+     [
+      -100.79971,
+      20.58465
+     ],
+     [
+      -100.803948,
+      20.587377
+     ],
+     [
+      -100.809843,
+      20.591197
+     ],
+     [
+      -100.810159,
+      20.591331
+     ],
+     [
+      -100.81032,
+      20.591412
+     ],
+     [
+      -100.814125,
+      20.592123
+     ],
+     [
+      -100.814169,
+      20.591525
+     ],
+     [
+      -100.814167,
+      20.592105
+     ],
+     [
+      -100.815326,
+      20.591967
+     ],
+     [
+      -100.831082,
+      20.590279
+     ],
+     [
+      -100.831184,
+      20.589911
+     ],
+     [
+      -100.832911,
+      20.59004
+     ],
+     [
+      -100.851359,
+      20.588387
+     ],
+     [
+      -100.852154,
+      20.589228
+     ],
+     [
+      -100.85289,
+      20.589257
+     ],
+     [
+      -100.853316,
+      20.588397
+     ],
+     [
+      -100.8572,
+      20.588968
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 30 (oficial_puntos_recta)",
+    "tramo": 30,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016",
+    "contraste_atlas": "difiere",
+    "kp_ini": 79.52,
+    "kp_fin": 84.63,
+    "km": 5.051,
+    "municipios": {
+     "Celaya": 2.56,
+     "Santa Cruz de Juventino Rosas": 2.49
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 1290,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.8572,
+      20.588968
+     ],
+     [
+      -100.873676,
+      20.588064
+     ],
+     [
+      -100.881744,
+      20.585687
+     ],
+     [
+      -100.893617,
+      20.584703
+     ],
+     [
+      -100.897398,
+      20.585081
+     ],
+     [
+      -100.903583,
+      20.585471
+     ],
+     [
+      -100.90515,
+      20.585526
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 31 (interpolado_sin_fuente)",
+    "tramo": 31,
+    "clase": "interpolado_sin_fuente",
+    "confianza": "NINGUNA: recta de relleno, sin fuente; no usar para decidir que parcela cruza",
+    "contraste_atlas": "sin fuente",
+    "kp_ini": 84.63,
+    "kp_fin": 90.12,
+    "km": 5.473,
+    "municipios": {
+     "Santa Cruz de Juventino Rosas": 5.47
+    },
+    "fuente": "Sin fuente: recta entre puntos oficiales ASEA separados mas de 2 km",
+    "url": "",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 1162,
+    "separacion_max_gem_m": 546,
+    "contraste_imagen": "franja no distinguible con claridad en las vistas revisadas; sigue interpolado",
+    "fecha_imagen": "2026-03-27",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.90515,
+      20.585526
+     ],
+     [
+      -100.936608,
+      20.584456
+     ],
+     [
+      -100.957433,
+      20.581796
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 32 (oficial_puntos_recta)",
+    "tramo": 32,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 90.12,
+    "kp_fin": 91.34,
+    "km": 1.273,
+    "municipios": {
+     "Santa Cruz de Juventino Rosas": 1.27
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 215,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.957433,
+      20.581796
+     ],
+     [
+      -100.961065,
+      20.581548
+     ],
+     [
+      -100.962708,
+      20.580673
+     ],
+     [
+      -100.964399,
+      20.581315
+     ],
+     [
+      -100.967644,
+      20.580275
+     ],
+     [
+      -100.968972,
+      20.580769
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 33 (oficial_puntos_recta)",
+    "tramo": 33,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016",
+    "contraste_atlas": "difiere",
+    "kp_ini": 91.34,
+    "kp_fin": 93.03,
+    "km": 1.577,
+    "municipios": {
+     "Santa Cruz de Juventino Rosas": 0.76,
+     "Villagrán": 0.82
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 512,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.968972,
+      20.580769
+     ],
+     [
+      -100.972925,
+      20.579067
+     ],
+     [
+      -100.97556,
+      20.577738
+     ],
+     [
+      -100.983207,
+      20.57632
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 34 (oficial_puntos_recta)",
+    "tramo": 34,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 93.03,
+    "kp_fin": 94.13,
+    "km": 1.181,
+    "municipios": {
+     "Villagrán": 1.18
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 185,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.983207,
+      20.57632
+     ],
+     [
+      -100.984513,
+      20.578214
+     ],
+     [
+      -100.992748,
+      20.574956
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 35 (oficial_puntos_recta)",
+    "tramo": 35,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016",
+    "contraste_atlas": "difiere",
+    "kp_ini": 94.13,
+    "kp_fin": 95.69,
+    "km": 1.7,
+    "municipios": {
+     "Santa Cruz de Juventino Rosas": 1.17,
+     "Villagrán": 0.53
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 442,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.992748,
+      20.574956
+     ],
+     [
+      -100.994746,
+      20.572569
+     ],
+     [
+      -101.003002,
+      20.573155
+     ],
+     [
+      -101.007741,
+      20.573864
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 36 (oficial_puntos_recta)",
+    "tramo": 36,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 95.69,
+    "kp_fin": 106.91,
+    "km": 11.379,
+    "municipios": {
+     "Salamanca": 4.33,
+     "Santa Cruz de Juventino Rosas": 5.87,
+     "Villagrán": 1.18
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 291,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -101.007741,
+      20.573864
+     ],
+     [
+      -101.011621,
+      20.574209
+     ],
+     [
+      -101.016149,
+      20.574611
+     ],
+     [
+      -101.020378,
+      20.575036
+     ],
+     [
+      -101.026589,
+      20.576145
+     ],
+     [
+      -101.027195,
+      20.575736
+     ],
+     [
+      -101.038766,
+      20.576929
+     ],
+     [
+      -101.043439,
+      20.57742
+     ],
+     [
+      -101.046701,
+      20.577713
+     ],
+     [
+      -101.049747,
+      20.57808
+     ],
+     [
+      -101.052621,
+      20.577266
+     ],
+     [
+      -101.055507,
+      20.578311
+     ],
+     [
+      -101.057143,
+      20.577461
+     ],
+     [
+      -101.057316,
+      20.578031
+     ],
+     [
+      -101.065845,
+      20.576406
+     ],
+     [
+      -101.065927,
+      20.576629
+     ],
+     [
+      -101.077559,
+      20.575234
+     ],
+     [
+      -101.081066,
+      20.575174
+     ],
+     [
+      -101.084627,
+      20.575103
+     ],
+     [
+      -101.088651,
+      20.575006
+     ],
+     [
+      -101.090752,
+      20.574959
+     ],
+     [
+      -101.095996,
+      20.574881
+     ],
+     [
+      -101.096009,
+      20.574843
+     ],
+     [
+      -101.10151,
+      20.574721
+     ],
+     [
+      -101.103185,
+      20.574684
+     ],
+     [
+      -101.111788,
+      20.574498
+     ],
+     [
+      -101.114582,
+      20.574442
+     ],
+     [
+      -101.114939,
+      20.574434
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 37 (oficial_puntos_recta)",
+    "tramo": 37,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016",
+    "contraste_atlas": "difiere",
+    "kp_ini": 106.91,
+    "kp_fin": 109.99,
+    "km": 3.114,
+    "municipios": {
+     "Salamanca": 3.11
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 440,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -101.114939,
+      20.574434
+     ],
+     [
+      -101.117456,
+      20.574384
+     ],
+     [
+      -101.117484,
+      20.574282
+     ],
+     [
+      -101.117647,
+      20.57438
+     ],
+     [
+      -101.123625,
+      20.57426
+     ],
+     [
+      -101.1256,
+      20.57422
+     ],
+     [
+      -101.129739,
+      20.574137
+     ],
+     [
+      -101.132169,
+      20.574109
+     ],
+     [
+      -101.134308,
+      20.573812
+     ],
+     [
+      -101.135346,
+      20.573954
+     ],
+     [
+      -101.136274,
+      20.573857
+     ],
+     [
+      -101.136536,
+      20.573739
+     ],
+     [
+      -101.136557,
+      20.573827
+     ],
+     [
+      -101.140719,
+      20.573511
+     ],
+     [
+      -101.144068,
+      20.573037
+     ],
+     [
+      -101.144439,
+      20.573234
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 38 (oficial_puntos_recta)",
+    "tramo": 38,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-alta: diseño 2016 y atlas estatal a 300 m o menos",
+    "contraste_atlas": "concuerda",
+    "kp_ini": 109.99,
+    "kp_fin": 111.33,
+    "km": 1.309,
+    "municipios": {
+     "Salamanca": 1.31
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 277,
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -101.144439,
+      20.573234
+     ],
+     [
+      -101.148787,
+      20.573373
+     ],
+     [
+      -101.154382,
+      20.572663
+     ],
+     [
+      -101.155,
+      20.571506
+     ],
+     [
+      -101.156095,
+      20.571088
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "name": "Ramal Salamanca 39 (oficial_puntos_recta)",
+    "tramo": 39,
+    "clase": "oficial_puntos_recta",
+    "confianza": "media-baja: el atlas estatal pasa a mas de 300 m; lo construido podria diferir del diseño 2016",
+    "contraste_atlas": "difiere",
+    "kp_ini": 111.33,
+    "kp_fin": 112.86,
+    "km": 1.12,
+    "municipios": {
+     "Salamanca": 1.12
+    },
+    "fuente": "ASEA oficios 1054/2016 y 1302/2016: puntos oficiales unidos con recta (separacion de 2 km o menos)",
+    "url": "http://consultaspublicas.semarnat.gob.mx/dgiraDocs/documentos/hgo/resolutivos/2016/13HI2016G0024.pdf ; http://104.209.210.233/gobmx/repositorio/FRACCION_XXVII/A-09-DGA0141-ll-16-DGGTA.pdf",
+    "consulta": "2026-12-23",
+    "separacion_max_atlas_m": 785,
+    "contraste_imagen": "extremo final dentro de instalacion de medicion cercada junto a la central electrica (confirma el punto, no el recorrido)",
+    "fecha_imagen": "2026-01-30",
+    "rol": "trazo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -101.156095,
+      20.571088
+     ],
+     [
+      -101.159839,
+      20.570254
+     ],
+     [
+      -101.161336,
+      20.57024
+     ],
+     [
+      -101.16611,
+      20.570618
+     ],
+     [
+      -101.166537,
+      20.570213
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "medio",
+    "kp_ini": null,
+    "kp_fin": null,
+    "km": 0.312,
+    "municipios": {
+     "Huimilpan": 0.31
+    },
+    "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-26",
+    "rol": "variante_sur_no_sumada",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada",
+    "name": "Variante sur A (medio, no sumada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.375986,
+      20.449452
+     ],
+     [
+      -100.377778,
+      20.4472
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "bajo",
+    "kp_ini": null,
+    "kp_fin": null,
+    "km": 1.515,
+    "municipios": {
+     "Corregidora": 1.32,
+     "Huimilpan": 0.19
+    },
+    "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2025-12-11",
+    "rol": "variante_sur_no_sumada",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada",
+    "name": "Variante sur B (bajo, no sumada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.385535,
+      20.437328
+     ],
+     [
+      -100.388968,
+      20.435961
+     ],
+     [
+      -100.389086,
+      20.43584
+     ],
+     [
+      -100.391124,
+      20.434402
+     ],
+     [
+      -100.392466,
+      20.433095
+     ],
+     [
+      -100.39445,
+      20.43214
+     ],
+     [
+      -100.395738,
+      20.431849
+     ],
+     [
+      -100.396703,
+      20.431688
+     ],
+     [
+      -100.397991,
+      20.430783
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "bajo",
+    "kp_ini": null,
+    "kp_fin": null,
+    "km": 0.815,
+    "municipios": {
+     "Corregidora": 0.81
+    },
+    "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-26",
+    "rol": "variante_sur_no_sumada",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada",
+    "name": "Variante sur C (bajo, no sumada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.422871,
+      20.434845
+     ],
+     [
+      -100.423729,
+      20.435448
+     ],
+     [
+      -100.425553,
+      20.436102
+     ],
+     [
+      -100.427592,
+      20.436453
+     ],
+     [
+      -100.430167,
+      20.437258
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "capa": "8 Ramal Salamanca completo",
+    "clase": "imagen_satelital_interpretada",
+    "confianza": "bajo",
+    "kp_ini": null,
+    "kp_fin": null,
+    "km": 1.586,
+    "municipios": {
+     "Corregidora": 1.59
+    },
+    "fuente": "Esri World Imagery (Vivid Advanced, Vantor, antes Maxar), interpretacion visual propia; no oficial",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "consulta": "2026-12-23",
+    "fecha_imagen": "2024-01-26",
+    "rol": "variante_sur_no_sumada",
+    "contraste_atlas": "sin capa del atlas en esta zona",
+    "nota": "franja observada en Corregidora/limite poniente; no se pudo enlazar con puntos conocidos; atribucion al ramal no comprobada",
+    "name": "Variante sur D (bajo, no sumada)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -100.437505,
+      20.439138
+     ],
+     [
+      -100.439758,
+      20.440063
+     ],
+     [
+      -100.441797,
+      20.440746
+     ],
+     [
+      -100.443192,
+      20.4414
+     ],
+     [
+      -100.445015,
+      20.442355
+     ],
+     [
+      -100.447161,
+      20.44326
+     ],
+     [
+      -100.449092,
+      20.443863
+     ],
+     [
+      -100.451453,
+      20.444767
+     ]
+    ]
+   }
+  }
+ ]
+}

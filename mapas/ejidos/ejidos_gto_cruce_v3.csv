@@ -1,0 +1,355 @@
+﻿municipio,nombre,tipo,clave_unica_ran,categoria,m_cruce_total,m_oficial_PI,m_puntos_recta,m_interpolado,m_atlas,m_imagen,m_osm,distancia_min_m,m_linea_atlas_completa_referencia
+Apaseo el Alto,EL SABINO,Ejido,1114109621774465,cruza con puntos de diseno unidos con recta,938,0,281,0,657,0,0,0,892
+Apaseo el Alto,ESTANCIA DE ESPEJO,Ejido,1114109621774502,cruza solo con capa del atlas estatal,1728,0,0,0,1728,0,0,0,1728
+Apaseo el Alto,SAN ANTONIO CALICHAR,Ejido,1114109621774802,cruza con puntos de diseno unidos con recta,3703,0,1724,61,1918,0,0,0,3654
+Apaseo el Alto,SAN BARTOLOME AGUASCALIENTES,Ejido,1114109621774831,cruza con puntos de diseno unidos con recta,5053,0,2079,0,2974,0,0,0,5052
+Apaseo el Alto,SAN NICOLAS Y SU ANEXO SAN VICENTE,Ejido,1114109621774924,cruza con puntos de diseno unidos con recta,487,0,487,0,0,0,0,0,434
+Apaseo el Grande,AMECHE,Ejido,1114109621775054,cruza solo con capa del atlas estatal,2130,0,0,0,2130,0,0,0,2129
+Apaseo el Grande,EL JOCOQUI,Ejido,1114109621775446,cruza con puntos de diseno unidos con recta,850,0,850,0,0,0,0,0,1511
+Apaseo el Grande,EL NACIMIENTO,Ejido,1114109621775259,cruza con puntos de diseno unidos con recta,1496,0,1496,0,0,0,0,0,1539
+Apaseo el Grande,EL VICARIO,Ejido,1114109621775371,cruza con puntos de diseno unidos con recta,169,0,169,0,0,0,0,0,0
+Apaseo el Grande,SAN CRISTOBAL,Ejido,1114109621775762,cruza solo con capa del atlas estatal,1805,0,0,0,1805,0,0,0,1806
+Apaseo el Grande,SAN PEDRO TENANGO EL NUEVO,Ejido,1114109621775856,cruza con puntos de diseno unidos con recta,2087,0,1945,0,142,0,0,0,1995
+Apaseo el Grande,SAN PEDRO TENANGO EL VIEJO,Ejido,1114109621775874,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,20,0
+Apaseo el Grande,SEGREGACION EL NACIMIENTO,Ejido,1122079770650605,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,380,0
+Apaseo el Grande,TLALPAN,Ejido,1114109621776042,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,158,0
+Apaseo el Grande,VILLA DE APASEO,Ejido,1114109621775091,cruza con puntos de diseno unidos con recta,3387,0,982,0,2405,0,0,0,3349
+Celaya,MOLINA,Ejido,1114109621776786,cruza con puntos de diseno unidos con recta,1294,0,1294,0,0,0,0,0,570
+Celaya,MORALITOS,Ejido,1114109621776823,cruza con puntos de diseno unidos con recta,654,0,654,0,0,0,0,0,1345
+Celaya,PLANCARTE,Ejido,1114109621776842,cruza con puntos de diseno unidos con recta,1462,0,1462,0,0,0,0,0,1588
+Celaya,PLANCARTE SEGREGACION SAN MIGUEL OCTOPAN,Ejido,1114109621776880,cruza con puntos de diseno unidos con recta,1472,0,1472,0,0,0,0,0,1249
+Celaya,ROQUE,Ejido,1114109621776981,cruza con puntos de diseno unidos con recta,2559,0,2559,0,0,0,0,0,3284
+Celaya,ROQUE II,Ejido,1114109621777009,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,155,0
+Celaya,SAN CAYETANO,Ejido,1114109621777103,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,346,0
+Celaya,SAN ISIDRO DE ELGUERA,Ejido,1114109621777212,cruza con puntos de diseno unidos con recta,674,0,674,0,0,0,0,0,622
+Celaya,SAN JOSE DE GUANAJUATO,Ejido,1114109621777249,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,258,2122
+Celaya,SAN MIGUEL OCTOPAN Y ANEXOS,Ejido,1114109621777361,cruza con puntos de diseno unidos con recta,2565,0,2565,0,0,0,0,0,2156
+Celaya,SANTA RITA,Ejido,1114109621777529,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,94,3034
+Celaya,TENERIA DEL SANTUARIO,Ejido,1114109621777603,cruza con puntos de diseno unidos con recta,1098,0,1098,0,0,0,0,0,0
+Celaya,YUSTIS,Ejido,1114109621777659,cruza con puntos de diseno unidos con recta,1349,0,1349,0,0,0,0,0,1580
+Salamanca,CERRO GORDO,Ejido,1114109621796816,cruza con puntos de diseno unidos con recta,400,0,400,0,0,0,0,0,383
+Salamanca,LOS AGUILARES,Ejido,1114109621797136,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,50,0
+Salamanca,SAN ISIDRO CERRO GORDO,Ejido,1114109621797355,cruza con puntos de diseno unidos con recta,368,0,368,0,0,0,0,0,372
+Salamanca,SAN RAFAEL CERRO GORDO,Ejido,1114109621797493,cruza con puntos de diseno unidos con recta,1765,0,1765,0,0,0,0,0,1717
+Salamanca,VALTIERRILLA,Ejido,1114109621797591,cruza con puntos de diseno unidos con recta,702,0,702,0,0,0,0,0,0
+San Diego de la Unión,SAN PEDRO,Ejido,1114109621799520,cruza con trazo oficial exacto (PI),8471,8471,0,0,0,0,0,0,0
+San José Iturbide,ALVARO OBREGON,Ejido,1114109621801683,cruza solo con trazo colaborativo OSM,7377,0,0,0,0,0,7377,0,0
+San José Iturbide,LA FRAGUA,Ejido,1114109621801710,cruza solo con trazo colaborativo OSM,2226,0,0,0,0,0,2226,0,0
+San José Iturbide,SAN DIEGO,Ejido,1114109621801728,cruza solo con trazo colaborativo OSM,1343,0,0,0,0,0,1343,0,0
+San Luis de la Paz,EL VERGEL O VERGEL DE GUADALUPE,Ejido,1122079769256873,cruza con trazo oficial exacto (PI),4364,4114,0,0,0,0,250,0,0
+San Luis de la Paz,POZO HONDO,Ejido,1114109621801919,cruza solo con trazo colaborativo OSM,2553,0,0,0,0,0,2553,0,0
+San Luis de la Paz,POZOS,Ejido,1114109621801937,cruza solo con trazo colaborativo OSM,1946,0,0,0,0,0,1946,0,0
+San Luis de la Paz,SAN LUIS DE LA PAZ,Ejido,1114109621801982,cruza solo con trazo colaborativo OSM,2986,0,0,0,0,0,2986,0,0
+Santa Cruz de Juventino Rosas,FRANCO,Ejido,1114109621802277,cruza con tramo interpolado sin fuente,1769,0,0,1769,0,0,0,0,0
+Santa Cruz de Juventino Rosas,LAS PALOMAS,Ejido,1114109621802339,cruza con puntos de diseno unidos con recta,1264,0,1264,0,0,0,0,0,1535
+Santa Cruz de Juventino Rosas,MANANTIALES,Ejido,1114109621802512,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,198,0
+Santa Cruz de Juventino Rosas,RANCHO VIEJO,Ejido,1123079739926031,cruza con puntos de diseno unidos con recta,782,0,5,777,0,0,0,0,903
+Santa Cruz de Juventino Rosas,SAN ANTONIO DE LAS MARAVILLAS,Ejido,1114109621802431,cruza con puntos de diseno unidos con recta,1773,0,1773,0,0,0,0,0,0
+Santa Cruz de Juventino Rosas,SAN ANTONIO DE LOS MORALES,Ejido,1114109621802449,cruza con puntos de diseno unidos con recta,3680,0,753,2927,0,0,0,0,2857
+Santa Cruz de Juventino Rosas,SANTIAGO CUENDA,Ejido,1114109621802575,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,243,0
+Villagrán,COLONIA 18 DE MARZO,Ejido,1114109621808635,cruza con puntos de diseno unidos con recta,2387,0,2387,0,0,0,0,0,2026
+Villagrán,EL CARACOL,Ejido,1114109621808653,cruza con puntos de diseno unidos con recta,2537,0,2537,0,0,0,0,0,3145
+Villagrán,MEXICANOS,Ejido,1114109621808709,cruza con puntos de diseno unidos con recta,736,0,736,0,0,0,0,0,0
+Villagrán,SAN SALVADOR TORRECILLAS,Ejido,1114109621808736,"a menos de 500 m, sin cruce",0,0,0,0,0,0,0,31,380
+Villagrán,SARABIA,Ejido,1114109621808802,cruza con puntos de diseno unidos con recta,1767,0,1767,0,0,0,0,0,1965
+Apaseo el Alto,APASEO EL ALTO,Ejido,1114109621774278,sin cruce,0,0,0,0,0,0,0,1382,0
+Apaseo el Alto,BARAJAS Y SUS ANEXOS CORRAL DE PIEDRA Y EL ARBOL,Ejido,1114109621774297,sin cruce,0,0,0,0,0,0,0,8767,0
+Apaseo el Alto,CERRO PRIETO,Ejido,1114109621774352,sin cruce,0,0,0,0,0,0,0,11883,0
+Apaseo el Alto,COL.EMILIANO ZAPATA,Ejido,1114109621774391,sin cruce,0,0,0,0,0,0,0,1846,0
+Apaseo el Alto,EL ESPEJO,Ejido,1114109621774446,sin cruce,0,0,0,0,0,0,0,6732,0
+Apaseo el Alto,EL REJALGAR,Ejido,1114109621774775,sin cruce,0,0,0,0,0,0,0,6022,0
+Apaseo el Alto,LA CUEVA,Ejido,1114109621774408,sin cruce,0,0,0,0,0,0,0,7203,0
+Apaseo el Alto,LA CUEVITA,Ejido,1114109621774521,sin cruce,0,0,0,0,0,0,0,12939,0
+Apaseo el Alto,LA LUISIADA,Ejido,1114109621774559,sin cruce,0,0,0,0,0,0,0,7119,0
+Apaseo el Alto,LA PRESITA,Ejido,1114109621774577,sin cruce,0,0,0,0,0,0,0,3077,0
+Apaseo el Alto,LAS CANOAS,Ejido,1114109621774334,sin cruce,0,0,0,0,0,0,0,5149,0
+Apaseo el Alto,LOS GALVANES,Ejido,1114109621774615,sin cruce,0,0,0,0,0,0,0,16456,0
+Apaseo el Alto,LUIS DONALDO COLOSIO,Ejido,1118022044923721,sin cruce,0,0,0,0,0,0,0,1902,0
+Apaseo el Alto,MANDUJANO,Ejido,1114109621774633,sin cruce,0,0,0,0,0,0,0,2827,0
+Apaseo el Alto,OJO DE AGUA,Ejido,1114109621774727,sin cruce,0,0,0,0,0,0,0,10158,0
+Apaseo el Alto,OJO DE AGUA DE ESPEJO,Ejido,1114109621774690,sin cruce,0,0,0,0,0,0,0,1950,0
+Apaseo el Alto,PAREDONES,Ejido,1114109621774745,sin cruce,0,0,0,0,0,0,0,8864,0
+Apaseo el Alto,SAN BARTOLO ATEPEHUACAN,Ejido,1114109621774671,sin cruce,0,0,0,0,0,0,0,4841,0
+Apaseo el Alto,SAN ISIDRO DE GAMBOA,Ejido,1122079770592940,sin cruce,0,0,0,0,0,0,0,4055,0
+Apaseo el Alto,SAN ISIDRO DEL LLANITO,Ejido,1114109621774857,sin cruce,0,0,0,0,0,0,0,3607,0
+Apaseo el Alto,SAN JUAN DEL LLANITO,Ejido,1114109621774886,sin cruce,0,0,0,0,0,0,0,1012,0
+Apaseo el Grande,CALERAS DE AMECHE,Ejido,1114109621775148,sin cruce,0,0,0,0,0,0,0,2806,0
+Apaseo el Grande,COACHITI,Ejido,1114109621775166,sin cruce,0,0,0,0,0,0,0,3278,0
+Apaseo el Grande,CONGREGACION DE TENANGO EL NUEVO,Ejido,1114109621775203,sin cruce,0,0,0,0,0,0,0,1750,0
+Apaseo el Grande,EL CASTILLO,Ejido,1114109621775222,sin cruce,0,0,0,0,0,0,0,8305,0
+Apaseo el Grande,EL PE�ON,Ejido,1114109621775277,sin cruce,0,0,0,0,0,0,0,4735,0
+Apaseo el Grande,EL TESORO,Ejido,1114109621775315,sin cruce,0,0,0,0,0,0,0,2852,0
+Apaseo el Grande,EL TUNAL,Ejido,1114109621775333,sin cruce,0,0,0,0,0,0,0,1431,0
+Apaseo el Grande,EMILIANO ZAPATA,Ejido,11005E2406046330,sin cruce,0,0,0,0,0,0,0,14621,0
+Apaseo el Grande,GUADALUPE DEL MONTE,Ejido,1114109621775390,sin cruce,0,0,0,0,0,0,0,539,0
+Apaseo el Grande,IXTLA,Ejido,1114109621775427,sin cruce,0,0,0,0,0,0,0,10908,0
+Apaseo el Grande,LA NORITA,Ejido,1122079770616992,sin cruce,0,0,0,0,0,0,0,4372,0
+Apaseo el Grande,LA PALMA,Ejido,1114109621775501,sin cruce,0,0,0,0,0,0,0,5360,0
+Apaseo el Grande,MAGDALENA DE LAS SALINAS,Ejido,1114109621775530,sin cruce,0,0,0,0,0,0,0,1087,2664
+Apaseo el Grande,MINITAS,Ejido,1114109621775547,sin cruce,0,0,0,0,0,0,0,2360,0
+Apaseo el Grande,OBRAJUELO,Ejido,1114109621775594,sin cruce,0,0,0,0,0,0,0,8454,0
+Apaseo el Grande,OJO DE AGUA,Ejido,1114109621775632,sin cruce,0,0,0,0,0,0,0,7654,0
+Apaseo el Grande,OJO ZARCO,Ejido,1114109621775650,sin cruce,0,0,0,0,0,0,0,7657,0
+Apaseo el Grande,PUNTA DE OBRAJUELO,Ejido,1114109621775688,sin cruce,0,0,0,0,0,0,0,6761,0
+Apaseo el Grande,RANCHO NUEVO SEGREGACION DE SAN  MIGUEL OCTOPAN,Ejido,1114109621775706,sin cruce,0,0,0,0,0,0,0,4622,0
+Apaseo el Grande,RANCHO VIEJO,Ejido,1114109621775744,sin cruce,0,0,0,0,0,0,0,8497,0
+Apaseo el Grande,SAN JOSE DE VIBORILLAS,Ejido,1114109621775817,sin cruce,0,0,0,0,0,0,0,2418,0
+Apaseo el Grande,SAN JOSE DEL AGUA AZUL,Ejido,1114109621775800,sin cruce,0,0,0,0,0,0,0,3695,0
+Apaseo el Grande,SAN RAMON,Ejido,1114109621775911,sin cruce,0,0,0,0,0,0,0,1233,0
+Apaseo el Grande,SANTA MARIA NATIVITAS,Ejido,1114109621775930,sin cruce,0,0,0,0,0,0,0,2578,0
+Apaseo el Grande,TIERRA BLANCA,Ejido,1114109621776024,sin cruce,0,0,0,0,0,0,0,12684,0
+Celaya,CAMARGO,Ejido,1114109621776453,sin cruce,0,0,0,0,0,0,0,1418,0
+Celaya,CIUDAD DE CELAYA,Ejido,1114109621776471,sin cruce,0,0,0,0,0,0,0,6848,0
+Celaya,EL SAUZ,Ejido,1114109621776526,sin cruce,0,0,0,0,0,0,0,15480,0
+Celaya,ELGUERA,Ejido,1114109621776553,sin cruce,0,0,0,0,0,0,0,1658,0
+Celaya,GASCA,Ejido,1114109621776572,sin cruce,0,0,0,0,0,0,0,3749,0
+Celaya,JAUREGUI,Ejido,1114109621776600,sin cruce,0,0,0,0,0,0,0,870,0
+Celaya,LA CONCEPCION,Ejido,1114109621776619,sin cruce,0,0,0,0,0,0,0,2758,0
+Celaya,LA LAJA,Ejido,1114109621776656,sin cruce,0,0,0,0,0,0,0,6051,0
+Celaya,LOS GALVANES,Ejido,1114109621776674,sin cruce,0,0,0,0,0,0,0,5197,0
+Celaya,MENDOZA,Ejido,1114109621776712,sin cruce,0,0,0,0,0,0,0,2111,0
+Celaya,MENDOZA (SEGREGACION SAN MIGUEL OCTOPAN),Ejido,1114109621776730,sin cruce,0,0,0,0,0,0,0,1488,0
+Celaya,MU�IZ,Ejido,1124079771979521,sin cruce,0,0,0,0,0,0,0,1919,0
+Celaya,PRESA BLANCA,Ejido,1114109621776898,sin cruce,0,0,0,0,0,0,0,3685,0
+Celaya,PRIMERA FRACCION DE LA HACIENDA DE CRESPO,Ejido,1114109621776936,sin cruce,0,0,0,0,0,0,0,8127,0
+Celaya,RINCON DE TAMAYO,Ejido,1114109621776954,sin cruce,0,0,0,0,0,0,0,7595,0
+Celaya,SAN ANTONIO ESPINOZA,Ejido,1114109621777047,sin cruce,0,0,0,0,0,0,0,6591,0
+Celaya,SAN ANTONIO GALLARDO,Ejido,1114109621777065,sin cruce,0,0,0,0,0,0,0,4839,0
+Celaya,SAN ELIAS,Ejido,1114109621777193,sin cruce,0,0,0,0,0,0,0,3340,0
+Celaya,SAN JUAN DE LA VEGA,Ejido,1114109621777268,sin cruce,0,0,0,0,0,0,0,1418,0
+Celaya,SAN LORENZO O SANTA ANA,Ejido,1114109621777305,sin cruce,0,0,0,0,0,0,0,9180,0
+Celaya,SAN LUIS REY,Ejido,1114109621777323,sin cruce,0,0,0,0,0,0,0,617,0
+Celaya,SAN NICOLAS DE PARRA,Ejido,1114109621777416,sin cruce,0,0,0,0,0,0,0,7622,0
+Celaya,SAN NICOLAS ESQUIROS,Ejido,1114109621777379,sin cruce,0,0,0,0,0,0,0,4899,0
+Celaya,SANTA MARIA DEL REFUGIO,Ejido,1114109621777472,sin cruce,0,0,0,0,0,0,0,8576,0
+Celaya,SANTA MARIA SEG. DE SAN MIGUEL OCTOPAN,Ejido,1114109621777491,sin cruce,0,0,0,0,0,0,0,1422,0
+Celaya,SANTA TERESA,Ejido,1114109621777547,sin cruce,0,0,0,0,0,0,0,1770,0
+Celaya,SILVA,Ejido,1114109621777585,sin cruce,0,0,0,0,0,0,0,2014,0
+Celaya,TROJES Y MAYORAZGO,Ejido,1114109621777641,sin cruce,0,0,0,0,0,0,0,4382,0
+Comonfort,GUADALUPE,Ejido,1114109621779152,sin cruce,0,0,0,0,0,0,0,3586,0
+Cortazar,LA NORIA,Ejido,1114109621780221,sin cruce,0,0,0,0,0,0,0,9933,0
+Dolores Hidalgo Cuna De La Independencia Nacional,SOLEDAD ANTIGUA,Ejido,1114109621782250,sin cruce,0,0,0,0,0,0,0,31292,0
+Jerecuaro,JIMENEZ,Ejido,1114109621787024,sin cruce,0,0,0,0,0,0,0,11457,0
+Penjamo,SAN VICENTE DEL MARMOL,Ejido,1114109621793899,sin cruce,0,0,0,0,0,0,0,73141,0
+Salamanca,BARRIO DE SAN PEDRO,Ejido,1114109621796671,sin cruce,0,0,0,0,0,0,0,1045,0
+Salamanca,BARRIO DE SAN ROQUE,Ejido,1114109621796698,sin cruce,0,0,0,0,0,0,0,5754,0
+Salamanca,BARRON,Ejido,1114109621796717,sin cruce,0,0,0,0,0,0,0,8470,0
+Salamanca,BUENAVISTA DE VALTIERRA,Ejido,1114109621796735,sin cruce,0,0,0,0,0,0,0,10812,0
+Salamanca,CALLEJONES,Ejido,1114109621796754,sin cruce,0,0,0,0,0,0,0,6314,0
+Salamanca,CARDENAS,Ejido,1114109621796772,sin cruce,0,0,0,0,0,0,0,4019,0
+Salamanca,CERRO BLANCO,Ejido,1114109621796799,sin cruce,0,0,0,0,0,0,0,7846,0
+Salamanca,EL ANCON,Ejido,1114109621796853,sin cruce,0,0,0,0,0,0,0,6959,0
+Salamanca,EL CHIQUIADOR,Ejido,1114109621796871,sin cruce,0,0,0,0,0,0,0,11100,0
+Salamanca,EL HUARICHO,Ejido,11027E2804060002,sin cruce,0,0,0,0,0,0,0,13982,0
+Salamanca,EL NACIMIENTO,Ejido,1114109621796890,sin cruce,0,0,0,0,0,0,0,6384,0
+Salamanca,FRANCISCO DE LA VEGA BRAHN,Ejido,11027E2806120005,sin cruce,0,0,0,0,0,0,0,8874,0
+Salamanca,GRANADOS,Ejido,1114109621796934,sin cruce,0,0,0,0,0,0,0,10451,0
+Salamanca,HACIENDA DE LA MANGA,Ejido,1114109621796953,sin cruce,0,0,0,0,0,0,0,3001,0
+Salamanca,HACIENDA DE MENDOZA,Ejido,1114109621796972,sin cruce,0,0,0,0,0,0,0,10775,0
+Salamanca,LA CAL,Ejido,1114109621796991,sin cruce,0,0,0,0,0,0,0,1437,0
+Salamanca,LA CAPILLA,Ejido,1114109621797018,sin cruce,0,0,0,0,0,0,0,9231,0
+Salamanca,LA HACIENDITA,Ejido,1114109621797036,sin cruce,0,0,0,0,0,0,0,11434,0
+Salamanca,LA PALMA,Ejido,1114109621797274,sin cruce,0,0,0,0,0,0,0,7324,0
+Salamanca,LA TINAJA,Ejido,1114109621797054,sin cruce,0,0,0,0,0,0,0,8204,0
+Salamanca,LABOR DE VALTIERRA,Ejido,1114109621797072,sin cruce,0,0,0,0,0,0,0,12808,0
+Salamanca,LAS ADJUNTAS,Ejido,1114109621797090,sin cruce,0,0,0,0,0,0,0,2684,0
+Salamanca,LAS LIEBRES,Ejido,1114109621797556,sin cruce,0,0,0,0,0,0,0,6316,0
+Salamanca,LOMA DE FLORES,Ejido,1114109621797118,sin cruce,0,0,0,0,0,0,0,12573,0
+Salamanca,LOMA PELADA,Ejido,1114109621796835,sin cruce,0,0,0,0,0,0,0,10676,0
+Salamanca,LOS LOBOS,Ejido,1114109621797173,sin cruce,0,0,0,0,0,0,0,8563,0
+Salamanca,LOS LOQUITOS (EL GALLO),Ejido,1114109621797191,sin cruce,0,0,0,0,0,0,0,5209,0
+Salamanca,LOS RAZOS,Ejido,1114109621797208,sin cruce,0,0,0,0,0,0,0,7143,0
+Salamanca,MENDOZA,Ejido,1114109621797237,sin cruce,0,0,0,0,0,0,0,12040,0
+Salamanca,NUEVA LOMA DE FLORES,Ejido,1114109621797255,sin cruce,0,0,0,0,0,0,0,14436,0
+Salamanca,NUEVO LOS HERNANDEZ,Ejido,11027E0903060002,sin cruce,0,0,0,0,0,0,0,14546,0
+Salamanca,PALO BLANCO,Ejido,1114109621797292,sin cruce,0,0,0,0,0,0,0,4802,0
+Salamanca,PERICO DE VAZQUEZ,Ejido,1114109621797310,sin cruce,0,0,0,0,0,0,0,8619,0
+Salamanca,RANCHO DE TERREROS O EL TERRERO,Ejido,1114109621796917,sin cruce,0,0,0,0,0,0,0,10801,0
+Salamanca,SAN BERNARDO,Ejido,1114109621797337,sin cruce,0,0,0,0,0,0,0,10673,0
+Salamanca,SAN JOSE DE MARA�ON,Ejido,1114109621797373,sin cruce,0,0,0,0,0,0,0,14184,0
+Salamanca,SAN JOSE DE MENDOZA,Ejido,1114109621797391,sin cruce,0,0,0,0,0,0,0,11209,0
+Salamanca,SAN JOSE TEMASCATIO,Ejido,1114109621797410,sin cruce,0,0,0,0,0,0,0,15983,0
+Salamanca,SAN JOSE TEMASCATIO UNO,Ejido,11027E1708180002,sin cruce,0,0,0,0,0,0,0,15909,0
+Salamanca,SAN JOSE ULAPA,Ejido,1114109621797428,sin cruce,0,0,0,0,0,0,0,4697,0
+Salamanca,SAN JUAN DE RAZOS,Ejido,1114109621797455,sin cruce,0,0,0,0,0,0,0,4654,0
+Salamanca,SAN JUAN TEMASCATIO,Ejido,1114109621797472,sin cruce,0,0,0,0,0,0,0,14306,0
+Salamanca,SAN RAFAEL URUETARO,Ejido,1114109621797511,sin cruce,0,0,0,0,0,0,0,6403,0
+Salamanca,SANTA MARIA NATIVITAS,Ejido,1118022048325461,sin cruce,0,0,0,0,0,0,0,8822,0
+Salamanca,SANTA MARIA NATIVITAS EL ANCON,Ejido,1118022048008299,sin cruce,0,0,0,0,0,0,0,7643,0
+Salamanca,SANTO DOMINGO,Ejido,1122079769780871,sin cruce,0,0,0,0,0,0,0,9372,0
+Salamanca,SAUZ DE CRUCES,Ejido,1122079769744397,sin cruce,0,0,0,0,0,0,0,9047,0
+Salamanca,SOTELO,Ejido,1114109621797529,sin cruce,0,0,0,0,0,0,0,11537,0
+Salamanca,VALTIERRA,Ejido,1114109621797574,sin cruce,0,0,0,0,0,0,0,13778,0
+Salamanca,VALTIERRA,Comunidad,1114109621796653,sin cruce,0,0,0,0,0,0,0,11393,0
+San Diego de la Unión,COLECTIVO LA GRANJA,Ejido,11029E2406046241,sin cruce,0,0,0,0,0,0,0,4820,0
+San Diego de la Unión,DESMONTES,Ejido,1114109621799028,sin cruce,0,0,0,0,0,0,0,19347,0
+San Diego de la Unión,EL BARRENO,Ejido,1114109621799045,sin cruce,0,0,0,0,0,0,0,17684,0
+San Diego de la Unión,EL CARABINO,Ejido,1122079769100097,sin cruce,0,0,0,0,0,0,0,9341,0
+San Diego de la Unión,EL CATALAN,Ejido,1114109621799073,sin cruce,0,0,0,0,0,0,0,12396,0
+San Diego de la Unión,EL COLORADO,Ejido,1114109621799091,sin cruce,0,0,0,0,0,0,0,7822,0
+San Diego de la Unión,EL MEZQUITAL,Ejido,1114109621799110,sin cruce,0,0,0,0,0,0,0,7163,0
+San Diego de la Unión,EL REDONDO Y ROSALITO,Ejido,1114109621799128,sin cruce,0,0,0,0,0,0,0,13464,0
+San Diego de la Unión,EL VENADITO Y EL VARAL,Ejido,1114109621799146,sin cruce,0,0,0,0,0,0,0,11693,0
+San Diego de la Unión,HACIENDA DE JESUS,Ejido,1114109621799173,sin cruce,0,0,0,0,0,0,0,14491,0
+San Diego de la Unión,HACIENDA DE MONJAS Y ANEXOS,Ejido,1114109621799191,sin cruce,0,0,0,0,0,0,0,29396,0
+San Diego de la Unión,LA GRANJA Y LA CABA�A DEL REY,Ejido,1122079769053449,sin cruce,0,0,0,0,0,0,0,5390,0
+San Diego de la Unión,LA SAUCEDA,Ejido,1114109621799227,sin cruce,0,0,0,0,0,0,0,1874,0
+San Diego de la Unión,LAS CABRAS,Ejido,1114109621799009,sin cruce,0,0,0,0,0,0,0,23475,0
+San Diego de la Unión,LIBERACION,Ejido,1114109621799246,sin cruce,0,0,0,0,0,0,0,13873,0
+San Diego de la Unión,LOS RODRIGUEZ,Ejido,1114109621799265,sin cruce,0,0,0,0,0,0,0,13197,0
+San Diego de la Unión,N.C.P.E. CANDIDO NAVARRO,Ejido,1114109621799283,sin cruce,0,0,0,0,0,0,0,4557,0
+San Diego de la Unión,NORIA DE ALDAY,Ejido,1114109621799301,sin cruce,0,0,0,0,0,0,0,11395,0
+San Diego de la Unión,OJUELOS,Ejido,1114109621799320,sin cruce,0,0,0,0,0,0,0,16468,0
+San Diego de la Unión,POZO ADEMADO,Ejido,1114109621799347,sin cruce,0,0,0,0,0,0,0,16483,0
+San Diego de la Unión,POZO ADEMADO UNO,Ejido,1114109621799364,sin cruce,0,0,0,0,0,0,0,19956,0
+San Diego de la Unión,PRESA DE SAN ROQUE,Ejido,1114109621799383,sin cruce,0,0,0,0,0,0,0,9572,0
+San Diego de la Unión,PRESITA Y PROVIDENCIA,Ejido,1114109621799209,sin cruce,0,0,0,0,0,0,0,12596,0
+San Diego de la Unión,RANCHITO DE LOS HERNANDEZ,Ejido,1114109621799401,sin cruce,0,0,0,0,0,0,0,7501,0
+San Diego de la Unión,RANCHO DE OVEJAS,Ejido,1114109621799419,sin cruce,0,0,0,0,0,0,0,22430,0
+San Diego de la Unión,RANCHO DEL VINO,Ejido,1114109621799447,sin cruce,0,0,0,0,0,0,0,13897,0
+San Diego de la Unión,REFORMA AGRARIA,Ejido,11029E0606110001,sin cruce,0,0,0,0,0,0,0,4823,0
+San Diego de la Unión,SAN ANTONIO,Ejido,1114109621799464,sin cruce,0,0,0,0,0,0,0,21972,0
+San Diego de la Unión,SAN DIEGO DE LA UNION,Ejido,1114109621799481,sin cruce,0,0,0,0,0,0,0,9561,0
+San Diego de la Unión,SAN JUAN,Ejido,1114109621799501,sin cruce,0,0,0,0,0,0,0,11762,0
+San Diego de la Unión,SAN RAFAEL Y SAN FRANCISCO,Ejido,1114109621799548,sin cruce,0,0,0,0,0,0,0,13248,0
+San Diego de la Unión,SANTA ANITA,Ejido,1114109621799565,sin cruce,0,0,0,0,0,0,0,15384,0
+San Diego de la Unión,TEPOZAN Y SALITRILLO,Ejido,1114109621799584,sin cruce,0,0,0,0,0,0,0,11240,0
+San Diego de la Unión,VILLANUEVA,Ejido,1114109621799603,sin cruce,0,0,0,0,0,0,0,16295,0
+San Luis de la Paz,COVADONGA,Ejido,1122079769168915,sin cruce,0,0,0,0,0,0,0,7673,0
+San Luis de la Paz,EL CHUPADERO,Ejido,1122079769223322,sin cruce,0,0,0,0,0,0,0,2719,0
+San Luis de la Paz,EL VARAL,Ejido,1114109621801746,sin cruce,0,0,0,0,0,0,0,2062,0
+San Luis de la Paz,HACIENDA DE ORTEGA,Ejido,1114109621801783,sin cruce,0,0,0,0,0,0,0,8813,0
+San Luis de la Paz,JOFRE,Ejido,1114109621801801,sin cruce,0,0,0,0,0,0,0,4379,0
+San Luis de la Paz,LA CEBADA,Ejido,1131079860152589,sin cruce,0,0,0,0,0,0,0,1064,0
+San Luis de la Paz,LA HUERTA,Ejido,1114109621800276,sin cruce,0,0,0,0,0,0,0,3574,0
+San Luis de la Paz,LA SALITRERA DE GUADALUPE,Ejido,11033E1902090001,sin cruce,0,0,0,0,0,0,0,10100,0
+San Luis de la Paz,MANZANARES,Ejido,1114109621801864,sin cruce,0,0,0,0,0,0,0,15286,0
+San Luis de la Paz,MESA DE ESCALANTE,Ejido,1114109621801882,sin cruce,0,0,0,0,0,0,0,11668,0
+San Luis de la Paz,MISION DE CHICHIMECAS,Ejido,1114109621801900,sin cruce,0,0,0,0,0,0,0,6379,0
+San Luis de la Paz,MISION DE CHICHIMECAS,Comunidad,11033C0203050002,sin cruce,0,0,0,0,0,0,0,6831,0
+San Luis de la Paz,SAN ISIDRO,Ejido,1114109621801955,sin cruce,0,0,0,0,0,0,0,7163,0
+San Luis de la Paz,SANTA ANA Y LOBOS,Ejido,1114109621802000,sin cruce,0,0,0,0,0,0,0,2351,0
+San Luis de la Paz,SANTA ANA Y LOBOS CASCO DE LA HACIENDA,Ejido,1131079860303039,sin cruce,0,0,0,0,0,0,0,3168,0
+San Luis de la Paz,VERGEL DE BERNALEJO,Comunidad,11033C0202050001,sin cruce,0,0,0,0,0,0,0,23587,0
+San Miguel De Allende,EL PAREDON,Ejido,1131079851839221,sin cruce,0,0,0,0,0,0,0,3370,0
+Santa Cruz de Juventino Rosas,22 DE MAYO,Ejido,11035E0604090001,sin cruce,0,0,0,0,0,0,0,6062,0
+Santa Cruz de Juventino Rosas,CERRITO DE GASCA,Ejido,1114109621802203,sin cruce,0,0,0,0,0,0,0,2337,0
+Santa Cruz de Juventino Rosas,EL CARMEN DE ARRIBA,Ejido,11035E2610050002,sin cruce,0,0,0,0,0,0,0,11520,0
+Santa Cruz de Juventino Rosas,EL JARALILLO,Ejido,1114109621802221,sin cruce,0,0,0,0,0,0,0,10156,0
+Santa Cruz de Juventino Rosas,EL NARANJILLO,Ejido,1114109621802240,sin cruce,0,0,0,0,0,0,0,13286,0
+Santa Cruz de Juventino Rosas,EL ROSILLO,Ejido,1114109621802258,sin cruce,0,0,0,0,0,0,0,5202,0
+Santa Cruz de Juventino Rosas,INSURGENTE PIPILA,Ejido,1118039871461213,sin cruce,0,0,0,0,0,0,0,8005,0
+Santa Cruz de Juventino Rosas,JUVENTINO ROSAS,Ejido,1114109621802303,sin cruce,0,0,0,0,0,0,0,3237,0
+Santa Cruz de Juventino Rosas,LA HUERTA,Ejido,11035E1205060007,sin cruce,0,0,0,0,0,0,0,19055,0
+Santa Cruz de Juventino Rosas,LA PROVEEDORA,Ejido,1114109621802377,sin cruce,0,0,0,0,0,0,0,1380,0
+Santa Cruz de Juventino Rosas,LAGUNA DE GUADALUPE,Ejido,1114109621802321,sin cruce,0,0,0,0,0,0,0,17485,0
+Santa Cruz de Juventino Rosas,NUEVO EJIDO SAN JOSE DE LAS PILAS,Ejido,1105051944831538,sin cruce,0,0,0,0,0,0,0,7066,0
+Santa Cruz de Juventino Rosas,RINCON DE CENTENO,Ejido,1114109621802412,sin cruce,0,0,0,0,0,0,0,3370,0
+Santa Cruz de Juventino Rosas,SAN DIEGO DE LOS DOLORES,Ejido,1114109621802475,sin cruce,0,0,0,0,0,0,0,13071,0
+Santa Cruz de Juventino Rosas,SAN JOSE DE LAS PILAS,Ejido,1114109621802493,sin cruce,0,0,0,0,0,0,0,6394,0
+Santa Cruz de Juventino Rosas,SAN JUAN DE LA CRUZ Y RINCON DE CENTENO,Ejido,1114109621802530,sin cruce,0,0,0,0,0,0,0,3030,0
+Santa Cruz de Juventino Rosas,SAN NICOLAS - EMILIANO ZAPATA,Ejido,1114109621802548,sin cruce,0,0,0,0,0,0,0,4268,0
+Santa Cruz de Juventino Rosas,SANTA MARIA DE GUADALUPE,Ejido,1106051934619536,sin cruce,0,0,0,0,0,0,0,821,0
+Santa Cruz de Juventino Rosas,VALENCIA,Ejido,1114109621802594,sin cruce,0,0,0,0,0,0,0,8208,0
+Santa Cruz de Juventino Rosas,VICTORINO ZARATE GUTIERREZ,Ejido,11035E0807130003,sin cruce,0,0,0,0,0,0,0,2816,0
+Valle De Santiago,ALTO DE ALTAMIRA,Ejido,1114109621805443,sin cruce,0,0,0,0,0,0,0,10265,0
+Valle De Santiago,AROSTEGUI,Ejido,1114109621805474,sin cruce,0,0,0,0,0,0,0,16206,0
+Valle De Santiago,BELLAVISTA DE SANTA MARIA,Ejido,1118039857900947,sin cruce,0,0,0,0,0,0,0,19443,0
+Valle De Santiago,BOTIJA,Ejido,1114109621805502,sin cruce,0,0,0,0,0,0,0,28498,0
+Valle De Santiago,BUENAVISTA DE PARANGUEO,Ejido,1114109621805530,sin cruce,0,0,0,0,0,0,0,25203,0
+Valle De Santiago,CAHUAGEO,Ejido,1114109621805557,sin cruce,0,0,0,0,0,0,0,30875,0
+Valle De Santiago,CARMELITAS CHICO,Ejido,1114109621805584,sin cruce,0,0,0,0,0,0,0,14334,0
+Valle De Santiago,CASAS BLANCAS,Ejido,1114109621805612,sin cruce,0,0,0,0,0,0,0,13395,0
+Valle De Santiago,CENTRO DE POBLACION AGRICOLA GERVASIO MENDOZA,Ejido,1114109621805835,sin cruce,0,0,0,0,0,0,0,29545,0
+Valle De Santiago,CERRITOS DE SAN JOSE DE PARANGUEO,Ejido,1114109621805650,sin cruce,0,0,0,0,0,0,0,26811,0
+Valle De Santiago,CERRO BLANCO,Ejido,1114109621805668,sin cruce,0,0,0,0,0,0,0,30881,0
+Valle De Santiago,CERRO COLORADO,Ejido,1114109621805705,sin cruce,0,0,0,0,0,0,0,23482,0
+Valle De Santiago,CERRO PRIETO DEL CARMEN,Ejido,1114109621805724,sin cruce,0,0,0,0,0,0,0,15755,0
+Valle De Santiago,CHANGUEO,Ejido,1114109621805761,sin cruce,0,0,0,0,0,0,0,22626,0
+Valle De Santiago,CHARCO DE PANTOJA,Ejido,1114109621805780,sin cruce,0,0,0,0,0,0,0,24918,0
+Valle De Santiago,CHARCO DE PARANGUEO,Ejido,1114109621805817,sin cruce,0,0,0,0,0,0,0,25792,0
+Valle De Santiago,COPALES,Ejido,1114109621805873,sin cruce,0,0,0,0,0,0,0,29267,0
+Valle De Santiago,CUATRO DE ALTAMIRA,Ejido,1114109621805891,sin cruce,0,0,0,0,0,0,0,5836,0
+Valle De Santiago,EL CERRITO,Ejido,1114109621805984,sin cruce,0,0,0,0,0,0,0,15713,0
+Valle De Santiago,EL MOTIVO,Ejido,1114109621806003,sin cruce,0,0,0,0,0,0,0,31247,0
+Valle De Santiago,EL PERICO,Ejido,1114109621806041,sin cruce,0,0,0,0,0,0,0,20260,0
+Valle De Santiago,EL PITAHAYO,Ejido,1114109621806060,sin cruce,0,0,0,0,0,0,0,10443,0
+Valle De Santiago,EL SALITRE,Ejido,1114109621806097,sin cruce,0,0,0,0,0,0,0,37751,0
+Valle De Santiago,EL ZAPOTE,Ejido,1114109621806116,sin cruce,0,0,0,0,0,0,0,14979,0
+Valle De Santiago,FUERTE APACHE,Ejido,11042E1912060002,sin cruce,0,0,0,0,0,0,0,19906,0
+Valle De Santiago,GUADALUPE DE SAN GUILLERMO,Ejido,1114109621806154,sin cruce,0,0,0,0,0,0,0,17144,0
+Valle De Santiago,GUANTES,Ejido,1114109621807181,sin cruce,0,0,0,0,0,0,0,13209,0
+Valle De Santiago,GUARAPO,Ejido,1114109621806172,sin cruce,0,0,0,0,0,0,0,33497,0
+Valle De Santiago,HOYA DE ALVAREZ,Ejido,1114109621806210,sin cruce,0,0,0,0,0,0,0,21565,0
+Valle De Santiago,HOYA DE CINTORA,Ejido,1114109621806228,sin cruce,0,0,0,0,0,0,0,22326,0
+Valle De Santiago,JAHUIQUES,Ejido,1114109621806285,sin cruce,0,0,0,0,0,0,0,31951,0
+Valle De Santiago,LA ALBERCA,Ejido,1114109621806313,sin cruce,0,0,0,0,0,0,0,20142,0
+Valle De Santiago,LA BARQUILLA,Ejido,1114109621806339,sin cruce,0,0,0,0,0,0,0,36485,0
+Valle De Santiago,LA COALANDA,Ejido,1114109621806368,sin cruce,0,0,0,0,0,0,0,28361,0
+Valle De Santiago,LA COMPA�IA,Ejido,1114109621806406,sin cruce,0,0,0,0,0,0,0,15739,0
+Valle De Santiago,LA GALLEGA,Ejido,1114109621806424,sin cruce,0,0,0,0,0,0,0,16756,0
+Valle De Santiago,LA ISLA,Ejido,1114109621806461,sin cruce,0,0,0,0,0,0,0,12469,0
+Valle De Santiago,LA MAGDALENA,Ejido,1114109621806704,sin cruce,0,0,0,0,0,0,0,28195,0
+Valle De Santiago,LA PURISIMA,Ejido,1114109621806480,sin cruce,0,0,0,0,0,0,0,14572,0
+Valle De Santiago,LAGUNILLA DE MOGOTES,Ejido,1114109621806518,sin cruce,0,0,0,0,0,0,0,29843,0
+Valle De Santiago,LAS CA�AS,Ejido,1114109621806536,sin cruce,0,0,0,0,0,0,0,37735,0
+Valle De Santiago,LAS JICAMAS,Ejido,1114109621806574,sin cruce,0,0,0,0,0,0,0,36225,0
+Valle De Santiago,LAS RAICES,Ejido,1114109621806592,sin cruce,0,0,0,0,0,0,0,34126,0
+Valle De Santiago,LOMA TENDIDA,Ejido,1114109621806630,sin cruce,0,0,0,0,0,0,0,24847,0
+Valle De Santiago,LOS GATOS,Ejido,1114109621806648,sin cruce,0,0,0,0,0,0,0,35311,0
+Valle De Santiago,LOS MARTINEZ,Ejido,1114109621806685,sin cruce,0,0,0,0,0,0,0,34556,0
+Valle De Santiago,MESA DE SAN AGUSTIN,Ejido,1114109621806741,sin cruce,0,0,0,0,0,0,0,27764,0
+Valle De Santiago,MOGOTES DE SAN JOSE DE PARANGUEO,Ejido,1114109621806761,sin cruce,0,0,0,0,0,0,0,21800,0
+Valle De Santiago,MOGOTES O RANCHO NUEVO DE SAN ANDRES,Ejido,1114109621807163,sin cruce,0,0,0,0,0,0,0,23392,0
+Valle De Santiago,MOLINITO DE VILLADIEGO,Ejido,1114109621806799,sin cruce,0,0,0,0,0,0,0,11993,0
+Valle De Santiago,NORIA DE MOSQUEDA Y SANTA BARBARA,Ejido,1114109621806817,sin cruce,0,0,0,0,0,0,0,17942,0
+Valle De Santiago,PASO BLANCO,Ejido,1114109621806854,sin cruce,0,0,0,0,0,0,0,20044,0
+Valle De Santiago,PEGUEROS,Ejido,1114109621806873,sin cruce,0,0,0,0,0,0,0,34421,0
+Valle De Santiago,PLAZA VIEJA,Ejido,1114109621806911,sin cruce,0,0,0,0,0,0,0,31199,0
+Valle De Santiago,POTRERO O RANCHO DE ENMEDIO,Ejido,1114109621806928,sin cruce,0,0,0,0,0,0,0,20258,0
+Valle De Santiago,POZO DE AROSTEGUI,Ejido,1114109621806967,sin cruce,0,0,0,0,0,0,0,19146,0
+Valle De Santiago,POZO DE PARANGUEO,Ejido,1114109621806985,sin cruce,0,0,0,0,0,0,0,21309,0
+Valle De Santiago,PRESA DE SAN ANDRES,Ejido,1114109621807013,sin cruce,0,0,0,0,0,0,0,17603,0
+Valle De Santiago,PUENTE GRANDE,Ejido,1114109621807041,sin cruce,0,0,0,0,0,0,0,16412,0
+Valle De Santiago,PUERTA DE ANDARACUA,Ejido,1114109621807069,sin cruce,0,0,0,0,0,0,0,32423,0
+Valle De Santiago,PURISIMA DE SAN GUILLERMO,Ejido,1114109621807095,sin cruce,0,0,0,0,0,0,0,19109,0
+Valle De Santiago,QUIRISEO,Ejido,1114109621807125,sin cruce,0,0,0,0,0,0,0,19943,0
+Valle De Santiago,RANCHOS UNIDOS,Ejido,1114109621807218,sin cruce,0,0,0,0,0,0,0,20775,0
+Valle De Santiago,RINCON DE ALONSO,Ejido,1114109621807244,sin cruce,0,0,0,0,0,0,0,24215,0
+Valle De Santiago,RINCON DE PARANGUEO,Ejido,1114109621807281,sin cruce,0,0,0,0,0,0,0,16673,0
+Valle De Santiago,SAN ANTONIO DE PANTOJA,Ejido,1114109621807337,sin cruce,0,0,0,0,0,0,0,23017,0
+Valle De Santiago,SAN ANTONIO MOGOTES,Ejido,1114109621807299,sin cruce,0,0,0,0,0,0,0,18286,0
+Valle De Santiago,SAN CRISTOBAL,Ejido,1114109621807355,sin cruce,0,0,0,0,0,0,0,29964,0
+Valle De Santiago,SAN DIEGO,Ejido,1114109621807393,sin cruce,0,0,0,0,0,0,0,18408,0
+Valle De Santiago,SAN FELIPE,Ejido,1114109621807411,sin cruce,0,0,0,0,0,0,0,15220,0
+Valle De Santiago,SAN FRANCISCO CHIHUINDO,Ejido,1114109621807449,sin cruce,0,0,0,0,0,0,0,31138,0
+Valle De Santiago,SAN FRANCISCO JAVIER,Ejido,1114109621807468,sin cruce,0,0,0,0,0,0,0,26027,0
+Valle De Santiago,SAN IGNACIO DE SAN JOSE DE PARANGUEO,Ejido,1114109621806257,sin cruce,0,0,0,0,0,0,0,20927,0
+Valle De Santiago,SAN ISIDRO EL PITAHAYO,Ejido,1114109621807569,sin cruce,0,0,0,0,0,0,0,9448,0
+Valle De Santiago,SAN JAVIER,Ejido,1114109621807598,sin cruce,0,0,0,0,0,0,0,12706,0
+Valle De Santiago,SAN JERONIMO ARACEO,Ejido,1114109621807616,sin cruce,0,0,0,0,0,0,0,21007,0
+Valle De Santiago,SAN JOAQUIN,Ejido,1114109621807654,sin cruce,0,0,0,0,0,0,0,18349,0
+Valle De Santiago,SAN JOSE DE PANTOJA,Ejido,1114109621807671,sin cruce,0,0,0,0,0,0,0,27148,0
+Valle De Santiago,SAN JOSE DEL BRAZO,Ejido,1114109621807709,sin cruce,0,0,0,0,0,0,0,12024,0
+Valle De Santiago,SAN JOSE LA GRANDE,Ejido,1114109621807727,sin cruce,0,0,0,0,0,0,0,19140,0
+Valle De Santiago,SAN JUAN DE SAN GUILLERMO,Ejido,1122079769827625,sin cruce,0,0,0,0,0,0,0,21149,0
+Valle De Santiago,SAN MANUEL,Ejido,1114109621807766,sin cruce,0,0,0,0,0,0,0,13553,0
+Valle De Santiago,SAN NICOLAS,Ejido,1114109621807785,sin cruce,0,0,0,0,0,0,0,14786,0
+Valle De Santiago,SAN NICOLAS PARANGUEO,Ejido,1114109621807822,sin cruce,0,0,0,0,0,0,0,19450,0
+Valle De Santiago,SAN VICENTE,Ejido,1114109621807840,sin cruce,0,0,0,0,0,0,0,14594,0
+Valle De Santiago,SANABRIA,Ejido,1114109621807878,sin cruce,0,0,0,0,0,0,0,26932,0
+Valle De Santiago,SANTA CATARINA,Ejido,1114109621807896,sin cruce,0,0,0,0,0,0,0,32238,0
+Valle De Santiago,SANTA MARIA,Ejido,1114109621807934,sin cruce,0,0,0,0,0,0,0,16665,0
+Valle De Santiago,SANTA ROSA PARANGUEO,Ejido,1114109621807953,sin cruce,0,0,0,0,0,0,0,15333,0
+Valle De Santiago,SAUZ DE LA PURISIMA,Ejido,1114109621807990,sin cruce,0,0,0,0,0,0,0,14029,0
+Valle De Santiago,TERAN,Ejido,1114109621808009,sin cruce,0,0,0,0,0,0,0,11567,0
+Valle De Santiago,TINAJAS DE GARCIA,Ejido,1114109621808047,sin cruce,0,0,0,0,0,0,0,32503,0
+Valle De Santiago,VALLE DE SANTIAGO,Ejido,1114109621808065,sin cruce,0,0,0,0,0,0,0,13157,0
+Valle De Santiago,ZAPOTILLO DE MOGOTES,Ejido,1114109621808094,sin cruce,0,0,0,0,0,0,0,22635,0
+Villagrán,CERRITO DE YERBAS,Ejido,1114109621808579,sin cruce,0,0,0,0,0,0,0,3848,0
+Villagrán,CHUCHITLAN,Ejido,1114109621808597,sin cruce,0,0,0,0,0,0,0,2193,0
+Villagrán,LA PERLA DE TOLENTINO,Ejido,11044E2406046106,sin cruce,0,0,0,0,0,0,0,2174,0
+Villagrán,LA VENTA,Ejido,1114109621808690,sin cruce,0,0,0,0,0,0,0,1158,0
+Villagrán,LOS ANGELES,Ejido,11044E0812040017,sin cruce,0,0,0,0,0,0,0,943,0
+Villagrán,SANTA ROSA,Ejido,1114109621808764,sin cruce,0,0,0,0,0,0,0,1003,0
+Villagrán,VILLAGRAN,Ejido,1114109621808821,sin cruce,0,0,0,0,0,0,0,3413,0
