@@ -150,3 +150,12 @@ www.diputados.gob.mx, www.ordenjuridico.gob.mx, www.senado.gob.mx, portales.sego
 - zonafranca.mx: pendiente de consulta manual.
 
 Carpeta de descargas: `/tmp/claude-0/s/835588926057/scratchpad/gto35/tratados32/`
+
+## Verificación de citas (23-dic-2026; reporte de agente, sin cotejar por el autor)
+Detalle: `evidencia/gto_tareas/37_tratados_verificacion.md`.
+- **T-MEC (DOF 29-jun-2020), confirmadas:** 14.2.4 (p. 367), Anexo 14-C párrafo 3 (hacia p. 375), 27.8.3 (p. 530) y 22.2.4 (p. 483). Precisión: el 27.8.3 excluye de solución de controversias los artículos 27.6 y también 27.9.
+- **Convención de la OCDE contra el cohecho:** artículos 1, 2, 8 y 12 confirmados en el decreto del DOF del 27-sep-1999. Abarca todos los niveles de gobierno, hasta el local.
+- **Ley canadiense de corrupción de funcionarios extranjeros:** artículo 3 confirmado. **CORREGIR** "cualquiera puede informar": el artículo 6 reserva la acusación formal a la policía federal o a persona designada. "Sin prescripción": no verificable aquí. Derogación de pagos de facilitación en 2017: confirmada solo en parte.
+- **Ley canadiense de transparencia extractiva:** la definición (exploración y extracción; el transporte no figura) está confirmada. Falta su reglamento.
+- **Líneas Directrices de la OCDE:** no verificables aquí.
+- **Límite:** las leyes canadienses se leyeron en el repositorio público del Ministerio de Justicia de Canadá, con corte 24-jul-2025; los sitios oficiales canadiense y de la OCDE muestran página de verificación y no se abrieron. Antes de publicar, abrirlos en navegador.
