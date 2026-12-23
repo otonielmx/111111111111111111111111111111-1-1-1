@@ -1750,6 +1750,25 @@ Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamien
 - **Corrección aritmética al expediente:** 483 × 20,000 = 9,660,000, no 8,670,000; los 20,000 por beca solo están sustentados para 2026.
 - No se localizó convenio estatal, permisos de 2022-2026, auditoría ni crítica sobre las aportaciones. La coincidencia de fechas no prueba intercambio.
 
+### Punto 05, Salamanca, El Divisador (agente B)
+- Constan: anuncio del instituto estatal de educación para adultos de que la empresa "invertirá" 1.8 millones de pesos (4-jun-2017); donación de 217.22 m² por el cabildo (26-jun-2017, 14 a favor y una ausencia); escritura (ago-2018, prensa); entrega simbólica (4-oct-2018).
+- **La diferencia de superficie sigue sin explicación:** los 120 m² aparecen en 2017 como mínimo solicitado y en 2018 el boletín y el alcalde los repiten como lo aprobado.
+- En oct-2018 el centro estaba por construirse. **No se localizó comprobante de pago, contratista, inauguración ni reversión.** La empresa solo habla en general de "Plazas Comunitarias" en Guanajuato.
+- Funcionarios: Antonio Arredondo Muñoz, presidente municipal 2015-2018; José Miguel Fuertes Serrato, secretario del ayuntamiento en 2017; Esther Angélica Medina Rivero, directora del instituto estatal desde 2015.
+- Abierto: si el centro se construyó y opera, quién pagó la obra y sobre qué superficie.
+
+### Punto 10, Corregidora (agente B)
+- No apareció prensa, amparo, denuncia ni observación de auditoría sobre la autorización del ducto ni sobre las fechas. Mucha prensa local estaba bloqueada: la ausencia no prueba nada.
+- Josué David Guerrero Trápala: presidente interino desde el 12-feb-2018; presidente municipal 2024-2027 (solo extractos).
+- Roberto Sosa: alcalde 2018-2021 y 2021-2024; en sus periodos debía emitirse la licencia, que no se ha localizado.
+- Coincide con el agente A: la errata es plausible, no probada. Abierto: quién verificó las condiciones y si se emitió la licencia.
+
+### Punto 12, declaraciones patrimoniales en versión pública (agente; primera pasada con los portales bloqueados)
+- **No se abrió ninguna declaración individual.** No hay ingresos, bienes, empresas ni intereses verificados en fuente oficial para ningún funcionario de la lista.
+- Único registro oficial: la fracción de declaraciones de Villagrán lista en 2020 una declaración de modificación de "Francisco Fabián Pitahayo Martínez", director de Planeación, sin cifras. El Acta 065 dice "Ramírez": posible homónimo o error, sin resolver.
+- Del gobernador de Querétaro solo hay extractos de prensa no abierta sobre sus declaraciones; no se usan como dato. Ningún extracto menciona relación con energéticas, constructoras o la transportadora.
+- Los portales (plataforma nacional, sistema de Querétaro) se permitieron después; segunda pasada en curso.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
