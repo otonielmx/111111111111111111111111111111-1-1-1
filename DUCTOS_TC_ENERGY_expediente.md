@@ -1930,6 +1930,13 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - El 4-mar-2022 es la fecha de publicación de ese acuerdo y también la del agradecimiento al gobernador; **la coincidencia no prueba relación.**
 - Que no aparezcan permisos estatales de 2022-2026 no significa que no existan: varios portales estaban bloqueados.
 
+### Tarea 19. Hemeroteca del tramo norte, 2015-2026 (reporte de agente; sin cotejar por mí)
+- **Sin notas nuevas** sobre este gasoducto en San Luis de la Paz, San José Iturbide y San Diego de la Unión. Lo único sigue siendo lo ya recogido de San Luis de la Paz (may-2018 y mar-2019).
+- Cobertura desigual (varios medios solo por buscador): la ausencia no prueba que no haya notas.
+- **No atribuir a este ducto:** la terminal de combustible de La Fragua (2026, otra empresa) ni la "transnacional" de San José Iturbide (2025, ferrocarril).
+- **Criterio de acceso:** el archivo de exclusión de Zona Franca prohíbe a estos agentes; desde hoy no se lee ese sitio por ninguna vía. La nota que el expediente cita de ese medio queda como pendiente de consulta manual por el usuario.
+- Pendiente manual: hemerotecas de Zona Franca y Correo 2016-2019, y ediciones impresas de 2018-2019.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
