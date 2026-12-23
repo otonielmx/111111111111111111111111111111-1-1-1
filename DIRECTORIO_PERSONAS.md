@@ -18,12 +18,13 @@ Los textos OCR pueden contener errores de grafía.
 
 | Nombre | Cargo y empresa en la fecha | Qué hizo (fecha) | Fuente | Tipo |
 |---|---|---|---|---|
-| Arq. Verónica Muñiz García | Representante legal, Transportadora de Gas Natural de la Huasteca (TGNH); poder del 11-ene-2018 | Firmó la solicitud TVDR-TGNH-MCOR-0000-0009, presentada el 11-may-2018 | G19, l. 6326 | [OFICIAL] |
+| Arq. Verónica Muñiz García | Representante legal, Transportadora de Gas Natural de la Huasteca (TGNH); poder del 11-ene-2018 | Firmó la solicitud TVDR-TGNH-MCOR-0000-0009, presentada el 11-may-2018; figura como apoderada en el oficio ASEA/UGI/DGGPI/1494/18 (24-jul-2018; poder en escritura 21,643 del 11-ene-2018, Notaría 238 del Distrito Federal) | G19, l. 6326; EXP 5 duoquadragies | [OFICIAL] |
 | Francisco Fuentes Ostos | Apoderado; cargo no indicado | Recibió poderes de TransCanada Pipelines Limited y TCPL Centroriente LTD (escritura de 16-ago-2004, constitución de TGNH) | G19, l. 6351 | [OFICIAL] |
 | Horacio María de Uriarte Flores | Apoderado; cargo no indicado | Igual que el anterior (16-ago-2004) | G19, l. 6351 | [OFICIAL] |
 | Leonardo Robles Castillo ("Leonardo Robles") | Apoderado de TGNH (jul-2025); vocero de la empresa (nov-2026) | Firma como apoderado en aviso del DOF (29-jul-2025); declaró inversión en Hidalgo (10-nov-2026) | EXP 5 quater, 5 quinquies, 5 sexies | [OFICIAL] el aviso; [PRENSA] la declaración |
 | François Poirier | Encargado de México (may-2019 a sep-2020); director general de TC Energy (desde ene-2021) | El documento solo registra los cargos | EXP 5 sexies | [OFICIAL] |
 | Jennifer Pierce | Al frente de TC Energía México desde may-2021 según nota de 2023; "presidenta" en nota de 4-mar-2022 | Agradeció al gobernador Kuri "el constante respaldo" (2022) | EXP 5 sexies, 5 duodecies, 5 septdecies | [PRENSA] |
+| Héctor Soberano de la Rosa | Apoderado (empresa) | Figura como apoderado en el oficio ASEA/UGI/DGGPI/1494/18 (24-jul-2018) | EXP 5 duoquadragies | [OFICIAL] |
 
 ## 2. Federación
 
@@ -149,7 +150,7 @@ Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Com
 
 | Nombre | Cargo en la fecha | Qué hizo | Fuente | Tipo |
 |---|---|---|---|---|
-| Cindy Abril Arvizu Hernández | Presidenta municipal | Pidió autorización para recibir donaciones de la empresa; dijo que era un donativo de la administración anterior que no se entregó | Acta 35 | [OFICIAL] |
+| Cindy Abril Arvizu Hernández | Presidenta municipal | Pidió autorización para recibir donaciones de la empresa; dijo que era un donativo de la administración anterior que no se entregó; dijo que lo recibe el Ayuntamiento, no ella, y que "ya está destinado y etiquetado para diferentes comunidades" | Acta 35; EXP 5 tertricies | [OFICIAL] |
 | María Emilia Verenice Rico Merlo | Regidora | Preguntó si el donativo era por el permiso de paso; votó a favor | Acta 35 | [OFICIAL] |
 | Jesús Omar Jaime Valencia | Secretario del Ayuntamiento | Condujo la sesión y tomó la votación | Acta 35 | [OFICIAL] |
 
@@ -157,7 +158,7 @@ Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Com
 
 | Nombre | Cargo en la fecha | Qué hizo | Fuente | Tipo |
 |---|---|---|---|---|
-| Miguel Ángel Sánchez Escutia | Presidente municipal | Presentó el punto; dijo que la empresa "cumplió con todo" | Acta LXIII | [OFICIAL] |
+| Miguel Ángel Sánchez Escutia | Presidente municipal | Presentó el punto; dijo que la empresa "cumplió con todo" y que contaba con dictamen del INAH y resolutivos ambiental y de Protección Civil | Acta LXIII; EXP 5 octotricies | [OFICIAL] |
 | Santos Jacobo Ramírez Zetina | Regidor | Votó en contra por expediente incompleto | Acta LXIII | [OFICIAL] |
 | Iván Ortiz Mandujano | Regidor | Votó en contra por aviso tardío | Acta LXIII | [OFICIAL] |
 | Alejandra Álvarez Aguirre | Regidora | Dijo haberse reunido con la representante legal de la empresa; pidió asesoría para 120 beneficiarios y mano de obra local | Acta LXIII | [OFICIAL] |
@@ -165,7 +166,29 @@ Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Com
 | Roberto Carlos Núñez Esquivel; Gustavo Jiménez Sánchez; Evelyn Arteaga Vázquez; Jorge Carbajal Girón; Gisela Mendoza Rangel | Síndico y regidores | Presentes; el acta registra ocho votos a favor sin voto nominal | Acta LXIII | [OFICIAL] |
 
 ### 4.2 Resto de Guanajuato
-Sin personas con nombre. Cargos en la lista final.
+Cargos sin nombre en la lista final.
+
+| Nombre | Cargo en la fecha | Qué hizo (fecha) | Fuente | Tipo |
+|---|---|---|---|---|
+| Luis Antonio Güereca Pérez | Coordinador estatal de Protección Civil | Presidió, en representación del secretario de Seguridad Pública, la clausura del curso en que se informó recibir de la empresa la donación de un camión de 3,050,000.00 (boletín del 5-nov-2021) | EXP 5 quaterquadragies | [OFICIAL] |
+| Alvar Cabeza de Vaca Appendini | Secretario de Seguridad Pública del Estado | El boletín del 5-nov-2021 sobre el camión donado dice que fue representado en el acto por el coordinador estatal de Protección Civil | EXP 5 quaterquadragies | [OFICIAL] |
+| César Prieto | Alcalde de Salamanca | Firmó un convenio con "TransCanada Energy Corporation" por más de 1.8 millones de pesos para reencarpetar 600 m del camino a El Divisador (oct-2023) | EXP 5 quintricies, 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
+| Antonio Arredondo Muñoz ("Antonio Arredondo") | Presidente municipal de Salamanca | Figura como presidente municipal en el acuerdo que donó al Gobierno del Estado un terreno de 217.22 m2 en El Divisador para un Centro Digital (sesión del 26-jun-2017; el acuerdo no nombra a la empresa) y en el boletín sobre la donación de un terreno de 120 m2 (4-oct-2018) | EXP 5 octoquadragies, 5 unquinquagies | [OFICIAL] |
+| Martha Norma Hernández | Regidora de Celaya, presidenta de la Comisión de Desarrollo Urbano | Dijo: "Lo que se aprobó es dar la factibilidad al director de Desarrollo Urbano para poder llevar a cabo la solicitud y armar la documentación para la construcción de gasoducto" (nota del 11-sep-2017) | EXP 5 octoquinquagies | [PRENSA] |
+| Gustavo Báez Vega | Director de Desarrollo Económico de Celaya | Dijo que la inconformidad "ya fue solventada", sin decir cómo (18-ene-2021) | EXP 5 septricies, 5 octoquinquagies | [PRENSA] (agente, sin cotejar) |
+| Javier Mendoza | Alcalde de Celaya | Ante él, un habitante de Plancarte hizo una acusación sobre tala de árboles al poner el ducto; la nota no recoge respuesta sobre el ducto (11-abr-2023) | EXP 5 octoquinquagies | [PRENSA] |
+| Octavio Licea Rojas | Regidor de Apaseo el Grande | Dijo que faltaba precisar la continuación de la trayectoria y que los contratos presentados no correspondían a los cadenamientos del dictamen; pidió coordenadas del km 58+000 al 63+000 (17-may-2017) | EXP 5 quadragies | [OFICIAL] |
+| Antonio Acosta Guerrero | Presidente municipal de Villagrán | Figura como presidente municipal en el Acta 065; el cabildo se manifestó "por enterados" de la petición de uso de suelo, sin votación (30-jun-2017) | EXP 5 quinquadragies | [OFICIAL] |
+| Oscar Arvizu Briones | Secretario del Ayuntamiento de Villagrán | Figura como secretario en el Acta 065 (30-jun-2017) | EXP 5 quinquadragies | [OFICIAL] |
+| Francisco Fabián Pitahayo Ramírez | Director de Obras Públicas de Villagrán | Figura con el oficio PMV/DOP/DU/129-17 sobre la petición de cambio de uso de suelo de la empresa (Acta 065, 30-jun-2017) | EXP 5 quinquadragies | [OFICIAL] |
+| Jorge Gervacio González | Regidor de Villagrán, presidente de la Comisión de Desarrollo Urbano | El Acta 065 registra su seguimiento al trámite, abierto "desde noviembre del 2016" (30-jun-2017) | EXP 5 quinquadragies | [OFICIAL] |
+| Genaro Martín Zúñiga Soto | Presidente municipal de San José Iturbide | El cabildo lo autorizó a recibir proyectos de inversión social de la empresa y a celebrar convenios o contratos (13-nov-2018) | EXP 5 novoquadragies | [OFICIAL] |
+| Teresa Rocío González Maldonado | Regidora de San José Iturbide | Votó en contra de esa autorización (13-nov-2018) | EXP 5 novoquadragies | [OFICIAL] |
+| Bernardino Montes Buenrostro | Regidor de San José Iturbide | Pidió evidencia del inventario de la maquinaria donada por la empresa (8-ago-2019) | EXP 5 novoquadragies | [OFICIAL] |
+| Anabel Gutiérrez Ibarra | Regidora de San José Iturbide | Pidió información sobre el estatus de la donación de asfalto de la empresa (22-ago-2019) | EXP 5 novoquadragies | [OFICIAL] |
+| Gustavo Mares | Director de Desarrollo Urbano de San Luis de la Paz | Señaló que la empresa cumplía normas (nota del 28-may-2018) | EXP 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
+| Roberto Carlos Terán Ramos | Regidor de San Luis de la Paz | Se disculpó porque el Ayuntamiento no conocía el asunto (nota del 28-may-2018) | EXP 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
+| Maribel Hernández | Directora (San Luis de la Paz); dependencia no indicada | Aludió a un "contrato previo" que condiciona la terminación a la reparación ecológica (nota del 15-mar-2019) | EXP 5 quaterquinquagies | [PRENSA] (agente, sin cotejar) |
 
 ## 5. Hidalgo, Estado de México, San Luis Potosí, Puebla, Veracruz
 
@@ -182,6 +205,7 @@ Estado de México, San Luis Potosí, Puebla y Veracruz: sin servidores públicos
 | Nombre | Relación según el documento | Qué hizo (fecha) | Fuente | Tipo |
 |---|---|---|---|---|
 | Juan Diego Gutiérrez Cortina | Proceso lo vincula a Corporación GUTSA, socio del 5 % en TransCanada del Bajío | El documento solo registra el vínculo | EXP 5 sexies | [PRENSA] |
+| Javier Adolfo López Márquez | Notario, Notaría 3 de San Luis de la Paz | Dio fe de hechos (partidas 16,166 a 16,169, 21-dic-2017; 16,187, 16,188 y 16,190, 9-ene-2018) usadas para acreditar posesión en el oficio ASEA 1494/18. Dar fe de un acto no implica señalamiento alguno | EXP 5 duoquadragies | [OFICIAL] |
 
 ### 6.2 Empresas (no cuentan como personas)
 
@@ -210,3 +234,9 @@ Estado de México, San Luis Potosí, Puebla y Veracruz: sin servidores públicos
 | SENER, estatus de gasoductos (abr-2018) | Sin personas |
 | CFEnergía | Alcalde de Tenango (citado en título de nota) |
 | SOLICITUDES_PNT_borrador.md, SIMAPAG_expediente.md | No mencionan a la empresa; SIMAPAG es otro tema y no se revisó para este directorio |
+| EXP 5 septricies | Celaya: director de Desarrollo Urbano (22-oct-2019); juez ante quien se cita el amparo P-6841/2018 (dato sin verificar) |
+| EXP 5 octotricies | Apaseo el Alto: representante legal de la empresa; director que replicó en la sesión (dependencia no indicada) (31-mar-2017) |
+| EXP 5 unquadragies | San Luis de la Paz: una funcionaria municipal (15-mar-2019). Celaya: un director municipal (18-ene-2021) |
+| EXP 5 novoquadragies | San José Iturbide: el alcalde que respondió sobre el "contrato de confidencialidad" (22-ago-2019) |
+| EXP 5 quinquagies | Apaseo el Alto: presidente municipal, un regidor y una regidora (9-mar-2018; la empresa no se nombra) |
+| EXP 5 octoquinquagies | Celaya: director de Desarrollo Urbano (factibilidad, 11-sep-2017); director de Medio Ambiente (11-abr-2023) |
