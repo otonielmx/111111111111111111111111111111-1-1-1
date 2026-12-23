@@ -2103,6 +2103,16 @@ Cronología mes por mes y huecos: `evidencia/gto_tareas/29_2026_a_fondo.md`. Bú
 - **Guanajuato:** sin actos en los nueve municipios que nombren a la empresa en el texto legible del Periódico Oficial. Nuevo: reglamento de Juventino Rosas (21-dic-2026) con franja de protección para gasoductos, sin nombrarla.
 - Límite: 21,039 páginas del Periódico Oficial de 2026 tienen poco o ningún texto y el OCR quedó parcial. Estados financieros de la CFE del 2.º trimestre y de septiembre quedaron tras página de verificación (no se rodeó).
 
+### Tarea 21. Fichas de los ejidos del trazo en Guanajuato (reporte de agente; sin cotejar por mí)
+Fichas: `evidencia/gto_tareas/21_ejidos_fichas.md`.
+- **54 ejidos fichados** (ninguna comunidad): 30 "probable", 11 a menos de 500 m, 6 solo en mapa abierto, 3 solo en atlas, 2 con trazo oficial, 1 interpolado y 1 sin cruce. La geometría se está rehaciendo; las categorías pueden cambiar.
+- **Padrón agrario no obtenido:** sin superficie oficial, número de ejidatarios, certificación, dominio pleno ni asambleas inscritas. Claves y hectáreas vienen de la capa cartográfica [CÁLCULO].
+- **Diario Oficial 2015-2026: ninguna expropiación a los 54 ejidos ni ligada a este ducto** (se recorrieron los títulos diarios).
+- Expropiaciones anteriores, **de ductos de Pemex, no de esta empresa:** Valtierrilla (gasoducto México–Salamanca, decreto del 19-mar-1976) y San Pedro Tenango el Nuevo (oleoducto Poza Rica–Salamanca, 1979). Álvaro Obregón: 35-22-46 ha a Pemex (1979), destino no dicho en el título.
+- Único ejido con asamblea documentada sobre este ducto: San Pedro, San Diego de la Unión (5-jun-2017).
+- No relacionados pero cercanos: expropiaciones de 2016 para reservas industriales (Caleras de Ameche, que no es el ejido Ameche, y La Norita).
+- Dudas: varias dotaciones anteriores a 1950 vienen sin municipio en el título (posible homónimo, marcadas en el informe).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
