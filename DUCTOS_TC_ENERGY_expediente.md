@@ -1822,6 +1822,12 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - **Pitahayo:** es "Ramírez" en el directorio y la nómina de 2017 y en registros de 2020; "Martínez" en la lista de declaraciones parece error de captura (inferencia del agente).
 - **Nómina oficial de Villagrán, 4.º trimestre de 2017, mensual** (no es declaración patrimonial): presidente municipal Antonio Acosta Guerrero, bruta 88,138.92 y neta 65,918.18 pesos; director de Obras Públicas Francisco Fabián Pitahayo Ramírez, bruta 35,969.82 y neta 31,585.12.
 
+### Punto 01, Villagrán (agente A, documento oficial)
+- Cotejó el Acta 065 contra el PDF escaneado (punto 10.3, pp. 8-9): confirma el oficio PMV/DOP/DU/129-17, 3,359.75 m, 30 de 41 convenios notariales y "por enterados; en espera del dictamen correspondiente", sin votación. **Faltaba además el dictamen de Protección Civil.**
+- La transcripción del oficio no trae fecha ni notario; la franja dice "10.00" sin unidad.
+- **Nuevo (balanzas del portal municipal):** la cuenta "por cambio de uso de suelo" suma 157,340.46 pesos al 30-sep-2017; en 2018, 62,861.99 al 30-jun, 83,147.89 al 30-sep y 95,101.06 en el año. **Es el total de todos los contribuyentes, sin pagador: no permite saber si la empresa pagó ni cuánto.**
+- Siguen sin localizarse: acta de aprobación de 2018, dictámenes, licencia, recibo y notarios. Sitios municipales nuevos bloqueados: villagrangto.gob.mx y villagran.gob.mx.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
