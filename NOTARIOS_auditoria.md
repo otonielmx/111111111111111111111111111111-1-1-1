@@ -13,7 +13,7 @@ Qué hizo: siete fes de hechos. En cada una acudió al predio y asentó el testi
 | Partida | Fecha | Predio según el oficio | Superficie | Línea |
 |---|---|---|---|---|
 | 16,166 | 21-dic-2017 | Predio rústico en el punto San Rafael de Piedra Parada | no la da | 296 |
-| 16,167 | 21-dic-2017 | Predio rústico "San Rafael" | no leída | 355 y 380 |
+| 16,167 | 21-dic-2017 | Predio rústico "San Rafael", comunidad de San Rafael de la Curva | 00-72-66.87 ha | 355 y 380-383 |
 | 16,168 | 21-dic-2017 | Predio rústico "San Rafael" | no la da | 395 |
 | 16,169 | 21-dic-2017 | Fracción de inmueble rústico "San Rafael" | 00-70-20 ha | 423 |
 | 16,187 | 9-ene-2018 | Predio rústico sin nombre, Comunidad del Pozo | 7,458.02 m² | 101 |
