@@ -35,3 +35,8 @@ Cada archivo se descargó del sitio oficial, sin modificarlo. La huella SHA-256 
 - Esta bitácora no sustituye una copia certificada ni una fe de hechos notarial. Para juicio, lo sólido es pedir copia certificada a la dependencia o que un fedatario certifique la descarga; la huella demuestra que es el mismo archivo.
 - No descargado: resolutivo ambiental 13HI2016G0024 de SEMARNAT (el servidor no respondió por http y dio 404 por https).
 - Verificación: `sha256sum evidencia/*/*.pdf`
+
+## El Marqués: acuerdo de donación de 15.5 millones (23-dic-2026)
+- Origen: https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20220425-01.pdf (descarga directa, 86,979,248 bytes, 488 páginas; sha256 cd257a2f98f328688e3d0bb6b5f4dd4cb017d1b46dc70dd3f8fb20740687c7a6). El ejemplar completo no se guarda en el repositorio por su tamaño.
+- `evidencia/elmarques/LaSombraDeArteaga_2022-04-15_num25_pp8964-8975_acuerdo_TGNH.pdf`: páginas 326-337 del PDF, extraídas con pdfseparate/pdfunite; sha256 b4ab16ee77ca8b88a8c62308a5af24fbbf01f29862467d338745b7ddc14457a4.
+- `evidencia/elmarques/LaSombraDeArteaga_2022-04-15_num25_pp8964-8975_texto.txt`: texto de esas páginas con pdftotext; sha256 873e697a266bb8fbcbabe12d6e18342ecfa9ed6f763e609515f9c91b730b224f. Las páginas 8965-8973 son imágenes (escrito de la empresa y convenio marco) y no tienen capa de texto; se leyeron en imagen.

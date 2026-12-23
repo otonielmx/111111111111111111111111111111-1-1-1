@@ -938,15 +938,108 @@ Costo reportado por el agente: unos 2,500 créditos de Firecrawl (estimado).
 | Municipio | Con monto, hasta mar-2022 | Sin monto, hasta mar-2022 | Posterior a la declaración |
 |---|---|---|---|
 | Querétaro (acto estatal) | 3,500,000 (unidad de emergencias) | — | — |
-| El Marqués | 0 | 1,000 estufas y 12 arcotechos (2018) | 15,500,000 autorizados (publicado 15-abr-2022; solo título leído) |
+| El Marqués | **15,500,000 autorizados por cabildo el 11-feb-2022** (leído; depósito no comprobado) | 1,000 estufas y 12 arcotechos (2018) | — |
 | Pedro Escobedo | 0 | Ambulancia (2020) | — |
 | Corregidora | 0 | — | — |
 | San Juan del Río | 0 | — | Obras en Cazadero (2024), sin monto |
 | Huimilpan | 0 | — | 3,049,646.49 comprometidos (2023); 1,500,000 depositados y rastreados |
-| **Total con monto antes de la declaración** | **3,500,000** | | |
-| **Sin desglose** | **unos 56,500,000** | | |
+| **Total con monto antes de la declaración** | **19,000,000** (3,500,000 entregados + 15,500,000 autorizados) | | |
+| **Sin desglose** | **unos 41,000,000** [CÁLCULO] | | |
 
-Si el acuerdo de El Marqués se hubiera aprobado en cabildo antes del 4-mar-2022 y la empresa lo contara dentro de los 60 millones, lo documentado subiría a 19,000,000 y quedarían unos 41,000,000 sin desglose [CÁLCULO, condicional: no está acreditada ninguna de las dos condiciones]. Las becas del estado (8,670,000 acumulados a 2026) se anuncian como programa aparte. Una cifra declarada sin desglose público no prueba irregularidad.
+**Corrección tras leer el acuerdo (sección 5 quatervicies):** el cabildo de El Marqués lo aprobó el 11-feb-2022, tres semanas antes de la declaración del 4-mar-2022. Que la empresa lo cuente dentro de los 60 millones es probable por fechas, pero ningún documento lo dice. Las becas del estado (8,670,000 acumulados a 2026) se anuncian como programa aparte. Una cifra declarada sin desglose público no prueba irregularidad.
+
+## 5 quatervicies. El Marqués: el acuerdo de los 15.5 millones (leído completo por mí, 23-dic-2026)
+**Fuente:** La Sombra de Arteaga, núm. 25, 15-abr-2022, pp. 8964-8975 [OFICIAL-leído]. Ejemplar completo descargado del sitio oficial (488 páginas; sha256 cd257a2f…687c7a6); las 12 páginas del acuerdo están en `evidencia/elmarques/`.
+
+**Qué dice**
+- **Fecha:** sesión ordinaria de cabildo del **11-feb-2022**. Es anterior a la declaración de los 60 millones (4-mar-2022).
+- **Cómo llegó:** escrito de la empresa del 4-feb-2022 (sello de recibido de la Secretaría del Ayuntamiento, misma fecha), firmado por su representante legal. Comunica la "intención de realizar el otorgamiento de un apoyo… por un monto de $15,500,000.00 M.N.… el cual será asignado a dicho Ayuntamiento para la ejecución de proyectos de inversión social en beneficio de las comunidades que así estime". El cabildo lo aprobó siete días después.
+- **Acuerdo PRIMERO:** autoriza la donación de 15,500,000 pesos "para el otorgamiento de un apoyo en beneficio de las comunidades".
+- **SEGUNDO y TERCERO:** instruye a la Secretaría de Finanzas Públicas y Tesorería Municipal a ingresar el donativo y aplicarlo "conforme a la estructura de clave presupuestaria respectivas", mediante "programas sociales, donativos, o reglas de operación según sea el caso".
+- **No fija** proyectos, comunidades, calendario ni obligación de informar. El destino queda a criterio del municipio.
+- **Votación:** no la registra.
+- **Convenio específico:** el escrito de la empresa anuncia que el apoyo se formalizará después en un "Convenio de Colaboración Específico". No está publicado aquí.
+
+**Antecedentes que el propio acuerdo revela**
+- **23-oct-2018:** oficio de la empresa manifestando su intención de hacer donaciones de inversión social en El Marqués.
+- **5-oct y 22-nov-2018:** sesiones de cabildo (acta AC/009/2018-2019) que autorizaron de forma general recibir donaciones de inversión social y firmar los convenios necesarios. Son posteriores a la aceptación de estufas y arcotechos (16-may-2018).
+- **24-nov-2021:** Convenio Marco de Colaboración municipio–TGNH, reproducido íntegro. Vigencia hasta el 30-sep-2024. No contiene montos: remite a convenios específicos. Se firmó **13 días después** de que el cabildo autorizó venderle a la empresa el predio de 774 m² (11-nov-2021). La cercanía de fechas no prueba relación entre ambos actos.
+- **Cláusula anticorrupción (declaración II.7-II.8):** la empresa declara que no ha ofrecido ni ofrecerá sobornos ni beneficios a funcionarios y se obliga a cumplir la ley estadounidense y la canadiense contra el cohecho en el extranjero; el incumplimiento permite al municipio rescindir.
+- **Cláusula OCTAVA, confidencialidad:** la empresa se obliga a "guardar absoluta confidencialidad sobre cualquier información relacionada con el presente convenio" y a no divulgarla, de forma permanente. La obligación pesa sobre la empresa, no sobre el municipio, que sigue sujeto a las leyes de transparencia.
+- El acuerdo describe el ducto con 297 km por Hidalgo, México, Querétaro, Guanajuato y San Luis Potosí.
+
+**Lo que sigue sin comprobarse**
+- El depósito: fecha, cuenta y monto recibido. En los libros de 2022 de El Marqués hay 36,837,503 en "otros aprovechamientos" y 7,485,127.23 en donaciones de capital, sin desglose.
+- El convenio específico y las reglas de aplicación.
+- En qué se gastó: programas, comunidades, proveedores, facturas.
+- El acta de la sesión con la votación.
+
+## 5 quinvicies. Ramal Salamanca en Guanajuato, a fondo (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**Hallazgo principal: el cabildo de Juventino Rosas negó por unanimidad el cambio de uso de suelo el 29-sep-2017 (Acta 62) y lo aprobó por unanimidad 18 días después, el 17-oct-2017 (Acta 63), sin que el acta asiente qué cambió.**
+- **Acta 51** (31-may-2017, punto 5): cambio de uso de suelo para 17,164.48 m de ducto; quedó pendiente, con petición de revisar los contratos con particulares y el ejido.
+- **Acta 62** (29-sep-2017, punto 5, pp. 3-4): no autorización por unanimidad (9 integrantes). Una regidora señaló que el acuerdo con ejidatarios no bastaba, pidió rehabilitar caminos rurales y cuestionó la compensación ambiental. El presidente municipal dijo que los convenios eran personales con cada ejidatario y ante notario. Se propuso condicionar la autorización a tener el 100% de los convenios notariados.
+- **Acta 63** (17-oct-2017, punto 8): aprobado por unanimidad a petición de la comisión de Desarrollo Urbano. No asienta montos, condiciones ni donativos.
+
+**Corrección a una premisa del expediente:** la observación de la auditoría federal 2016-0492 sobre "Salamanca Fase I" corresponde al contrato del ramal Tamazunchale–El Sauz, no a este ramal.
+
+**Ficha**
+- Municipios: Apaseo el Alto, Apaseo el Grande, Celaya, Juventino Rosas, Villagrán y Salamanca. Entrega en la central de generación de la CFE en Salamanca.
+- Instalaciones: 2 estaciones de medición, 4 válvulas de seccionamiento y 2 trampas de diablos; ubicación no localizada.
+- Terminación mecánica en 2T-2022 y operación comercial en 3T-2023 [EMPRESA]. La central de ciclo combinado de Salamanca entró en operación el 14-feb-2025 [PRENSA]: al menos 17 meses después. No se confirmó que su gas llegue por este ramal.
+
+**Por municipio**
+| Municipio | Permiso | Derechos cobrados | Donativos | Libros |
+|---|---|---|---|---|
+| Apaseo el Alto | No localizado | No localizado | No localizado | Sin libros localizados |
+| Apaseo el Grande | No localizado | No localizado | No localizado | 2017-2019 no localizados |
+| Celaya | No localizado | No localizado | No localizado | 2017-2018: donaciones de capital del año en cero; derechos sin desglose por pagador |
+| Juventino Rosas | Actas 51, 62 y 63 | No consta en las actas | No localizado | Altas de 2017-2018 figuran como "adquisición"; tres motocicletas patrulla con valor 0.00 (20-oct-2017), sin donante: no atribuir |
+| Villagrán | 7 a 2 [PRENSA, 3-may-2018] | No localizado | No localizado | Donaciones de capital del año en cero de 2017 a 2020; derechos 4.8, 3.5, 5.6 y 10.2 millones |
+| Salamanca | No localizado | No localizado | No localizado | El portal no abrió |
+
+**Conflictos**
+- **Plancarte, Celaya** [PRENSA, solo extractos]: protestas por más de 90 días; la nota reporta que la empresa demandó a líderes del movimiento. Cambio de trazo, amparo y resolución: no localizados. Sin versión de la empresa.
+- **Cuicillos Cuates, Apaseo el Grande** [OFICIAL: INAH]: salvamento desde dic-2017; 37 esqueletos y 129 piezas exhumados en una unidad; se propuso desviar el derecho de vía, sin confirmar si se hizo.
+- **No mezclar:** la fuga del 11-nov-2026 frente a La Tinaja, Salamanca, fue en un ducto que la prensa atribuye a Cenagas.
+
+**Dinero federal:** la auditoría 2018-0510 registra 871,130.0 miles de pesos de cargo fijo pagados en 2018 por todo el gasoducto, con avance de 82.37% y en caso fortuito. La 2018-0502 advierte que la CFE paga un cargo fijo irrecuperable si el ducto termina antes que la central.
+
+**No abrió:** manifestación de impacto ambiental (más de 50 MB), El Sol del Bajío, Congreso de Guanajuato, portal de Salamanca. Lista de 38 documentos en `evidencia/guanajuato/ramal_salamanca_documentos_clave.txt`.
+
+## 5 sexvicies. Tramo de Guanajuato hacia San Luis Potosí (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**Resultado: ningún acta de cabildo, licencia, cobro de derechos ni donativo municipal atribuible al ducto en San José Iturbide, San Diego de la Unión, Santa María del Río y Villa de Reyes.** Los libros de 2017-2020 quedaron en su mayor parte sin localizar.
+
+**Actas agrarias** [OFICIAL: oficio ASEA/UGI/DGGPI/2272/2018, 23-nov-2018; texto en `evidencia/guanajuato/`]
+| Núcleo | Asamblea | Qué aprobó |
+|---|---|---|
+| Ejido San Pedro (San Diego de la Unión) | 5-jun-2017, punto quinto | Abrir y mejorar caminos en tierras de uso común, acceso al derecho de vía y trámite de cambio de uso de suelo |
+| Comunidad Agraria Santa María del Río | 25-mar-2017, puntos quinto y sexto | Lo mismo; servidumbre de paso en escritura 39,696 y convenio modificatorio 34,840 |
+
+- En lo revisado no aparece contraprestación pagada a ninguno de los dos núcleos.
+- El mismo oficio autoriza 2.8343 ha para caminos entre los km 268 y 308 (San Luis de la Paz y Santa María del Río); la empresa depositó 111,124.31 pesos al Fondo Forestal. No es ingreso municipal.
+
+**Los 52 millones de Villa de Reyes:** la nota de 2017 habla de derechos por "una red de gasoductos" y describe el ramal Villa de Reyes (19 km) y sus conexiones. **No se pueden asignar a Tula–Villa de Reyes.** Los libros del municipio muestran que en 2017 recaudó 258,364,299.50 contra 116,614,462.00 estimados; ahí cabrían, pero no hay desglose por pagador. Destino del dinero: no localizado.
+
+**Otros datos**
+- Villa de Reyes: ejido Casco Ex-Hacienda de Pardo, "más de 6 millones" con más de 1.5 en paneles solares [EMPRESA].
+- El hallazgo del INAH que detuvo la obra no se ubicó en Guanajuato ni en San Luis Potosí; la auditoría federal liga los pendientes a la zona de Tula.
+- Auditoría 2020: el ducto no tuvo uso ese año.
+- Contradicciones: longitud de 280, 295, 297 y 420 km según la fuente; el oficio de ASEA ubica obras hasta el km 308.
+
+## 5 septvicies. Registro Agrario y tribunales agrarios (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**Resultado: el Registro Agrario Nacional no respondió** (padrón de núcleos agrarios, datos abiertos y visor geográfico, en tres intentos). No se obtuvo ninguna clave, superficie ni acción agraria. No existe lista pública localizada de los ejidos cruzados; la SENER cuenta 319 ejidos en el área de influencia de todo el proyecto sin nombrarlos.
+
+**Lo que sí apareció: expediente 755/2025 del Tribunal Unitario Agrario, Distrito 53 (Celaya)** [SIN VERIFICAR: versión pública subida por un tercero a Scribd; cotejar con el tribunal]
+- Figura: servidumbre voluntaria de paso sobre una parcela ejidal, más arrendamiento de dos franjas temporales. No es expropiación ni requirió asamblea.
+- Escritura del 23-oct-2025; validada el 30-ene-2026 con fuerza de cosa juzgada; se ordena anotarla en el Registro Agrario.
+- **Plazos retroactivos:** servidumbre de 30 años contados desde el 24-ene-2017 y franjas temporales desde el 15-feb-2019. Es decir, el contrato se firmó y validó años después de construido el ducto. El motivo no consta.
+- Precio según tabuladores de peritos del padrón federal; monto, ejido, municipio y titular testados.
+
+**Otros expedientes** (fichas de un agregador privado de listas judiciales; ninguna identifica ejido ni confirma que sea de este ducto): 22/2016 y 553/2018 (Juzgado 1.º de Distrito, Guanajuato), 793/2019 (Juzgado 6.º), 1009/2023 (Juzgado 10.º).
+
+**Pistas del trazo:** Plancarte sí figura como ejido de Celaya en el catálogo del INEGI de 1996. San Rafael de la Curva, La Onza y San Cayetano (San Luis de la Paz) no figuran como ejidos en esa lista; la prensa las llama comunidades.
+
+**Para cerrar hace falta:** las inscripciones a favor de la empresa en la delegación Guanajuato del Registro Agrario, la relación de expedientes del tribunal agrario de Celaya, y la manifestación de impacto ambiental, que trae la tenencia de la tierra y pesa más de 50 MB.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
