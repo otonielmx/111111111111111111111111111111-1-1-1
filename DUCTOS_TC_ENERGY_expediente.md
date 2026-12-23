@@ -2057,7 +2057,7 @@ Una declaración patrimonial no es señalamiento. Solo versión pública oficial
 - Cuenta pública municipal abierta (1,566 PDF y 26 XLSX): sin mención de la empresa en lo que tiene texto. **1,270 PDF escaneados quedaron sin revisar** (por nombre, sobre todo contratos y actas de obra).
 - Gacetas 2019-2026, licencias publicadas y actas abiertas: sin hallazgo del ducto. No prueba que no exista.
 - [OFICIAL] Luis Gustavo Báez Vega fue Director General de Desarrollo Urbano de 2016 a 2020, incluido el periodo del permiso (ago-2019, según prensa); no consta que él lo firmara.
-- **Pista nueva fuera de Celaya:** el índice del Periódico Oficial muestra a la transportadora como asunto en edictos de San Luis de la Paz (C0518/2021, C0862/2021, C0617/2022) y San José Iturbide (C0555/2022), 2022-2023. Texto no leído; no se sabe su papel.
+- **Pista nueva fuera de Celaya:** el índice del Periódico Oficial muestra a la transportadora como asunto en edictos de San Luis de la Paz (C0518/2021, C0862/2021, C0617/2022) y San José Iturbide (C0555/2022), 2022-2023. Texto no leído; no se sabe su papel. **[CORREGIDO 23-dic-2026: ya leídos; ninguno menciona a la empresa en su texto. Ver Tarea 36.]**
 - Duda de trazo: el km 65+601 citado por el instituto de antropología (Apaseo el Grande) cae dentro del tramo que el repositorio atribuye a Celaya.
 - Pendiente manual: actas ene-sep 2017 y expediente del permiso en Desarrollo Urbano.
 
@@ -2269,6 +2269,13 @@ Cronología, lista de 443 actas e inventario por año: `evidencia/gto_tareas/42_
 - Actas: 443 revisadas por OCR (incluidas las 87 pendientes); de oct-2021 a 2026 sin mención de la empresa; "gasoducto" en el acta del 10-oct-2021 es "Los Ramones", otro ducto. Cuatro actas no abren. Esta revisión está sujeta a la advertencia de OCR de la tarea 35 hasta que termine el OCR rehecho.
 - Cuentas 2018-2019: sin donativo en efectivo identificado; no hay cuenta pública 2017 ni libro de movimientos 2019 publicados.
 - El enlace publicado del refrendo RUS-059-2023 abre el permiso de un particular: no se copió.
+
+### Tarea 36. Edictos del Periódico Oficial y OCR de Celaya (reporte de agente; sin cotejar por mí)
+- **CORRECCIÓN:** ninguno de los cuatro edictos menciona a la empresa en su texto; solo figura en el campo "asunto" del índice del Periódico Oficial. **No debe presentarse como parte.** No se sabe qué captura ese campo; podría ser quien tramitó o pagó la publicación [SIN VERIFICAR].
+- C862/2021 y C617/2022 (Juzgado Primero Civil, San Luis de la Paz) y C555/2022 (Juzgado Primero Civil, San José Iturbide): sucesorios intestamentarios. C518/2021 (Juzgado Segundo Civil, San Luis de la Paz): jurisdicción voluntaria sobre un predio de 15-67-98.40 ha en La Soledad del Monte. Sin montos ni reclamación contra o de la empresa. Una coincidencia con el derecho de vía no está probada.
+- Cuatro avisos de tarifas Tuxpan–Villa de Reyes (2020, 2021, 2023, 2025), con cifras en el informe.
+- El Poder Judicial de Guanajuato no abrió: sin cruce de expedientes.
+- **OCR de Celaya (1,270 PDF):** 230 completos; 1,039 con solo las dos primeras páginas; 1 dañado. Van 4,374 páginas y **faltan 7,629**. En lo procesado, nada sobre el gasoducto, derecho de vía ni donativos.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
