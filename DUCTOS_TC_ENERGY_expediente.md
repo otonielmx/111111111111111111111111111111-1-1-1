@@ -1817,6 +1817,11 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - **Villagrán:** el regidor Eduardo Alanis votó en contra porque no tenía a la vista el dictamen técnico (2-may-2018).
 - Sin notas localizadas: 2015, 2016, 2020, 2022 y 2024. Cobertura débil en varios medios: la ausencia no prueba nada.
 
+### Punto 12, segunda pasada de declaraciones patrimoniales (agente; sin cotejar por mí)
+- Sigue sin obtenerse ninguna declaración individual. El buscador de la plataforma nacional depende de un host que estaba bloqueado; los sistemas de Querétaro y Guanajuato no respondieron; Corregidora muestra página de verificación.
+- **Pitahayo:** es "Ramírez" en el directorio y la nómina de 2017 y en registros de 2020; "Martínez" en la lista de declaraciones parece error de captura (inferencia del agente).
+- **Nómina oficial de Villagrán, 4.º trimestre de 2017, mensual** (no es declaración patrimonial): presidente municipal Antonio Acosta Guerrero, bruta 88,138.92 y neta 65,918.18 pesos; director de Obras Públicas Francisco Fabián Pitahayo Ramírez, bruta 35,969.82 y neta 31,585.12.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

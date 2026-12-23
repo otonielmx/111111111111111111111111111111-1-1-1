@@ -2,7 +2,48 @@
 
 Consulta hecha en esta sesión. No se leyó ninguna declaración individual: ninguna quedó accesible. Lo que aparece abajo sobre contenido viene de extractos de buscador de prensa (no abierta) y no sustituye a la declaración oficial. No se sacan conclusiones sobre evolución patrimonial. No se copian datos de cónyuge ni de dependientes.
 
-## Resultado por funcionario
+## Segunda pasada [NUEVO]
+Se probaron los portales indicados como permitidos. No se obtuvo ninguna declaración individual.
+
+| Portal | Resultado [NUEVO] |
+|---|---|
+| www.plataformadigitalnacional.org (/declaraciones) | El buscador carga, pero muestra "No se logró cargar la lista de proveedores": el host de datos api.plataformadigitalnacional.org responde 403 del proxy. No se pudo consultar ningún nombre |
+| declaracion.queretaro.gob.mx | 502 en el túnel del proxy, en varios intentos |
+| informacionpublica.guanajuato.gob.mx | 502 en el túnel del proxy, en varios intentos |
+| ieeg.mx | Abre. En portada y en su buscador interno no apareció enlace a declaraciones patrimoniales; no se revisó el sitio completo |
+| www.corregidora.gob.mx | Página de verificación "Just a moment..." (403). No se pasó |
+| transparencia.sanluisdelapaz.gob.mx | Abre; su botón de transparencia lleva a consultapublicamx.plataformadetransparencia.org.mx, que responde "Sorry, you have been blocked". No se insistió |
+
+### Funcionarios añadidos [NUEVO]
+| Funcionario y cargo | Periodo (según el encargo) | Versión pública |
+|---|---|---|
+| Guillermo Rodríguez Contreras, alcalde de San Luis de la Paz | 2015-2018 | Sin versión pública localizada |
+| Luis Gerardo Sánchez, alcalde de San Luis de la Paz | 2018-2024 | Sin versión pública localizada |
+| Roberto Sosa, Corregidora | 2018-2024 | Sin versión pública localizada |
+
+Nombres y periodos tomados del encargo; no se verificaron en fuente. Esto corrige la fila que decía que no se buscaron los alcaldes de San Luis de la Paz. Celaya y Apaseo el Grande siguen sin buscarse.
+
+### Pitahayo Ramírez / Martínez [NUEVO: resuelto en lo posible]
+Las nóminas y el directorio oficiales del mismo portal de Villagrán escriben **Pitahayo Ramírez**:
+- 4º trimestre 2017, Director de Obras Públicas: https://villagrangto.wordpress.com/wp-content/uploads/2018/01/lgta70_viii-4to-trimestre-2017.xlsx
+- Directorio 2017, mismo cargo: https://villagrangto.wordpress.com/wp-content/uploads/2018/02/lgta70_vii-directorio-de-servidores-publicos-2017.xlsx
+- Directorio y remuneraciones 2020, Director de Planeación: https://villagrangto.wordpress.com/wp-content/uploads/2021/08/remuneraciones-4o-trim-20.xlsx
+
+[INFERENCIA] "Martínez" en la lista de declaraciones de 2020 es con toda probabilidad un error de captura: mismos nombres de pila, mismo cargo y mismo año que los registros con "Ramírez". No hay corrección publicada localizada. La declaración de modificación listada en 2020 puede atribuirse a él con esa reserva. Esto sustituye la "Discrepancia para el expediente" de abajo.
+
+### Remuneración pública de Villagrán, 4º trimestre 2017 [NUEVO] (no es declaración patrimonial)
+Fuente: hoja de remuneración del 4º trimestre 2017 (enlace arriba), periodicidad MENSUAL. [OFICIAL, leído]
+
+| Servidor público | Cargo | Bruta | Neta |
+|---|---|---|---|
+| Antonio Acosta Guerrero | Presidente municipal | 88138.92 | 65918.18 |
+| Francisco Fabián Pitahayo Ramírez | Director de Obras Públicas | 35969.82 | 31585.12 |
+
+Cifras en pesos; el archivo guarda 65918.179999999993 y 31585.119999999999. Esto confirma el cargo de Acosta Guerrero en 2017.
+
+Aviso: los directorios descargados en d12/nom/ traen correos y teléfonos. No se copiaron al informe; conviene no difundir esas copias.
+
+## Resultado por funcionario (primera pasada)
 
 | Funcionario y cargo en el acto | Año | Versión pública | Tipo / fecha | Lo que muestra | Etiqueta |
 |---|---|---|---|---|---|
@@ -43,7 +84,7 @@ Sobre energía, constructoras o la transportadora: ningún extracto menciona rel
 - Sus hipervínculos llevan a www.mpiovillagrangto.mx/tramites-servicios/contraloria.php (bloqueado; en esa hoja el dominio está escrito "mpiovillagragto.mx").
 - Una hoja de 2021 remite a "declaranetmunicipios.strc.gob.mx" (así escrito).
 
-## Discrepancia para el expediente
+## Discrepancia para el expediente (superada, ver segunda pasada)
 El Acta 065 (30-jun-2017) escribe "Francisco Fabián Pitahayo Ramírez"; la lista de 2020 escribe "Pitahayo Martínez". No se puede establecer si es la misma persona ni cuál apellido es correcto.
 
 ## No se pudo establecer
@@ -51,12 +92,15 @@ El Acta 065 (30-jun-2017) escribe "Francisco Fabián Pitahayo Ramírez"; la list
 - Si existen versiones públicas de 2017-2019 en los sistemas estatales o municipales.
 
 ## Hosts bloqueados o sin respuesta
+Estado de la primera pasada; para los portales probados de nuevo, vale la tabla de la segunda pasada.
 - 403 del proxy (no se abrieron por otra vía): www.plataformadigitalnacional.org, plataformadigital.guanajuato.gob.mx, declaranet y declaranetmunicipios.strc.guanajuato.gob.mx, strc.guanajuato.gob.mx, transparencia.guanajuato.gob.mx, www.plataformadetransparencia.org.mx (403), secon.queretaro.gob.mx, declaracion.queretaro.gob.mx, queretaro.gob.mx, www.corregidora.gob.mx, villagran.gob.mx, www.mpiovillagrangto.mx, sanjoseiturbide.gob.mx, www.apaseoelgrande.gob.mx, ptransparencia.salamanca.gob.mx, www.senado.gob.mx, 3de3.mx, tresdetres.mx, infobae.com, tribunadequeretaro.com, codigoqro.mx, plazadearmas.com.mx, presenciauniversitariauaq.com.
 - 403 del propio sitio: oem.com.mx, www.jornada.com.mx.
 - Sin respuesta o conexión cortada: transparencia.salamanca.gob.mx, www.salamanca.gob.mx, gaceta.salamanca.gob.mx, transparencia.celaya.gob.mx.
 - Página de verificación (no se pasó): juventinorosas.gob.mx.
 
 ## Consultas que requieren trabajo manual
+Segunda pasada [NUEVO]: permitir api.plataformadigitalnacional.org para buscar en la PDN (añadir los tres nombres nuevos); reintentar declaracion.queretaro.gob.mx e informacionpublica.guanajuato.gob.mx; abrir www.corregidora.gob.mx en un navegador normal.
+
 Desde un navegador con acceso normal. Buscar por nombre completo y confirmar que cargo y periodo coincidan. Si pide captcha, lo resuelve la persona que consulta. No abrir ni reconstruir campos testados.
 1. Plataforma Digital Nacional (https://www.plataformadigitalnacional.org), sistema de declaraciones: los diez nombres.
 2. Guanajuato: https://plataformadigital.guanajuato.gob.mx/Declaraciones y https://declaranetmunicipios.strc.guanajuato.gob.mx/ (enlazado desde www.celaya.gob.mx): municipales de Guanajuato. Para Pitahayo, probar ambos segundos apellidos.
