@@ -1794,6 +1794,14 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - Nueve registros a nombre de la transportadora (1-oct-2019 a 16-mar-2021); el formato no trae firmante, monto, folio, superficie ni enlace a la licencia.
 - Versión de la empresa (acta 64): los convenios faltaban porque el poseedor no acreditaba la propiedad.
 
+### Tarea 16. Derechos humanos y consulta (reporte de agente; sin cotejar por mí)
+- **Procuraduría de derechos humanos de Guanajuato:** en 1,565 recomendaciones de 2016-2026 con texto no aparece el gasoducto, la empresa ni "consulta indígena" (búsqueda automática; 7 enlaces rotos). Las quejas sin recomendación no se publican.
+- **Secretaría de Energía, oficio 117.-DGISOS.100/2017 (20-feb-2017):** dio por cumplida la evaluación de impacto social y declaró la consulta indígena "no procedente". Reconoce 174 localidades con población indígena, sin nombrarlas. No se halló constancia de consulta en Guanajuato.
+- La evaluación pidió informes anuales del plan de gestión social, censo del área núcleo y reglas para seguridad privada. **No se localizó ningún informe.**
+- **CORRECCIÓN a la línea 43 del expediente:** los informes anuales de la empresa (2016 y 2018) atribuyen el retraso por consulta indígena a Tuxpan–Tula (y Topolobampo), no al Tula–Villa de Reyes, al que atribuyen hallazgos arqueológicos.
+- **Misión de Chichimecas** [CÁLCULO con las capas del repositorio]: sus núcleos agrarios quedan a 6,379 y 6,831 m del trazo. No equivale a todos los asentamientos ni al análisis oficial.
+- Sin revisar: comisión nacional de derechos humanos (bloqueada). No se halló uso de fuerza pública ligado a la obra en Guanajuato (búsqueda no exhaustiva).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
