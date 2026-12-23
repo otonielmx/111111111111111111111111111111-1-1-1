@@ -902,6 +902,52 @@ Fuentes: https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=indice-2
 
 Costo reportado por el agente: unos 1,450 créditos de Firecrawl (estimado).
 
+## 5 tervicies. Cuadre de los 60 millones: Corregidora, municipio de Querétaro y San Juan del Río, con sus libros (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**Resultado: ninguna partida de la empresa con monto en estos tres municipios de 2016 a marzo de 2022.** Ningún libro abierto nombra a la empresa: no apareció depósito, cuenta bancaria, factura ni proveedor ligado a ella. Un segundo agente, por separado, vio en el índice 2022 del periódico oficial el mismo acuerdo de donación de 15,500,000 pesos a El Marqués (sección 5 duovicies).
+
+**Municipio de Querétaro.** Cuenta 4.1.6.9.01.000001, "Herencias, legados, donaciones y donativos", de **todos los donantes** [OFICIAL según el agente]:
+| Periodo | Dinero | En especie (muebles) |
+|---|---|---|
+| 2018 | 37,569,616.10 | 1.00 |
+| 2019 | 3,290,731.51 | 1,600,000.00 |
+| 2020 | 28,699,313.39 | 370,024.00 |
+| ene-nov 2021 | 44,917,418.95 | 4,733,567.00 |
+| ene-abr 2022 | 7.00 | sin línea |
+| ene-jul 2022 | 67,478,207.00 | sin línea |
+
+- El salto de 2022 cae entre mayo y junio; nada lo vincula con la empresa.
+- La unidad de emergencias de 3.5 millones (mar-2022) no aparece como donativo al municipio en ene-abr 2022; la nota de prensa la sitúa en un acto con Protección Civil estatal.
+- DIF municipal: donativos mínimos (2,849.17 en ene-mar 2021; 56,802.00 en ene-may 2022).
+
+**San Juan del Río.** Cuenta 4.1.6.9.0.002.00: 1,067,800.00 en 2021 y 7,131,239.21 en 2022.
+- El auxiliar de ene-jun 2022 suma 1,192,914.32 en cuatro pólizas (6-abr, 9, 16 y 24-may), ninguna a nombre de la empresa. **De enero a marzo de 2022 no hay ningún donativo.**
+- Las listas de cuentas bancarias 2019-2020 y las balanzas 2021-2022 no tienen cuenta rotulada con el nombre de la empresa (sí hay una de otra empresa para obra pública, lo que muestra que el municipio rotula así los donativos etiquetados).
+- Cazadero (jul-2024): la empresa describe la obra como acuerdo con el consejo ejidal; sin monto. Las cifras de "más de 7" y "7.5 millones" vienen de fragmentos de Facebook sin verificar; la de 2.4 no apareció.
+
+**Corregidora.** Sus libros no abrieron: el sitio municipal siguió con error 521, la carpeta del DIF devolvió 403 y la cuenta pública 2021 supera 50 MB.
+
+**Sin hacer:** gacetas una por una, fracciones de transparencia por trimestre, inventarios, informes de la auditoría estatal, Plataforma Nacional de Transparencia y el año 2016.
+
+**Faltan:** el auxiliar de donativos de Querétaro 2018 a mar-2022 con donante y póliza (y el alta del bien de 1.6 millones de dic-2019); el auxiliar de San Juan del Río 2019-2021; las balanzas de Corregidora y su DIF.
+
+Fuentes: https://portalfiscal.municipiodequeretaro.gob.mx/getdocbyid.php?id=19048 (y 19056, 19028, 19032, 19018, 19020, 18996, 18999, 18995) ; https://municipiodequeretaro.gob.mx/wp-content/uploads/notasedosfinancierosdic2019.pdf ; https://www.uig.sanjuandelrio.gob.mx/cp.php ; https://www.tcenergia.com/noticias/2024-07-22-tc-energia-construye-campo-de-los-suenos-en-cazadero-queretar/
+
+Costo reportado por el agente: unos 2,500 créditos de Firecrawl (estimado).
+
+### Cuadre consolidado de los 60 millones de Querétaro (al 23-dic-2026)
+| Municipio | Con monto, hasta mar-2022 | Sin monto, hasta mar-2022 | Posterior a la declaración |
+|---|---|---|---|
+| Querétaro (acto estatal) | 3,500,000 (unidad de emergencias) | — | — |
+| El Marqués | 0 | 1,000 estufas y 12 arcotechos (2018) | 15,500,000 autorizados (publicado 15-abr-2022; solo título leído) |
+| Pedro Escobedo | 0 | Ambulancia (2020) | — |
+| Corregidora | 0 | — | — |
+| San Juan del Río | 0 | — | Obras en Cazadero (2024), sin monto |
+| Huimilpan | 0 | — | 3,049,646.49 comprometidos (2023); 1,500,000 depositados y rastreados |
+| **Total con monto antes de la declaración** | **3,500,000** | | |
+| **Sin desglose** | **unos 56,500,000** | | |
+
+Si el acuerdo de El Marqués se hubiera aprobado en cabildo antes del 4-mar-2022 y la empresa lo contara dentro de los 60 millones, lo documentado subiría a 19,000,000 y quedarían unos 41,000,000 sin desglose [CÁLCULO, condicional: no está acreditada ninguna de las dos condiciones]. Las becas del estado (8,670,000 acumulados a 2026) se anuncian como programa aparte. Una cifra declarada sin desglose público no prueba irregularidad.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
