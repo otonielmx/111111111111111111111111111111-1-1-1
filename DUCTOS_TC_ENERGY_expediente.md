@@ -1717,7 +1717,7 @@ Varias trayectorias descansan en extractos y en coincidencia de nombre y municip
 - **Genaro Martín Zúñiga Soto:** buscó diputación federal en 2021 y compitió de nuevo en 2024. **Cindy Arvizu:** compitió en 2024.
 - **Octavio Licea:** director de Desarrollo Agropecuario en Apaseo el Grande (2025).
 - La mayoría de secretarios, directores y regidores: "sin registro posterior localizado".
-- **Faltan en el directorio** dos secretarios de ayuntamiento: Javier Girón Arzate (Apaseo el Alto) y José Miguel Fuertes Serrato (Salamanca, lectura por OCR).
+- **Faltan en el directorio** dos secretarios de ayuntamiento: Javier Girón Arzate (Apaseo el Alto) y José Miguel Fuentes Serrato (Salamanca).
 
 ## 5 sexseptuagies. Actos con puntos a revisar: resultados por pareja de agentes (sin cotejar por mí)
 Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamiento.
@@ -1754,7 +1754,7 @@ Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamien
 - Constan: anuncio del instituto estatal de educación para adultos de que la empresa "invertirá" 1.8 millones de pesos (4-jun-2017); donación de 217.22 m² por el cabildo (26-jun-2017, 14 a favor y una ausencia); escritura (ago-2018, prensa); entrega simbólica (4-oct-2018).
 - **La diferencia de superficie sigue sin explicación:** los 120 m² aparecen en 2017 como mínimo solicitado y en 2018 el boletín y el alcalde los repiten como lo aprobado.
 - En oct-2018 el centro estaba por construirse. **No se localizó comprobante de pago, contratista, inauguración ni reversión.** La empresa solo habla en general de "Plazas Comunitarias" en Guanajuato.
-- Funcionarios: Antonio Arredondo Muñoz, presidente municipal 2015-2018; José Miguel Fuertes Serrato, secretario del ayuntamiento en 2017; Esther Angélica Medina Rivero, directora del instituto estatal desde 2015.
+- Funcionarios: Antonio Arredondo Muñoz, presidente municipal 2015-2018; José Miguel Fuentes Serrato, secretario del ayuntamiento en 2017; Esther Angélica Medina Rivero, directora del instituto estatal desde 2015.
 - Abierto: si el centro se construyó y opera, quién pagó la obra y sobre qué superficie.
 
 ### Punto 10, Corregidora (agente B)
@@ -1827,6 +1827,23 @@ Cronología completa: `evidencia/gto_tareas/24_barrido_2026_2023.md`. "NUEVO" se
 - La transcripción del oficio no trae fecha ni notario; la franja dice "10.00" sin unidad.
 - **Nuevo (balanzas del portal municipal):** la cuenta "por cambio de uso de suelo" suma 157,340.46 pesos al 30-sep-2017; en 2018, 62,861.99 al 30-jun, 83,147.89 al 30-sep y 95,101.06 en el año. **Es el total de todos los contribuyentes, sin pagador: no permite saber si la empresa pagó ni cuánto.**
 - Siguen sin localizarse: acta de aprobación de 2018, dictámenes, licencia, recibo y notarios. Sitios municipales nuevos bloqueados: villagrangto.gob.mx y villagran.gob.mx.
+
+### Punto 05, Salamanca, El Divisador (agente A, documento oficial)
+- **Periódico Oficial 119, pp. 129-130 (cotejado en imagen por el agente):** se donan 217.22 m² al Estado para el instituto de educación para adultos. El acuerdo no nombra a la empresa. https://periodico.guanajuato.gob.mx/downloadfile?dir=anio_2017&file=PO%20119%202da_20170726_1428_5.pdf
+- [CÁLCULO] Las medidas publicadas concuerdan con unos 217.2 m², no con 120. **Los 120 m² eran el mínimo que pidió el instituto antes del acuerdo**; en 2018 el boletín y el alcalde repiten 120.
+- **CORRECCIÓN:** no hay un "convenio por 1.8 millones" localizado. La cifra sale de un boletín del instituto del 4-jun-2017 como anuncio ("invertirá"); el convenio nacional no fija monto.
+- Sin fe de erratas, modificación ni reversión en el Periódico Oficial (2016-2024 y parte de 2025-2026). No consta quién pagó, qué se construyó ni si opera. No afirmar que venció el plazo de reversión.
+- **Corrección de nombre:** el secretario del ayuntamiento es José Miguel Fuentes Serrato ("Fuertes" era error de lectura óptica).
+- La cuenta pública y el inventario de inmuebles del estado están en un portal que estaba bloqueado.
+
+### Punto 04, Apaseo el Alto (agente B)
+- **CORRECCIÓN pendiente de cotejo:** según el agente A, "cumplió con todo" lo dijo el director de Desarrollo Urbano, arquitecto Juan Manuel Ramírez Gutiérrez, que expuso el punto, y no el alcalde.
+- Alcalde 2015-2018: Miguel Ángel Sánchez Escutia, con licencia del 16-abr al 9-jul-2018; interino, Jorge Pérez Sánchez.
+- Votos en contra: Santos Jacobo Ramírez Zetina e Iván Ortiz Mandujano.
+- El resolutivo ambiental (30-sep-2016) marcó copia al alcalde y pedía entregar al municipio un resumen del estudio de riesgo; no consta la entrega.
+- La ambulancia Ford 2019 de $1,159,000 se presentó como compra municipal; nada la identifica con la "gestión" de la empresa por $1,300,000.
+- El acta 128 (24-sep-2018) no menciona el ducto (búsqueda de términos sobre OCR).
+- No se halló acusación, auditoría ni resolución sobre este permiso (búsqueda limitada).
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
