@@ -505,8 +505,11 @@ Costo reportado por el agente: unos 140 créditos de Firecrawl (estimado).
 **Qué aporta esto a la duda de los permisos (sección 5 duodecies)**
 La RES/1586/2023 es la primera resolución localizada que modifica el G/19897 después de la alianza de 2022. No tengo su texto: puede ser el cambio de ruta de Tuxpan–Tula, la incorporación de otros tramos, o ambas. **Es el documento a pedir a la Comisión Nacional de Energía**, junto con la CNE/RES/050/2025.
 
-**Corrección que propuso el agente y que no procede**
-Dijo que la ASF fecha el caso fortuito de Tuxpan–Tula el 27-oct-2017. Cotejé la auditoría 441: el texto dice que "de los gasoductos Tula - Villa de Reyes y Tuxpan - Tula, el 14 de diciembre de 2017, CFEnergía reconoció el Caso Fortuito". Se mantiene el 14-dic-2017 para ambos; ver nota al pie de esta sección si la tabla de la auditoría da otra fecha.
+**Fecha del caso fortuito de Tuxpan–Tula: la auditoría trae dos** [OFICIAL, cotejado por mí: ASF, auditoría 441, cuenta 2019]
+- La tabla "Situación de los gasoductos" da como **inicio** del caso fortuito de Tuxpan–Tula el **27-oct-2017**, por "Atraso en Consulta Indígena (SENER)" y "Demora en la Autorización por parte del INAH".
+- El texto dice que el **14-dic-2017** CFEnergía **reconoció** el caso fortuito de Tuxpan–Tula y de Tula–Villa de Reyes.
+- Lectura: el evento empezó el 27 de octubre y se reconoció el 14 de diciembre. El agente tenía razón en la fecha de inicio. Para Tula–Villa de Reyes la tabla da el 14-dic-2017 como inicio.
+- La misma tabla anota que el transportista demandó a la CFE ante una corte de arbitraje.
 
 **Huecos:** sentencias originales, firmeza de la de Cuautepec, manifestación ambiental del trazo nuevo, texto de RES/1586/2023, montos pagados a ejidatarios, declaraciones de gobernadores, y qué pasó de 2023 a 2026. No se halló recomendación de la CNDH.
 
