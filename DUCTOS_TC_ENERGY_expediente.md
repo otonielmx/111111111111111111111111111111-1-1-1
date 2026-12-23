@@ -1521,6 +1521,19 @@ Informe: `evidencia/guanajuato/Contrato_SE-DM-TUVR-003-2016_informe_busqueda.md`
 
 - **Búsqueda ampliada del contrato (23-dic-2026, hecha por mí):** tres búsquedas más por nombre de archivo, número de contrato y cláusulas: ninguna otra copia en línea. Todo el portal Proyectos México responde con error 504 (también sus fichas y su listado). Su contenido provisional está en un sitio de Banobras: el índice abre, pero el listado "En operación" responde "Sorry, the link has expired". web.archive.org: la red de la sesión lo bloquea y la herramienta de la sesión no permite añadirlo; no se buscó otra vía.
 
+## 5 unsexagies. Tarifa y oferta económica del contrato por fuentes no testadas (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Informe: `evidencia/guanajuato/Contrato_TUVR_tarifa_oferta_informe.md`.
+
+- **Resultado:** no se reconstruyó la tarifa (Anexo 3) ni la proposición económica (Anexo 14). No se hallaron cargos unitarios, tablas de pago, acta de fallo, ofertas perdedoras ni presupuesto de referencia.
+- **Estructura de la tarifa** [OFICIAL, ASF]: cargo fijo con factor mensual, cargo por uso y gas combustible; plazo de 299 meses. La comisión reguladora "no participó en la determinación de las tarifas pactadas", por ser "tarifas convencionales": una tarifa máxima regulada no sería la del contrato.
+- **Cargo fijo registrado como pagado** [OFICIAL, ASF], en miles de pesos: 2018, 871,130.0; 2019, 525,954.4; 2020, 1,026,610.1 (depositado en juzgado; este último leído por mí en 5 septquadragies). No se localizó 2021 en adelante.
+- **[CÁLCULO, no es dato del contrato]:** suma 2018-2020 = 2,423,694.5 miles de pesos (dos mil cuatrocientos veintitrés millones seiscientos noventa y cuatro mil quinientos pesos); es un piso de lo localizado, no el total pagado.
+- **Renegociación:** boletín de la CFE del 9-sep-2021 declara para el "Sistema TGNH: 839 MDD" de ahorro; la empresa informa en 2022 un contrato único en dólares hasta 2055. Ninguno publica tarifa.
+- **Inversión, cifras distintas según fuente:** 420 millones de dólares (SENER, 2015); 550, 600 y 800 millones (empresa, distintos años); 554 millones (ASF). Ninguna es la oferta.
+- **Sin conciliar:** en 2019 la CFE depositó en juzgado 882,451.3 miles de pesos por dos ductos, casi todo lo registrado ese año para ambos, mientras la empresa dice haber cobrado hasta mayo de 2019.
+- **Aviso de método:** el agente leyó con el servicio externo dos medios (elfinanciero.com.mx, forbes.com.mx) que la red de la sesión bloquea; lo reportó y sus cifras van aparte en el informe. No se usan aquí. La cifra de la oferta ganadora que ya estaba en el expediente proviene de ese tipo de prensa.
+- **Fuentes por abrir** (requieren permiso de red): boletín electrónico de la transportadora (www.tcmas.mx) y reporte del testigo social de la licitación (portal.cfe.mx).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
