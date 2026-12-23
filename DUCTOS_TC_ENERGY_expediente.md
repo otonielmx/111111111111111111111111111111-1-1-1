@@ -2296,6 +2296,14 @@ Detalle y tabla de correcciones: `evidencia/gto_tareas/43_reocr_apaseos.md`.
 - **Confirmado solo sobre texto reconocido:** las 11 actas de Apaseo el Grande, sin ducto, empresa ni donativo; resto de Apaseo el Alto, sin otro permiso ni otro donativo.
 - **No se puede afirmar "sin mención":** actas 066 y 071 de Apaseo el Grande (archivo oficial truncado en origen; falta "Asuntos generales") y 469 páginas de Apaseo el Alto y 4 de Apaseo el Grande sin texto reconocible.
 
+### Tarea 45. OCR completo de Celaya (reporte de agente; sin cotejar por mí)
+Detalle: `evidencia/gto_tareas/45_ocr_celaya_completo.md`. Los textos extraídos no se suben (traen nombres de particulares).
+- **12,003 páginas procesadas** [CÁLCULO: 4,374 + 7,629]; pendiente solo un PDF dañado (`2018/05/022-2017.pdf`). 307 páginas casi sin texto; las páginas 1-2 y 29 documentos prioritarios conservan el OCR anterior de menor resolución.
+- **Cero apariciones** de TransCanada, TC Energ, Transportadora de Gas, Huasteca, TGNH, Villa de Reyes, permiso G/19897 y contrato SE-DM-TUVR.
+- Descartes: "servidumbres de paso" son convenios de electrificación con CFE; "ducto" es obra municipal; "gas natural", conversión de vehículos; "derecho de vía", una ciclovía; "donación de Pemex", carpeta asfáltica.
+- Donativo, notario, ejido, amparo, licencia y uso de suelo: muchas apariciones, revisadas por muestra y cruce de términos, no una por una; ninguna ligada al ducto.
+- No encontrar coincidencias no prueba que no exista pago, permiso o donativo.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
