@@ -2277,6 +2277,14 @@ Cronología, lista de 443 actas e inventario por año: `evidencia/gto_tareas/42_
 - El Poder Judicial de Guanajuato no abrió: sin cruce de expedientes.
 - **OCR de Celaya (1,270 PDF):** 230 completos; 1,039 con solo las dos primeras páginas; 1 dañado. Van 4,374 páginas y **faltan 7,629**. En lo procesado, nada sobre el gasoducto, derecho de vía ni donativos.
 
+### Tarea 44. OCR de los PDF de Villagrán (reporte de agente; sin cotejar por mí)
+Detalle: `evidencia/gto_tareas/44_ocr_villagran.md`. La carpeta de texto extraído NO se sube: las listas de ayudas traen nombres y CURP de particulares.
+- **OCR terminado:** 812 archivos (735 distintos), 2,224 páginas a 300 ppp, sin errores. 28 páginas quedaron casi sin texto (tablas vacías o encabezados diminutos).
+- **Nada identificable** sobre el ducto, la transportadora, TransCanada, servidumbre, derecho de vía ni la votación de 7 votos. "Gasoductos" y "gas natural" salen solo en un catálogo presupuestal en ceros.
+- **Actas localizadas (verificadas en imagen por el agente):** acta 012, 7.ª sesión extraordinaria, 13-dic-2018, Presupuesto 2019, unánime: https://villagrangto.wordpress.com/wp-content/uploads/2019/05/aprobacion-del-presupuesto-de-egresos-2019.pdf (pp. 1-2). Acta 073 (27-oct-2017) y acta 076 (29-nov-2017), en los archivos de ley de ingresos y presupuesto de egresos 2018 del mismo sitio.
+- **No apareció** ningún acta de 2018 del Ayuntamiento 2015-2018 ni la aprobación del ducto; tampoco licencia, convenio o donativo de la empresa. Uso de suelo y licencias de construcción: solo cuentas sin pagador y tarifas.
+- **Inventarios (revisión parcial):** la relación subida en 2020/03 anota "Donacion" en inmuebles y vehículos, sin donante identificado. Partida "VILLAGRAN INDUSTRIAL PARK-VIP 111,365.14 / 1RA ETAPA"; el mismo monto figura en balanzas como "Donaciones de bienes inmuebles" (la igualdad de cifras no prueba que sea la misma partida). Estados financieros de 2022: "Donaciones de bienes muebles 630,155.00", sin donante, no verificado en imagen. El sitio solo tiene archivos hasta 2023.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
