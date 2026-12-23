@@ -1251,6 +1251,29 @@ Informe en `evidencia/municipios_gto/celaya_informe.md`.
 - [SIN VERIFICAR] Amparo P-6841/2018 ante juez de Celaya, sin comunidad identificada.
 - Sin pago, donativo ni derecho cobrado que nombre a la empresa; cuentas públicas y auditoría estatal sin abrir.
 
+## 5 octotricies. Apaseo el Alto y Apaseo el Grande (23-dic-2026; incompleto)
+Textos en `evidencia/municipios_gto/` (OCR: cotejar citas contra el PDF antes de publicar). Informe y lista de pendientes del agente en la misma carpeta.
+
+**Apaseo el Alto: uso de suelo aprobado 8 a 2** [OFICIAL-leído por mí: Acta LXIII, 31-mar-2017, punto 10.1, acuerdo 11]
+- Se aprobó el permiso de uso de suelo "Industrial" para la trayectoria del ducto, solicitado con el oficio D.U.E. 9.1.No. 123/2017, "y girar un oficio para que se contrate mano de obra local, así como de que los árboles sean acorde a los apropiados al Municipio".
+- En contra: los regidores Santos Jacobo Ramírez Zetina ("falta documentación… no venía completo el expediente") e Iván Ortiz Mandujano ("la carpeta tiene más de seis meses y apenas me enteran"; el director replicó que sí la conocía por ser parte de la comisión).
+- Una regidora dijo haberse reunido meses antes con la representante legal de la empresa, pidió "apoyar a los 120 beneficiarios en el caso que necesiten de asesoría jurídica para que les paguen las afectaciones" y mencionó un ejido sin nombrarlo. Otra regidora reclamó que hasta la sesión se enteraban de que habría "arrendamiento".
+- El alcalde, Miguel Ángel Sánchez Escutia, dijo que la empresa "cumplió con todo" y que contaba con dictamen del INAH y resolutivos ambiental y de Protección Civil.
+- El acta no asienta derechos cobrados ni donativos.
+
+**Apaseo el Alto: ambulancia** [OFICIAL-leído por mí: Acta CXXV, 3-sep-2018, tercer informe de gobierno]
+- Tabla de Protección Civil: "Gestión para la donación de una ambulancia por parte de la empresa TRANSCANADA", $1,300,000.00, en la columna "No gubernamental".
+- Tabla del DIF: "Donación de pintura para el CADI" con participación de la empresa, sin monto.
+- Dice "gestión": no acredita que la ambulancia se haya entregado. Falta el inventario y la cuenta pública 2018-2019.
+
+**Apaseo el Grande** [OFICIAL según el agente; sin cotejar por mí]
+- Acta 51, 17-may-2017: factibilidad positiva condicionada, 7 a 3. Se discutieron riesgo para comunidades, un plebiscito y el pozo de riego de Jocoqui. Faltan los antecedentes del dictamen por falla del OCR.
+- Cuicillos Cuates [publicación académica del INAH]: km 65+601 a 65+701; 37 osamentas y 129 piezas; "se propuso un desvío", sin constancia de que se ejecutara.
+
+**Ambos** [OFICIAL según el agente]: el oficio ASEA 1302/2016 lista cruces de cauces del ramal con coordenadas: 12 en Apaseo el Alto y 15 en Apaseo el Grande.
+
+**Pendiente:** en Apaseo el Alto se leyeron 70 actas y faltan 87 archivos de 2015-2018 y todo 2018-2021; en Apaseo el Grande se leyeron 62 y falta 2019-2021. "Sin mención" en las demás es por búsqueda de términos, no lectura íntegra.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

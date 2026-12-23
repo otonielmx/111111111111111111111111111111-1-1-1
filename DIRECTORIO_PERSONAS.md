@@ -153,6 +153,17 @@ Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Com
 | María Emilia Verenice Rico Merlo | Regidora | Preguntó si el donativo era por el permiso de paso; votó a favor | Acta 35 | [OFICIAL] |
 | Jesús Omar Jaime Valencia | Secretario del Ayuntamiento | Condujo la sesión y tomó la votación | Acta 35 | [OFICIAL] |
 
+### 4.1 ter Apaseo el Alto (lectura directa del Acta LXIII, 31-mar-2017)
+
+| Nombre | Cargo en la fecha | Qué hizo | Fuente | Tipo |
+|---|---|---|---|---|
+| Miguel Ángel Sánchez Escutia | Presidente municipal | Presentó el punto; dijo que la empresa "cumplió con todo" | Acta LXIII | [OFICIAL] |
+| Santos Jacobo Ramírez Zetina | Regidor | Votó en contra por expediente incompleto | Acta LXIII | [OFICIAL] |
+| Iván Ortiz Mandujano | Regidor | Votó en contra por aviso tardío | Acta LXIII | [OFICIAL] |
+| Alejandra Álvarez Aguirre | Regidora | Dijo haberse reunido con la representante legal de la empresa; pidió asesoría para 120 beneficiarios y mano de obra local | Acta LXIII | [OFICIAL] |
+| Ma. Alicia Espino Espino | Regidora | Reclamó información incompleta sobre el arrendamiento | Acta LXIII | [OFICIAL] |
+| Roberto Carlos Núñez Esquivel; Gustavo Jiménez Sánchez; Evelyn Arteaga Vázquez; Jorge Carbajal Girón; Gisela Mendoza Rangel | Síndico y regidores | Presentes; el acta registra ocho votos a favor sin voto nominal | Acta LXIII | [OFICIAL] |
+
 ### 4.2 Resto de Guanajuato
 Sin personas con nombre. Cargos en la lista final.
 
