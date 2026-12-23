@@ -2113,6 +2113,18 @@ Fichas: `evidencia/gto_tareas/21_ejidos_fichas.md`.
 - No relacionados pero cercanos: expropiaciones de 2016 para reservas industriales (Caleras de Ameche, que no es el ejido Ameche, y La Norita).
 - Dudas: varias dotaciones anteriores a 1950 vienen sin municipio en el título (posible homónimo, marcadas en el informe).
 
+### Tarea 33. Impacto ambiental a fondo (reporte de agente; sin cotejar por mí)
+Informe completo con matriz de condicionantes, cronología y tabla por municipio: `IMPACTO_AMBIENTAL.md`. Las cifras vienen de OCR o extracción: cotejar contra la imagen antes de publicar. "No localizado" no es "incumplido".
+- **Vegetación natural autorizada:** 139.47 ha en el resolutivo 1054/2016 (p. 64), después 180.231 ha (oficio 1302, pp. 40-41), para el proyecto completo en cuatro estados.
+- **Reforestación exigida vigente: 120.689 ha** (oficio 1302, pp. 41-43), con 200 individuos por hectárea y 80 % de sobrevivencia. **Corrige** el dato anterior de 79.89 ha.
+- **Exigido y sin constancia localizada:** informes anuales por dos años, garantía financiera, seguro de riesgo ambiental, acuses de entrega del resumen de riesgo a los nueve municipios de Guanajuato, reforestación y rescate de flora y fauna.
+- **Única constancia de cumplimiento localizada:** dos depósitos al fondo forestal de 2018, $177,326.39 (oficio 1494/18) y $111,124.31 (oficio 2272/2018). No prueban reforestación.
+- **Vigencia:** la construcción se autorizó por 16 meses desde la notificación (p. 79) y la obra duró más; la ampliación no se localizó. **Esto no permite afirmar que se construyó sin autorización.**
+- **Cruces de agua en Guanajuato:** 171 según conteo del agente sobre el oficio 1302 [CÁLCULO]; el estudio habla de "10 canales" (puede ser otra definición o trazo). **Corrección:** Salamanca son 27, no 54.
+- **Salamanca:** el estudio reconoce calidad del aire disminuida y promete beneficio en emisiones sin cifra (pp. 393, 579). No se halló dato posterior a ago-2023 que mida el efecto del ramal. La secretaría estatal de medio ambiente reportó más combustóleo en la termoeléctrica en 2021 y picos de dióxido de azufre en 2022.
+- **Fuera de Guanajuato:** la procuraduría federal ambiental reportó en 2018 afectación a manglar por el Sur de Texas–Tuxpan y dio vista a la agencia; no se localizó el resultado ni la versión de la empresa.
+- Los "87 archivos" ambientales no se localizaron: los 87 hallados son actas pendientes de Apaseo el Alto.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
