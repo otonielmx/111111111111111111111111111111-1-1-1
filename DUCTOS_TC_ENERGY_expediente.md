@@ -2231,6 +2231,15 @@ Tabla por municipio y año: `evidencia/gto_tareas/08_ingresos_municipales.md`. L
 - Pendiente resuelto: el amparo 1602/2019 es un edicto de Puebla que no menciona a la transportadora.
 - **Límite:** 54 % de las páginas del Periódico Oficial no tienen texto (cerca de 80 % en 2015-2016) y solo se pasó OCR a 592: la ausencia no prueba que no exista.
 
+### Tarea 41. Inventarios municipales de lo donado, año por año 2018-2026 (reporte de agente; sin cotejar por mí)
+Tabla y matriz por año con enlace por celda: `INVENTARIOS_DONACIONES.md`. "No aparece" no significa "no existe": el informe dice qué cortes se revisaron.
+- **San Luis de la Paz:** únicos dos bienes con número de inventario: camión 1300712 ($1,796,255.17) y ambulancia 1900314 ($1,110,000.00), de 2021 al 30-sep-2026. **Ningún documento visto los liga a la empresa.** En 2026 el camión cambia de anotación de ubicación (instalaciones de la empresa de recolección de basura). 2018-2020 sin inventario obtenido.
+- **Juventino Rosas:** el camión de bomberos modelo 2017 que la prensa reporta donado (20-jul-2018) **no aparece en los cortes revisados de 2019 a 2025**; 2018 está incompleto y 2026 sin revisar. El "camión de bomberos" 411000183 del inventario es modelo 1997 y ya estaba en 2017.
+- **Apaseo el Grande:** las 300 sillas de ruedas (2021) no aparecen de 2021 al 30-jun-2025; pueden haberse entregado a personas.
+- **El Marqués:** ni las 1,000 estufas ecológicas ni los 12 arcotechos aparecen en 2018 ni en 2023-2026; 2019-2022 no localizados.
+- **Sin poder revisar:** Apaseo el Alto (ambulancia; página de verificación), Pedro Escobedo y Huimilpan (bloqueados), San José Iturbide 2023-2026 (página de verificación; la relación parcial al 30-jun-2022 no trae coincidencias).
+- Celaya, Villagrán, Salamanca, San Diego de la Unión y Corregidora: no consta donativo en bienes al municipio que cotejar.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
