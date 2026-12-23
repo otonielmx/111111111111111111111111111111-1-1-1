@@ -1961,6 +1961,13 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - Presidentes municipales: Serafín Prieto Álvarez (2015-2018 y 2018-2021); Fernando Gasca Almanza (2021-2024); Fidel Armando Ruiz Ramírez (desde 2024; fue regidor en 2018-2021).
 - Abierto: quién verificó la entrega de los once convenios en seis meses y qué orden de pago corresponde a cada uno de los nueve registros.
 
+### Punto 07, Celaya (agente A, documento oficial; sin cotejar por mí)
+- No se localizaron el acta de factibilidad de 2017, el permiso de ago-2019, su firmante ni el pago de derechos.
+- **[OFICIAL] Ley de Ingresos de Celaya 2019** (Periódico Oficial 259, 9.ª parte, 27-dic-2018, art. 26, fr. IX, p. 83): el "Permiso para canalizaciones aéreas y subterráneas" se cobra a $1.88 por metro lineal por día. https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoId/12471
+- **No consta que esa fracción se aplicara al gasoducto ni que hubiera cobro.** No se calcula importe: faltan metros y días.
+- Las gacetas municipales solo se publican desde 2019; las hojas de licencias están en un servicio bloqueado; la cuenta pública no abrió por un certificado intermedio que el servidor no envía (no se desactivó la verificación).
+- Abierto: con qué fracción se cobró el permiso, por cuántos metros y quién lo firmó.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
