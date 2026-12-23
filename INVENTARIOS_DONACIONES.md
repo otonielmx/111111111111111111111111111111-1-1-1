@@ -92,3 +92,7 @@ Sustituye "sin poder revisar". El sitio que abre es apaseoelaltogto.gob.mx.
 | 2025 y 2026 | no aparece | $0 |
 
 El informe de gobierno de 2019 llama "adquirida" a la ambulancia de $1,159,000.00. Sillas de ruedas y andaderas: sin alta localizada (pueden haberse entregado a personas). "No aparece" no es "no existe". Enlaces por corte en `evidencia/gto_tareas/42_apaseo_el_alto_sitio.md`.
+
+## Actualización 23-dic-2026: Juventino Rosas (reporte de agente, sin cotejar)
+Acuerdo del Ayuntamiento (Acta 89, 20-jul-2021; Periódico Oficial 5-ago-2021, pp. 71-74): baja y donación al Patronato del Cuerpo de Bomberos, A.C., de un camión contraincendios Ford F-450 (código 411000192), el camión de 1997 (411000183) y la pipa 411000189. https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoId/14399
+El Acuerdo no dice el origen del F-450: que sea el donado en 2018 es posible, no acreditado. El código 411000192 no aparece en los inventarios publicados de 2017 a 2024.

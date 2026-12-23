@@ -2304,6 +2304,15 @@ Detalle: `evidencia/gto_tareas/45_ocr_celaya_completo.md`. Los textos extraídos
 - Donativo, notario, ejido, amparo, licencia y uso de suelo: muchas apariciones, revisadas por muestra y cruce de términos, no una por una; ninguna ligada al ducto.
 - No encontrar coincidencias no prueba que no exista pago, permiso o donativo.
 
+### Tarea 46. Entrega de lo donado: Juventino Rosas y Apaseo el Alto (reporte de agente; sin cotejar por mí)
+Tabla: `evidencia/gto_tareas/46_entrega_donaciones.md`.
+- **Juventino Rosas [OFICIAL]:** Acuerdo del Ayuntamiento (Acta 89, 20-jul-2021; Periódico Oficial 5-ago-2021, pp. 71-74, https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoId/14399): da de baja bienes y los dona al Patronato del Cuerpo de Bomberos, A.C. Incluye un camión contraincendios Ford F-450 (código 411000192), el camión de 1997 (411000183) y la pipa 411000189.
+- **El Acuerdo no menciona a TransCanada ni el origen del F-450.** Que sea el camión donado en 2018 es posible, **no acreditado**. El año 2017 deducido del número de serie es inferencia del agente [SIN VERIFICAR].
+- El código 411000192 no aparece en los inventarios descargados (2017-2024). La donación de 2021 explica que el camión de 1997 y la pipa estén al 30-jun-2021 y ya no al 30-sep-2021.
+- **Apaseo el Alto:** no localizados acta de entrega, convenio, alta, boletín ni nota sobre la ambulancia, las sillas o las andaderas. Protección Civil pasó de 30,000 aprobados a 1,395,000 modificados en gasto de capital (1.er trimestre de 2019) y devengó 1,374,700.26 al cierre de 2019; no desglosa bienes y ligarlo con la Ford de $1,159,000 es inferencia [SIN VERIFICAR]. [PRENSA, 10-may-2019] el municipio tenía una ambulancia en buen estado y dos regulares.
+- **Empresa:** sin mención de estas donaciones en los informes 2017 y 2025; el de 2018 no localizado.
+- **Manual:** adjudicaciones de 2019 y factura de la Ford; acta de entrega; resguardo o factura del F-450 para ver quién lo donó.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
