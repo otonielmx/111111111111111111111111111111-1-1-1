@@ -1114,6 +1114,53 @@ Verificado, y la nota es más clara de lo que yo había escrito.
 - **Conclusión:** no hay base para atribuir ni un peso de esos 52 millones a Tula–Villa de Reyes. La nota no desglosa por ducto.
 - **Falta:** la ley de ingresos y la cuenta pública 2017 de Villa de Reyes, para ver el concepto y el pagador registrados.
 
+## 5 untricies. Expediente agrario 755/2025 (Celaya): lectura completa (23-dic-2026)
+**Fuente:** versión pública de la sentencia del Tribunal Unitario Agrario Distrito 53, 17 páginas, subida por un tercero a Scribd (documento 1023357423) [SIN COTEJAR con el tribunal; texto leído completo por mí, en `evidencia/guanajuato/TUA53_exp_755-2025_version_publica_scribd_texto.txt`, sha256 91abd86c962fcbdf8141c593377c338a83993204a95223fac04a6bd80aa79a34].
+
+**¿De qué ejido es? No se puede saber con este documento.** El tribunal testó ejido ("poblado"), municipio, número de parcela, superficies, número de escritura, certificado parcelario y nombres de las partes. La carátula de clasificación lo dice expresamente. Solo deja "Estado de Guanajuato". Dos búsquedas del expediente y del extracto en periódico no lo revelaron. No lo deduzco: sería una estimación.
+
+**Lo que acota la búsqueda**
+- Es una **parcela ejidal individual**, con certificado parcelario expedido por el Registro Agrario el **22-jul-2025**, tres meses antes de la escritura.
+- El titular aparece como "X y/o X": la misma persona con dos variantes de nombre.
+- El tribunal de Celaya solo conoce de municipios de su distrito; no pude abrir el acuerdo que los lista.
+- La sentencia describe tanto el ducto troncal como el ramal a Salamanca, sin decir en cuál está la parcela.
+
+**Cronología que sí consta**
+| Fecha | Hecho |
+|---|---|
+| 24-ene-2017 | Inicio del cómputo de la servidumbre: 30 años |
+| 15-feb-2019 | Inicio del arrendamiento de dos franjas de uso temporal para la construcción: 6 años (vencido el 15-feb-2025) |
+| 3-may-2024 | La empresa se transforma de S. de R.L. de C.V. a S.A. de C.V. (protocolo 32,899) |
+| 22-jul-2025 | Certificado parcelario a nombre del titular |
+| 8-oct-2025 | Escrito de la empresa al titular expresando su interés en usar la parcela, con tabuladores de valor (foja 40) |
+| 23-oct-2025 | Escritura ante el titular de la Notaría 37 de Querétaro, José Adolfo Ortega Osorio |
+| 21-nov-2025 | La empresa presenta el contrato al tribunal |
+| 27-nov-2025 | Admisión |
+| 30-ene-2026 | Sentencia: "se califica de legal" y se eleva a cosa juzgada |
+| feb-2026 | Publicación (día en blanco en la copia) |
+
+**Lo que resolvió**
+- Valida la servidumbre y ordena enviarla al Registro Agrario en Guanajuato para su anotación.
+- Las dos partes ratificaron en audiencia; el titular acudió con asesor legal. Nadie se opuso; Energía y Desarrollo Agrario no objetaron.
+- Declara el expediente de "relevancia histórica".
+- Firman el magistrado Rafael Rodríguez Rodríguez y el secretario de acuerdos Víctor Manuel Salas Martínez.
+
+**Sobre el pago**
+- La sentencia dice que la contraprestación se fijó con tabuladores de valuadores del padrón del instituto federal de avalúos y que fue cubierta "mediante cheques" que el titular recibió "de conformidad y dándose por satisfecho".
+- Cubre servidumbre, renta, bienes distintos de la tierra y daños y perjuicios.
+- **No da el monto.** Curiosamente el monto no figura en la lista de datos testados: la sentencia simplemente no lo transcribe.
+- No hubo asamblea ejidal: el tribunal razona que, por ser parcela individual, no se requiere.
+
+**Lo que llama la atención (hechos, no conclusiones)**
+- El texto habla en futuro del ducto ("se instalará", "transportará"), cuando el sistema está en operación.
+- El aviso de interés (8-oct-2025) y la escritura (23-oct-2025) están separados por 15 días, y ambos son posteriores en más de ocho años al inicio del plazo pactado.
+- El arrendamiento de las franjas de construcción ya había vencido cuando se firmó.
+- La sentencia no explica por qué se formaliza hasta 2025. El certificado parcelario de julio de 2025 es compatible con lo que la empresa dijo al cabildo de Juventino Rosas en 2017: convenios pendientes porque el ocupante no tenía título. Es una hipótesis; el documento no la confirma.
+
+**Versión de la empresa:** no hay declaración pública localizada sobre este expediente.
+
+**Cómo obtener el ejido sin solicitud de transparencia:** lista de acuerdos y estrados del tribunal de Celaya (publican expediente y poblado); el extracto que la ley obliga a publicar en un periódico local y en lugares visibles del ejido (entre el 27-nov-2025 y enero de 2026); y el folio del ejido en el Registro Agrario, donde la servidumbre debe quedar anotada.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
