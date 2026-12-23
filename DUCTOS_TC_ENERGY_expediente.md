@@ -390,6 +390,51 @@ Costo reportado por el agente: 100 a 120 créditos de Firecrawl (estimado).
 
 Costo reportado por el agente: unos 350 créditos de Firecrawl (estimado).
 
+## 5 terdecies. Guanajuato: rastro local (reporte de agente, 23-dic-2026; 2 notas leídas completas por mí)
+**Resultado principal: sí hay rastro local, casi todo de 2017-2018, en Celaya, San Luis de la Paz, Juventino Rosas y Apaseo el Grande.** No se hallaron amparos, sentencias agrarias, sanciones ni accidentes de este ducto en el estado. En cinco de los nueve municipios no apareció nada.
+
+**San Luis de la Paz** [PRENSA, **leída completa por mí**: Zona Franca, reproducida por Grieta, 27-may-2018. Una sola fuente; no trae versión directa de la empresa]
+- Campesinos de San Rafael de la Curva, La Onza y San Cayetano señalaron que a principios de 2018 la obra entró a sus parcelas sin aviso y derribó milpas, árboles y mezquites. Los trabajadores dijeron tener todos los permisos; la nota dice que no se detallaron.
+- El 26-abr-2018 habitantes de San Rafael de la Curva se manifestaron en el ayuntamiento. El director de Desarrollo Urbano respondió que la empresa cumplía las normas, sin especificar permisos. Un regidor dijo que era "una vergüenza" que el Ayuntamiento no tuviera conocimiento y se disculpó.
+- **Donación:** según la nota, el ducto se conoció en el pleno cuando la empresa ofreció donar dos camiones recolectores y una ambulancia "como obra social"; el cabildo aceptó el **10-abr-2018**. Después el municipio recibió una ambulancia Ford 2018, equipo deportivo y tubería, gestionados por el alcalde como "inversión social" de TGNH. La nota no acredita que fuera a cambio de permisos.
+- Un sacerdote activista señaló que a muchos campesinos se les pagó "lo que TransCanada quiso darles" y que a los posesionarios sin título no se les pagó nada. Otra activista señaló que la empresa dijo que podrían volver a sembrar sobre el ducto y que no fue así.
+
+**Celaya** [PRENSA, **leída completa por mí**: AM, 24-abr-2018]
+- En la comunidad de **Plancarte**, el presidente del consejo escolar de la secundaria Ignacio Camargo señaló que el ducto de 36 pulgadas pasaría a menos de 100 metros de la secundaria y de un preescolar, y que la norma exige 100 metros desde la barda. Aclaró que no se oponen al ducto, sino a la distancia.
+- Dijo que ni Protección Civil ni la Delegación sabían de la obra, y que se enteraron "por los ejidatarios que vendieron tierras a la empresa".
+- Versión de la empresa, según el quejoso: que revisaría si había una anomalía y modificaría en su caso, pero que sí lo instalaría y que ya había comprado el terreno.
+- Anunciaron reunión con la empresa el 25-abr-2018 y un posible amparo. **Desenlace no hallado.**
+- 11-sep-2017: AM reporta 18.5 km en Celaya (Yustis, Roque, San Miguel Octopan) y que el ayuntamiento dio factibilidad para integrar el expediente de licencia; no es la licencia. [PRENSA, no leída por mí]
+
+**Santa Cruz de Juventino Rosas** [OFICIAL según el agente: acta de cabildo 51]
+- 31-may-2017: el cabildo dejó **pendiente**, por unanimidad de los ocho presentes, el cambio de uso de suelo de agrícola a industrial para 17,164 metros de traza. La síndica y regidores pidieron revisar contratos y convenios, incluido el ejidal. **No se halló la aprobación posterior** en las actas 52 a 56.
+
+**Apaseo el Grande** [OFICIAL según el agente: revista del INAH; leyó 3 de 14 páginas]
+- El salvamento arqueológico del ramal, iniciado en diciembre de 2017, excavó el sitio **Cuicillos Cuates** (km 65+601 a 65+701): **37 osamentas y 129 piezas cerámicas**. Se propuso desviar el derecho de vía. No se confirmó si el desvío se hizo.
+- El artículo del INAH habla de más de 40 sitios identificados en el recorrido; la prensa, de 60.
+
+**Sin hallazgos:** Apaseo el Alto, Villagrán, Salamanca, San José Iturbide y San Diego de la Unión. Tampoco declaraciones de gobernadores, diputados o secretarías estatales.
+
+**Cruce con otros estados: donaciones a municipios durante la obra** [interpretación mía, sin conclusión]
+San Luis de la Paz (abr-2018), El Marqués (may-2018), Huimilpan (2023) y la obra en Cazadero (2024) siguen el mismo esquema de "inversión social". Juventino Rosas es el único cabildo localizado que frenó un trámite y pidió ver los contratos. Para saber si donación y permiso estuvieron ligados hacen falta las actas de cabildo de cada municipio.
+
+**Lo que no cuadra o falta**
+- Longitud del ramal: 112 km (acta), 116.88 km (informe del INAH), unos 120 km (empresa).
+- El ramal opera desde el 3T-2023 y la central de ciclo combinado de Salamanca entró en operación el 14-feb-2025 (927.1 MW). No se halló documento de que hoy la abastezca.
+- Faltan: licencias de Celaya y demás municipios, desenlace de Plancarte, Periódico Oficial, tribunal agrario, juzgados, Procuraduría de Derechos Humanos y Congreso del estado.
+
+**Minería de datos:** compras federales, 8 registros de "gasoducto", ninguno de este ducto; boletines de ASEA y SENER, 0; datos.gob.mx, acceso denegado; sin proveedor del Registro Agrario Nacional.
+
+**Fuentes**
+- Zona Franca vía Grieta, 27-may-2018: https://www.grieta.org.mx/index.php/2018/05/27/paso-de-gasoducto-por-san-luis-de-la-paz-causa-estragos-ambientales-y-dana-economia-de-comunidades-guanajuato/ (Plumas Libres reproduce la misma nota: cuenta como una)
+- AM, 24-abr-2018: https://www.am.com.mx/news/2018/04/24/inconformes-por-instalacion-de-ducto-cerca-de-escuela-340497.html
+- AM, 11-sep-2017: https://www.am.com.mx/news/2017/09/11/proyectan-gasoducto-304619.html
+- Acta 51 de Juventino Rosas: https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/ACTA51.pdf
+- INAH, Cuicillos Cuates: https://revistas.inah.gob.mx/index.php/arqueologia/article/download/21587/23006/45214
+- Central Salamanca, feb-2025: https://almomento.mx/la-sener-y-cfe-supervisan-entrada-en-operacion-comercial-de-la-central-de-ciclo-combinado-salamanca/
+
+Costo reportado por el agente: 120 a 140 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
