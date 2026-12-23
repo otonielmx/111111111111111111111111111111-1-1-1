@@ -2086,6 +2086,14 @@ Informe completo: `TRATADOS_PERTINENTES.md`. **No afirma ninguna violación;** n
 - **Consulta indígena:** el Convenio 169 obliga al Estado mexicano; el art. 32.5 del T-MEC no crea ese deber.
 - **Cinco puntos con más elementos de hecho y el documento que falta en cada uno:** San José Iturbide (contrato de confidencialidad y permiso); El Marqués (depósito y convenio específico); consulta "no procedente" (evaluación de impacto social y localidades); condicionantes ambientales (informes anuales y prórroga); CFE (contrato y anexos sin testar).
 
+### Tarea 30. ¿Lleva el Gobierno de Guanajuato un registro público de las entregas de becas? (reporte de agente; sin cotejar por mí)
+- **No se localizó registro, padrón ni convenio estatal de las becas, 2018-2026.** Lo único oficial con becas sigue siendo el boletín del 5-nov-2021 (5 becas); no registra las 100 ni el monto.
+- **Criterio legal:** una beca pagada directo por la empresa al estudiante no genera por sí sola obligación de registro estatal. Sí la generan un convenio (ley estatal de transparencia art. 57, fr. XXXI), dinero recibido (fr. XLI), bienes donados (fr. XXXII) o un programa propio con padrón (fr. XIV). El agente no leyó la ley estatal de 2016-2026; cotejar.
+- **Lo más firme es el camión:** un boletín dice que el estado lo "recibió" (3,050,000 pesos). Debería constar en inventario y cuenta pública estatales, que no se pudieron abrir.
+- Protección Civil encabezó la entrega de becas porque se hizo en la clausura de su curso de gasoductos. El boletín de 2025 habla de "alianza estratégica" con la Coordinación, sin citar convenio.
+- El Segundo Informe de Gobierno y su anexo II no mencionan a la empresa.
+- Ruta manual: solicitudes ya respondidas en transparencia.guanajuato.gob.mx/acceso_informacion/solicitudes.php.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
