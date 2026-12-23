@@ -584,8 +584,45 @@ Regla del libro: cada partida lleva fuente; sin monto documentado se escribe "no
 
 **Sin ningún registro de acción social:** Tenango de Doria, Jilotepec, Tamazunchale; Huichapan, Nopala y Atotonilco salvo lo anotado.
 
-### C. Guanajuato
-Pendiente: agente en curso.
+### C. Guanajuato (reporte de agente; sin cotejar por mí salvo la nota de San Luis de la Paz)
+**Ningún peso documentado de TGNH a municipios, DIF, ejidos o escuelas de Guanajuato.** Lo único con entrega reportada es en especie, sin valor y por una sola fuente de prensa.
+
+| # | Municipio y fecha | Qué | Monto | De → a | Fuente | Destino final |
+|---|---|---|---|---|---|---|
+| 1 | San Luis de la Paz, hacia el 25-may-2018 | Ambulancia Ford 2018 equipada | no localizado | TGNH → municipio | [PRENSA: Zona Franca] | No comprobado: sin alta en inventario |
+| 2 | Igual | Equipo deportivo | no localizado | TGNH → municipio | [PRENSA] | No comprobado |
+| 3 | Igual | Tubería | no localizado | TGNH → municipio | [PRENSA] | No comprobado |
+| 4 | San Luis de la Paz, aceptación del 10-abr-2018 | Dos camiones recolectores **ofrecidos** | no localizado | Oferta de la empresa | [PRENSA] | La nota de entrega no los menciona |
+| 5 | Celaya (Plancarte), 2018 | Compra de terreno a ejidatarios (pago privado, no acción social) | no localizado | TGNH → ejidatarios | [PRENSA: AM] | No comprobado |
+
+**Permisos municipales hallados, sin dinero asociado**
+- **Juventino Rosas** [OFICIAL según el agente]: el cambio de uso de suelo que quedó pendiente el 31-may-2017 (Acta 51) **se aprobó por unanimidad el 17-oct-2017 (Acta 63, punto 8)**. El punto no menciona donativo, convenio ni pago de derechos. Cierra el pendiente de la sección 5 terdecies.
+- **Villagrán** [PRENSA, solo el inicio de la nota]: cambio de uso de suelo aprobado 7 a 2, publicado el 3-may-2018 por El Sol del Bajío. Sin acta ni fecha de sesión.
+
+**Fuera del libro municipal** [EMPRESA]: equipo para el INEA por el equivalente a 2 millones de dólares repartido en seis estados, Guanajuato entre ellos; sin fecha ni monto por estado.
+
+**Totales:** 0 pesos con monto localizado; 5 partidas sin monto. Sin ningún registro: San José Iturbide, San Diego de la Unión, Apaseo el Alto, Apaseo el Grande y Salamanca.
+
+**Límite:** varios portales municipales cargaron sin documentos o con error (San Luis de la Paz, San José Iturbide, Apaseo el Grande); no se revisaron los informes de la auditoría estatal ni los informes de sustentabilidad de la empresa.
+
+**Solicitudes específicas para Guanajuato** (además del texto base, que aplica a los nueve municipios)
+- **San Luis de la Paz:** acta del 10-abr-2018; de la ambulancia: factura, serie, placas, número económico, resguardante, bitácoras y baja; si se recibieron los dos camiones; inventario y destino del equipo deportivo y la tubería.
+- **Juventino Rosas:** expediente de las actas 51 y 63, contratos y convenios revisados, licencia y recibo de pago.
+- **Villagrán:** acta que aprobó el cambio de uso de suelo (7 a 2), expediente y recibo.
+- **Celaya:** permisos en Plancarte, dictamen de Protección Civil sobre la distancia a escuelas y recibos.
+
+Fuentes: https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/ACTA63.pdf ; https://www.pressreader.com/mexico/el-sol-de-bajio/20180503/281767039847401 ; https://www.tcenergia.com/noticias/inea-recibe-historica-donacion-de-transcanada/
+
+### D. Resumen del libro (todo lo anterior)
+| Estado | Con monto, de la empresa (pesos) | Destino final comprobado con documento |
+|---|---|---|
+| Querétaro | 3,500,000 (unidad de emergencias) + 1,500,000 (Huimilpan, entregado) + 8,670,000 (becas, acumulado) | Solo Huimilpan: el 1,500,000 se pagó a la constructora; obra sin evidencia de término |
+| Hidalgo | unos 6,500,000 | Parcial en Tula: 218,277.20 a colchones, según prensa |
+| San Luis Potosí | "más de 6,000,000", según la empresa | Ninguno |
+| Guanajuato | 0 | Ninguno |
+| Estado de México | 0 | Ninguno |
+
+Las cifras son de fuentes distintas y de años distintos; no se suman en un total único.
 
 ### Solicitudes de Transparencia ya redactadas
 Texto base para cada municipio (y su DIF):
