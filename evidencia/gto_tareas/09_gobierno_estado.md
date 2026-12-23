@@ -1,0 +1,50 @@
+# Gobierno del Estado de Guanajuato y el gasoducto Tula-Villa de Reyes / Ramal Salamanca, 2015-2026
+
+Consulta: 23-dic-2026. Trabajo propio en gto35/g09/. "Ya constaba" = dato del expediente o de evidencia/municipios_gto/, repetido solo para responder al encargo. NUEVO = no constaba.
+
+## Resultado
+- No localicé convenio firmado, contrato de donación, número de inventario ni registro de donativo recibido de ninguna dependencia estatal. No prueba que no existan: la cuenta pública estatal no se pudo abrir.
+- No localicé autorización estatal de impacto ambiental, uso de suelo ni derecho de vía. ASEA declaró de competencia federal el impacto ambiental del ramal (oficio 1054/2016).
+- No localicé en los boletines del estado reuniones ni declaraciones de gobernadores o de secretarios de Gobierno, Desarrollo Económico o Medio Ambiente sobre este ducto.
+
+## Cronología
+| Fecha | Hecho | Quién (cargo) | Monto | Fuente y página | Etiqueta |
+|---|---|---|---|---|---|
+| 30-sep-2016 | NUEVO. El resolutivo del impacto ambiental del ramal marca copia de conocimiento al gobernador de Guanajuato (y al presidente municipal de San José Iturbide) | Miguel Márquez Márquez (gobernador); firma por suplencia Ricardo Cruz Cruz (ASEA) | - | ASEA/UGI/DGGTA/1054/2016, lista C.c.p. al final; repo evidencia/municipios_gto/ambos_ASEA_1054-2016_resolutivo_MIA.md | [OFICIAL], leído en texto extraído. Copia marcada no acredita recepción |
+| 30-sep-2016 | NUEVO. En los antecedentes VI-XI constan solicitudes de opinión a CONANP, a la secretaría ambiental de San Luis Potosí y al municipio de Villa de Reyes; no aparece ninguna a dependencia o municipio de Guanajuato. Considerando III: el proyecto es de competencia federal en impacto ambiental | ASEA | - | mismo oficio, pp. 3-4 de 91 | [OFICIAL], leído. Revisados antecedentes, no las 91 páginas |
+| 4-jun-2017 | Ya constaba. INAEBA se adhiere al convenio INEA-TransCanada para un Centro Comunitario Digital en El Divisador, Salamanca. El boletín no da fecha, firmantes ni folio de la adhesión | INAEBA (sin nombre de firmante) | "1 millón 800 mil pesos" (anunciado) | https://boletines.guanajuato.gob.mx/2017/06/04/proyecta-inaeba-nuevo-espacio-atencion-salmantinos-rezago-educativo/ | [OFICIAL], leído. Sin constancia de construcción |
+| 28-nov-2017 | Ya constaba. INEA y TransCanada entregan un Centro Comunitario Digital Móvil que operará INAEBA | Márquez Márquez presente; Esther Angélica Medina Rivero (directora INAEBA); Eusebio Vega Pérez (secretario de Educación) presente, dato añadido | sin monto | https://boletines.guanajuato.gob.mx/2017/11/28/320-mil-guanajuatenses-cambiado-vida-la-educacion/ | [OFICIAL], leído. Sin número de inventario |
+| 5-jun-2018 | NUEVO en este tema. ASEA pide opinión técnica al estado sobre cambio de uso de suelo forestal (Sección 3-2, San Luis de la Paz). No recibió respuesta; entendió que no había objeción | José Francisco Gutiérrez Michel (secretario de Desarrollo Agroalimentario y Rural) | - | ASEA/UGI/DGGPI/1163/2018, citado en el resolutivo 1494/18 (24-jul-2018), antecedentes VI y XI; repo evidencia/guanajuato/ASEA_1494-18_... | [OFICIAL], leído en texto |
+| 9-sep-2018 | Ya constaba. Unidad Digital de Aprendizaje Móvil para INAEBA; el boletín dice que la empresa, "al tener intervenciones de obra en el estado", adquiere el compromiso de apoyar comunidades | INAEBA | sin monto | https://boletines.guanajuato.gob.mx/2018/09/09/suma-inaeba-equipo-tecnologico-para-atender-el-rezago-educativo-en-el-estado/ | [OFICIAL], leído |
+| 4-oct-2018 | Ya constaba. Terreno de 120 m2 donado por el municipio de Salamanca para el centro (no es aportación de la empresa). Acuerdo en PO 119, 26-jul-2017 | Antonio Arredondo (presidente municipal) | - | https://boletines.guanajuato.gob.mx/2018/10/04/recibe-inaeba-terreno-en-donacion-para-nuevo-ccd-en-comunidad-salmantina/ | [OFICIAL] (según expediente) |
+| 1-oct-2018 | NUEVO en este tema. Segunda solicitud de opinión (Consejo Estatal Forestal), tramo San Luis de la Paz / Santa María del Río. Sin respuesta al emitirse el resolutivo (23-nov-2018) | Gutiérrez Michel (secretario y presidente suplente del Consejo) | - | ASEA/UGI/DGGPI/1929/2018, citado en el resolutivo 2272/2018, antecedente X y considerando; repo evidencia/guanajuato/ASEA_oficio_2272_2018_texto.md | [OFICIAL], leído en texto |
+| 14-dic-2020 | NUEVO. Los Programas Regionales de Desarrollo (IPLANEG) listan como proyectos energéticos los gasoductos Silao-Dolores Hidalgo-SLP y Apaseo el Grande-San Miguel de Allende-Dolores Hidalgo-SLP; en esa página no figura Tula-Villa de Reyes | Poder Ejecutivo / IPLANEG | - | PO 249, Cuarta Parte, p. 209 del PDF, https://periodico.guanajuato.gob.mx/downloadfile?dir=anio_2020&file=PO_249_4ta_Parte_20201214.pdf | [OFICIAL], leído el pasaje |
+| 4-5-nov-2021 | Ya constaba. Curso de emergencias en gasoductos, 120 elementos; 5 becas en la clausura | Luis Antonio Güereca Pérez (coordinador estatal de Protección Civil), en representación de Alvar Cabeza de Vaca Appendini (secretario de Seguridad Pública) | sin monto | https://boletines.guanajuato.gob.mx/2021/11/05/clausura-la-coordinacion-estatal-de-proteccion-civil-el-curso-de-capacitacion-para-el-manejo-de-emergencias-en-gasoductos/ | [OFICIAL], leído |
+| 5-nov-2021 | Ya constaba. Donación de camión de ataque rápido; destino declarado: SSPE. Sin convenio, firmantes de instrumento, placas, serie ni inventario publicados | Güereca; por la empresa Jennifer Pierce (presidenta) | "3 millones 050 mil pesos" (boletín); "3.2 millones" (empresa) | boletín anterior; https://www.tcenergia.com/noticias/2021-11-08una-empresa-global-y-socialmente-responsable--coordinador-de-proteccion-civil-de-guanajuato/ | [OFICIAL] y [EMPRESA] (empresa: según expediente) |
+| 6-ago-2025 | NUEVO. TGNH publica tarifas máximas (permiso G/19897/TRA/2017), segmento Tula-Villa de Reyes 9.7555 cargo por capacidad, pesos de marzo 2025 (aviso pagado, no es acto estatal) | Tomasz Budny (apoderado) | - | PO 156, Primera Parte, p. 4, https://periodico.guanajuato.gob.mx/downloadfile?dir=anio_2025&file=PO_156_1_Parte_20250806.pdf | [OFICIAL], leído |
+| 5-nov-2025 | Boletín ya citado; NUEVOS asistentes y términos: taller para 125 rescatistas, "alianza estratégica" de la empresa (vía IAFC) con la Coordinación Estatal de Protección Civil; el subsecretario habla de "180 kilómetros de gasoductos que cruzan nueve municipios" y lo liga al Polo de Desarrollo de la gobernadora Libia Dennise García Muñoz Ledo | Hugo César Romero Rodríguez (subsecretario de Seguridad); Güereca; Manuel de Jesús Villarreal Romero (director C5i); Fernanda Hermosillo Gatica (Impacto Social, TC Energía); Selene Cázarez Rodríguez (Sistemas de Emergencias, TC Energía México) | sin monto | https://boletines.guanajuato.gob.mx/2025/11/05/capacitan-expertos-de-mexico-y-estados-unidos-a-rescatistas-guanajuatenses-para-atender-emergencias-en-gasoductos/ | [OFICIAL], leído. No publica el convenio de la alianza |
+
+## Notas
+- Agenda de energía del estado: en el PO 2016-2024 (índice de texto previo) las menciones por nombre de "Tula-Villa de Reyes" localizadas son tres listas de tarifas. En 2025 aparece además en un programa municipal de Dolores Hidalgo (PO 174, Tercera Parte, 1-sep-2025, p. 26: capacidad "686 mmpcd"), que no es agenda estatal. https://periodico.guanajuato.gob.mx/downloadfile?dir=anio_2025&file=PO_174_3_Parte_20250901.pdf
+- [SIN VERIFICAR, posible homónimo] Un plano del Parque Industrial Colinas de León II (propietario del fraccionamiento: JLB Parques Industriales, S.A. de C.V.) rotula un predio colindante "TRANSCANADA 100,000.000 m2" (cifra tal cual). PO 157, Segunda Parte, 7-ago-2026, p. 54. https://periodico.guanajuato.gob.mx/downloadfile?dir=anio_2026&file=PO_157_2_Parte_20260807.pdf . Leído en la imagen. El plano no dice razón social ni relación con el ducto, que no pasa por León según los municipios del trazo. No usar sin confirmar en Registro Público o catastro.
+- Cobertura nueva del PO: 2015, 2025 y 2026 hasta el 23-dic: 1,991 ejemplares listados, 2 sin descargar (PO 33 1a parte 14-feb-2025; PO 221 1a parte 5-nov-2025), 179,386 páginas, 98,479 con menos de 150 caracteres (imagen o blanco, sin OCR). 2015: sin menciones de la empresa ni "gasoducto".
+- Boletines: la búsqueda por nombre de la empresa arrojó cinco notas que la nombran (2017 x2, 2018, 2021, 2025), más la del terreno (2018).
+
+## No se pudo establecer
+- Convenio o adhesión INAEBA-INEA/TransCanada: fecha, firmantes, anexos; si el centro de 1.8 millones se construyó; inventario de la unidad móvil y de la UDAM.
+- Camión: contrato de donación, quién firmó, factura, placas, serie, número de inventario, resguardante, base actual; por qué 3.05 y 3.2 millones.
+- Registro contable estatal de cualquier donativo de la empresa.
+- Autorizaciones estatales de uso de suelo o de derecho de vía en carreteras estatales (no localizadas; no descartadas).
+- Respuesta de SDAyR a ASEA fuera del plazo.
+- Reuniones de agenda de gobernadores o secretarios con la empresa.
+
+## Hosts bloqueados
+- Proxy (403, no se abrieron por otra vía): portaldgi.guanajuato.gob.mx (aloja la Cuenta Pública; es el hueco principal), seguridad.guanajuato.gob.mx, sicom.guanajuato.gob.mx, obrapublica.guanajuato.gob.mx, www.guanajuato.gob.mx.
+- transparencia.guanajuato.gob.mx: 403 del propio servidor; no se insistió.
+- El proxy abrió el túnel pero el sitio cortó o no respondió: smaot, inaeba y app.guanajuato.gob.mx.
+
+## Consultas que requieren trabajo manual
+1. Abrir en navegador propio http://portaldgi.guanajuato.gob.mx/CuentaPublica/public/main : cuentas 2017-2019 (INAEBA) y 2021-2022 (Secretaría de Seguridad Pública): inventario de bienes muebles, altas, ingresos por donativos en especie (buscar 3,050,000.00 y 1,800,000.00).
+2. Permitir portaldgi en la red del entorno para repetir esa revisión.
+3. inaeba.guanajuato.gob.mx: informes de gestión 2017-2019 sobre el Centro Digital de El Divisador.
+4. Registro Público de León: titular del predio rotulado "TRANSCANADA".

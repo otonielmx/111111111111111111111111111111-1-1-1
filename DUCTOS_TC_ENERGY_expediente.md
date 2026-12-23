@@ -1978,6 +1978,26 @@ Cronología completa, tabla "dicho por la CFE / la empresa / la auditoría" y pe
 - **Discrepancias:** plazo de Sur de Texas (34 o 35 años); la CFE dijo no pagar por ductos detenidos y la auditoría registra depósitos.
 - El caso de los tres exgerentes sigue [SIN VERIFICAR] (solo extractos).
 
+### Tarea 09. Gobierno del Estado de Guanajuato (reporte de agente; sin cotejar por mí)
+- No se localizó convenio, contrato de donación, inventario, registro contable ni autorización estatal. El hueco principal es la cuenta pública estatal, que estaba bloqueada.
+- El resolutivo ambiental 1054/2016 marca copia al gobernador Miguel Márquez; sus antecedentes no registran consulta a ninguna dependencia de Guanajuato y declara la materia federal.
+- La agencia ambiental pidió opinión forestal a la Secretaría de Desarrollo Agroalimentario y Rural (5-jun y 1-oct-2018); **no hubo respuesta en plazo y entendió que no había objeción.**
+- Los Programas Regionales 2020 listan otros gasoductos propuestos, no el Tula–Villa de Reyes (Periódico Oficial 249, 4.ª parte, p. 209).
+- En un taller de 2025 hubo "alianza estratégica" de la empresa, vía una asociación de jefes de bomberos, con Protección Civil estatal; asistieron su encargada de Impacto Social y el subsecretario de Seguridad.
+- Sin declaraciones localizadas de gobernadores ni de secretarios sobre el ducto.
+- **No usar sin confirmar (posible homónimo):** un plano en León (Periódico Oficial 157, 2.ª parte, 7-ago-2026, p. 54) rotula un predio "TRANSCANADA".
+
+### Tarea 05. Villagrán y Juventino Rosas (reporte de agente; sin cotejar por mí)
+- Actas de Villagrán 60 a 80: leídas las 21 por OCR. **Solo la 065 trata el ducto; ninguna nombra notario ni actualiza el "30 de 41".**
+- **No atribuir al ducto:** la frase del acta 061 sobre "aprobación de uso de suelo" es de una gasolinera; el "donativo" del acta 071 ($588,300.00) es del municipio para un cuartel.
+- Actas 81 a 118 y la sesión de 2018: no localizadas. Los formatos oficiales remiten a otro sitio municipal de actas, que estaba bloqueado.
+- Juventino Rosas: las nueve licencias no publican monto, folio, superficie ni firmante. Titulares de Desarrollo Urbano por fecha (no prueba que firmaran): Carlos Alberto Durán Rivera (2019 a feb-2020) y Felipe de Jesús Pérez Aguilera (sep-2020 a mar-2021).
+- Corrección de enlaces: las actas 060, 061, 063, 064, 066 y 067 abren en villagrangto.files.wordpress.com/2018/02/.
+
+### Tarea 14. Congreso de Guanajuato (reporte de agente; sin cotejar por mí)
+- Nada localizado del Congreso estatal sobre el gasoducto, el ramal, la empresa ni sus derechos de vía. Cobertura parcial: de unas 259 actas solo 53 tienen texto buscable.
+- **Sobre Salamanca:** la LXIV Legislatura aprobó exhortar a la CFE a que la termoeléctrica deje el combustóleo y "regrese al uso de gas natural" (expediente 4264; sin fecha exacta ni votos). Hay otro exhorto contra el combustóleo (expediente 4333, sin marca de aprobación) y uno por emisiones en la reconfiguración de la refinería (expediente 3084, aprobado; debate del 4-jun-2019).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
