@@ -1534,6 +1534,17 @@ Informe: `evidencia/guanajuato/Contrato_TUVR_tarifa_oferta_informe.md`.
 - **Aviso de método:** el agente leyó con el servicio externo dos medios (elfinanciero.com.mx, forbes.com.mx) que la red de la sesión bloquea; lo reportó y sus cifras van aparte en el informe. No se usan aquí. La cifra de la oferta ganadora que ya estaba en el expediente proviene de ese tipo de prensa.
 - **Fuentes por abrir** (requieren permiso de red): boletín electrónico de la transportadora (www.tcmas.mx) y reporte del testigo social de la licitación (portal.cfe.mx).
 
+## 5 duosexagies. Celaya, sitios recién abiertos (reporte de agente, 23-dic-2026; sin cotejar por mí)
+Informe: `evidencia/municipios_gto/celaya_conflicto_informe_2.md`.
+
+- **Informes de la empresa 2019-2023** [EMPRESA] (20 informes; "Celaya" no aparece): la fecha de servicio prevista se recorrió de 2.º semestre de 2019 a 2020, 2021 y 2023; conclusión mecánica del ramal en abr-2022; servicio comercial en ago-2023. El informe del 2.º trimestre de 2019 señala fuerza mayor y arbitraje de la CFE; el anual 2021 (p. 53) habla de "challenges gaining access to land in certain local communities". Se refieren al ducto en general, no a Celaya.
+- **Municipio de Celaya, sin mención del ducto** (búsqueda de términos, no lectura íntegra): 82 actas de Ayuntamiento (012/2019 a 94/2021; 11 con OCR), 18 gacetas 2019-2021, condonaciones, usos de suelo (2018, 2020-2022) y licencias de construcción (2021-2022): nada a nombre de la transportadora. No haberlo hallado no prueba que no exista.
+- **Derechos humanos:** 235 recomendaciones revisadas (2018-2023); ninguna trata del conflicto. No hay consulta pública de quejas.
+- **Prensa local** (3 sitios): solo la nota ya conocida del 22-oct-2019.
+- **No obtenido:** acta de factibilidad (el municipio no publica actas de 2016-2018), permiso de ago-2019, convenios, donativos, montos. Actas 95 en adelante sin revisar (la 95 pide inicio de sesión).
+- **Juzgados federales:** nada; la consulta de expedientes exige usuario o captcha y el agente se detuvo. Las fichas de expedientes siguen [SIN VERIFICAR].
+- **Sitios que no respondieron:** cuenta pública de Celaya, agencia ambiental, procuraduría de derechos humanos, Poder Judicial del estado, tribunales agrarios y dos medios locales.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
