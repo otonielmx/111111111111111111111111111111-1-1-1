@@ -622,6 +622,60 @@ Añadir en cada caso:
 
 Costo reportado por los agentes: unos 500 a 620 créditos de Firecrawl (estimado).
 
+## 5 septdecies. Querétaro: ¿se votaron juntos donativos y permisos? Papel de Kuri (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**Resultado: en ningún municipio se encontró un donativo aprobado en la misma sesión que un permiso del ducto, y ningún documento leído vincula donativos con autorizaciones.** La revisión fue parcial: el acta clave de Corregidora no se pudo abrir.
+
+| Municipio | Acto sobre el ducto | Donativo | ¿Misma sesión? | Fuente |
+|---|---|---|---|---|
+| El Marqués | 11-nov-2021: **venta a TGNH de 774 m² de terreno municipal por 1,450,000 pesos**, "para destinarlo a alojar el ducto" | 16-may-2018: 1,000 estufas y 12 arcotechos, sin valor declarado | No: 3.5 años de diferencia | Gaceta 06 de 2021 y Gaceta 75 [OFICIAL] |
+| Pedro Escobedo | 14-nov-2013: cambio de uso de suelo por unanimidad, para **Tamazunchale–El Sauz** (otro ducto) | No hallado | No | Gaceta nov-2013, p. 8 [OFICIAL] |
+| Huimilpan | No hallado | Ago-2023: convenio con el DIF por 3,049,646.49 pesos | Sin permiso con qué comparar | Gaceta 31-ene-2025, pp. 12-16 [OFICIAL] |
+| Corregidora | **Derecho de paso a TGNH por 11,830.18 m**, publicado en la Gaceta 6 del 1-jun-2017; fe de erratas en la Gaceta 19 del 31-jul-2018 | No hallado | No determinable | [SIN VERIFICAR: solo extractos de buscador; el servidor municipal dio error] |
+| San Juan del Río y Querétaro | No hallado (búsqueda breve) | Sin acto de cabildo | — | — |
+
+**El Marqués, detalle**
+- El acuerdo del donativo de 2018 menciona el proyecto "Gasoducto Tula-Villa de Reyes" y presenta las obras "como un proyecto de inversión social" en la "zona de influencia". No menciona licencias, permisos ni derecho de vía, ni registra quién lo propuso ni la votación. Se aprobó con presidenta municipal interina.
+- La venta de 2021 es compraventa, no donativo: TGNH la pidió el 13-jul-2021 y paga los gastos. El acuerdo aclara que "no implica permisos para la construcción". El dictamen menciona además una solicitud de arrendar 721.90 m².
+
+**Huimilpan, detalle del convenio** (ver también la sección 5 sexdecies; rastreo del dinero en curso)
+- La junta del DIF lo vio el 18-ago-2023 y se protocolizó el 31-ago-2023. Modificatorios: 13-sep-2023 (quita "IVA incluido") y 21-mar-2024 (calendario).
+- La estancia cuesta 4,877,021.37 pesos; el DIF pone la diferencia, 1,827,374.88.
+- Los proyectos requieren "previa aprobación" de la empresa.
+- El cabildo aprobó por unanimidad el 23-ene-2025 solo el convenio DIF–municipio para que Obras Públicas continúe la obra. El texto no menciona ducto ni permisos.
+
+**Papel documentado de Mauricio Kuri**
+| Fecha | Cargo | Hecho | Fuente |
+|---|---|---|---|
+| Publicado 1-jun-2017 | Alcalde de Corregidora (cargo por confirmar en documento) | Derecho de paso a TGNH. No se sabe la fecha de sesión, si presidió ni cómo votó | [SIN VERIFICAR] |
+| 4-mar-2022 | Gobernador | La presidenta de TC Energía le agradeció "el constante respaldo otorgado para la construcción del gasoducto Tula – Villa de Reyes" | [PRENSA, cotejado por mí: Energía Hoy] |
+| 16-jul-2024 | Gobernador | Entregó la cancha de Cazadero junto con la empresa | [PRENSA] |
+| Oct-2024 y oct-2026 | Gobernador | Entregas de 50 y 44 becas de la empresa | [EMPRESA] y [PRENSA] |
+
+- No se halló convenio, permiso estatal ni incentivo del gobierno estatal con la empresa; la búsqueda en el periódico oficial fue superficial.
+- En el 5º Informe de Gobierno (276 pp.) no aparecen "TC Energía", "TransCanada" ni "gasoducto".
+- No se revisaron sus declaraciones patrimoniales ni su etapa como senador.
+- **La coincidencia de cargos y actos no prueba relación.**
+
+**Lo que falta**
+- Corregidora: acta, dictamen, votación y contraprestación del derecho de paso de 2017. Es el documento más importante pendiente.
+- El Marqués: Gaceta 72 (lectura bloqueada por permisos de la sesión), 73 y 74 (error 404), 69 y 80 (sin revisar).
+- Pedro Escobedo 2014; Huimilpan 2017-2019 y 2021-2023.
+
+**Solicitudes de Transparencia adicionales**
+- **Corregidora:** acta, dictamen, lista de votación y gaceta del acuerdo de derecho de paso a TGNH publicado el 1-jun-2017 y de su fe de erratas; contraprestación pactada y comprobantes de pago.
+- **El Marqués:** escritura y pago de los 1,450,000 pesos, arrendamiento, uso de suelo y licencias derivados del acuerdo del 11-nov-2021.
+- **Poder Ejecutivo de Querétaro:** convenios, permisos, resoluciones ambientales estatales y agendas de reuniones del gobernador con TGNH o TC Energía desde oct-2021.
+
+**Fuentes**
+- El Marqués, Gaceta 06 (2021): https://transparencia.elmarques.gob.mx/back/_lib/file/docarchivo_fraccion/Gaceta_06.pdf
+- El Marqués, Gaceta 75: https://elmarques.gob.mx/wp-content/uploads/2020/11/Gaceta_75_2015-2018.pdf
+- Pedro Escobedo, nov-2013: https://pedroescobedo.gob.mx/wp-content/uploads/2019/01/GACETA-NOVIEMBRE-2013.pdf
+- Huimilpan, 31-ene-2025: https://huimilpan.gob.mx/ADMINISTRACION24-27/ART67/1TRIM2025/S-AYUNT/67-VIII-1T-2025%20002%20TOMO%20II.pdf
+- Corregidora, Gaceta 19 (no abierta): https://www.corregidora.gob.mx/Documentos/2015-2018/Transparencia/art67/VIII/2018/4_Gaceta_19_31_de_julio_del_2018.pdf
+- 5º Informe de Gobierno: https://site.legislaturaqueretaro.gob.mx/CloudPLQ/SerPar/Publicaciones/INF-PEEQ.pdf
+
+Costo reportado por el agente: 1,150 a 1,300 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
