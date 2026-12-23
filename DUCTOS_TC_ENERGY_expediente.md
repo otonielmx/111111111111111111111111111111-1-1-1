@@ -539,7 +539,7 @@ Regla del libro: cada partida lleva fuente; sin monto documentado se escribe "no
 | 3 | Querétaro (estatal o capital), 4-mar-2022 | Unidad móvil de emergencias | 3,500,000 | TC Energía → "Cuerpo de Bomberos de Querétaro" | Energía Hoy [PRENSA, cotejado] | Entrega reportada; receptor legal y resguardo sin verificar |
 | 4 | San Juan del Río, ejido Cazadero, 16-jul-2024 | Cancha de fútbol 7 con gradas, baños y vestidores | no verificado | TGNH → ejido | Comunicado [EMPRESA] y prensa | Entregada y en uso, según la empresa |
 | 5 | Mismo ejido, 2024 | Ruedo y calle | no localizado | TGNH → comunidad | [EMPRESA] | No comprobado su término |
-| 6 | Becarios del estado, 2018-2026 | 483 becas de 20,000 pesos | 8,670,000 acumulado (880,000 en 2026) | TC Energía → estudiantes | [PRENSA] | Entregas en actos públicos; sin padrón ni operador identificado |
+| 6 | Becarios en el estado, 2018-2026 (becas de la empresa, no del gobierno estatal) | 483 becas de hasta 20,000 pesos (20,000 / 20,000 / 15,000 según categoría) | tope de 9,660,000 [CÁLCULO: 483 × 20,000; antes decía 8,670,000 por error aritmético] (880,000 en 2026) | TC Energía → estudiantes | [PRENSA] | Entregas en actos públicos; sin padrón ni operador identificado |
 | 7 | Guanajuato y Querétaro, dic-2020 | Despensas | 15,000 dólares para ambos estados | Empleados de la empresa → bancos de alimentos | [EMPRESA] | No asignable a un municipio |
 | 8 | Huimilpan, ago-2023 | Estancia infantil | 3,049,646.49 | TGNH → DIF municipal | Gaceta 31-ene-2025 [OFICIAL] | Entregados 1,500,000 y pagados a la constructora; obra sin evidencia de término (sección 5 octodecies) |
 
@@ -633,7 +633,7 @@ Añadir en cada caso:
 - **Pedro Escobedo:** factura, número de inventario y serie, bitácora y estado actual de la ambulancia aceptada el 1-abr-2020; derechos pagados por el cambio de uso de suelo del 14-nov-2013.
 - **San Juan del Río:** convenio, monto, ejecutor y propiedad del predio de las obras en el ejido Cazadero.
 - **Corregidora y municipio de Querétaro:** relación completa de donativos y convenios 2013-2026.
-- **Gobierno de Querétaro:** receptor legal, factura y resguardo de la unidad móvil de marzo de 2022; convenios y padrón del programa de becas.
+- **Gobierno de Querétaro:** receptor legal, factura y resguardo de la unidad móvil de marzo de 2022; convenios y padrón del programa de becas, **si existen**: la empresa declara que el programa "es administrado enteramente" por ella (comunicado del 22-ene-2018, cotejado por el autor el 23-dic-2026) y no se ha localizado convenio con el gobierno estatal.
 - **Tula:** póliza de los 501,463.60 pesos y relación de beneficiarios; recibo de los 15 millones de 2016.
 - **Atitalaquia y Atotonilco:** recibo y obras financiadas con los 16 y 15 millones.
 - **Nopala:** cálculo de la licencia, monto cobrado y expediente del amparo.
@@ -801,7 +801,7 @@ Fuente: Gaceta Municipal "La Pirámide" núm. 19, 31-jul-2018, p. 115 y siguient
 | Declarado (4-mar-2022) | unos 60,000,000 |
 | Con monto y fecha anteriores a la declaración: unidad de emergencias | 3,500,000 |
 | **Sin desglose público** | **unos 56,500,000** |
-| Escenario más favorable, no confirmado: sumar todas las becas del estado hasta 2026 (8,670,000) y todo el donativo de alimentos compartido con Guanajuato (unos 307,500) | 12,480,000 |
+| Escenario más favorable, no confirmado: sumar todas las becas de la empresa entregadas en el estado hasta 2026 (tope de 9,660,000; antes 8,670,000 por error aritmético) y todo el donativo de alimentos compartido con Guanajuato (unos 307,500) | 12,480,000 |
 | Sin desglose aun en ese escenario | al menos unos 47,500,000 |
 
 El escenario favorable es un techo: las becas incluyen años posteriores a 2022 y la propia nota las menciona como programa aparte. Pagos a ejidos, obra propia o derechos de vía podrían explicar parte, pero ningún documento lo dice. Nada de esto prueba desvío ni irregularidad.
@@ -946,7 +946,7 @@ Costo reportado por el agente: unos 2,500 créditos de Firecrawl (estimado).
 | **Total con monto antes de la declaración** | **19,000,000** (3,500,000 entregados + 15,500,000 autorizados) | | |
 | **Sin desglose** | **unos 41,000,000** [CÁLCULO] | | |
 
-**Corrección tras leer el acuerdo (sección 5 quatervicies):** el cabildo de El Marqués lo aprobó el 11-feb-2022, tres semanas antes de la declaración del 4-mar-2022. Que la empresa lo cuente dentro de los 60 millones es probable por fechas, pero ningún documento lo dice. Las becas del estado (8,670,000 acumulados a 2026) se anuncian como programa aparte. Una cifra declarada sin desglose público no prueba irregularidad.
+**Corrección tras leer el acuerdo (sección 5 quatervicies):** el cabildo de El Marqués lo aprobó el 11-feb-2022, tres semanas antes de la declaración del 4-mar-2022. Que la empresa lo cuente dentro de los 60 millones es probable por fechas, pero ningún documento lo dice. Las becas de la empresa en el estado (tope de 9,660,000 acumulados a 2026; antes 8,670,000 por error aritmético) se anuncian como programa aparte. Una cifra declarada sin desglose público no prueba irregularidad.
 
 ## 5 quatervicies. El Marqués: el acuerdo de los 15.5 millones (leído completo por mí, 23-dic-2026)
 **Fuente:** La Sombra de Arteaga, núm. 25, 15-abr-2022, pp. 8964-8975 [OFICIAL-leído]. Ejemplar completo descargado del sitio oficial (488 páginas; sha256 cd257a2f…687c7a6); las 12 páginas del acuerdo están en `evidencia/elmarques/`.
@@ -1997,6 +1997,13 @@ Cronología completa, tabla "dicho por la CFE / la empresa / la auditoría" y pe
 ### Tarea 14. Congreso de Guanajuato (reporte de agente; sin cotejar por mí)
 - Nada localizado del Congreso estatal sobre el gasoducto, el ramal, la empresa ni sus derechos de vía. Cobertura parcial: de unas 259 actas solo 53 tienen texto buscable.
 - **Sobre Salamanca:** la LXIV Legislatura aprobó exhortar a la CFE a que la termoeléctrica deje el combustóleo y "regrese al uso de gas natural" (expediente 4264; sin fecha exacta ni votos). Hay otro exhorto contra el combustóleo (expediente 4333, sin marca de aprobación) y uno por emisiones en la reconfiguración de la refinería (expediente 3084, aprobado; debate del 4-jun-2019).
+
+### Auditoría de la pregunta "¿quién administra las becas?" (23-dic-2026, cotejado por el autor)
+- **Fuente leída por mí:** comunicado de TransCanada Corporation, Calgary, 22-ene-2018: "El programa es administrado enteramente por TransCanada". Firman las citas Lorena Patterson (directora de Asuntos Corporativos, México) y Robert Jones (presidente, México). https://www.tcenergia.com/noticias/transcanada-expande-su-programa-de-becas-para-ayudar-a-remover-las-barreras-para-continuar-la-educacion/
+- Es la versión de la empresa [EMPRESA]; no hay fuente oficial mexicana que la confirme ni que la contradiga.
+- **Ningún documento del expediente dice que un gobierno estatal administre, pague o seleccione las becas.** Lo que consta de los gobiernos es su presencia en actos de entrega (gobernador de Querétaro; coordinador estatal de Protección Civil de Guanajuato en 2021).
+- Se corrigieron cuatro pasajes cuya redacción ("becas del estado", "convenios y padrón" bajo Gobierno de Querétaro) podía leerse como si el estado las operara, y el total de 8,670,000, que era un error aritmético.
+- Sigue abierto: razón social mexicana que paga, si hay convenio con alguna dependencia y quién aloja las solicitudes.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
