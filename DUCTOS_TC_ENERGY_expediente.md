@@ -2240,6 +2240,18 @@ Tabla y matriz por año con enlace por celda: `INVENTARIOS_DONACIONES.md`. "No a
 - **Sin poder revisar:** Apaseo el Alto (ambulancia; página de verificación), Pedro Escobedo y Huimilpan (bloqueados), San José Iturbide 2023-2026 (página de verificación; la relación parcial al 30-jun-2022 no trae coincidencias).
 - Celaya, Villagrán, Salamanca, San Diego de la Unión y Corregidora: no consta donativo en bienes al municipio que cotejar.
 
+### Tarea 39. Red corporativa, directivos y competidores: cuadre (reporte de agente; sin cotejar por mí)
+Tablas: `evidencia/gto_tareas/39_red_corporativa_cuadre.md`. **Nada de lo hallado acredita irregularidad.**
+- **Cadena:** TC Energía Mexicana depende de TransCanada Mexican Investments Ltd. (Alberta), de ahí TransCanada PipeLines y TC Energy (organigrama de los informes anuales 2024 y 2025 ante la autoridad bursátil de Estados Unidos).
+- **Fusiones (publicaciones de sociedades mercantiles, acuerdos del 9-jul-2021):** la transportadora absorbió a Gasoducto de la Huasteca, S.A. de C.V.; TCEM Technical Services absorbió a Infraestructura Marina Services. Ninguna de las dos absorbidas constaba en el expediente.
+- La transportadora publicó el 3-may-2024 su cambio de régimen a S.A. de C.V., lo que explica la diferencia S.A. / S. de R.L. entre documentos.
+- **Participaciones:** en 2017 TransCanada tenía 100 % directo o indirecto de la transportadora y de TC Energía Mexicana; en 2018, de Monarca. Hoy la transportadora: 86.99 % TC, 13.01 % CFE. Infraestructura Marina del Golfo: 60 % TC, 40 % IEnova.
+- **Directivos del segmento México:** Johannson (hasta 2018), Poirier (ene-2019 a sep-2020), Chapman (sep-2020 a ago-2023).
+- Competidores: sin resultados nuevos; la oferta del Sur de Texas se presentó con IEnova y la transportadora ganó la licitación de Tamazunchale.
+- **Sin establecer:** matriz inmediata de la transportadora, Monarca, Infraestructura Marina del Golfo y Energía Occidente; sus consejos o gerentes.
+- Sin consultar: listas de sancionados (pide clave), lista 69-B y registro de comercio.
+- Los PDF de sociedades mercantiles traen el RFC de una persona física: no se copian al repositorio.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
