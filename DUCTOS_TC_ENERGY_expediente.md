@@ -1968,6 +1968,16 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - Las gacetas municipales solo se publican desde 2019; las hojas de licencias están en un servicio bloqueado; la cuenta pública no abrió por un certificado intermedio que el servidor no envía (no se desactivó la verificación).
 - Abierto: con qué fracción se cobró el permiso, por cuántos metros y quién lo firmó.
 
+## 5 unoctogies. CFE y la empresa, 2019-2022 a fondo (reporte de agente; sin cotejar por mí)
+Cronología completa, tabla "dicho por la CFE / la empresa / la auditoría" y personas: `evidencia/gto_tareas/28_cfe_2019_2022.md`. No es exhaustivo.
+- **[OFICIAL] Auditoría federal 431 (desempeño, cuenta 2019):** en cinco contratos renegociados hay un ahorro de 4,342,490.3 miles de dólares al año 25, pero 6,836,274.5 miles de dólares adicionales netos por la extensión del plazo. De la empresa solo entra Sur de Texas.
+- **[OFICIAL] Auditoría interna de la CFE (Informe Anual 2019):** cargos fijos improcedentes por 392.3 millones de dólares y penas no aplicadas, sobre siete contratos (no todos de la empresa), con denuncias internas sin desenlace localizado. **No es resolución; la empresa sostiene que sus contratos son válidos.**
+- **[OFICIAL] Auditorías 441 y 476:** cargos fijos del Tula–Villa de Reyes depositados en un juzgado; dos acciones de 2019 "no atendidas" a noviembre de 2021; pliego presunto de 68,740,629.32 pesos (sesenta y ocho millones setecientos cuarenta mil seiscientos veintinueve pesos 32/100) por descuentos mal calculados.
+- **Arbitrajes (jun-2019):** el de Sur de Texas se retiró en 2019; los de Villa de Reyes y Tula quedaron suspendidos hasta la alianza de 2022. Sin institución ni monto reclamado establecidos.
+- **Alianza de 2022:** CFE con 15 % y hasta cerca de 35 % en 2055, condicionada a aportaciones y aprobaciones. Sin resolución de competencia ni monto en efectivo localizados.
+- **Discrepancias:** plazo de Sur de Texas (34 o 35 años); la CFE dijo no pagar por ductos detenidos y la auditoría registra depósitos.
+- El caso de los tres exgerentes sigue [SIN VERIFICAR] (solo extractos).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
