@@ -2023,6 +2023,15 @@ Aparecer en el acto no es señalamiento. No se encontraron datos de irregularida
 - Partidos del alcalde y de su sucesor: [SIN VERIFICAR].
 - Sin localizar: prensa sobre la factibilidad o el pozo de Jocoqui, versión de la empresa, sentencia. **Pregunta abierta:** qué se respondió a los usuarios del pozo y quién dio por cumplidas las condiciones antes de la obra.
 
+### Tarea 11. Destino de los donativos en los municipios del ramal (reporte de agente; sin cotejar por mí)
+- **No se pudo seguir ningún peso de la empresa hasta un bien, obra o acta de entrega en los seis municipios.** No hay diferencia calculable. No prueba que no hubiera entregas.
+- Apaseo el Alto: "gestión para la donación" de ambulancia por $1,300,000.00 (3-sep-2018); entrega no localizada.
+- San José Iturbide: maquinaria y asfalto mencionados en 2019, no localizados en registros; en 2022 quien encabezaba el municipio dijo que un donativo de la administración anterior no se entregó.
+- Celaya: sin donativo anunciado; altas de inventario 2019-2021 sin coincidencias.
+- **Sin vínculo documentado con la empresa ni donante identificado (no atribuir):** Apaseo el Grande, "asfalto donado 2018" por 858,199.37 y ambulancias por 1,050,000.00 y 1,376,455; Juventino Rosas, ambulancia por 1,415,200 (21-dic-2022); Villagrán, tres autos marcados "DONACION" en 2019.
+- No se revisaron cuentas públicas ni contratos de obra; hay PDF escaneados sin OCR.
+- Inventarios que sí abren: www.celaya.gob.mx/unidad-transparencia/obligaciones/inventario-de-bienes-muebles-e-inmuebles/ y apaseoelgrande.gob.mx/inventarios-2/.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
