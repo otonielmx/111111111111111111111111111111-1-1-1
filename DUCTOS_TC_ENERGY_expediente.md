@@ -1719,6 +1719,37 @@ Varias trayectorias descansan en extractos y en coincidencia de nombre y municip
 - La mayoría de secretarios, directores y regidores: "sin registro posterior localizado".
 - **Faltan en el directorio** dos secretarios de ayuntamiento: Javier Girón Arzate (Apaseo el Alto) y José Miguel Fuertes Serrato (Salamanca, lectura por OCR).
 
+## 5 sexseptuagies. Actos con puntos a revisar: resultados por pareja de agentes (sin cotejar por mí)
+Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamiento.
+
+### Punto 01, Villagrán (agente B)
+- **La votación de 2018 está en disputa entre medios:** Reporte Bajío (2-may-2018) dice 7 a 3; El Sol del Bajío (3-may-2018, solo extracto) dice 7 a 2. No dar "7 a 2" como dato único. https://reportebajio.com/aprueban-en-villagran-paso-de-gasoducto-tula-villa-de-los-reyes/
+- **Versión del alcalde Antonio Acosta Guerrero (ayuntamiento 2015-2018):** la empresa cumplió los requisitos y el pago a ejidatarios estaba al 100 por ciento; dijo que el dictamen existe; algunos regidores objetaron que la minuta no se exhibió.
+- **Cifras que no coinciden entre fuentes, sin inferir:** 3,359.75 m (oficio de 2017) frente a unos 11 km; franja de 10 m frente a 20 m; 30 de 41 convenios notariales frente a "pago al 100 por ciento".
+- Faltan: acta de 2018, minuta, dictamen, fecha del oficio.
+
+### Punto 09, San Luis de la Paz (agente B)
+- [PRENSA, 2-may-2019] El alcalde Luis Gerardo Sánchez entregó dos camiones compactadores; la nota no dice origen ni donante y no menciona a la empresa. No consta que sean los ofrecidos en 2018.
+- El alta contable de 2019 cuadra con un solo camión modelo 2018 más la ambulancia.
+- [PRENSA] La recolección de basura se concesionó en jun-2025 por 15 años a una empresa privada; es pista, no dato, sobre quién tiene hoy el camión.
+- Alcaldes: Guillermo Rodríguez Contreras (2015-2018), Luis Gerardo Sánchez (2018-2021 y 2021-2024), Rubén Urías (2024 a la fecha); periodos por extractos.
+- Abierto: si se entregó el segundo camión donado y quién tiene hoy las unidades.
+
+### Punto 10, Corregidora (agente A)
+- La certificación del secretario del ayuntamiento, Samuel Cárdenas Palacios, fechada 10-jul-2018, transcribe un dictamen de comisiones fechado 12-jul-2018.
+- El acuerdo certificado justo antes, de la misma sesión, tiene dictamen del 12 de junio: **una errata "julio" por "junio" es plausible, pero no está probada.** La gaceta 19 no trae fe de erratas.
+- Votación: no consta. Las 13 firmas son del dictamen, no una votación nominal.
+- La autorización es condicionada; no se localizaron licencia, pago ni constancias de cumplimiento. La gaceta cita croquis, tres planos y un archivo de trazo que no se publican.
+- [CÁLCULO] La tabla tiene 54 filas de parcelas en seis núcleos; el expediente listaba cuatro y omitía San Rafael y Loma de San Isidro.
+- Faltan: acta de la sesión y expediente DAC/CAI/044/2018.
+
+### Punto 11, Querétaro estatal (agente B)
+- Actos del gobernador con la empresa: dic-2023 (45 becas), 16-jul-2024 (cancha en Cazadero), oct-2024 (50 becas), ago-2025 (50 becas), oct-2026 (44 becas, 880 mil pesos). Los de dic-2023 y ago-2025 son nuevos.
+- 4-mar-2022: la directiva de la empresa agradeció al gobernador "y su equipo"; no consta que él asistiera.
+- Cazadero: sin monto ni constructora; la empresa lo presenta como acuerdo con el ejido.
+- **Corrección aritmética al expediente:** 483 × 20,000 = 9,660,000, no 8,670,000; los 20,000 por beca solo están sustentados para 2026.
+- No se localizó convenio estatal, permisos de 2022-2026, auditoría ni crítica sobre las aportaciones. La coincidencia de fechas no prueba intercambio.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
