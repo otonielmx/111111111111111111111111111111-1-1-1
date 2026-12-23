@@ -526,6 +526,102 @@ La RES/1586/2023 es la primera resolución localizada que modifica el G/19897 de
 
 Costo reportado por el agente: unos 65 créditos de Firecrawl (estimado).
 
+## 5 sexdecies. Libro de acciones sociales, partida por partida (23-dic-2026)
+Regla del libro: cada partida lleva fuente; sin monto documentado se escribe "no localizado" y no se estima. "No comprobado" significa que no encontré el documento en línea, **no** que el dinero o el bien se haya perdido. Los reportes son de agentes; lo cotejado por mí se indica.
+
+### A. Querétaro: contra los 60 millones declarados
+**Declaración de la empresa** [PRENSA, **cotejado por mí**: Energía Hoy, 4-mar-2022]: "alrededor de 60 millones de pesos en acciones sociales en seis municipios: Corregidora, Pedro Escobedo, El Marqués, Querétaro, Huimilpan y San Juan del Río". La misma nota da 3.5 millones como valor de la unidad de emergencias donada ese día, y habla aparte de un programa de becas de "más de 28 millones de pesos" desde 2018 para unos 1,500 jóvenes (la nota no dice si esa cifra es nacional). Tequisquiapan no figura.
+
+| # | Municipio y fecha | Qué | Monto (pesos) | De → a | Documento | Destino final |
+|---|---|---|---|---|---|---|
+| 1 | El Marqués, cabildo 16-may-2018 | 1,000 estufas ecológicas y 12 arcotechos | no localizado | TGNH → municipio | Gaceta 75 [OFICIAL] | **No comprobado**: sin acta de entrega, padrón ni alta patrimonial |
+| 2 | Pedro Escobedo, cabildo 1-abr-2020 | Ambulancia equipada | no localizado | TGNH → municipio (Protección Civil) | Gaceta 492, punto 5.5 [OFICIAL]; nota de entrega [PRENSA] | Entrega reportada por prensa; sin alta patrimonial ni serie |
+| 3 | Querétaro (estatal o capital), 4-mar-2022 | Unidad móvil de emergencias | 3,500,000 | TC Energía → "Cuerpo de Bomberos de Querétaro" | Energía Hoy [PRENSA, cotejado] | Entrega reportada; receptor legal y resguardo sin verificar |
+| 4 | San Juan del Río, ejido Cazadero, 16-jul-2024 | Cancha de fútbol 7 con gradas, baños y vestidores | no verificado | TGNH → ejido | Comunicado [EMPRESA] y prensa | Entregada y en uso, según la empresa |
+| 5 | Mismo ejido, 2024 | Ruedo y calle | no localizado | TGNH → comunidad | [EMPRESA] | No comprobado su término |
+| 6 | Becarios del estado, 2018-2026 | 483 becas de 20,000 pesos | 8,670,000 acumulado (880,000 en 2026) | TC Energía → estudiantes | [PRENSA] | Entregas en actos públicos; sin padrón ni operador identificado |
+| 7 | Guanajuato y Querétaro, dic-2020 | Despensas | 15,000 dólares para ambos estados | Empleados de la empresa → bancos de alimentos | [EMPRESA] | No asignable a un municipio |
+| 8 | Huimilpan, ago-2023 | Estancia infantil | 3,049,646.49 | TGNH → DIF municipal | Gaceta 31-ene-2025 [OFICIAL] | **Pendiente: rastreo en curso** |
+
+**Conciliación**
+- Declarado a marzo de 2022: unos 60,000,000.
+- Documentado con monto y anterior a esa fecha: 3,500,000 (partida 3), y no consta que forme parte de los 60 millones.
+- **Sin desglose público localizado: unos 56,500,000.**
+- Sin monto y anteriores a la declaración: estufas, arcotechos y ambulancia. Posteriores (no cuentan contra los 60): Cazadero y Huimilpan.
+- Corregidora y municipio de Querétaro: figuran en la declaración y no apareció ninguna partida.
+- Cifras sueltas en publicaciones de Facebook de los gobiernos estatal y de San Juan del Río (2.4, 7 y 7.5 millones junto a Cazadero) no se pudieron abrir. [SIN VERIFICAR]
+- Límite: el agente solo leyó tres gacetas y no revisó de forma sistemática los informes de fiscalización estatal ni los portales de transparencia.
+
+### B. Hidalgo, Estado de México y San Luis Potosí
+**Ningún monto está acreditado con documento oficial leído; todo descansa en prensa o en la empresa.**
+
+| Lugar y fecha | Qué | Monto (pesos) | De → a | Fuente | Destino final |
+|---|---|---|---|---|---|
+| Tula, sep-2021 | Donativo por inundación | 500,000 (Tesorería: 501,463.60) | TGNH → municipio | [EMPRESA] y [PRENSA] | **Parcial**: ver abajo |
+| Hidalgo, 13-sep-2021 | Donativo | 500,000 | TC → DIF estatal | [EMPRESA] | No comprobado |
+| Hidalgo, oct-2021 | Unidad de emergencias | unos 3,500,000 | TC → gobierno estatal | [EMPRESA] y [PRENSA] | Entregada en acto; sin inventario |
+| Hidalgo, 2021 | 110 becas | unos 2,000,000 | TC → estudiantes | [EMPRESA] | Sin padrón |
+| Hidalgo, 2023, 2024, 2026 | 66, 89 y 92 becas | no localizado | TC → estudiantes | [EMPRESA] y [PRENSA] | Sin padrón; acumulado 531 o 623 según la fuente |
+| Tula, col. 16 de Enero | Materiales | 700,000 anunciados | TransCanada → vecinos | [PRENSA, solo extracto] | Entrega no verificada |
+| Tula, ejido, 2017-2018 | 2 camionetas, mobiliario y 5 computadoras | no localizado | TGNH → ejido | [PRENSA: Quadratín] | El ejido dijo en jul-2018 que no se entregaron; sin versión de la empresa |
+| Tula, col. Tenjay, 2022 | Recursos para urbanización | no localizado | TC → colonia | [EMPRESA] | No comprobado |
+| Santa María del Río, may-2023 | Paneles solares en Tortugas | no localizado | TC con una organización → comunidad | [EMPRESA] | Instalados, según la empresa |
+| Villa de Reyes, jul-2023 | Obras en ejido Casco Ex-Hacienda de Pardo (incluye paneles por más de 1.5 millones) | "más de 6,000,000" | TC → ejido | [PRENSA que reproduce a la empresa] | Paneles inaugurados; cancha y casa ejidal sin verificación independiente |
+
+**Donativo de Tula: el único con rastro de gasto**
+- La Jornada Hidalgo (30-oct-2021) reportó que el municipio no había informado su destino.
+- La Silla Rota (9-feb-2022) señala que 218,277.20 pesos de TGNH fueron a colchones para damnificados. **Quedarían 283,186.40 sin identificar** [CÁLCULO del agente]; puede ser la parte aplicada o una discrepancia de la nota.
+- El municipio dio dos cifras de gasto en colchones (1,182,786.23 y 1,692,056.86). La auditoría estatal observó esa compra, según prensa; no está establecido que la observación toque el dinero de TGNH.
+
+**Derechos municipales por licencias (no son acción social; solo prensa, en extracto)**
+- 2016: 16 millones a Atitalaquia, 15 a Tula y 15 a Atotonilco, según El Sol de Hidalgo. Total: 46 millones. Un boletín de la auditoría estatal (2019) asigna los 16 millones a Tula, no a Atitalaquia: **contradicción a resolver con la cuenta pública.** Destino anunciado: oficinas municipales; no comprobado.
+- Villa de Reyes, 2017: al menos 52 millones de derechos. **Los pagó la CFE, no TGNH** (El Financiero). El alcalde anunció obra social; ejecución no verificada.
+- Peticiones que no consta que se pagaran: 92 millones por permisos en Nopala y 900 millones por el paso en San Francisco Bojay, según versión de la CFE.
+
+**Pagos a ejidos:** sin montos localizados (Tula, Atitalaquia, Jilotepec).
+
+**Totales con monto** (aproximados, sin auditar): Hidalgo, 6.5 millones en donativos y apoyos, de los cuales solo 0.5 fue a un municipio; San Luis Potosí, más de 6 millones según la empresa; Estado de México, nada con monto.
+
+**Sin ningún registro de acción social:** Tenango de Doria, Jilotepec, Tamazunchale; Huichapan, Nopala y Atotonilco salvo lo anotado.
+
+### C. Guanajuato
+Pendiente: agente en curso.
+
+### Solicitudes de Transparencia ya redactadas
+Texto base para cada municipio (y su DIF):
+> De 2012 a la fecha, solicito todo pago, derecho, licencia, donativo en dinero o en especie y convenio de Transportadora de Gas Natural de la Huasteca, TransCanada o TC Energía: recibo de ingreso, póliza, concepto contable, acta de cabildo, alta en inventario, contratos de obra o compra pagados con ello, facturas y actas de entrega-recepción. De no existir, declaración formal de inexistencia del Comité de Transparencia.
+
+Añadir en cada caso:
+- **El Marqués:** convenio del donativo del 16-may-2018, valor declarado, padrón de las 1,000 estufas en versión pública, ubicación y fecha de cada uno de los 12 arcotechos.
+- **Pedro Escobedo:** factura, número de inventario y serie, bitácora y estado actual de la ambulancia aceptada el 1-abr-2020; derechos pagados por el cambio de uso de suelo del 14-nov-2013.
+- **San Juan del Río:** convenio, monto, ejecutor y propiedad del predio de las obras en el ejido Cazadero.
+- **Corregidora y municipio de Querétaro:** relación completa de donativos y convenios 2013-2026.
+- **Gobierno de Querétaro:** receptor legal, factura y resguardo de la unidad móvil de marzo de 2022; convenios y padrón del programa de becas.
+- **Tula:** póliza de los 501,463.60 pesos y relación de beneficiarios; recibo de los 15 millones de 2016.
+- **Atitalaquia y Atotonilco:** recibo y obras financiadas con los 16 y 15 millones.
+- **Nopala:** cálculo de la licencia, monto cobrado y expediente del amparo.
+- **Villa de Reyes:** ingreso de los 52 millones de la CFE y obras ejecutadas.
+- **DIF Hidalgo:** póliza y aplicación de los 500,000 pesos del 13-sep-2021.
+- **SENER:** informes de avance del Plan de Gestión Social del oficio 117.-DGISOS.100/2017.
+
+**Fuentes principales**
+- Energía Hoy, 4-mar-2022: https://energiahoy.com/oil-gas/tc-energia-capacita-sobre-manejo-de-emergencias-en-gasoductos/
+- El Marqués, Gaceta 75: https://elmarques.gob.mx/wp-content/uploads/2020/11/Gaceta_75_2015-2018.pdf
+- Pedro Escobedo, Gaceta 492: https://pedroescobedo.gob.mx/wp-content/uploads/2020/04/FORMATO-DE-GACETA-492-2020.pdf
+- TC Energía, Cazadero: https://www.tcenergia.com/noticias/2024-07-22-tc-energia-construye-campo-de-los-suenos-en-cazadero-queretar/
+- Becas 2026: https://vozytestimonio.com/blog/entregan-44-becas-de-tc-energia-en-san-juan-del-rio/
+- La Silla Rota, 8-dic-2021: https://lasillarota.com/hidalgo/2021/12/8/constructora-de-gasoducto-dono-500-mil-pesos-alcaldia-de-tula-273550.html
+- La Silla Rota, 9-feb-2022: https://lasillarota.com/hidalgo/2022/2/9/tula-compro-colchones-reciclados-para-damnificados-en-16-mdp-281358.html
+- La Jornada Hidalgo: https://lajornadahidalgo.com/tula-sin-transparentar-500-mil-pesos-donados-por-tc-energia/
+- TC Energía, Hidalgo 2021: https://www.tcenergia.com/noticias/2021-10-29tc-energia-realiza-donativos-para-el-estado-de-hidalgo/
+- Quadratín Hidalgo: https://hidalgo.quadratin.com.mx/municipios/regiones/peligra-creacion-de-gasoducto-de-tula-por-incumplimiento-en-contrato/
+- El Sol de Hidalgo (extracto): https://oem.com.mx/elsoldehidalgo/local/ayuntamiento-tendra-nuevas-instalaciones-17633841
+- El Financiero, Villa de Reyes: https://www.elfinanciero.com.mx/bajio/cfe-paga-a-villa-de-reyes-52-mdp/
+- Energy Magazine, jul-2023: https://energymagazine.mx/2023/07/inaugura-tc-energia-sistema-fotovoltaico-en-ejido-de-villa-de-reyes-slp/
+- Punto por Punto: https://www.puntoporpunto.com/secciones/energia-en-punto/obstruyen-inversion-para-gas/
+
+Costo reportado por los agentes: unos 500 a 620 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
