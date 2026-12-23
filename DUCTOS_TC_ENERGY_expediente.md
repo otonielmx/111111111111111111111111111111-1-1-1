@@ -1914,6 +1914,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - César Prieto Gallardo: presidente municipal 2021-2024 y reelecto 2024-2027. Roberto Muñoz Robles: director de Obras Públicas, consta en julio de 2022; no acreditado directamente en octubre de 2023.
 - Faltan convenio, acta de cabildo, contrato de obra y contratista, registro del ingreso y constancia de ejecución.
 
+### Punto 03, San José Iturbide (agente B; sin cotejar por mí)
+- **Genaro Martín Zúñiga Soto**, presidente municipal del 10-oct-2018 a oct-2021, con licencia desde el 3-mar-2021 y de vuelta al menos el 10-jun-2021; interino, Mario Armando Lugo Álvarez.
+- **Cindy Abril Arvizu Hernández**, presidenta municipal del 10-oct-2021 a oct-2024, con licencia del 27-mar al 16-jun-2024; interina, Ma. Isabel Arvizu Gudiño. Desde el 10-oct-2024 preside Edgar Manuel Montes de la Vega.
+- El Congreso declaró improcedente en jun-2022 la auditoría integral a 2018-2021 que pidió el ayuntamiento, porque la Auditoría Superior ya había hecho revisiones.
+- Dictámenes de cuenta pública 2022 y de obra 2020 y 2022: sin mención de la empresa ni de donativos (búsqueda de términos).
+- Sin prensa localizada sobre el donativo, la maquinaria, el asfalto o el contrato de confidencialidad, ni versión de la empresa. Sigue sin constar monto, fecha de entrega ni registro.
+- **Asunto aparte, sin relación visible con el ducto** [PRENSA, 10-mar-2026]: un medio informa de un procedimiento administrativo contra la expresidenta por otro contrato, turnado al tribunal administrativo, sin resolución localizada. No usar como antecedente de este expediente.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
