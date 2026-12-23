@@ -225,7 +225,7 @@ Hidalgo, San Luis Potosí: sin actos con firma o voto de funcionarios localizado
 | 22-ago-2019 | Anabel Gutiérrez Ibarra | Regidora, San José Iturbide | Pidió el estatus de la donación de asfalto | EXP 5 novoquadragies | [OFICIAL] |
 | 22-ago-2019 | nombre no consta | Alcalde, San José Iturbide | "se firmó un contrato de confidencialidad con ellos" | EXP 5 novoquadragies | [OFICIAL] |
 | nota del 22-oct-2019 | nombre no consta | Director de Desarrollo Urbano, Celaya | El permiso se entregó "hace dos meses" | EXP 5 septricies | [PRENSA] (agente, sin cotejar) |
-| 18-ene-2021 | Gustavo Báez Vega | Director de Desarrollo Económico, Celaya | La inconformidad "ya fue solventada" | EXP 5 octoquinquagies | [PRENSA] (agente, sin cotejar) |
+| 18-ene-2021 | Gustavo Báez Vega | Director de Desarrollo Urbano, Celaya, según la mayoría de las fuentes (un medio dice "Económico") | La inconformidad "ya fue solventada" | EXP 5 octoquinquagies | [PRENSA] (agente, sin cotejar) |
 | 5-nov-2021 | Luis Antonio Güereca Pérez (en representación de Alvar Cabeza de Vaca Appendini) | Coordinador estatal de Protección Civil | Presidió la clausura en que se informó recibir un camión de 3,050,000.00 donado; no consta firma | EXP 5 quaterquadragies | [OFICIAL] |
 | 4-mar-2022 | Jennifer Pierce | Presidenta, TC Energía México | Agradeció a Kuri "el constante respaldo" | EXP 5 septdecies; DIR 1 | [PRENSA] |
 | 27-jul-2022 | Cindy Abril Arvizu Hernández | Presidenta municipal, San José Iturbide | Ante la pregunta de si el donativo era por el permiso: "Es correcto, sí…" | EXP 5 tertricies | [OFICIAL] |

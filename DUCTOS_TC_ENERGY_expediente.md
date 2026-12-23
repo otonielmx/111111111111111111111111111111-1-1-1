@@ -1890,6 +1890,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - Sin versión de la empresa sobre Celaya, ni observación de auditoría, punto de acuerdo o resolución judicial localizados.
 - Abierto: quién firmó el permiso de 2019, con qué número, condiciones y pago, y en qué sesión de 2017 se votó la factibilidad.
 
+### Punto 08, Apaseo el Grande (agente A, documento oficial; sin cotejar por mí)
+- Comisión de Desarrollo Urbano, integrada el 10-oct-2015 (Acta 1, p. 5): Francisco Isaías Lemus Muñoz Ledo (presidente), Sandra Irene Mancera Sánchez (secretaria), Martín Jiménez Mata (vocal).
+- Lemus leyó y defendió el dictamen CDUyOET/11/05/2017, aprobado 7 a 3, con Ávila Mancera, Licea Rojas y Ortiz Estrella en contra.
+- **Objeciones del regidor Licea (Acta 51, folio 0320):** trazo ilegible, contratos que no corresponden al km 58-63 y omisión del escrito de los usuarios del pozo de Jocoqui.
+- El Acta 51 se aprobó por unanimidad (10 votos) el 29-may-2017, en el Acta 52.
+- No se localizó la entrega al municipio de ninguna condición ni la licencia de construcción. Las licencias publicadas van de 2023 a 2026 y no mencionan a la empresa. Sin respuesta ni cambio de trazo localizados por el pozo.
+- Sin revisar: 119 de 127 actas de 2018-2021 y el segundo informe de gobierno. Que no aparezca en línea no prueba incumplimiento.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
