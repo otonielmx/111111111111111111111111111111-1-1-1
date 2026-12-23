@@ -667,7 +667,7 @@ Costo reportado por los agentes: unos 500 a 620 créditos de Firecrawl (estimado
 | El Marqués | 11-nov-2021: **venta a TGNH de 774 m² de terreno municipal por 1,450,000 pesos**, "para destinarlo a alojar el ducto" | 16-may-2018: 1,000 estufas y 12 arcotechos, sin valor declarado | No: 3.5 años de diferencia | Gaceta 06 de 2021 y Gaceta 75 [OFICIAL] |
 | Pedro Escobedo | 14-nov-2013: cambio de uso de suelo por unanimidad, para **Tamazunchale–El Sauz** (otro ducto) | No hallado | No | Gaceta nov-2013, p. 8 [OFICIAL] |
 | Huimilpan | No hallado | Ago-2023: convenio con el DIF por 3,049,646.49 pesos | Sin permiso con qué comparar | Gaceta 31-ene-2025, pp. 12-16 [OFICIAL] |
-| Corregidora | **Derecho de paso a TGNH por 11,830.18 m**, publicado en la Gaceta 6 del 1-jun-2017; fe de erratas en la Gaceta 19 del 31-jul-2018 | No hallado | No determinable | [SIN VERIFICAR: solo extractos de buscador; el servidor municipal dio error] |
+| Corregidora | **CORREGIDO en la sección 5 novodecies: es una autorización de construcción del 10-jul-2018, no un derecho de paso de 2017** | No hallado | No determinable | [SIN VERIFICAR: solo extractos de buscador; el servidor municipal dio error] |
 | San Juan del Río y Querétaro | No hallado (búsqueda breve) | Sin acto de cabildo | — | — |
 
 **El Marqués, detalle**
@@ -683,7 +683,7 @@ Costo reportado por los agentes: unos 500 a 620 créditos de Firecrawl (estimado
 **Papel documentado de Mauricio Kuri**
 | Fecha | Cargo | Hecho | Fuente |
 |---|---|---|---|
-| Publicado 1-jun-2017 | Alcalde de Corregidora (cargo por confirmar en documento) | Derecho de paso a TGNH. No se sabe la fecha de sesión, si presidió ni cómo votó | [SIN VERIFICAR] |
+| ~~Publicado 1-jun-2017~~ | — | **Descartado:** el acuerdo del ducto es del 10-jul-2018 y no lo firma Kuri (sección 5 novodecies) | [OFICIAL, leído por mí] |
 | 4-mar-2022 | Gobernador | La presidenta de TC Energía le agradeció "el constante respaldo otorgado para la construcción del gasoducto Tula – Villa de Reyes" | [PRENSA, cotejado por mí: Energía Hoy] |
 | 16-jul-2024 | Gobernador | Entregó la cancha de Cazadero junto con la empresa | [PRENSA] |
 | Oct-2024 y oct-2026 | Gobernador | Entregas de 50 y 44 becas de la empresa | [EMPRESA] y [PRENSA] |
@@ -758,6 +758,35 @@ Costo reportado por el agente: 1,150 a 1,300 créditos de Firecrawl (estimado).
 - Programa de obra 2026: https://huimilpan.gob.mx/ADMINISTRACION24-27/ART66/2TRIM2026/S-OBRAS/ART66.XXVII.2T%20POA%2023.03.2026.pdf
 
 Costo reportado por el agente: unos 1,100 créditos de Firecrawl (estimado).
+
+## 5 novodecies. Corregidora: el acuerdo del ducto, leído completo (23-dic-2026)
+Fuente: Gaceta Municipal "La Pirámide" núm. 19, 31-jul-2018, p. 115 y siguientes. El sitio municipal estaba caído (error 521); se leyó la copia del archivo de internet (captura del 14-feb-2024) extraída con Firecrawl. Texto guardado en `evidencia/corregidora/Corregidora_Gaceta_19_2018-07-31_texto.md` (sha256 222ff1c1…be44bc9a). Es texto extraído de una copia archivada, no el PDF original: sirve para leer, no como copia certificada. [OFICIAL, leído por mí]
+
+**Corrige la sección 5 septdecies en tres puntos**
+1. **No es un "derecho de paso" de 2017.** Es un acuerdo que **autoriza a TGNH "la ejecución, construcción, operación y mantenimiento"** del gasoducto en 11,830.18 metros del municipio, aprobado en **sesión ordinaria de cabildo del 10 de julio de 2018** (expediente DAC/CAI/044/2018).
+2. **El "derecho de paso" de la Gaceta 6 del 1-jun-2017 es otro asunto:** una servidumbre de desagüe para un fraccionamiento, pedida por otra empresa. El buscador mezcló los dos acuerdos porque la fe de erratas de ese asunto está en la misma gaceta.
+3. **Mauricio Kuri no firma el acuerdo del ducto.** El dictamen lo firma como presidente municipal y de la comisión el Lic. Josué David Guerrero Trápala. El nombre de Kuri aparece una sola vez en la gaceta, en un acuerdo distinto del 16-may-2017 (compra de lotes para parques y el río El Pueblito). **Con este documento no hay acto de Kuri como alcalde sobre el ducto.**
+
+**Qué dice el acuerdo**
+- La empresa presentó la solicitud el 11-may-2018; el cabildo resolvió dos meses después.
+- Autoriza el proyecto e instruye a Desarrollo Urbano a emitir la licencia municipal. **"El promotor deberá de cubrir los gastos y costos que se generen con motivo de la Licencia Municipal"; no fija monto.**
+- **No menciona donativo, aportación, obra social ni contraprestación.**
+- Obliga a la empresa a informar cada 60 días y a cumplir las condicionantes federales; si incumple, el acuerdo queda sin efecto.
+- La certificación dice que el Ayuntamiento "aprobó"; **no registra la votación** (ni unanimidad ni mayoría).
+- La Secretaría de Administración informa que **ningún predio municipal resulta afectado**: todo el trazo va por terrenos de terceros.
+- Parcelas afectadas por ejido, según la tabla de Desarrollo Urbano: Charco Blanco (34), La Cueva (12), San Isidro (3) y Puerta de San Rafael (3). Uso de suelo mayoritario: conservación agropecuaria; un tramo colinda con un ducto de Pemex y otro con el área natural protegida "El Batán". [CÁLCULO mío sobre la tabla]
+- Protección Civil municipal: "no se observan riesgos potenciales hacia la población".
+- El jurídico municipal precisa que la empresa debe negociar por su cuenta con propietarios y ejidos.
+
+**Datos que aporta a otras partes del expediente**
+- **Permiso:** la empresa exhibió el título G/19988/TRA/2017 del 31-mar-2017, con vigencia de 30 años. Confirma el permiso propio de Tula–Villa de Reyes (sección 5 duodecies).
+- **Longitud:** la empresa declaró 297 km de ducto principal (36 pulgadas) y un ramal de 112 km (24 pulgadas) de Lira, Pedro Escobedo, a Salamanca. Explica las cifras encontradas: 295-297 km es el ducto principal y 418-420 km el total con ramal.
+- **Estados:** la empresa declara que el ducto pasa por Hidalgo, **México**, Querétaro, Guanajuato y San Luis Potosí.
+- **Ambiental:** resolutivo del 30-sep-2016 y modificación del 25-nov-2016, expediente 13HI2016G0024.
+- **Gobierno estatal:** la Comisión Estatal de Infraestructura autorizó el 7-jun-2017 un cruce en la carretera estatal 413 y notificó las cuotas correspondientes. Es un acto del Ejecutivo estatal de 2017, anterior al gobierno de Kuri.
+- **Representación:** la solicitud la firma una representante legal con poder del 11-ene-2018.
+
+**Lo que sigue faltando en Corregidora:** la licencia municipal que debía emitirse, el monto de derechos pagado, el acta de la sesión con la votación nominal, y si hubo donativos (la empresa incluye a Corregidora entre los seis municipios de sus 60 millones).
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
