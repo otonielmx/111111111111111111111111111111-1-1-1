@@ -1,0 +1,523 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 01 - cambio de uso de suelo forestal autorizado",
+    "poligono": 1,
+    "superficie_calculada_ha": 0.1418,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 5,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.4997843,
+       21.1588497
+      ],
+      [
+       -100.4991325,
+       21.1586201
+      ],
+      [
+       -100.4992735,
+       21.1587762
+      ],
+      [
+       -100.4994293,
+       21.1590141
+      ],
+      [
+       -100.4996615,
+       21.1590959
+      ],
+      [
+       -100.4997843,
+       21.1588497
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 02 - cambio de uso de suelo forestal autorizado",
+    "poligono": 2,
+    "superficie_calculada_ha": 0.6794,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 14,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5010653,
+       21.160822
+      ],
+      [
+       -100.5012673,
+       21.1614143
+      ],
+      [
+       -100.5015291,
+       21.1612926
+      ],
+      [
+       -100.5013404,
+       21.1607394
+      ],
+      [
+       -100.5015238,
+       21.1606844
+      ],
+      [
+       -100.501336,
+       21.1601338
+      ],
+      [
+       -100.5012443,
+       21.1601613
+      ],
+      [
+       -100.5011877,
+       21.1599954
+      ],
+      [
+       -100.5011013,
+       21.1600855
+      ],
+      [
+       -100.5009091,
+       21.1601777
+      ],
+      [
+       -100.5006996,
+       21.1602548
+      ],
+      [
+       -100.5005838,
+       21.1602998
+      ],
+      [
+       -100.5008797,
+       21.1605745
+      ],
+      [
+       -100.5009735,
+       21.1608495
+      ],
+      [
+       -100.5010653,
+       21.160822
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 03 - cambio de uso de suelo forestal autorizado",
+    "poligono": 3,
+    "superficie_calculada_ha": 0.2999,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 5,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5024301,
+       21.1636376
+      ],
+      [
+       -100.50222,
+       21.1630219
+      ],
+      [
+       -100.5018805,
+       21.1632121
+      ],
+      [
+       -100.5021149,
+       21.1638994
+      ],
+      [
+       -100.5023729,
+       21.1636686
+      ],
+      [
+       -100.5024301,
+       21.1636376
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 04 - cambio de uso de suelo forestal autorizado",
+    "poligono": 4,
+    "superficie_calculada_ha": 2.0284,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 12,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5450984,
+       21.2375072
+      ],
+      [
+       -100.5433566,
+       21.2359467
+      ],
+      [
+       -100.5432962,
+       21.2358737
+      ],
+      [
+       -100.5425976,
+       21.2347093
+      ],
+      [
+       -100.5426816,
+       21.234665
+      ],
+      [
+       -100.5421823,
+       21.2338327
+      ],
+      [
+       -100.5411756,
+       21.2330773
+      ],
+      [
+       -100.5420256,
+       21.2344928
+      ],
+      [
+       -100.5421096,
+       21.2344485
+      ],
+      [
+       -100.5430548,
+       21.2360241
+      ],
+      [
+       -100.5431318,
+       21.2361171
+      ],
+      [
+       -100.5449192,
+       21.2377216
+      ],
+      [
+       -100.5450984,
+       21.2375072
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 05 - cambio de uso de suelo forestal autorizado",
+    "poligono": 5,
+    "superficie_calculada_ha": 0.2316,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 7,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5729139,
+       21.2695994
+      ],
+      [
+       -100.571717,
+       21.2689867
+      ],
+      [
+       -100.5715491,
+       21.2688835
+      ],
+      [
+       -100.5715017,
+       21.2690703
+      ],
+      [
+       -100.5716178,
+       21.2691417
+      ],
+      [
+       -100.5721284,
+       21.2694031
+      ],
+      [
+       -100.5724695,
+       21.2694761
+      ],
+      [
+       -100.5729139,
+       21.2695994
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 06 - cambio de uso de suelo forestal autorizado",
+    "poligono": 6,
+    "superficie_calculada_ha": 0.0964,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 6,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5880554,
+       21.3047745
+      ],
+      [
+       -100.5880507,
+       21.3047266
+      ],
+      [
+       -100.5881482,
+       21.3047177
+      ],
+      [
+       -100.5881274,
+       21.3045172
+      ],
+      [
+       -100.5877878,
+       21.3045134
+      ],
+      [
+       -100.5878142,
+       21.3047828
+      ],
+      [
+       -100.5880554,
+       21.3047745
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 07 - cambio de uso de suelo forestal autorizado",
+    "poligono": 7,
+    "superficie_calculada_ha": 0.2013,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 4,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5881252,
+       21.3054862
+      ],
+      [
+       -100.5880554,
+       21.3047745
+      ],
+      [
+       -100.5878142,
+       21.3047828
+      ],
+      [
+       -100.5878865,
+       21.3055194
+      ],
+      [
+       -100.5881252,
+       21.3054862
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 08 - cambio de uso de suelo forestal autorizado",
+    "poligono": 8,
+    "superficie_calculada_ha": 0.1463,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 4,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5881772,
+       21.3060167
+      ],
+      [
+       -100.5881252,
+       21.3054862
+      ],
+      [
+       -100.5878865,
+       21.3055194
+      ],
+      [
+       -100.5879377,
+       21.3060414
+      ],
+      [
+       -100.5881772,
+       21.3060167
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 09 - cambio de uso de suelo forestal autorizado",
+    "poligono": 9,
+    "superficie_calculada_ha": 0.4602,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 4,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5885049,
+       21.3093581
+      ],
+      [
+       -100.5883455,
+       21.3077326
+      ],
+      [
+       -100.5881038,
+       21.3077357
+      ],
+      [
+       -100.5882692,
+       21.3094217
+      ],
+      [
+       -100.5885049,
+       21.3093581
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pol 10 - cambio de uso de suelo forestal autorizado",
+    "poligono": 10,
+    "superficie_calculada_ha": 0.1388,
+    "superficie_nota": "calculada de los vertices; el oficio solo da el total (4.4241 ha) en lo leido",
+    "tipo_vegetacion": "Mezquital y Pastizal natural (conjunto de los 10 poligonos; no desglosado por poligono)",
+    "predio": "sin correspondencia poligono-predio en el oficio",
+    "vertices": 6,
+    "municipio": "San Luis de la Paz, Gto.",
+    "fuente": "ASEA/UGI/DGGPI/1494/18 (24-jul-2018), Termino I; texto reconocido por maquina, sin cotejar con la imagen"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100.5884971,
+       21.3098704
+      ],
+      [
+       -100.5885532,
+       21.3098505
+      ],
+      [
+       -100.5885049,
+       21.3093581
+      ],
+      [
+       -100.5882692,
+       21.3094217
+      ],
+      [
+       -100.5883185,
+       21.3099251
+      ],
+      [
+       -100.5884972,
+       21.309872
+      ],
+      [
+       -100.5884971,
+       21.3098704
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

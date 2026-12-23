@@ -1408,6 +1408,17 @@ Detalle en `donativos_revision_parte2.md` y `donativos_revision_parte3.md` (agen
 - **Parte 1** (`donativos_revision_parte1.md`; 17 actas de Apaseo el Alto de 2018, 158 pasajes): ningún donativo ligado al ducto o la empresa. Único pasaje con "la empresa", leído por mí: acta del 9-mar-2018, sobre una barda de ochenta mil pesos en La Cuevita, el presidente municipal dice "estamos en espera de que la empresa nos apoye, no puedo exigir ya que es una donación"; antes un regidor dice que el alcalde le indicó "que la hará un particular" y una regidora habla de "empresas privadas que nos apoyarán". No se nombra a la empresa. La Cuevita no figura en el trazo.
 - **Total de la revisión:** 441 pasajes de 97 actas, sin donativo atribuible al ducto. Es lectura de pasajes extraídos de texto reconocido por máquina, no de las actas completas. Faltan cuatro actas de Apaseo el Alto y la mayor parte de Apaseo el Grande 2018-2021, aún en reconocimiento.
 
+## 5 unquinquagies. Periódico Oficial: Salamanca donó en 2017 un terreno en El Divisador para el centro digital (leído por mí en el texto reconocido, 23-dic-2026)
+Informe del agente: `evidencia/municipios_gto/periodico_empresa_informe.md`. Texto: `Salamanca_PO119_2017-07-26_donacion_ElDivisador_OCR.txt`.
+
+- **Fuente** [OFICIAL]: Periódico Oficial de Guanajuato núm. 119, segunda parte, 26-jul-2017, pp. 129-130. Acuerdo del Ayuntamiento de Salamanca en su 42ª sesión ordinaria del 26-jun-2017, aprobado "por 14 catorce votos a favor y una ausencia". Presidente municipal: Antonio Arredondo Muñoz.
+- **Contenido:** desafecta un inmueble municipal "ubicado en la Comunidad El Divisador", de "217.22 M2", y lo dona al Gobierno del Estado con destino al instituto de educación para adultos "para la construcción y operación de un Centro Digital". Si no se inicia la obra en un año, o la operación en dos, el bien revierte al municipio.
+- **El acuerdo no nombra a la empresa.** El vínculo viene del boletín estatal del 4-jun-2017 (la empresa "invertirá 1 millón 800 mil pesos" en ese centro).
+- **Dos datos a cotejar, sin inferir:** (1) el boletín estatal del 4-oct-2018 habla de un terreno de 120 m2, no de 217.22 m2; (2) El Divisador es la misma comunidad del convenio de oct-2023 por "más de 1.8 millones" para el camino. No hay constancia localizada de que el centro se construyera.
+- **Camión donado en 2021:** el boletín estatal dice $3,050,000.00; según el agente, la empresa dice 3.2 millones (sin cotejar por mí).
+- **Periódico Oficial 2016-2024** (agente): 6,600 ejemplares; 54% de las páginas son imagen sin texto, revisadas solo por sumario. La empresa aparece por nombre únicamente en listas de tarifas (7-jul-2020, 8-nov-2021, 5-sep-2023); ningún acto municipal la nombra.
+- **SinEmbargo 28-may-2018** [PRENSA, agente]: además de ambulancia, equipo deportivo y tubería, refiere dos camiones recolectores ofrecidos a San Luis de la Paz.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
