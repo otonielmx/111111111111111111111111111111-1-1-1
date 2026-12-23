@@ -2259,6 +2259,17 @@ Lista de 46 informes y de 33 referencias: `evidencia/gto_tareas/40_asf_municipio
 - **Periódico Oficial 2017-2019: 33 referencias a sesiones del Ayuntamiento de Villagrán. Son referencias, NO las actas.** Del hueco de actas 81 a 118 aparecen: 87 (28-mar-2018), 88 (27-abr-2018), 090 (24-may-2018), 095 (27-jul-2018), 096 (17-ago-2018), 098 (4-sep-2018) y 101 (8-oct-2018). De 2018-2021: actas 004, 05, 012, 20 y 042 (26-jun-2019). Números de OCR: verificar en imagen.
 - Ninguna referencia corresponde al uso de suelo del ducto, y las páginas leídas no lo mencionan.
 
+### Tarea 42. Apaseo el Alto: sitio oficial, permisos pagados, actas e inventario (reporte de agente; sin cotejar por mí)
+Cronología, lista de 443 actas e inventario por año: `evidencia/gto_tareas/42_apaseo_el_alto_sitio.md`. El sitio que abre es apaseoelaltogto.gob.mx. **Sustituye el "sitio inaccesible" de Apaseo el Alto en las tareas 11 y 41.**
+- **Acta LXIII (31-mar-2017):** aprueba el permiso de uso de suelo (D.U.E. 9.1.No. 123/2017) para la trayectoria del gasoducto; 8 votos a favor y 2 en contra según el refrendo de 2022.
+- **Permisos y refrendos a nombre de la transportadora, 2018-2024 [OFICIAL]:** licencia de construcción LC-091/2018, $9,468.68; refrendo de uso de suelo 30/2019, $86,395.86; PC-73/2019, $10,345.43; PC-055/2020, $10,423.43; PC-069/2021, $10,814.31 (ingreso registrado 5-jul-2021); refrendo 011/2022 (130,292.90 m²), $96,284.04 (pagado 24-mar-2022); PC-104/2022 (13,029.29 metros lineales), $11,270.33; refrendo RUS-059-2023, $100,968.95; PC-117/2023, $11,856.65; PC-065/2024, $12,312.68, y refrendo de 2024, $105,131.83 (misma factura, total $117,444.51). Los importes de 2018 a 2020 solo constan en tabla, sin factura ni libro.
+- **Discrepancia:** el refrendo de 2022 aparece en la tabla publicada como $1,433.47; el permiso, la factura y la contabilidad dicen $96,284.04.
+- 1 y 22-abr-2022: "depósito erróneo" de la transportadora por $90,449.02 y su reembolso. No es donativo.
+- **Ambulancia:** la de TransCanada solo aparece en el Acta CXXV (3-sep-2018) como "gestión para la donación", $1,300,000.00; sin entrega, factura ni alta como donativo. El inventario muestra desde el 4.º trimestre de 2019 una ambulancia Ford 2019 nueva, $1,159,000 (código 5411411000127), **sin decir que sea donada**; después $424,966.67 (2023), $193,166.67 (2024) y $0 (2025-2026). **Duda abierta:** si la gestionada llegó o si es esa Ford; las cifras de presupuesto son compatibles con compra municipal, pero no lo prueban.
+- Actas: 443 revisadas por OCR (incluidas las 87 pendientes); de oct-2021 a 2026 sin mención de la empresa; "gasoducto" en el acta del 10-oct-2021 es "Los Ramones", otro ducto. Cuatro actas no abren. Esta revisión está sujeta a la advertencia de OCR de la tarea 35 hasta que termine el OCR rehecho.
+- Cuentas 2018-2019: sin donativo en efectivo identificado; no hay cuenta pública 2017 ni libro de movimientos 2019 publicados.
+- El enlace publicado del refrendo RUS-059-2023 abre el permiso de un particular: no se copió.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
