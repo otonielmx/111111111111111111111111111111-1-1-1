@@ -2078,6 +2078,14 @@ Una declaración patrimonial no es señalamiento. Solo versión pública oficial
 - **Corrección:** hay inventarios hasta 2026 (no solo 2021-2022) y los contratos están en un segundo portal, transparencia.sanluisdelapaz.gob.mx.
 - Pendiente: 79 archivos de Tesorería (mostró página de verificación; no se rodeó) y 12 relaciones de bienes. Manual: acta y título de concesión (si se entregaron camiones), acta del 10-abr-2018, convenio de donación y pólizas de alta.
 
+### Tarea 32. T-MEC y otros tratados: qué es pertinente a lo documentado (reporte de agente; sin cotejar por mí)
+Informe completo: `TRATADOS_PERTINENTES.md`. **No afirma ninguna violación;** ningún documento del expediente declara una. Requiere revisión de abogado especialista antes de publicar. Varios instrumentos se citan de memoria y están marcados [M] en el informe.
+- **Inversión:** el T-MEC no da arbitraje inversionista-Estado entre Canadá y México (art. 14.2.4); la vía heredada del tratado anterior venció el 1-jul-2023 [CÁLCULO]. Esos capítulos no sirven contra la empresa.
+- **Anticorrupción** (T-MEC cap. 27; tratado transpacífico cap. 26): obligan a los Estados, no a la empresa; la falta de aplicación está excluida de solución de controversias (27.8.3; 26.12.3). Los donativos a municipios no quedan fuera automáticamente, pero exigirían probar intención, beneficio indebido y vínculo con un acto oficial.
+- **Empresas del Estado:** excluyen la contratación pública (T-MEC 22.2.4; transpacífico 17.2.7).
+- **Consulta indígena:** el Convenio 169 obliga al Estado mexicano; el art. 32.5 del T-MEC no crea ese deber.
+- **Cinco puntos con más elementos de hecho y el documento que falta en cada uno:** San José Iturbide (contrato de confidencialidad y permiso); El Marqués (depósito y convenio específico); consulta "no procedente" (evaluación de impacto social y localidades); condicionantes ambientales (informes anuales y prórroga); CFE (contrato y anexos sin testar).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
