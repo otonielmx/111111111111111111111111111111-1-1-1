@@ -1473,6 +1473,17 @@ Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson` (la versi
 - **Sin geometría del ramal** en el gestor federal de ductos, el instituto de planeación estatal ni OpenStreetMap.
 - **Qué cerraría el trazo:** el archivo de trazo (SHAPE) que cita la Gaceta 19/2018 de Corregidora, o recorrido en campo de los postes señalizadores.
 
+## 5 septquinquagies. San Luis de la Paz: dos vehículos registrados como donación de capital en 2019 (cifras cotejadas por mí en los textos extraídos; el vínculo con la empresa NO consta)
+**Fuente** [OFICIAL]: Tesorería municipal, https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/ (estado de situación financiera, estado de variación en la hacienda pública y notas de desglose del 1º y 2º trimestre de 2019; inventario de bienes muebles 2021). Informe: `evidencia/municipios_gto/san_luis_de_la_paz_informe_3.md`.
+
+- **Cuenta 3120 "Donaciones de Capital":** pasa de $3,201,283.00 a $6,107,538.17 en el 2º trimestre de 2019. El estado de variación registra el aumento: $2,906,255.17 (dos millones novecientos seis mil doscientos cincuenta y cinco pesos 17/100).
+- **Inventario 2021:** "UNIDAD 392 AMBULANCIA TIPO II, FORD TRANSIT VAN, 2018", $1,110,000.00; "UNIDAD 391 CAMIÓN RECOLECTOR DE BASURA MARCA INTERNACIONAL […] MODELO 2018", $1,796,255.17.
+- **[CÁLCULO]** 1,110,000.00 + 1,796,255.17 = 2,906,255.17: igual, al centavo, al aumento de las donaciones de capital. Según el agente, la cuenta 1244 Vehículos sube lo mismo en ese trimestre (sin cotejar por mí).
+- **Límite, importante:** ningún documento revisado nombra al donante ni liga estos bienes con la empresa del gasoducto. La prensa de 2018 habla de una ambulancia y de camiones recolectores ofrecidos por la empresa, y sitúa la entrega de la ambulancia hacia el 25-may-2018; el registro contable es de 2019 y no hay explicación del desfase. La coincidencia de bienes y cifras no prueba el origen.
+- **3er trimestre de 2019:** otro aumento de $1,209,880.00 en donaciones de capital, sin desglose (agente).
+- **No obtenido:** actas de cabildo (incluida la del 10-abr-2018; no están publicadas), permiso, uso de suelo, licencia, convenio o contrato; cuenta pública 2016-2018; relación de donaciones. Ingresos 2019-2021 solo por rubro. Sin mención del ducto o la empresa en unos 530 archivos (búsqueda de términos). Cierre del conflicto 2019-2023: no localizado.
+- **Acceso:** la descarga en paralelo activó la página de verificación de Tesorería; el agente no la resolvió y se detuvo; quedaron 89 archivos sin bajar.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
