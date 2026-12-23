@@ -205,7 +205,12 @@ Estado de México, San Luis Potosí, Puebla y Veracruz: sin servidores públicos
 | Nombre | Relación según el documento | Qué hizo (fecha) | Fuente | Tipo |
 |---|---|---|---|---|
 | Juan Diego Gutiérrez Cortina | Proceso lo vincula a Corporación GUTSA, socio del 5 % en TransCanada del Bajío | El documento solo registra el vínculo | EXP 5 sexies | [PRENSA] |
-| Javier Adolfo López Márquez | Notario, Notaría 3 de San Luis de la Paz | Dio fe de hechos (partidas 16,166 a 16,169, 21-dic-2017; 16,187, 16,188 y 16,190, 9-ene-2018) usadas para acreditar posesión en el oficio ASEA 1494/18. Dar fe de un acto no implica señalamiento alguno | EXP 5 duoquadragies | [OFICIAL] |
+| Javier Adolfo López Márquez | Notario 3 de San Luis de la Paz, Guanajuato | Dio siete fes de hechos sobre posesión (partidas 16,166 a 16,169, 21-dic-2017; 16,187, 16,188 y 16,190, 9-ene-2018) citadas en el oficio ASEA 1494/18. Dar fe de un acto no implica señalamiento alguno | EXP 5 duoquadragies; texto del oficio, cotejado | [OFICIAL] |
+| Héctor Arturo Caballero Vértiz | Notario 5 de San Luis de la Paz, Guanajuato | Dio una fe de hechos sobre posesión (partida 5,796, 17-jun-2017; predio en la comunidad de Pozos) citada en el oficio ASEA 1494/18 | Texto del oficio ASEA 1494/18, cotejado | [OFICIAL] |
+| Bulmaro Ramírez Martínez | Notario 1 de San Luis de la Paz, Guanajuato | Ante él constan compraventas de 2001 a 2004 (escrituras 1070, 2404, 2415, 2411 y 2,472) que el oficio ASEA 1494/18 cita como títulos de propiedad; son anteriores al proyecto | Texto del oficio ASEA 1494/18, cotejado | [OFICIAL] |
+| Daniel Cholula Guasco | Notario 2 de San Juan del Río, Querétaro | Además de la escritura 34840 ya registrada: escritura 32,938 (2-mar-2017), poder citado en el oficio ASEA 1494/18 | Texto del oficio ASEA 1494/18, cotejado | [OFICIAL] |
+| Alfonso Martín León Orantes | Notario 238 de la Ciudad de México | Escritura 21,643 (11-ene-2018): poder a favor, entre otros, de Verónica Muñiz García | Textos de los oficios ASEA 1494/18 y 2272/2018, cotejados | [OFICIAL] |
+| José Adolfo Ortega Osorio | Notario 37 de Querétaro | Escritura del 23-oct-2025 con el convenio de la transportadora presentado en el expediente agrario 755/2025 (Celaya) | EXP 5 untricies | [OFICIAL] |
 
 ### 6.2 Empresas (no cuentan como personas)
 
@@ -213,6 +218,8 @@ Estado de México, San Luis Potosí, Puebla y Veracruz: sin servidores públicos
 - Romeher Proyectos y Construcciones, S.A. de C.V.: contrato con el DIF Huimilpan de 2-oct-2023 (4,877,021.37); pagos de 1,500,000.00 (6-oct-2023) y 650,000.00 (6-dic-2023). EXP, DIF-10, DIF-12. No consta representante.
 
 ## Exclusiones aplicadas
+
+Nota (23-dic-2026): los notarios sí se registran cuando un documento oficial los nombra dando fe de un acto del proyecto; registrarlos no implica señalamiento alguno.
 
 - Particulares: propietarios, desarrolladores y sus representantes, notarios, campesinos, ejidatarios, vecinos, activistas, sacerdotes, periodistas, víctimas, autores de bibliografía.
 - DIF Huimilpan: personas con finiquito (dic-2023; el documento no da su cargo); receptores de pagos cuyo concepto truncado no permite saber si son proveedores; Jose Manuel Rivera y Jaqueline Estefany Lopez Pedraza, que reciben "gastos por comprobar" sin cargo indicado (podrían incorporarse si se confirma que son personal del DIF).
