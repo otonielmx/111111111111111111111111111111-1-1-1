@@ -1953,6 +1953,14 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - No se localizaron el dictamen arqueológico, el resolutivo de Protección Civil, licencias posteriores ni derechos cobrados. Sin acuse del resumen de riesgo que pedía el resolutivo ambiental.
 - **El texto por OCR de esa acta en el repositorio está corrompido en ese pasaje y no debe citarse.**
 
+### Punto 02, Juventino Rosas (agente B; sin cotejar por mí)
+- Sin comunicado de la empresa, nota de prensa ni juicio localizados sobre el ducto en el municipio. La única versión de la empresa sigue siendo la del Acta 64.
+- Sin sanción localizada a los funcionarios del punto (búsqueda por términos, 2017-2021). No constan los once convenios ni los firmantes o montos de las licencias.
+- **Auditoría interna a Desarrollo Urbano, jun-jul 2019:** señala recibos sin firma, ingresos ajenos al área, pagos rezagados y permisos no tramitados. Se dio por concluida, **no menciona a la empresa y es anterior al primer registro de licencia** (1-oct-2019).
+- Cuenta pública 2020: tres observaciones sin solventar, sin relación con el ducto.
+- Presidentes municipales: Serafín Prieto Álvarez (2015-2018 y 2018-2021); Fernando Gasca Almanza (2021-2024); Fidel Armando Ruiz Ramírez (desde 2024; fue regidor en 2018-2021).
+- Abierto: quién verificó la entrega de los once convenios en seis meses y qué orden de pago corresponde a cada uno de los nueve registros.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
