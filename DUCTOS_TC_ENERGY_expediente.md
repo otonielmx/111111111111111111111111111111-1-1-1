@@ -869,6 +869,39 @@ Costo reportado por el agente: 2,000 a 2,500 créditos de Firecrawl (estimado), 
 
 Costo reportado por el agente: unos 80 créditos de Firecrawl (estimado).
 
+## 5 duovicies. Cuadre de los 60 millones: El Marqués y Pedro Escobedo, con sus libros (reporte de agente, 23-dic-2026; sin cotejar por mí)
+**Hallazgo principal: el índice 2022 del periódico oficial de Querétaro lista un "Acuerdo que autoriza a… Transportadora de Gas Natural de la Huasteca… la donación en favor del municipio de El Marqués… la cantidad de $15,500,000.00… para el otorgamiento de apoyo en beneficio de la comunidad"** (La Sombra de Arteaga, núm. 25, 15-abr-2022). [OFICIAL según el agente, **solo el título**]
+- El texto no se leyó: el ejemplar supera 50 MB. No se conoce la fecha de aprobación en cabildo.
+- No se comprobó el depósito ni el gasto.
+- Se publicó seis semanas después de la declaración de los 60 millones (4-mar-2022). **No puede afirmarse que forme parte de ellos**, ni lo contrario.
+- Mi intento de confirmarlo con una búsqueda por la cifra exacta no devolvió resultados; queda pendiente abrir el ejemplar.
+
+**Partidas**
+| Municipio, fecha | Qué y monto | Cómo llegó | Registro y destino |
+|---|---|---|---|
+| El Marqués, 16-may-2018 | 1,000 estufas y 12 arcotechos; monto no localizado | Cabildo, Gaceta 75, pp. 17-18 | Sin alta en los libros de 2018; comunidades y planteles no localizados |
+| El Marqués, 11-nov-2021 | Venta de 774 m² a TGNH por 1,450,000 (ingreso por venta, no donativo) | Gaceta 06/2021; periódico oficial núms. 17 y 18 de 2022 | Pago no comprobado; arrendamiento de 721.90 m² sin registro |
+| El Marqués, publicado 15-abr-2022 | **15,500,000** en dinero | Periódico oficial núm. 25 | Depósito y destino no comprobados |
+| Pedro Escobedo, 1-abr-2020 | Ambulancia; monto no localizado | Cabildo, Gaceta 492, punto 5.5 | Entrega a la presidencia municipal hacia el 9-abr-2020 [PRENSA]; inventario no localizado |
+
+**Libros de El Marqués** (ninguna línea, depósito ni proveedor ligado a la empresa)
+- 2018: otros aprovechamientos 20,907,797.20; donaciones de capital 0.00. No aparece alta en especie de estufas ni arcotechos.
+- 2019: otros aprovechamientos 133,890,021.43; donaciones de capital 532,879.90, todo en inmuebles.
+- 2022: otros aprovechamientos 36,837,503, sin desglose; donaciones de capital 7,485,127.23 (2021: 5,383,800.03), composición desconocida. Los 15.5 millones podrían estar en alguno de esos rubros; **no está verificado**.
+- 2020 y 2021 no se revisaron. No se localizaron conciliaciones bancarias ni balanzas.
+
+**Libros de Pedro Escobedo:** solo se halló un estado de ingresos de ene-sep 2022, sin línea de donativos, y libros de 2017. No se localizaron los estados de 2018-2021 ni el inventario de 2020.
+
+**No se cuentan:** las estufas y arcotechos municipales de 2020-2023 que no mencionan a la empresa, ni un remolque donado por un particular en 2019.
+
+**Cobertura:** índices del periódico oficial 2018-2022 completos por búsqueda de texto (sin menciones en 2018-2021). Gacetas municipales, parcial. Sin revisar: informes de la auditoría estatal y la Plataforma Nacional de Transparencia.
+
+**Faltan:** el acuerdo completo de los 15.5 millones con su acta, depósito, ampliación presupuestal y facturas; el convenio, actas de entrega y padrón de estufas y arcotechos; el alta patrimonial de la ambulancia.
+
+Fuentes: https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=indice-2022.pdf ; https://elmarques.gob.mx/wp-content/uploads/2020/11/9.-Notas_Edos_FInanc_2018.pdf ; https://elmarques.gob.mx/wp-content/uploads/2020/11/1.1_cuenta_publica_anual_2019.pdf ; https://elmarques.gob.mx/inf_consulta/finanzas/2021-2024/2022/cuenta/1.9.pdf ; https://informativodequeretaro.com/recibe-escobedo-ambulancia-donada-por-la-empresa-tc-energia/
+
+Costo reportado por el agente: unos 1,450 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
