@@ -211,6 +211,7 @@ Estado de México, San Luis Potosí, Puebla y Veracruz: sin servidores públicos
 | Daniel Cholula Guasco | Notario 2 de San Juan del Río, Querétaro | Además de la escritura 34840 ya registrada: escritura 32,938 (2-mar-2017), poder citado en el oficio ASEA 1494/18 | Texto del oficio ASEA 1494/18, cotejado | [OFICIAL] |
 | Alfonso Martín León Orantes | Notario 238 de la Ciudad de México | Escritura 21,643 (11-ene-2018): poder a favor, entre otros, de Verónica Muñiz García | Textos de los oficios ASEA 1494/18 y 2272/2018, cotejados | [OFICIAL] |
 | José Adolfo Ortega Osorio | Notario 37 de Querétaro | Escritura del 23-oct-2025 con el convenio de la transportadora presentado en el expediente agrario 755/2025 (Celaya) | EXP 5 untricies | [OFICIAL] |
+| Mario Reyes Retana Popovich | Notario adscrito de la Notaría 24 de Santiago de Querétaro | Ante él se otorgó un contrato de servidumbre sobre una parcela ejidal de El Marqués, calificado de legal por el tribunal agrario (expediente 93/2017, 25-abr-2017). La empresa está testada; atribución por inferencia | NOTARIOS_auditoria.md, documento 4 | [OFICIAL] |
 
 ### 6.2 Empresas (no cuentan como personas)
 

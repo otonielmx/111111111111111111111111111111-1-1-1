@@ -73,6 +73,28 @@ Qué hizo: escritura del 23-oct-2025 (número testado) con el contrato de servid
 ### 3.2 Titular de la Notaría 103 de la Ciudad de México (sin nombre en la sentencia)
 Qué hizo: instrumento 104,521, libro 3,634, del 16-ago-2004, constitución de la transportadora (línea 123). Es el mismo instrumento de 1.5 y 2.3.
 
+## Documento 4. Boletín Judicial Agrario 296: sentencia del Tribunal Unitario Agrario Distrito 42, expediente 93/2017 (25-abr-2017)
+Califica de legal un contrato de servidumbre sobre una parcela ejidal del municipio de El Marqués, Querétaro (ejido, parcela, superficie, partes y nombre de la empresa testados).
+Enlace oficial: https://www.tribunalesagrarios.gob.mx/ta/docs/pub/bol/296.pdf
+Cotejo: pasajes leídos por mí en el texto extraído (líneas 2296, 2407, 2590 y 3545); localizado por un agente.
+
+### 4.1 Mario Reyes Retana Popovich, notario adscrito de la Notaría 24 de Santiago de Querétaro
+Qué hizo: ante él se otorgó la escritura (número y fecha testados) con el contrato de servidumbre voluntaria, continua y aparente de paso entre el titular de una parcela ejidal y la empresa, "para la construcción del Proyecto denominado 'Gasoducto [testado]'". La sentencia dice que al titular "le fueron entregadas directamente las contraprestaciones pactadas" (línea 3545). También consta ante él una escritura de antecedente sobre un predio en Nopala de Villagrán, Hidalgo (línea 2590).
+
+Fila para las tablas ampliadas (N20): contrato de servidumbre | número y fecha testados | partes: titular de parcela ejidal y empresa (nombre testado) | monto testado; la sentencia afirma que se entregó | registro: no leído | tribunal: expediente 93/2017, calificado de legal | se tiene el instrumento: no | notario de la misma entidad que el predio.
+
+Advertencias:
+- **La empresa está testada.** Se atribuye a la transportadora por inferencia: la sentencia cita la adjudicación de la CFE por la licitación "LPSTGN-003/15", con fallo del 8-abr-2016 y servicio por 25 años, y el municipio es El Marqués. No es una identificación expresa.
+- **Número de licitación:** aquí "LPSTGN-003/15"; el reporte del testigo social que se busca se cita como "LPSTGN-004-15". No resuelto.
+- El titular de la Notaría 24 aparece solo como titular; no dio fe y no se cuenta.
+
+## Datos nuevos de notarios ya registrados (reporte de agente, sin cotejar por mí)
+- **José Adolfo Ortega Osorio (37 de Querétaro):** escritura 16,954, convenio modificatorio entre la transportadora y el DIF de Huimilpan (Gaceta de Huimilpan, 31-ene-2025). La escritura 16,869 del convenio original no nombra notario.
+- **Alfonso Martín León Orantes (238 de Ciudad de México):** escritura 27,698 del 29-jun-2021, poder de la transportadora para la donación a El Marqués (La Sombra de Arteaga, 15-abr-2022, pp. 8965 y 8968). Un texto OCR local decía "21,698, diciembre"; es error de lectura.
+
+## Búsqueda de faltantes: resultado (23-dic-2026)
+Informe: `evidencia/guanajuato/notarios_busqueda_informe.md`. Sin notario identificado en Apaseo el Grande, Apaseo el Alto, Celaya, Villagrán, Juventino Rosas, Salamanca, San José Iturbide y San Diego de la Unión; tampoco en Estado de México, Villa de Reyes ni Pedro Escobedo. La fuente más probable de nombres nuevos son los demás oficios forestales de la agencia ambiental (servidor bloqueado por la red) y los boletines agrarios de 2017 a 2021 (revisados 294 a 298 y 300; solo el 296 tiene el caso).
+
 ## Tabla ampliada por instrumento (23-dic-2026)
 
 Reglas de lectura: "no consta" = el documento que cita el instrumento no da el dato. "No consultado" = requiere una fuente que no se abrió. Ninguna escritura se tiene en mano: todo proviene de la mención que hace el documento que la cita. Claves de documento: D1 = oficio ASEA 1494/18; D2 = oficio ASEA 2272/2018; D3 = sentencia agraria 755/2025.

@@ -24,6 +24,8 @@ Corte: 23-dic-2026. Investigación TransCanada / TC Energía. Cada renglón dice
 - **Otros sin permiso todavía:** www.cfe.mx, app.cfe.mx, elfinanciero.com.mx, forbes.com.mx, expansion.mx, goo.gl, docs.google.com, banxico.org.mx, sidof.segob.gob.mx, www.cne.gob.mx, drive.cne.gob.mx, www.tm.org.mx, tcmas.mx (sin www).
 - **Servidor de transparencia de la agencia ambiental (104.209.210.233):** bloqueado por la red; ahí están los oficios forestales (incluidos los que citan notarios) y una póliza a nombre de la transportadora (58842, sin verificar). Abrir a mano.
 - **También bloqueados:** elmarques.gob.mx (fianza 1055-08140-8, sin verificar), www.ienova.com.mx, www.lw.com, latinlawyer.com.
+- **Boletines judiciales agrarios 2017-2021:** www.tribunalesagrarios.gob.mx no envía su certificado intermedio; el emisor (cacerts.rapidssl.com) está bloqueado. Sin revisar la mayoría.
+- **Otros bloqueados:** ran.gob.mx, periodico.hidalgo.gob.mx, legislacion.edomex.gob.mx.
 - **Nota:** la cifra de la oferta ganadora (336,791,032 dólares) proviene de prensa de dominios bloqueados; falta respaldo oficial.
 
 ## 3. Sitios permitidos que no responden
