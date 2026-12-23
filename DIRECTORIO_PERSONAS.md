@@ -143,6 +143,8 @@ No se localizó ninguna persona con nombre en los documentos leídos.
 
 Notarios: las actas no nombran a ninguno.
 
+Notarios que sí constan en el oficio ASEA/UGI/DGGPI/2272/2018 (tramo norte, Comunidad Agraria Santa María del Río): Enrique Javier Olvera Villaseñor, titular de la Notaría 21 de Querétaro (escritura 39696, 23-nov-2016, servidumbre); Daniel Cholula Guasco, titular de la Notaría 2 de San Juan del Río (escritura 34840, 20-jul-2017, convenio modificatorio); Armando Gálvez Pérez Aragón, titular de la Notaría 103 de la Ciudad de México (instrumento 104521, 16-ago-2004, constitución de la sociedad). Dar fe de un acto no implica señalamiento alguno.
+
 ### 4.2 Resto de Guanajuato
 Sin personas con nombre. Cargos en la lista final.
 

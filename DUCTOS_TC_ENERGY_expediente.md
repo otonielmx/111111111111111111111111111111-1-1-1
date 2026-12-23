@@ -1049,7 +1049,7 @@ Costo reportado por el agente: unos 2,500 créditos de Firecrawl (estimado).
 - Acta 62: un regidor propuso "que se autorice hasta tener el 100% de los convenios notariados".
 - Acta 64: los representantes de la empresa dijeron que faltaban "once convenios… por pasar ante la fe del notario público", por "cuestiones legales que están por subsanarse, tales como que el poseedor no cuenta con el documento que acredite la propiedad, sólo tiene la posesión".
 
-Dos búsquedas en la web no arrojaron ninguna fuente que identifique a ese notario. Notarías que sí constan en otros documentos de la empresa, **sin relación acreditada con Juventino Rosas**: la 37 de Querétaro (servidumbre de 2025 validada por el tribunal agrario de Celaya, copia sin cotejar), la 238 de la Ciudad de México (poderes de la empresa) y la 103 de la Ciudad de México (constitución de la sociedad, 2004).
+Dos búsquedas en la web no arrojaron ninguna fuente que identifique a ese notario. Notarías que sí constan en otros documentos de la empresa, **sin relación acreditada con Juventino Rosas**: la 37 de Querétaro (servidumbre de 2025 validada por el tribunal agrario de Celaya, copia sin cotejar), la 21 de Querétaro y la 2 de San Juan del Río (servidumbre de Santa María del Río, S.L.P., sección 5 tricies), la 238 de la Ciudad de México (poderes de la empresa) y la 103 de la Ciudad de México (constitución de la sociedad, 2004).
 
 **Dónde consta el nombre:** en el apéndice de las actas 51 y 64 (la documentación "revisada ampliamente" se ordenó agregar ahí), en el expediente de Desarrollo Urbano (oficio DU-AH/017-053), en el Registro Agrario y en el Registro Público de la Propiedad de Guanajuato, donde se inscriben las servidumbres.
 
@@ -1095,6 +1095,24 @@ dba5f322399739b709d7f8718691bc101292ba2a203882ff707f58a07ed7fd0d  evidencia/juve
 - **Dinero:** de 1,729,602.4 miles de pesos pagados en 2016 por ese gasoducto, la auditoría clasifica 452,167.1 miles como "costo hundido" (capacidad pagada y no usada).
 
 **Por qué importa aquí:** la misma lista de centrales incluye "Salamanca (2020)", una central que en 2017 la CFE decía no tener en su planeación. El ramal Salamanca de Tula–Villa de Reyes se contrató para llevar gas a Salamanca, entró en operación comercial en 3T-2023 y la central de ciclo combinado arrancó en feb-2025 (sección 5 quinvicies). Son dos gasoductos distintos con destino a la misma zona; ningún documento leído explica cómo se reparte el suministro entre ambos.
+
+## 5 tricies. Verificación de dos afirmaciones del tramo norte (leídas por mí, 23-dic-2026)
+
+**1. "Sin contraprestación a la vista"**
+Quiere decir: el único documento oficial que tengo sobre los ejidos de ese tramo no menciona pago alguno a las comunidades. No quiere decir que no se les pagó.
+- Fuente: oficio ASEA/UGI/DGGPI/2272/2018, texto completo en `evidencia/guanajuato/ASEA_oficio_2272_2018_texto.md` [OFICIAL-leído].
+- Busqué en todo el texto: "contraprestación", "indemnización" y "renta" aparecen cero veces. Los únicos importes en pesos son $1,592.00 (derechos del trámite) y $111,124.31 (compensación ambiental al Fondo Forestal Mexicano, recibo DINFFM-669).
+- Las dos asambleas (Ejido San Pedro, San Diego de la Unión, 5-jun-2017; Comunidad Agraria Santa María del Río, 25-mar-2017) aprobaron lo mismo, con texto idéntico: abrir caminos nuevos en tierras de uso común, ampliar los existentes "sin ningún tipo de menoscabo o restricción", y autorizar a la empresa a gestionar a su nombre el cambio de uso de suelo forestal.
+- **Límite:** el oficio resume las actas; no las transcribe. El dinero, si lo hubo, estaría en el contrato de servidumbre, que el oficio solo cita. Ese contrato no lo tengo.
+- **Dato nuevo, con notarios:** la servidumbre de Santa María del Río consta en la escritura 39696, tomo 673, del 23-nov-2016, ante el titular de la Notaría 21 de Querétaro (Enrique Javier Olvera Villaseñor); se modificó en la escritura 34840, tomo 398, del 20-jul-2017, ante el titular de la Notaría 2 de San Juan del Río (Daniel Cholula Guasco). La servidumbre se firmó cuatro meses **antes** de la asamblea del 25-mar-2017 que el oficio cita. El oficio no menciona escritura de servidumbre para el Ejido San Pedro.
+
+**2. Los 52 millones de Villa de Reyes**
+Verificado, y la nota es más clara de lo que yo había escrito.
+- Fuente: El Financiero, 24-ago-2017, "CFE paga a Villa de Reyes 52 mdp por obras de gasoducto" [PRENSA-leída, una sola fuente].
+- **Quién pagó:** la CFE, no la empresa. El alcalde habló de "al menos 52 millones de pesos" por derechos de instalación de "una red de gasoductos".
+- **Qué ducto describe:** el "ramal Villa de Reyes", de unos 19 km, que surtirá a la termoeléctrica y a dos centrales de ciclo combinado. La nota dice que ese ramal "se interconectará" con Tula–Villa de Reyes, Los Ramones II y Villa de Reyes–Aguascalientes–Guadalajara. Es decir, trata a Tula–Villa de Reyes como un ducto distinto.
+- **Conclusión:** no hay base para atribuir ni un peso de esos 52 millones a Tula–Villa de Reyes. La nota no desglosa por ducto.
+- **Falta:** la ley de ingresos y la cuenta pública 2017 de Villa de Reyes, para ver el concepto y el pagador registrados.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
