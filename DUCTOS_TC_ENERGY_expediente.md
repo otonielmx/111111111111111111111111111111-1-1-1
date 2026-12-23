@@ -308,6 +308,45 @@ De 782 localidades (743 rurales y 39 urbanas): Guanajuato 47.5 %, Querétaro 35 
 
 **Pendiente de este mismo documento:** el texto de CFEnergía no menciona a San Sebastián de Juárez; la duda entre Jilotepec y Nopala sigue abierta. Falta leer sus capítulos sobre conflictos en Guanajuato y Querétaro.
 
+## 5 undecies. San Luis Potosí (reporte de agente, 23-dic-2026; 3 datos cotejados por mí)
+**Resultado principal: no se halló conflicto documentado atribuible a los ductos de TC en San Luis Potosí.** Las búsquedas en prensa local no dieron nada; los portales oficiales del estado no se consultaron directamente, así que no prueba que no existan.
+
+**Dos atribuciones que hay que evitar**
+- El bloqueo del **Ejido Carranco (Villa de Reyes)** es de otro ducto: Villa de Reyes–Aguascalientes–Guadalajara, de Fermaca. [OFICIAL, **cotejado**: ASF 2018 y ASF 2019, que registra el reinicio de obra el 13-nov-2019 tras acuerdo con el ejido]
+- El amparo nahua de **Matlapa y Axtla (2017)** es contra el gasoducto de Enercitro, no contra TC. [PRENSA: Proceso, 7-ago-2017]
+
+**Cronología**
+- 19-dic-2005: la CRE modifica el permiso G/160/TRA/2004; Naranjos–Tamazunchale queda en 127 km y 36 pulgadas. Opera desde dic-2006. [OFICIAL: DOF y ASF]
+- Jun-2013 a nov-2014: vestigios arqueológicos, 242 días de fuerza mayor y entrada en operación de Tamazunchale–El Sauz (unos 230 km, 600 millones de dólares según la empresa). Tres fuentes dan tres fechas de noviembre de 2014: día 1, 6 y 17.
+- **14-dic-2017: inicia el caso fortuito de Tula–Villa de Reyes por "Demora en la Autorización por parte del INAH".** [OFICIAL, **cotejado**: ASF 2019]
+- 19-abr-2018: El Universal San Luis reporta obras detenidas y que TransCanada pedía al menos 20 arqueólogos pagados por ella. [PRENSA]
+- Ene-2020: avance de 91.8 %. [OFICIAL, **cotejado**: ASF 2019]
+- 5-jul-2025: se inaugura la central de ciclo combinado de Villa de Reyes, 437.2 MW. [OFICIAL, visto en resumen]
+- 29-jul-2026: Líder Empresarial reporta que la CFE tiene el ducto "en proceso de definición", sin calendario ni presupuesto. [PRENSA]
+
+**Municipios**
+- Tula–Villa de Reyes: Santa María del Río (solo de paso) y Villa de Reyes (punto final). Sin licencias, cobros ni actas de cabildo localizadas.
+- Tamazunchale: entrega en el predio El Tepetate, a unos 8 km de la cabecera. [OFICIAL: DOF]
+- Huasteca: no se halló la lista de municipios que cruzan los ductos de Tamazunchale.
+- CFEnergía dice que el ducto se instala en la región del Parque Nacional Gogorrón y lo ubica en "Río Verde". El parque está en Villa de Reyes; parece error del documento. Cotejar con la manifestación de impacto ambiental.
+
+**Lo que no cuadra**
+- Los "60 sitios arqueológicos": la cifra sale de una sola nota (El Universal San Luis), que los sitúa en "la Huasteca potosina, Querétaro y Guanajuato", aunque Tula–Villa de Reyes no toca la Huasteca. CFEnergía repite la cifra citando esa nota. Es una fuente, no dos.
+- Líder Empresarial dice que la obra "no inició operaciones comerciales" sin distinguir el tramo Norte, que opera desde 2022.
+- No se halló cuánto gas del tramo Norte consume la central de Villa de Reyes.
+- Sin declaraciones localizadas de gobernadores, alcaldes, diputados ni cámaras.
+
+**Minería de datos:** compras federales, 0 resultados; DOF por proveedor estructurado, solo cubre el sumario del día; datos.gob.mx respondió acceso denegado; no hay proveedor del Registro Agrario Nacional.
+
+**Fuentes**
+- El Universal San Luis, 19-abr-2018: https://sanluis.eluniversal.com.mx/estado/inah-detiene-gasoducto-a-villa-de-reyes/
+- Proceso, 7-ago-2017: https://www.proceso.com.mx/nacional/estados/2017/8/7/comunidades-de-la-huasteca-potosina-ganan-amparo-contra-gasoducto-189057.html
+- Líder Empresarial, 29-jul-2026: https://www.liderempresarial.com/cfe-retoma-el-gasoducto-tula-villa-de-reyes-que-se-sabe-del-proyecto-para-slp/
+- TC Energy, 17-nov-2014: https://www.tcenergy.com/announcements/2014/2014-11-17transcanadas-tamazunchale-pipeline-extension-now-operational/
+- DOF, permiso G/160/TRA/2004: https://dof.gob.mx/nota_detalle_popup.php?codigo=2120565
+
+Costo reportado por el agente: 100 a 120 créditos de Firecrawl (estimado).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
