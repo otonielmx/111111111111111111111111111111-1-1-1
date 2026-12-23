@@ -2156,6 +2156,18 @@ Tabla por año y por estado: `evidencia/gto_tareas/31_registros_extranjeros_beca
 - **Cuadre:** Querétaro cuadra si 389 + 50 (2025) + 44 (2026) = 483. Hidalgo da 531 o 623 acumulados (la diferencia, 92, iguala las becas de 2026; sin verificar). Guanajuato solo tiene 2021: 100 según la empresa, 5 en el boletín estatal.
 - Cifras nacionales: "más de 1,500 becas, más de 28 millones" (feb-2022) y "más de mil, cerca de 30 millones" (may-2022): redondeos distintos, no necesariamente contradictorios. Las notas alternan "desde 2017" y "desde 2018".
 
+### Tarea 12. Boletines judiciales agrarios 2022-2026 (reporte de agente; sin cotejar por mí)
+- Boletines 323 a 373 (mar-2022 a nov-2026; 2,251 páginas): **ninguna sentencia ni punto resolutivo sobre el ducto o la empresa.** Cero páginas con "gasoducto", "gas natural", "Transportadora de Gas" o "servidumbre voluntaria".
+- Búsqueda automática por términos sobre texto y OCR, no lectura página por página. **No descarta convenios validados:** la sentencia 755/2025 ya registrada no aparece en estos boletines.
+- Pendiente manual: buscador de sentencias y listas diarias de los tribunales agrarios (bloqueados).
+
+### Tarea 15. Auditoría estatal: dictámenes por municipio y año (reporte de agente; sin cotejar por mí)
+- 81 combinaciones municipio-año; 75 con dictamen leído al menos por título y estado. **Ningún dictamen menciona gasoducto ni a la empresa.** No se leyeron los informes de resultados (el sitio de la auditoría pide verificación).
+- [OFICIAL] San Luis de la Paz 2017: recomendaciones sobre "unidades recibidas en donación" y "en comodato" no atendidas (sin donante ni unidades; anterior a la oferta de 2018).
+- [OFICIAL] Salamanca 2023: observación 003, "condonación de costos por permisos de construcción", no solventada (**no se sabe a quién benefició; no atribuir**).
+- Otros no solventados, sin relación documentada: Salamanca nov-dic 2018 ("donación de caballos"); San José Iturbide 2021 ("áreas de donación de fraccionamientos"); San Luis de la Paz 2021 ("comodato de bien de dominio público").
+- Sin localizar: Apaseo el Alto 2018 y 2019, Juventino Rosas 2019, Salamanca 2019 y 2024, San Diego de la Unión 2019. No se revisaron auditorías de obra pública ni de aportaciones federales.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
