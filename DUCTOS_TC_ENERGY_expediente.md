@@ -2582,6 +2582,10 @@ Reporte: `evidencia/gto_tareas/76_jr_actas_2018.md`. Acta 77 (28-mar-2018, pp. 4
 
 En los egresos de 2024 de Salamanca aparece 1,814,716.28 devengado y pagado con fuente de financiamiento 1.7, y hay ficha del proyecto en el formato 0332. La cifra es idéntica al contrato 026-2023. La fuente 1.7 es la clase a la que pertenece el fondo 1723913100 (transferencias del sector privado) y también el 1722913100 (convenio con beneficiarios); es una clase, no un aportante. Pendiente de recibir el archivo para leerlo: número completo del fondo, fecha de pago y nombre del proyecto. Contraste con el formato de la plataforma nacional, que declaró el origen como "municipal".
 
+### Tarea 75. Tierra y agua en El Divisador, 2015-2026 (reporte de agente, sin cotejar por mí)
+
+Reporte: `evidencia/gto_tareas/75_divisador_tierra_agua.md`. En el texto legible del Periódico Oficial no hay expropiación, declaratoria de utilidad pública ni donación de tierra con motivo de agua en El Divisador ni en los ejidos vecinos (54 % de las páginas no tiene texto). El único acto de tierra localizado es la donación municipal de 217.22 m² de 2017, con motivo educativo. Obras: drenaje en 2022 con fondo federal, 2,559.1 miles de pesos pagados, contrato DGOP/AD/LE/FAISM/061-2022 (Auditoría Superior de la Federación, p. 10); alcantarillado "tercera etapa" concluido en 2024 (Acta 26/2025, p. 16). Sin abrir: dictamen de 2017 del organismo de agua que menciona "Construcción integral de agua potable El Divisador" (solo extracto de buscador). La manifestación de impacto ambiental de 2010 es de la cogeneración de CFE, con un ramal de 747 m desde un gasoducto de Pemex junto al ejido El Divisador; no es de la transportadora. Lo hallado no respalda la hipótesis del agua ni la descarta.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
