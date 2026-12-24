@@ -63,3 +63,13 @@ Auditoría Superior de la Federación, n.º 1058, "Participaciones Federales a M
 - El Sol de Salamanca del 27-oct-2023 confirma convenio y monto (no se guardó copia).
 - Entre el 1 y el 31 de octubre de 2023 solo hubo sesiones de Ayuntamiento el 6 y el 20; no se localizó la autorización del convenio.
 - En el Drive de contratos del municipio solo están los contratos 066 a 089 de 2023.
+
+### Congreso del Estado: qué hay publicado (leído por mí, 24-dic-2026)
+
+Extracto de comunicaciones recibidas en Pleno, 29-feb-2024, punto 3.14 (`congreso-gto.s3.amazonaws.com/uploads/orden_archivo/archivo/32670/03__Extracto_-_29_febrero_2024.pdf`, SHA-256 `bd704e759a5e08801fd0a68c447a6c140cd3ef6c3b960e64484b30dedbb0bae6`, con texto):
+
+> "La tesorera municipal de Salamanca, Gto., remite copias certificadas de la octava y novena modificaciones al presupuesto de egresos para el ejercicio fiscal 2023." Trámite: "Enterados y se remite a la Auditoría Superior del Estado de Guanajuato."
+
+- Coincide con el oficio TMS/0204/2024 que encabeza el acta 55.ª.
+- **El Congreso publica el extracto, no los documentos.** Las copias certificadas con sus anexos quedaron en el Congreso y en la Auditoría Superior del Estado; no localicé que estén en línea.
+- El sitio del Congreso sí abre desde este servidor; se pueden revisar los extractos de las otras modificaciones (cuarta a séptima) para fechar cada envío.
