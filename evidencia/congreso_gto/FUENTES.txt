@@ -1,0 +1,47 @@
+﻿FUENTES - Tarea 2: Auditoría Superior del Estado / Congreso del Estado
+La fecha de captura es la hora UTC de la descarga (23-dic-2026 en hora de Guanajuato).
+
+dictamen_506-4-IRASEG_cuenta-publica-2023_Salamanca.pdf
+  URL: https://congreso-gto.s3.amazonaws.com/uploads/dictamen/archivo/6559/6613-22.pdf
+  Captura: 2026-12-24T04:50:43.290Z
+  Tamaño: 9688864 bytes; páginas: 22
+  SHA-256: 248a6365f9b0b707dcc95c45b80d86b31c14725c1db9a15c6b56419c1ba07252
+
+acuerdo-34_cuenta-publica-2023_Salamanca.pdf
+  URL: https://congreso-gto.s3.amazonaws.com/uploads/dictamen/decreto_firmado/6559/ACUERDO-34.pdf
+  Captura: 2026-12-24T04:50:46.326Z
+  Tamaño: 518618 bytes; páginas: 1
+  SHA-256: 28e5938a464e93643ade394adc9364f3c9fd9c6df06a4ea52d474551bdf0ff3f
+
+orden-del-dia_diputacion-permanente_2024-09-17.pdf
+  URL: https://congreso-gto.s3.amazonaws.com/uploads/orden_archivo/archivo/34916/Orden_del_d_a_diputaci_n_permanente_17_septiembre_2024.pdf
+  Captura: 2026-12-24T04:50:47.753Z
+  Tamaño: 177360 bytes; páginas: 1
+  SHA-256: c5b5f81c32fb15b244c7f9820b5eab3feadd1aee1438ab2aab235edee4f51777
+
+dictamen_26-ERASEG_entrega-recepcion_Salamanca.pdf
+  URL: https://congreso-gto.s3.amazonaws.com/uploads/dictamen/archivo/7023/6613-254.pdf
+  Captura: 2026-12-24T04:50:49.212Z
+  Tamaño: 1989598 bytes; páginas: 30
+  SHA-256: 7e11ec850604f8d6cb98686a2957af1d23d47d89c99ce6a9419ca5615cb66760
+
+dictamen_171-IRASEG_cuenta-publica-2024_Salamanca.pdf
+  URL: https://congreso-gto.s3.amazonaws.com/uploads/dictamen/archivo/7299/6613-473.pdf
+  Captura: 2026-12-24T04:51:12.340Z
+  Tamaño: 2715279 bytes; páginas: 24
+  SHA-256: ea887be1e3fcceddfba6568ef3b6654eec36ffd5ee5602801f5dd858d38f66a0
+
+acuerdo-332_cuenta-publica-2024_Salamanca.pdf
+  URL: https://congreso-gto.s3.amazonaws.com/uploads/dictamen/decreto_firmado/7299/ACUERDO-332.pdf
+  Captura: 2026-12-24T04:51:14.230Z
+  Tamaño: 77436 bytes; páginas: 1
+  SHA-256: 228088f3bdccc977e2f4915be62461c2df1c996122fc509cbe362874680ba910
+
+PÁGINAS CONSULTADAS (sin archivo)
+https://www.congresogto.gob.mx/gaceta/informe-de-resultados (listado, 60 páginas)
+https://www.congresogto.gob.mx/iniciativas/6573 (506/LXV-IRASEG, cuenta pública 2023)
+https://www.congresogto.gob.mx/iniciativas/6593 (4/LXVI-IRASEG, cuenta pública 2023)
+https://www.congresogto.gob.mx/iniciativas/7416 (171/LXVI-IRASEG, cuenta pública 2024)
+https://www.congresogto.gob.mx/iniciativas/8431 (305/LXVI-IRASEG, cuenta pública 2025)
+https://www.congresogto.gob.mx/iniciativas/7097 (26/LXVI-ERASEG, entrega-recepción)
+Informe General de Resultados ASEG 2024, 118 páginas: 0 menciones de Salamanca.
