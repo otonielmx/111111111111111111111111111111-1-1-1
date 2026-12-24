@@ -334,6 +334,13 @@ Jornada: 1 de julio de 2018. Fechas de campaña por confirmar con el instituto e
 - El ejido San Pedro, de San Diego de la Unión, tiene asamblea documentada y el cruce mejor sustentado, y ningún juicio localizado.
 - Piezas que más faltan: constancia de la Procuraduría Agraria, acta de asamblea, avalúo con valores, montos e inscripción en el Registro Agrario.
 
+## Padrón agrario de 175 núcleos (recibido el 24-dic-2026)
+
+- Hay ficha de 28 de los 42 ejidos que cruza el trazo. Faltan los 14 de Celaya, Villagrán y San Diego de la Unión.
+- El padrón no registra servidumbres: no confirma ni descarta la inscripción de los contratos, y el conteo de 50 de 260 no cambia.
+- Seis ejidos cruzados parcelaron tierra de uso común con inscripciones de 2017 a 2024. No consta relación con el ducto.
+- Dos expropiaciones en Apaseo el Grande con decreto del 1-sep-2016, de 112.399856 y 4.577796 hectáreas; falta leer a favor de quién.
+
 # 10. Personas: empresa, funcionarios y notarios
 
 Aparecer en un acto no es señalamiento. La columna "por qué" dice por qué importa para la investigación, no que haya falta.

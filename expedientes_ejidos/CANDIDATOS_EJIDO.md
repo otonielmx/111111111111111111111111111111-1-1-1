@@ -94,3 +94,7 @@ A menos de 500 m sin cruce: Los Aguilares.
 - **Ejido San Pedro:** el oficio de ASEA 2272/2018 cita su asamblea del 5-jun-2017 y el expediente ya lo ubica en **San Diego de la Unión**. La capa coincide: ese San Pedro cruza con trazo oficial exacto (unos 8,471 m). Es el ejido con asamblea documentada y el de cruce mejor sustentado, y **no tiene carpeta de expediente**: no se localizó juicio agrario de ese municipio. No confundir con San Pedro Tenango el Nuevo, de Apaseo el Grande (unos 2,087 m, con rectas).
 - **Sin carpeta pese a cruzar:** San Diego de la Unión (1 ejido), Celaya (9 con cruce probable, entre ellos San Miguel Octopan y Anexos) y Villagrán (4). No se localizaron expedientes agrarios de esos municipios; "no localizado" no significa que no existan.
 - Las parcelas individuales (533 a 536/2025, 611.90 m² cada una) están dentro de algún ejido, pero la sentencia lo testa.
+
+## Padrón agrario recibido el 24-dic-2026
+
+Hay ficha del padrón (PHINA) de 28 de los 42 ejidos cruzados; ver `evidencia/gto_tareas/68_phina_175_nucleos.md`. No trae servidumbres, así que no cambia el conteo de piezas. Faltan las fichas de Celaya, Villagrán y San Diego de la Unión.

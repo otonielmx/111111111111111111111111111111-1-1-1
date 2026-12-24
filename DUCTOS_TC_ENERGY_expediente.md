@@ -2483,6 +2483,15 @@ Detalle: `evidencia/gto_tareas/55_faltantes_cruce.md`.
 - **Aviso:** los archivos de actas 71 a 99 de Juventino Rosas que hay en disco son del periodo 2021-2024, no de 2018. Las de 2018 siguen faltando.
 - El análisis forense (metadatos y rutas internas) no ubicó ningún faltante.
 
+### Tarea 68. Padrón agrario (PHINA) de 175 núcleos, recibido del usuario el 24-dic-2026
+
+Reporte: `evidencia/gto_tareas/68_phina_175_nucleos.md`; fichas en `evidencia/phina_guanajuato/`. Son transcripciones de la consulta, no la impresión oficial; revisadas por mí, sin nombres de personas.
+
+- De 42 ejidos cruzados por el trazo, 28 tienen ficha; faltan los 14 de Celaya, Villagrán y San Diego de la Unión.
+- Ninguna de las 702 acciones es servidumbre: el padrón no confirma ni descarta la inscripción de los contratos.
+- Seis ejidos cruzados parcelaron uso común con inscripciones de 2017 a 2024 (Álvaro Obregón, Villa de Apaseo, La Fragua, Ameche, San Pedro Tenango el Nuevo, San Cristóbal). No consta relación con el ducto.
+- Dos expropiaciones en Apaseo el Grande con decreto del 1-sep-2016 (Caleras de Ameche y La Norita); beneficiario sin leer.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
