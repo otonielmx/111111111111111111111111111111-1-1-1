@@ -2566,6 +2566,10 @@ Reporte: `evidencia/gto_tareas/81_pnt_salamanca_convenios_2024.md`. 78 filas; el
 
 Reporte: `evidencia/gto_tareas/82_pnt_salamanca_ingresos_2024.md`. 60 filas; ningún ingreso privado. De abril a diciembre de 2024 la Dirección de Ingresos solo reportó fondos entregados por el Estado: no hay impuestos, derechos, productos ni aprovechamientos. Una cifra de 17,094,541,017 en el primer trimestre es un error de captura evidente.
 
+### Tarea 83. Salamanca en la plataforma nacional: licencias de construcción 2023 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/83_pnt_salamanca_licencias_construccion_2023.md`. 189 permisos; ninguno en El Divisador ni a la empresa. Naturgy México tiene dos, urbanos. Para el ramal hacen falta los años 2017 a 2020.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
