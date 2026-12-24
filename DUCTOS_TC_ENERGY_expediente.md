@@ -2492,6 +2492,14 @@ Reporte: `evidencia/gto_tareas/68_phina_175_nucleos.md`; fichas en `evidencia/ph
 - Seis ejidos cruzados parcelaron uso común con inscripciones de 2017 a 2024 (Álvaro Obregón, Villa de Apaseo, La Fragua, Ameche, San Pedro Tenango el Nuevo, San Cristóbal). No consta relación con el ducto.
 - Dos expropiaciones en Apaseo el Grande con decreto del 1-sep-2016 (Caleras de Ameche y La Norita); beneficiario sin leer.
 
+### Decreto de expropiación de Caleras de Ameche (Diario Oficial, 5-sep-2016), leído por mí
+
+Detalle en `evidencia/gto_tareas/68_phina_175_nucleos.md`. A favor del Gobierno del Estado de Guanajuato, para reservas territoriales e industria; 112-39-98.566 hectáreas; indemnización de $62,284,333.00; valor de $554,131.78 por hectárea de riego según avalúo federal del 24-ago-2016. No menciona el gasoducto ni a la empresa. El PDF no se guarda por traer nombres de ejidatarios.
+
+### Salamanca: acta de la 48.ª sesión, por revisar (24-dic-2026)
+
+El usuario reporta desde su navegador que la 48.ª sesión menciona agua potable en El Divisador, no el gasoducto. **No se descarta** (instrucción del usuario: puede estar registrada como agua): falta leer quién paga la obra, con qué convenio y si se nombra a un donante. El acta que se buscaba es la 50.ª (6-oct-2023).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

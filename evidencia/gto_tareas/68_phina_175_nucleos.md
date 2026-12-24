@@ -44,3 +44,18 @@ Los otros 22 ejidos cruzados con ficha no tienen acción desde 2016.
 - Fichas de Celaya, Villagrán y San Diego de la Unión (14 ejidos cruzados).
 - El decreto del 5-sep-2016.
 - El asiento de servidumbres, que no está en este padrón.
+
+## Decreto de Caleras de Ameche, leído por mí (24-dic-2026)
+
+Recibido del usuario. Diario Oficial del 5-sep-2016, Primera Sección, pp. 55-58; 4 páginas en imagen, SHA-256 `2be3921098862ddf9bfe2892a36d93b73fec2c7a8e2fcb1587dc2b1354e08683`. Leído en la imagen, las cuatro páginas legibles. **El PDF no se guarda en el repositorio: trae una lista de ejidatarios con nombre.** [OFICIAL, cotejado por mí]
+
+- **A favor de quién:** del Gobierno del Estado de Guanajuato (p. 58, decreto primero).
+- **Para qué:** "creación de reservas territoriales y áreas para el desarrollo de la industria"; el texto habla de transporte de carga, logística, patios ferroviarios y plantas industriales (p. 57). **No menciona gasoducto ni a la empresa.**
+- **Superficie:** 112-39-98.566 hectáreas de riego: 12-29-73.087 de uso común y 100-10-25.479 parceladas (p. 56).
+- **Quién lo pidió:** el Gobierno del Estado, oficio SAI 260/2015 del 5-nov-2015, por 128-24-82.036 hectáreas; el 17-ago-2016 excluyó 15-84-64.530 (p. 55).
+- **Indemnización:** $62,284,333.00 (sesenta y dos millones doscientos ochenta y cuatro mil trescientos treinta y tres pesos 00/100), a cargo del Gobierno del Estado (p. 58).
+- **Valor por hectárea:** $554,131.78 (quinientos cincuenta y cuatro mil ciento treinta y un pesos 78/100), avalúo del instituto federal de avalúos RG-2211-ZNB, secuencial 02-16-454, del 24-ago-2016 (p. 57).
+- **Firmas:** Enrique Peña Nieto y María del Rosario Robles Berlanga, 1-sep-2016.
+- **Reversión:** si en cinco años no se cumple el fin, el fideicomiso del fomento ejidal puede reclamarla (p. 58).
+
+**Lectura:** esta expropiación no es del ducto; es para suelo industrial del Estado. Sirve por una razón distinta: da un valor oficial de la tierra de riego en Apaseo el Grande en agosto de 2016, el mismo municipio y la misma época de los contratos de servidumbre. No se usa para estimar ningún pago. Falta el decreto de La Norita.
