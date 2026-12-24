@@ -108,3 +108,41 @@ Cuando esta sección difiera de las secciones 1 a 3, vale esta por ser posterior
 | Inventarios de Pedro Escobedo y Huimilpan; inventarios de El Marqués 2019-2022 | sitios municipales | 403 del proxy (Pedro Escobedo, Huimilpan); no localizados (El Marqués) |
 | Matriz inmediata, escrituras y consejo de las sociedades del grupo | Registro Público de Comercio (SIGER) | pide cuenta; host probado bloqueado |
 | Sanciones y listas | api.opensanctions.org | exige clave; no consultado |
+
+## 8. Estado al cierre del 23-dic-2026
+
+Tomado del expediente y de los apartados de límites y hosts de `evidencia/gto_tareas/`. No se hicieron pruebas nuevas al escribir esta sección. Las vías son sugerencias; no se envió ninguna solicitud.
+
+### Sigue bloqueado
+
+| Qué | Motivo | Vía |
+|---|---|---|
+| Sitios de Salamanca (salamanca, gaceta, ptransparencia) | no abren / cortan la conexión | solo desde México |
+| Poder Judicial de Guanajuato y gaceta del Congreso | cortan la conexión | solo desde México |
+| inaeba, portaldgi, smaot, app, educafin, datos, portalsocial, informacionpublica (.guanajuato.gob.mx) | no responden desde la sesión | solo desde México |
+| INDAABIN, tcmas | no accesibles desde la sesión | solo desde México |
+| web.archive.org, 104.209.210.233, informe.asf, drive.cre, sedatu, transparencia.asea, conafor/cnf, inah, secure.globalsign.com (necesario para cnbv) | el proxy los rechaza (403) | permitir en la red o consulta manual |
+| app.semarnat.gob.mx | 403 | consulta manual |
+| San Diego de la Unión (sdu.gob.mx) | 502 | consulta manual; solicitud |
+| Sitios de Huimilpan y Pedro Escobedo | 403 del proxy | permitir en la red |
+| aseg.gob.mx, sji.gob.mx, juventinorosas.gob.mx, portada de apaseoelaltogto, tesorería de San Luis de la Paz, transparencia.elmarques, sec.gov | página de verificación en alguna consulta; no se elude (parte del contenido sí se leyó) | consulta manual |
+| datos.gob.mx/repodatos, datos.ran, phina.ran, oem.com.mx | 403 | consulta manual |
+| zonafranca.mx | robots.txt lo excluye | solo lectura manual por una persona |
+| transparencia.celaya, cnbv, cfe.gob.mx, dof (www) | falla TLS (no se desactivó la verificación) | consulta manual |
+| gaceta.semarnat.gob.mx | 502 | reintentar |
+| Firecrawl | créditos agotados (renuevan 24-dic-2026, 00:44 UTC) | reintentar |
+
+### Documentos que faltan (no son problema de red)
+
+| Qué | Motivo |
+|---|---|
+| Estrados del TUA 11: 1660/2017 y 601/2017 | enlaces 404 |
+| Cuenta pública estatal del camión de 2021 y de las becas | no localizada |
+| Acta de la 50a sesión ordinaria de Salamanca (6-oct-2023) y convenio del camino El Divisador | no obtenidos |
+| Actas de Villagrán 81 a 118, incluida la aprobación de 2018 | no localizadas en el sitio anterior ni en el vigente |
+| Actas de San Luis de la Paz y de San Diego de la Unión (2016-2021) | no publicadas |
+
+### Cambios respecto de la sección 7 y de informes anteriores
+
+- El sitio vigente de Villagrán ya se revisó (tarea 48): la sección de actas está vacía y no hay menciones en lo descargado.
+- Se resolvieron: sga-tsa (bloqueado en la tarea 12; leído en las 54 y 58), doctransp.tribunalesagrarios (bloqueado en la 54; permitido y leído en la 58), boletin-gestor.cenagas y base.energia (bloqueados en la 49; abiertos en la 57; base.energia no tiene índice).
