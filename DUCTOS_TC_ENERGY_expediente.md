@@ -2611,6 +2611,10 @@ Detalle en `evidencia/gto_tareas/85_actas_subidas_salamanca_apaseo_grande.md`. N
 
 Reporte: `evidencia/gto_tareas/86_pnt_salamanca_contratos_2024.md`. 108 filas. El camino a El Divisador no aparece en 2024 (ni modificatorio ni entrega del 026-2023). Sí aparece el alcantarillado de El Divisador, tercera etapa (016-2024, Firmen, $1,042,936.26, 2-jul-2024). El municipio reportó dos convenios de donación de combustible de empresas (C-RM-004/2024 y C-RM-015/2024); el convenio con la empresa del gasoducto no figura en ningún formato. Ninguna fila declara fuente privada.
 
+### Tarea 87. Salamanca en la plataforma nacional: resultados de auditorías de 2024 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/87_pnt_salamanca_auditorias_2024.md`. 30 filas. Las cuatro auditorías externas reportadas en 2024 son del ejercicio 2022 (ASF 963 al FAISM; dos de la Auditoría Superior del Estado; una de la Secretaría de la Honestidad). Ninguna del ejercicio 2023. Obras Públicas declaró en dos trimestres auditorías abiertas que "aún no se pueden publicar". Sin mención de la empresa ni del camino.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
