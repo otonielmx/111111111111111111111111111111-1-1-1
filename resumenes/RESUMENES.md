@@ -396,3 +396,90 @@ Aparecer en un acto no es señalamiento. La columna "por qué" dice por qué imp
 | Javier Adolfo López Márquez, notario 3 de San Luis de la Paz | Escrituras de San José Iturbide y fes de hechos |
 | Armando Gálvez Pérez Aragón, notario 103 de la Ciudad de México | Constitución de la transportadora |
 | Alfonso Martín León Orantes, notario 238 de la Ciudad de México | Poderes de 2018 |
+
+# 14. Dinero y su flujo, por año
+
+Cada cifra va con su texto. Las de CFE vienen de la auditoría federal y están en miles de pesos en la fuente; aquí van convertidas a pesos. Ninguna cifra es estimada.
+
+## Flujo 1: de CFE a la empresa, por este ducto (cargo fijo)
+
+El cargo fijo es lo que CFE paga por tener reservada la capacidad, se use o no.
+
+| Año | Cifra | En texto | Qué es |
+|---|---|---|---|
+| 2016 | Sin pago | | Firma del contrato el 11 de abril; la empresa anunció inversión de 600 millones de dólares |
+| 2017 | Sin dato | | Obra; caso fortuito reconocido el 14 de diciembre por hallazgos arqueológicos |
+| 2018 | $871,130,000.00 | Ochocientos setenta y un millones ciento treinta mil pesos | Cargo fijo pagado con el ducto sin terminar, bajo caso fortuito |
+| 2019 | $525,954,400.00 | Quinientos veinticinco millones novecientos cincuenta y cuatro mil cuatrocientos pesos | Cargo fijo; CFE lo depositó en un juzgado en vez de pagarlo a la empresa. Incluye $173,704,700.00 que correspondían a 2018 |
+| 2020 | $1,026,610,100.00 | Mil veintiséis millones seiscientos diez mil cien pesos | Cargo fijo depositado en juzgado; uso del ducto: cero |
+| **Suma 2018 a 2020** | **$2,423,694,500.00** | Dos mil cuatrocientos veintitrés millones seiscientos noventa y cuatro mil quinientos pesos | Registrado mientras el ducto no daba servicio |
+| 2021 a 2026 | Sin dato por ducto | | La auditoría ya no lo desglosa; el contrato se consolidó con otros en 2022 |
+
+- No significa pago indebido: el contrato prevé cargo fijo durante fuerza mayor, y esa es la versión de la empresa. CFE lo disputó y lo llevó a arbitraje.
+- No se localizó qué pasó con el dinero depositado en juzgado en 2019 y 2020.
+
+## Flujo 2: CFE y la alianza de 2022
+
+| Año | Cifra | En texto | Qué es |
+|---|---|---|---|
+| 2024 | $954,913,707,000.00 | Novecientos cincuenta y cuatro mil novecientos trece millones setecientos siete mil pesos | Pasivo de CFE por arrendamiento de todos sus ductos, no solo este |
+| 2025 | $880,143,446,000.00 | Ochocientos ochenta mil ciento cuarenta y tres millones cuatrocientos cuarenta y seis mil pesos | El mismo pasivo, un año después |
+| 2025 | $6,845,945,000.00 | Seis mil ochocientos cuarenta y cinco millones novecientos cuarenta y cinco mil pesos | Inversión accionaria de CFE en la alianza con la empresa. No es pago por transporte |
+| 30-sep-2026 | $847,791,018,000.00 | Ochocientos cuarenta y siete mil setecientos noventa y un millones dieciocho mil pesos | El mismo pasivo |
+
+## Flujo 3: de la empresa a dueños de la tierra (Guanajuato)
+
+| Año | Cifra | En texto | Qué es |
+|---|---|---|---|
+| 2017 | $787,368.97 | Setecientos ochenta y siete mil trescientos sesenta y ocho pesos 97/100 | Primer pago por la servidumbre en Apaseo el Grande, con cheques del 26 de enero |
+| 2021 | $5,800,000.00 | Cinco millones ochocientos mil pesos | Primer pago del convenio tras la demanda de nulidad, 15 de septiembre |
+| 2021 | $10,150,000.00 | Diez millones ciento cincuenta mil pesos | Segundo pago, 21 de octubre |
+| **2021, total** | **$15,950,000.00** | Quince millones novecientos cincuenta mil pesos | $13,750,000.00 más IVA de $2,200,000.00, por la misma franja |
+
+Es el único expediente con montos visibles. En los otros 25 están testados o no hay versión pública.
+
+## Flujo 4: de la empresa a municipios, por derechos
+
+Solo Apaseo el Alto.
+
+| Año | Cifra | En texto | Qué es |
+|---|---|---|---|
+| 2018 | $9,468.68 | Nueve mil cuatrocientos sesenta y ocho pesos 68/100 | Licencia de construcción |
+| 2019 | $86,395.86 | Ochenta y seis mil trescientos noventa y cinco pesos 86/100 | Refrendo de uso de suelo |
+| 2019 | $10,345.43 | Diez mil trescientos cuarenta y cinco pesos 43/100 | Permiso |
+| 2020 | $10,423.43 | Diez mil cuatrocientos veintitrés pesos 43/100 | Permiso |
+| 2021 | $10,814.31 | Diez mil ochocientos catorce pesos 31/100 | Permiso |
+| 2022 | $96,284.04 | Noventa y seis mil doscientos ochenta y cuatro pesos 04/100 | Refrendo por 130,292.90 m² |
+| 2022 | $11,270.33 | Once mil doscientos setenta pesos 33/100 | Permiso |
+| 2023 | $100,968.95 | Cien mil novecientos sesenta y ocho pesos 95/100 | Refrendo |
+| 2023 | $11,856.65 | Once mil ochocientos cincuenta y seis pesos 65/100 | Permiso |
+| 2024 | $105,131.83 | Ciento cinco mil ciento treinta y un pesos 83/100 | Refrendo |
+| 2024 | $12,312.68 | Doce mil trescientos doce pesos 68/100 | Permiso |
+
+- En 2022 hubo un depósito erróneo de $90,449.02 (noventa mil cuatrocientos cuarenta y nueve pesos 02/100) que el municipio devolvió. No es donativo.
+- En Celaya, el único pago con el nombre de la empresa es de $222.93 (doscientos veintidós pesos 93/100) por una poda en 2024, ajena al ducto.
+
+## Flujo 5: donativos, apoyos y becas
+
+| Año | Cifra | En texto | Qué es | Fuente |
+|---|---|---|---|---|
+| 2018 | $80,000.00 | Ochenta mil pesos | Barda en Apaseo el Alto que el alcalde esperaba como donación; no nombra a la empresa | Oficial |
+| 2018 | $1,300,000.00 | Un millón trescientos mil pesos | Ambulancia "gestionada" en Apaseo el Alto; sin alta en inventario | Oficial |
+| 2018 | $1,500,000.00 | Un millón quinientos mil pesos | Camión de bomberos en Juventino Rosas | Prensa |
+| 2019 | $40,000.00 | Cuarenta mil pesos | Dos becas de $20,000.00 en Apaseo el Alto, reportadas como "recurso estatal" | Oficial |
+| 2021 | $3,050,000.00 | Tres millones cincuenta mil pesos | Camión donado a Seguridad del Estado; la empresa dice 3.2 millones | Oficial |
+| 2021 | "Más de un millón y medio de pesos" | | 100 becas en México, sin cifra de Guanajuato | Empresa |
+| 2023 | "Más de 1.8 millones de pesos" | | Camino a El Divisador, Salamanca | Prensa |
+
+Valor en libros, no flujo: la camioneta F-450 dada de baja en Juventino Rosas en 2021 valía $1,205,400.00 (un millón doscientos cinco mil cuatrocientos pesos).
+
+## Comparación de tamaños
+
+| Flujo | Monto localizado |
+|---|---|
+| CFE a la empresa, 2018 a 2020, sin servicio | $2,423,694,500.00 |
+| Empresa a un ejido de Apaseo el Grande | $16,737,368.97 |
+| Empresa a municipios por derechos, 2018 a 2024 | $465,272.19 |
+| Donativos con cifra oficial en Guanajuato | $4,390,000.00 |
+
+Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo suma lo que tiene fuente oficial y cifra: ambulancia, becas y camión.
