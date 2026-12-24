@@ -246,3 +246,72 @@ Hay 10,055 PDF distintos, con 184,004 páginas.
 - Cruce de ejidos con el trazo.
 - Inventario forense de 130,362 archivos.
 - 160 afirmaciones auditadas y 13 contradicciones resueltas.
+
+# 12. Porcentajes por municipio y por ejido
+
+"Consta" es lo verificado en el documento. "Con parciales" suma lo que tiene dato incompleto o solo de prensa.
+
+## Guanajuato original: expediente municipal (10 piezas por municipio)
+
+| Municipio | Consta | Con parciales | Sin localizar |
+|---|---|---|---|
+| Apaseo el Alto | 50 % | 90 % | 10 % |
+| Apaseo el Grande | 10 % | 40 % | 60 % |
+| Juventino Rosas | 10 % | 50 % | 50 % |
+| Celaya | 0 % | 30 % | 70 % |
+| Villagrán | 0 % | 20 % | 80 % |
+| San Luis de la Paz | 0 % | 20 % | 80 % |
+| Salamanca | 0 % | 10 % | 90 % |
+| San José Iturbide | 0 % | 10 % | 90 % |
+| San Diego de la Unión | 0 % | 0 % | 100 % |
+| **Total (90 piezas)** | **8 %** | **30 %** | **70 %** |
+
+## Guanajuato ampliado: expedientes de ejidos por municipio
+
+| Municipio | Expedientes | Consta | Con parciales | Testado |
+|---|---|---|---|---|
+| Juventino Rosas | 5 | 38 % | 58 % | 12 % |
+| San José Iturbide | 7 | 23 % | 44 % | 4 % |
+| Salamanca | 2 | 20 % | 30 % | 0 % |
+| Apaseo el Grande | 5 | 16 % | 30 % | 6 % |
+| Apaseo el Alto | 2 | 15 % | 30 % | 5 % |
+| San Luis de la Paz | 5 | 0 % | 10 % | 0 % |
+| Celaya, Villagrán, San Diego de la Unión | 0 | sin expediente localizado | | |
+| **Total (260 piezas)** | 26 | **19 %** | **35 %** | **5 %** |
+
+## Por expediente de ejido
+
+Ningún expediente tiene ejido atribuido con certeza, salvo dos de San José Iturbide (poblado Álvaro Obregón).
+
+| Municipio | Expediente | Consta | Con parciales |
+|---|---|---|---|
+| Apaseo el Grande | 582/2019 | 60 % | 70 % |
+| San José Iturbide | 1564/2017 (Álvaro Obregón) | 50 % | 70 % |
+| San José Iturbide | 20/2018 (Álvaro Obregón) | 50 % | 70 % |
+| San José Iturbide | 1565/2017 | 40 % | 60 % |
+| Juventino Rosas | 533, 534, 535 y 536/2025 | 40 % cada uno | 60 % |
+| Juventino Rosas | 516/2025 | 30 % | 50 % |
+| Apaseo el Alto | 755/2025 | 30 % | 60 % |
+| Apaseo el Grande | 200/2021 | 20 % | 50 % |
+| Salamanca | 1414/2022 y 613/2023 | 20 % cada uno | 30 % |
+| San José Iturbide | 1660/2017 | 20 % | 30 % |
+| San José Iturbide | 604 y 605/2017 | 0 % | 30 % |
+| Apaseo el Grande | 190/2021 | 0 % | 30 % |
+| San José Iturbide | 606/2017 | 0 % | 20 % |
+| San Luis de la Paz | 1563, 1565, 1573, 1575 y 1576/2016 | 0 % | 10 % |
+| Apaseo el Grande | 271/2025 y 290/2025 | 0 % | 0 % |
+| Apaseo el Alto | 626/2024 | 0 % | 0 % |
+
+## Las dos juntas, por municipio
+
+| Municipio | Municipal | Ejidos | Lectura |
+|---|---|---|---|
+| Apaseo el Alto | 50 % | 15 % | El mejor documentado en lo municipal |
+| Juventino Rosas | 10 % | 38 % | El mejor en lo agrario; faltan montos y actas de 2018 |
+| San José Iturbide | 0 % | 23 % | Solo agrario; lo municipal está reservado o sin publicar |
+| Apaseo el Grande | 10 % | 16 % | Un expediente fuerte (582/2019) y poco más |
+| Salamanca | 0 % | 20 % | Casi nada municipal |
+| San Luis de la Paz | 0 % | 0 % | Solo prensa y listas de acuerdos |
+| Celaya | 0 % | sin expediente | Solo prensa |
+| Villagrán | 0 % | sin expediente | Un acta sin votación |
+| San Diego de la Unión | 0 % | sin expediente | Nada localizado |
