@@ -113,7 +113,7 @@ Lo que sigue viene de un agente de investigación. Yo verifiqué un solo dato: e
 - Tuxpan–Tula en el Estado de México: solo lo afirma una columna de 2018 de un asesor de comunidades opositoras. Sin confirmar.
 
 **Permiso de transporte (verificado por mí en el DOF, 29-jul-2025)** [OFICIAL]
-TGNH es titular del permiso **G/19897/TRA/2017**. Sus tarifas se publican por seis segmentos: Naranjos–Tamazunchale, Tamazunchale–El Sauz, Tuxpan–Tula, **Tula–Villa de Reyes**, Tuxpan–Coatzacoalcos y Coatzacoalcos–Dos Bocas. Es decir, un solo permiso cubre todo el sistema, incluido Puerta al Sureste. Firma como apoderado Leonardo Robles Castillo. La pista del permiso G/160/TRA/2004 de la sección 5 ter queda como antecedente por confirmar. https://sidof.segob.gob.mx/notas/docFuente/5768086
+TGNH es titular del permiso **G/19897/TRA/2017**, que desde el 4-may-2018 (RES/956/2018) incluye Tula–Villa de Reyes, antes con permiso propio (G/19988/TRA/2017). **[RESUELTO por dos evaluadores, 24-dic-2026]** Sus tarifas se publican por seis segmentos: Naranjos–Tamazunchale, Tamazunchale–El Sauz, Tuxpan–Tula, **Tula–Villa de Reyes**, Tuxpan–Coatzacoalcos y Coatzacoalcos–Dos Bocas. Es decir, un solo permiso cubre todo el sistema, incluido Puerta al Sureste. Firma como apoderado Leonardo Robles Castillo. La pista del permiso G/160/TRA/2004 de la sección 5 ter queda como antecedente por confirmar. https://sidof.segob.gob.mx/notas/docFuente/5768086
 
 **Minería de datos: resultado**
 Compras federales: 0 registros. Registro Agrario Nacional (padrón de núcleos agrarios): no respondió o bloqueó la consulta automática. Sentencias del Consejo de la Judicatura: no localizadas. Boletines de la SENER: 11 títulos de 2012 a 2018, sin leer.
@@ -179,7 +179,7 @@ Costo reportado por el agente: unos 300 créditos de Firecrawl (estimado), 243 d
 | Entidad | Relación y activo | Porcentaje y periodo | Confianza |
 |---|---|---|---|
 | TC Energy Corp. (Canadá) | Matriz. En México: TC Energía Mexicana | — | [OFICIAL: informe anual 2025 ante la SEC] |
-| **TGNH** (Transportadora de Gas Natural de la Huasteca) | Dueña de Tamazunchale, Tula–Villa de Reyes, Tuxpan–Tula y Puerta al Sureste | **TC Energy 86.99 %, CFE 13.01 %** desde el 2T-2024. Máximo 15 % y cerca de 35 % en 2055 | [OFICIAL: informe anual 2025] |
+| **TGNH** (Transportadora de Gas Natural de la Huasteca) | Dueña de Tamazunchale, Tula–Villa de Reyes, Tuxpan–Tula y Puerta al Sureste | **TC Energy 86.99 %, CFE 13.01 %** desde el 2T-2024. Previsto: hasta un máximo de 15 % (sujeto a autorizaciones) y cerca de 35 % al vencer el contrato en 2055 **[RESUELTO por dos evaluadores, 24-dic-2026]** | [OFICIAL: informe anual 2025] |
 | Infraestructura Marina del Golfo | Gasoducto Sur de Texas–Tuxpan, 770 km, operado por TC | TC 60 %, IEnova (Sempra) 40 % | [OFICIAL] |
 | Energía Occidente de México | Gasoducto Guadalajara–Manzanillo, 313 km | 100 % TC. **Vendido a filiales de ESENTIA Energy Development por 400 millones de dólares**; anuncio del 21-sep-2026, cierre previsto en el 1er semestre de 2027 | [OFICIAL, **verificado**: comunicado de TC Energy] |
 | TransCanada del Bajío | Ducto Salamanca–Aguascalientes | TransCanada 95 %, Corporación GUTSA 5 % (permiso de 1998) | [PRENSA, leída] |
@@ -353,7 +353,7 @@ Costo reportado por el agente: 100 a 120 créditos de Firecrawl (estimado).
 **Corrección de permisos** [OFICIAL, **cotejado por mí** en la tabla de la SENER de abril de 2018; PDF en `evidencia/sener/`, SHA-256 `d1393144ec06825e643bd6129985336bc605375c8e075f4f43195cf74870da83`]
 - En 2018, **Tula–Villa de Reyes tenía el permiso G/19988/TRA/2017** (otorgado el 31-mar-2017, 30 años) y **Tuxpan–Tula el G/19897/TRA/2017**.
 - En 2025 el DOF publica las tarifas de los seis tramos, incluido Tula–Villa de Reyes, bajo el G/19897. Corrige la sección 5 quater, donde dije que un solo permiso cubría todo sin matizar la fecha.
-- **Verificación del 23-dic-2026 (a petición): mi lectura de que la integración vino "después de la alianza de 2022" no se sostiene tal cual.** El 23-ago-2024 TGNH todavía publicó en el DOF tarifas del permiso **G/160/TRA/2004** por separado, solo para Naranjos–Tamazunchale y Tamazunchale–El Sauz (https://dof.gob.mx/nota_detalle_popup.php?codigo=5743567, leído completo). El 29-jul-2025 esos dos tramos ya aparecen como segmentos 1 y 2 del G/19897, con la resolución CNE/RES/050/2025. **Lo que los documentos permiten decir: la lista de tarifas unificada apareció entre agosto de 2024 y julio de 2025.** No encontré la resolución CNE/RES/050/2025 ni ninguna que integre o extinga los permisos G/160 y G/19988; dos búsquedas no la devolvieron. No sé si los permisos se fusionaron o si solo se unificaron las tarifas. Pedirla a la Comisión Nacional de Energía.
+- **Verificación del 23-dic-2026 (a petición): mi lectura de que la integración vino "después de la alianza de 2022" no se sostiene tal cual.** El 23-ago-2024 TGNH todavía publicó en el DOF tarifas del permiso **G/160/TRA/2004** por separado, solo para Naranjos–Tamazunchale y Tamazunchale–El Sauz (https://dof.gob.mx/nota_detalle_popup.php?codigo=5743567, leído completo). El 29-jul-2025 esos dos tramos ya aparecen como segmentos 1 y 2 del G/19897, con la resolución CNE/RES/050/2025. **Lo que los documentos permiten decir: la lista de tarifas unificada apareció entre agosto de 2024 y julio de 2025.** No encontré la resolución CNE/RES/050/2025 ni ninguna que integre o extinga el permiso G/160; dos búsquedas no la devolvieron (el G/19988 quedó integrado en el G/19897 por la RES/956/2018, 4-may-2018)." Actual: "No sé si los permisos se fusionaron o si solo se unificaron las tarifas." -> Nuevo: "No sé si el G/160 se fusionó o si solo se unificaron sus tarifas. **[RESUELTO por dos evaluadores, 24-dic-2026]** No sé si los permisos se fusionaron o si solo se unificaron las tarifas. Pedirla a la Comisión Nacional de Energía.
 - **Los 554 millones de dólares: verificado.** La columna de la tabla de la SENER se titula "Inversión (MMUSD)". La misma fila dice "Hidalgo; SLP; Qro.; Gto.", sin Estado de México.
 - La misma tabla da para Tula–Villa de Reyes: 418 km, 886 millones de pies cúbicos diarios, **554 millones de dólares de inversión** y operación estimada en julio de 2018. Eso explica la cifra de 554 millones que no cuadraba: es inversión estimada, no el monto de la oferta (336.8 millones).
 
@@ -409,7 +409,7 @@ Costo reportado por el agente: unos 350 créditos de Firecrawl (estimado).
 - 11-sep-2017: AM reporta 18.5 km en Celaya (Yustis, Roque, San Miguel Octopan) y que el ayuntamiento dio factibilidad para integrar el expediente de licencia; no es la licencia. [PRENSA, no leída por mí]
 
 **Santa Cruz de Juventino Rosas** [OFICIAL según el agente: acta de cabildo 51]
-- 31-may-2017: el cabildo dejó **pendiente**, por unanimidad de los ocho presentes, el cambio de uso de suelo de agrícola a industrial para 17,164 metros de traza. La síndica y regidores pidieron revisar contratos y convenios, incluido el ejidal. **No se halló la aprobación posterior** en las actas 52 a 56.
+- 31-may-2017: el cabildo dejó **pendiente**, por unanimidad de los ocho presentes, el cambio de uso de suelo de agrícola a industrial para 17,164 metros de traza. La síndica y regidores pidieron revisar contratos y convenios, incluido el ejidal. La aprobación no está en las actas 52 a 56: llegó el 30-oct-2017 (Acta 64; ver 5 octovicies). **[RESUELTO por dos evaluadores, 24-dic-2026]**
 
 **Apaseo el Grande** [OFICIAL según el agente: revista del INAH; leyó 3 de 14 páginas]
 - El salvamento arqueológico del ramal, iniciado en diciembre de 2017, excavó el sitio **Cuicillos Cuates** (km 65+601 a 65+701): **37 osamentas y 129 piezas cerámicas**. Se propuso desviar el derecho de vía. No se confirmó si el desvío se hizo.
@@ -421,7 +421,7 @@ Costo reportado por el agente: unos 350 créditos de Firecrawl (estimado).
 San Luis de la Paz (abr-2018), El Marqués (may-2018), Huimilpan (2023) y la obra en Cazadero (2024) siguen el mismo esquema de "inversión social". Juventino Rosas es el único cabildo localizado que frenó un trámite y pidió ver los contratos. Para saber si donación y permiso estuvieron ligados hacen falta las actas de cabildo de cada municipio.
 
 **Lo que no cuadra o falta**
-- Longitud del ramal: 112 km (acta), 116.88 km (informe del INAH), unos 120 km (empresa).
+- Longitud del ramal: 112.861 km de diseño autorizado [OFICIAL: ASEA 1054/2016, p. 6] ("112 km" en actas y sentencia). No son comparables: 116+880 es el cadenamiento de una prospección arqueológica de 2017; unos 110 km, la temporada abierta de la empresa [EMPRESA]; 120 km, Global Energy Monitor [SECUNDARIA]. La longitud construida no consta. **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - El ramal opera desde el 3T-2023 y la central de ciclo combinado de Salamanca entró en operación el 14-feb-2025 (927.1 MW). No se halló documento de que hoy la abastezca.
 - Faltan: licencias de Celaya y demás municipios, desenlace de Plancarte, Periódico Oficial, tribunal agrario, juzgados, Procuraduría de Derechos Humanos y Congreso del estado.
 
@@ -596,7 +596,7 @@ Regla del libro: cada partida lleva fuente; sin monto documentado se escribe "no
 | 5 | Celaya (Plancarte), 2018 | Compra de terreno a ejidatarios (pago privado, no acción social) | no localizado | TGNH → ejidatarios | [PRENSA: AM] | No comprobado |
 
 **Permisos municipales hallados, sin dinero asociado**
-- **Juventino Rosas** [OFICIAL según el agente]: el cambio de uso de suelo que quedó pendiente el 31-may-2017 (Acta 51) **se aprobó por unanimidad el 17-oct-2017 (Acta 63, punto 8)**. El punto no menciona donativo, convenio ni pago de derechos. Cierra el pendiente de la sección 5 terdecies.
+- **Juventino Rosas** [OFICIAL según el agente]: el cambio de uso de suelo que quedó pendiente el 31-may-2017 (Acta 51) se negó el 29-sep-2017 (Acta 62); el 17-oct-2017 (Acta 63, punto 8) solo se aprobó volver a tratarlo, y **se aprobó por unanimidad de ocho el 30-oct-2017 (Acta 64, punto 10)**. Los puntos de las actas 63 y 64 sobre el ducto no mencionan donativo ni pago de derechos. Cierra el pendiente de la sección 5 terdecies. **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - **Villagrán** [PRENSA, solo el inicio de la nota]: cambio de uso de suelo aprobado 7 a 2, publicado el 3-may-2018 por El Sol del Bajío. Sin acta ni fecha de sesión.
 
 **Fuera del libro municipal** [EMPRESA]: equipo para el INEA por el equivalente a 2 millones de dólares repartido en seis estados, Guanajuato entre ellos; sin fecha ni monto por estado.
@@ -779,7 +779,7 @@ Fuente: Gaceta Municipal "La Pirámide" núm. 19, 31-jul-2018, p. 115 y siguient
 - El jurídico municipal precisa que la empresa debe negociar por su cuenta con propietarios y ejidos.
 
 **Datos que aporta a otras partes del expediente**
-- **Permiso:** la empresa exhibió el título G/19988/TRA/2017 del 31-mar-2017, con vigencia de 30 años. Confirma el permiso propio de Tula–Villa de Reyes (sección 5 duodecies).
+- **Permiso:** la empresa exhibió el título G/19988/TRA/2017 del 31-mar-2017, con vigencia de 30 años. Es el permiso propio original de Tula–Villa de Reyes; la CRE aprobó su terminación anticipada el 4-may-2018 y lo integró en el G/19897 (sección 5 duodecies). **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - **Longitud:** la empresa declaró 297 km de ducto principal (36 pulgadas) y un ramal de 112 km (24 pulgadas) de Lira, Pedro Escobedo, a Salamanca. Explica las cifras encontradas: 295-297 km es el ducto principal y 418-420 km el total con ramal.
 - **Estados:** la empresa declara que el ducto pasa por Hidalgo, **México**, Querétaro, Guanajuato y San Luis Potosí.
 - **Ambiental:** resolutivo del 30-sep-2016 y modificación del 25-nov-2016, expediente 13HI2016G0024.
@@ -1346,7 +1346,7 @@ Informe del agente en `evidencia/municipios_gto/agua_estado_gto_informe.md`.
 
 - **Centro Comunitario Digital en Salamanca, $1,800,000.00** [OFICIAL, boletín del 4-jun-2017]: el instituto estatal de educación para adultos se adhirió al convenio del instituto nacional con "TransCanada", que por el Sistema Tula–Villa de Reyes "en una acción solidaria, invertirá 1 millón 800 mil pesos para la construcción del Centro Comunitario Digital". https://boletines.guanajuato.gob.mx/2017/06/04/proyecta-inaeba-nuevo-espacio-atencion-salmantinos-rezago-educativo/
   - Nota: es el mismo orden de magnitud que el convenio de oct-2023 por "más de 1.8 millones" para el camino a El Divisador (sección 5 quintricies). No hay dato que diga si son el mismo recurso o dos distintos.
-- **Camión de ataque rápido, $3,050,000.00** [OFICIAL, boletín del 5-nov-2021]: en la clausura de un curso de emergencias en gasoductos "se recibió por parte de la empresa TC Energía, la donación de un camión de Ataque Rápido, con un valor de 3 millones 050 mil pesos y la finalidad es promover la seguridad del gasoducto Tula-Villa de Reyes, en su cruce por Guanajuato". Presidió el coordinador estatal de Protección Civil, Luis Antonio Güereca Pérez, en representación del secretario de Seguridad Pública, Alvar Cabeza de Vaca Appendini. El encabezado del mismo boletín dice "tres millones de pesos". https://boletines.guanajuato.gob.mx/2021/11/05/clausura-la-coordinacion-estatal-de-proteccion-civil-el-curso-de-capacitacion-para-el-manejo-de-emergencias-en-gasoductos/
+- **Camión de ataque rápido, $3,050,000.00** [OFICIAL, boletín del 5-nov-2021]: en la clausura de un curso de emergencias en gasoductos "se recibió por parte de la empresa TC Energía, la donación de un camión de Ataque Rápido, con un valor de 3 millones 050 mil pesos y la finalidad es promover la seguridad del gasoducto Tula-Villa de Reyes, en su cruce por Guanajuato". Presidió el coordinador estatal de Protección Civil, Luis Antonio Güereca Pérez, en representación del secretario de Seguridad Pública, Alvar Cabeza de Vaca Appendini. El sumario del mismo boletín redondea a "tres millones de pesos". La empresa, en su nota del 8-nov-2021, da "3.2 millones de pesos" [EMPRESA]: https://www.tcenergia.com/noticias/2021-11-08una-empresa-global-y-socialmente-responsable--coordinador-de-proteccion-civil-de-guanajuato/ **[RESUELTO por dos evaluadores, 24-dic-2026]** https://boletines.guanajuato.gob.mx/2021/11/05/clausura-la-coordinacion-estatal-de-proteccion-civil-el-curso-de-capacitacion-para-el-manejo-de-emergencias-en-gasoductos/
 - **Sin cotejar por mí** [OFICIAL según el agente]: unidad digital móvil (2017 y 2018) y terreno donado por el municipio de Salamanca para el centro (4-oct-2018).
 - **Agua y suelo a nivel estatal:** nada localizado; los sitios de la comisión del agua y de la procuraduría ambiental no abrieron (error del servidor y bloqueo del propio sitio). No es concluyente.
 - **Falta:** el convenio con el instituto de educación para adultos, el registro de alta del camión en el inventario estatal y la versión de la empresa.
@@ -1360,7 +1360,7 @@ Informe del agente en `evidencia/municipios_gto/agua_estado_gto_informe.md`.
 - **Contratos:** "De los 41 contratos o convenios notariales con los propietarios de las parcelas afectadas por el proyecto, solo se cuenta con 30." Faltaba también el dictamen de Protección Civil.
 - **Trámite abierto "desde noviembre del 2016"**, con seguimiento del regidor Jorge Gervacio González, presidente de la Comisión de Desarrollo Urbano.
 - **Resultado:** sin votación; el cabildo "se manifiesta por enterados; en espera del dictamen correspondiente". Presidente municipal Antonio Acosta Guerrero; secretario Oscar Arvizu Briones.
-- **A cotejar, sin inferir:** los 3,359.75 m no coinciden con los "11 a 13 km" que da la prensa para Villagrán.
+- **Longitud:** la cifra documentada es 3,359.75 m "según plano" [OFICIAL, Acta 065, cotejada en imagen]; el trazo de puntos de 2016 da 3.71 km [CÁLCULO, aproximado]. El alcalde estimó unos 11 km (Reporte Bajío, 2-may-2018) y El Sol del Bajío habla de 11 a 13 km (solo extracto) [PRENSA]; no consta qué miden esas cifras. **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - **Sigue sin localizar:** el acta que aprobó (prensa: 3-may-2018, 7 a 2); las actas 81 a ~118 no están en las rutas probadas.
 - **Juventino Rosas:** las ocho actas pendientes (147 a 180, feb-2020 a abr-2021) no mencionan el ducto ni a la empresa (búsqueda de términos, no lectura íntegra). Las actas 71 a 99 de 2018 siguen sin publicarse.
 
@@ -1387,7 +1387,7 @@ Informe del agente: `evidencia/municipios_gto/salamanca_celaya_informe_2.md`.
 ## 5 octoquadragies. Salamanca: los sitios municipales no abren; terreno donado para el centro digital (23-dic-2026)
 Informe del agente: `evidencia/municipios_gto/salamanca_informe_3.md`.
 - **Sitios del municipio:** aun permitidos en la red, los tres (principal, gaceta y transparencia) no respondieron: conexión cortada y error 502. Causa no establecida. Actas, gaceta, convenios y cuenta pública municipales abiertos: cero.
-- **Terreno de 120 m2** [OFICIAL, boletín estatal del 4-oct-2018, leído por mí]: el instituto estatal de educación para adultos "recibió del Municipio de Salamanca, la donación de un terreno de 120 m2 en el que se edificará un nuevo y equipado Centro Comunitario Digital". Presidente municipal: Antonio Arredondo. https://boletines.guanajuato.gob.mx/2018/10/04/recibe-inaeba-terreno-en-donacion-para-nuevo-ccd-en-comunidad-salmantina/
+- **Terreno: el boletín dice 120 m2; el acuerdo publicado dice 217.22 m2 (PO 119, 2017), que es la superficie donada según el acto** [OFICIAL, boletín estatal del 4-oct-2018, leído por mí]: **[RESUELTO por dos evaluadores, 24-dic-2026]** el instituto estatal de educación para adultos "recibió del Municipio de Salamanca, la donación de un terreno de 120 m2 en el que se edificará un nuevo y equipado Centro Comunitario Digital". Presidente municipal: Antonio Arredondo. https://boletines.guanajuato.gob.mx/2018/10/04/recibe-inaeba-terreno-en-donacion-para-nuevo-ccd-en-comunidad-salmantina/
 - **Convenio de 2023 (camino a El Divisador):** sigue sin acta, texto, monto exacto, registro del ingreso ni constancia de terminación.
 - **¿Es el mismo recurso que el de 2017?** No se puede establecer: coinciden la cifra aproximada y la zona; difieren el año, el destino y la contraparte.
 - **Ejidos de Salamanca:** ningún documento localizado que los ligue al ducto (búsqueda de términos; sin revisar registro agrario ni tribunales).
@@ -1414,8 +1414,8 @@ Informe del agente: `evidencia/municipios_gto/periodico_empresa_informe.md`. Tex
 - **Fuente** [OFICIAL]: Periódico Oficial de Guanajuato núm. 119, segunda parte, 26-jul-2017, pp. 129-130. Acuerdo del Ayuntamiento de Salamanca en su 42ª sesión ordinaria del 26-jun-2017, aprobado "por 14 catorce votos a favor y una ausencia". Presidente municipal: Antonio Arredondo Muñoz.
 - **Contenido:** desafecta un inmueble municipal "ubicado en la Comunidad El Divisador", de "217.22 M2", y lo dona al Gobierno del Estado con destino al instituto de educación para adultos "para la construcción y operación de un Centro Digital". Si no se inicia la obra en un año, o la operación en dos, el bien revierte al municipio.
 - **El acuerdo no nombra a la empresa.** El vínculo viene del boletín estatal del 4-jun-2017 (la empresa "invertirá 1 millón 800 mil pesos" en ese centro).
-- **Dos datos a cotejar, sin inferir:** (1) el boletín estatal del 4-oct-2018 habla de un terreno de 120 m2, no de 217.22 m2; (2) El Divisador es la misma comunidad del convenio de oct-2023 por "más de 1.8 millones" para el camino. No hay constancia localizada de que el centro se construyera.
-- **Camión donado en 2021:** el boletín estatal dice $3,050,000.00; según el agente, la empresa dice 3.2 millones (sin cotejar por mí).
+- **Dos datos, sin inferir:** **[RESUELTO por dos evaluadores, 24-dic-2026]** (1) el boletín estatal del 4-oct-2018 habla de 120 m2; el acuerdo publicado dona 217.22 m2 y 120 m2 era el mínimo que pidió el instituto en 2017 (boletín del 4-jun-2017). No se ha visto la escritura; **[RESUELTO por dos evaluadores, 24-dic-2026]** (2) El Divisador es la misma comunidad del convenio de oct-2023 por "más de 1.8 millones" para el camino. No hay constancia localizada de que el centro se construyera.
+- **Camión donado en 2021:** el boletín estatal dice "3 millones 050 mil pesos" [OFICIAL] y la empresa "3.2 millones de pesos" (nota del 8-nov-2021) [EMPRESA]; ambas cotejadas en el texto. No se puede decidir cuál es el valor de factura. **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - **Periódico Oficial 2016-2024** (agente): 6,600 ejemplares; 54% de las páginas son imagen sin texto, revisadas solo por sumario. La empresa aparece por nombre únicamente en listas de tarifas (7-jul-2020, 8-nov-2021, 5-sep-2023); ningún acto municipal la nombra.
 - **SinEmbargo 28-may-2018** [PRENSA, agente]: además de ambulancia, equipo deportivo y tubería, refiere dos camiones recolectores ofrecidos a San Luis de la Paz.
 
@@ -1443,9 +1443,9 @@ Archivos: `mapas/ductos/capas/8_ramal_salamanca_completo.kml/.geojson`, `mapas/d
 - **Nota:** es el segundo instrumento de la empresa con cláusula de reserva documentado; el otro es el "contrato de confidencialidad" citado por el alcalde de San José Iturbide (sección 5 novoquadragies), cuyo texto no se ha localizado.
 
 ## 5 quaterquinquagies. Cierres parciales: San José Iturbide, El Divisador, camión estatal, San Luis de la Paz, actas de los Apaseos (agentes)
-- **San José Iturbide, convenio y contrato de confidencialidad:** no localizados (`sji_convenio_informe.md`). El portal de transparencia del municipio (dominio propio) no respondió aun permitido en la red; la plataforma nacional bloquea el acceso automatizado. Según el agente, el asfalto del Acta 50 es una donación de la Secretaría de Infraestructura estatal, no de la empresa (sin cotejar por mí); la pregunta de la regidora en el Acta 47 sí atribuye el asfalto a la empresa.
+- **San José Iturbide, convenio y contrato de confidencialidad:** no localizados (`sji_convenio_informe.md`). El portal de transparencia del municipio (dominio propio) no respondió aun permitido en la red; la plataforma nacional bloquea el acceso automatizado. El Acta 50 (12-sep-2019, p. 11, cotejada en imagen) registra "aplicación de asfalto (donación por Secretaria de Infraestructura, Conectividad y Mobilidad del Edo. de Gto.)", con costo de obra de 122,286.45; no nombra a la empresa. Aparte, en el Acta 47 (p. 7) una regidora pregunta por una "donación de asfalto por parte de la Empresa Transcanada"; la respuesta del alcalde no la confirma. No consta que sea el mismo asfalto. **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - **El Divisador:** no se localizó inauguración, operación, costo ni reversión del centro digital. Convenio de 2023 [PRENSA]: firmó el alcalde César Prieto, "más de un millón ochocientos mil pesos", 600 m, fin previsto en enero de 2024; sin monto exacto ni constancia de terminación. El ramal termina junto a la central eléctrica; no hay polígono de la localidad para afirmar que el ducto la cruza.
-- **Camión de 2021:** sin convenio, factura, serie ni alta en inventario; la diferencia entre $3,050,000.00 y 3.2 millones sigue sin explicación. [EMPRESA] 2021: 100 becas en Guanajuato por "más de un millón y medio de pesos".
+- **Camión de 2021:** sin convenio, factura, serie ni alta en inventario; 3,050,000 pesos es la cifra del boletín oficial y 3.2 millones la de la empresa; no consta el valor facturado. **[RESUELTO por dos evaluadores, 24-dic-2026]** [EMPRESA] 2021: 100 becas en Guanajuato por "más de un millón y medio de pesos".
 - **San Luis de la Paz** (`san_luis_de_la_paz_informe_2.md`): [PRENSA, SinEmbargo 28-may-2018] el director de Desarrollo Urbano Gustavo Mares señaló que la empresa cumplía normas; el regidor Roberto Carlos Terán Ramos se disculpó porque el Ayuntamiento no conocía el asunto. [PRENSA, Zona Franca 15-mar-2019] la directora Maribel Hernández alude a un "contrato previo" que condiciona la terminación a la reparación ecológica. Actas, convenio, licencia e inventario no obtenidos: los cuatro sitios municipales están bloqueados por la red.
 - **Actas de los Apaseos, búsqueda final:** reconocimiento de texto terminado en 263 archivos (256 por reconocimiento óptico, 7 con texto nativo); cadena de custodia en `evidencia/actas_apaseos/`. El ducto o la empresa aparecen solo en las tres actas ya conocidas. **[CORREGIDO 23-dic-2026: ya no se sostiene; ver Tarea 43, Acta CV de Apaseo el Alto.]** Apaseo el Grande 2018-2021 (75 archivos): ninguna mención.
 
@@ -1630,7 +1630,7 @@ Informe: `evidencia/municipios_gto/salamanca_refineria_informe.md`.
 - **Contaminación** [OFICIAL estatal, dic-2020]: la secretaría de medio ambiente estatal atribuyó a la refinería de Pemex 94.7 % del dióxido de azufre de Salamanca y a la termoeléctrica de la CFE 4.6 %; en 2021 denunció el regreso al combustóleo. **Nada de lo leído atribuye contaminación al gasoducto.**
 - **Promesa del gas:** según el programa de calidad del aire, la central ya operaba con 100 % gas en 2012, antes del ramal. No hay serie de dióxido de azufre posterior a 2022 que permita medir el efecto del ramal.
 - **Sanciones y remediación:** dos sanciones de la agencia ambiental a la refinería en 2016 por 6.3 millones de pesos (seis millones trescientos mil); ex planta Tekchem, remediación dada por cumplida el 23-sep-2024, 210 millones de pesos (doscientos diez millones).
-- **Predio de El Divisador:** el acuerdo de 217.22 m² no menciona a TransCanada en las páginas publicadas; la diferencia con los 120 m² del boletín sigue sin explicación.
+- **Predio de El Divisador:** el acuerdo de 217.22 m² no menciona a TransCanada en las páginas publicadas; la superficie del acto publicado es 217.22 m²; los 120 m² eran el mínimo pedido en 2017. No consta por qué se repitió 120 en 2018. **[RESUELTO por dos evaluadores, 24-dic-2026]**
 - **Sin revisar:** derechos humanos, acuífero y atlas de riesgo; constructor y contrato de la cogeneración.
 
 ## 5 duoseptuagies. Contratado contra cumplido, año por año (reporte de agente; sin cotejar por mí)
@@ -1725,7 +1725,7 @@ Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamien
 ### Punto 01, Villagrán (agente B)
 - **La votación de 2018 está en disputa entre medios:** Reporte Bajío (2-may-2018) dice 7 a 3; El Sol del Bajío (3-may-2018, solo extracto) dice 7 a 2. No dar "7 a 2" como dato único. https://reportebajio.com/aprueban-en-villagran-paso-de-gasoducto-tula-villa-de-los-reyes/
 - **Versión del alcalde Antonio Acosta Guerrero (ayuntamiento 2015-2018):** la empresa cumplió los requisitos y el pago a ejidatarios estaba al 100 por ciento; dijo que el dictamen existe; algunos regidores objetaron que la minuta no se exhibió.
-- **Cifras que no coinciden entre fuentes, sin inferir:** 3,359.75 m (oficio de 2017) frente a unos 11 km; franja de 10 m frente a 20 m; 30 de 41 convenios notariales frente a "pago al 100 por ciento".
+- **Cifras que no coinciden entre fuentes, sin inferir:** 3,359.75 m (oficio de 2017, cifra documentada) frente a unos 11 km (estimación del alcalde en prensa); **[RESUELTO por dos evaluadores, 24-dic-2026]** franja de 10 m frente a 20 m; 30 de 41 convenios notariales frente a "pago al 100 por ciento".
 - Faltan: acta de 2018, minuta, dictamen, fecha del oficio.
 
 ### Punto 09, San Luis de la Paz (agente B)
@@ -1752,7 +1752,7 @@ Informes en `evidencia/puntos_a_revisar/`. Aparecer en un acto no es señalamien
 
 ### Punto 05, Salamanca, El Divisador (agente B)
 - Constan: anuncio del instituto estatal de educación para adultos de que la empresa "invertirá" 1.8 millones de pesos (4-jun-2017); donación de 217.22 m² por el cabildo (26-jun-2017, 14 a favor y una ausencia); escritura (ago-2018, prensa); entrega simbólica (4-oct-2018).
-- **La diferencia de superficie sigue sin explicación:** los 120 m² aparecen en 2017 como mínimo solicitado y en 2018 el boletín y el alcalde los repiten como lo aprobado.
+- **Superficie del acuerdo: 217.22 m². No consta por qué en 2018 se dijo 120:** **[RESUELTO por dos evaluadores, 24-dic-2026]** los 120 m² aparecen en 2017 como mínimo solicitado y en 2018 el boletín y el alcalde los repiten como lo aprobado.
 - En oct-2018 el centro estaba por construirse. **No se localizó comprobante de pago, contratista, inauguración ni reversión.** La empresa solo habla en general de "Plazas Comunitarias" en Guanajuato.
 - Funcionarios: Antonio Arredondo Muñoz, presidente municipal 2015-2018; José Miguel Fuentes Serrato, secretario del ayuntamiento en 2017; Esther Angélica Medina Rivero, directora del instituto estatal desde 2015.
 - Abierto: si el centro se construyó y opera, quién pagó la obra y sobre qué superficie.
@@ -1974,7 +1974,7 @@ Cronología completa, tabla "dicho por la CFE / la empresa / la auditoría" y pe
 - **[OFICIAL] Auditoría interna de la CFE (Informe Anual 2019):** cargos fijos improcedentes por 392.3 millones de dólares y penas no aplicadas, sobre siete contratos (no todos de la empresa), con denuncias internas sin desenlace localizado. **No es resolución; la empresa sostiene que sus contratos son válidos.**
 - **[OFICIAL] Auditorías 441 y 476:** cargos fijos del Tula–Villa de Reyes depositados en un juzgado; dos acciones de 2019 "no atendidas" a noviembre de 2021; pliego presunto de 68,740,629.32 pesos (sesenta y ocho millones setecientos cuarenta mil seiscientos veintinueve pesos 32/100) por descuentos mal calculados.
 - **Arbitrajes (jun-2019):** el de Sur de Texas se retiró en 2019; los de Villa de Reyes y Tula quedaron suspendidos hasta la alianza de 2022. Sin institución ni monto reclamado establecidos.
-- **Alianza de 2022:** CFE con 15 % y hasta cerca de 35 % en 2055, condicionada a aportaciones y aprobaciones. Sin resolución de competencia ni monto en efectivo localizados.
+- **Alianza de 2022:** CFE con 15 % previsto (13.01 % efectivo desde el 2T-2024) y hasta cerca de 35 % en 2055, **[RESUELTO por dos evaluadores, 24-dic-2026]** condicionada a aportaciones y aprobaciones. Sin resolución de competencia ni monto en efectivo localizados.
 - **Discrepancias:** plazo de Sur de Texas (34 o 35 años); la CFE dijo no pagar por ductos detenidos y la auditoría registra depósitos.
 - El caso de los tres exgerentes sigue [SIN VERIFICAR] (solo extractos).
 
@@ -2424,6 +2424,24 @@ Tabla de 109 partidas y direcciones para probar desde navegador: `evidencia/gto_
 - **Juventino Rosas:** el archivo que se suponía informe de auditoría CMJR/251-2018 es el oficio DU-AH/2020-010; no menciona a la transportadora.
 - **Contrato de CFE:** el enlace de Proyectos México no respondió (504); no está confirmado que el archivo siga existiendo.
 - **Becas:** el sitio de becas de la empresa no se pudo leer (certificado que no corresponde al nombre; no se forzó). [EMPRESA] Folleto de 2021: 500 becas al año, "No existen terceros involucrados", revisión por comités internos de TC Energía: https://www.itcolima.mx/img/relevante/relevante_580_file_20210412_122351.pdf . Página actual: "La convocatoria de becas 2027 abrirá en febrero": https://www.tcenergia.com/inversion-en-la-comunidad/becas/ . En lo leído no hay reglas propias de Guanajuato ni gobiernos como administradores; eso no prueba que no existan.
+
+### Tarea 61. Resolución de 13 contradicciones internas (cinco evaluadores; dos veredictos independientes por punto; los dos coincidieron en los 13)
+Detalle, fuente con página y textos de sustitución: `evidencia/gto_tareas/61_eval_1.md` a `61_eval_5.md`. **Donde un pasaje anterior diga otra cosa, vale esta tabla.** Reporte de agentes; sin cotejar por mí.
+| # | Tema | Resolución | Tipo |
+|---|---|---|---|
+| 1 | Juventino Rosas, uso de suelo | **30-oct-2017** (Acta 64, punto 10, unanimidad de ocho). El 17-oct-2017 (Acta 63) solo se aprobó volver a tratarlo; el 29-sep-2017 (Acta 62) se había negado. Leídas en imagen. | Una era errónea |
+| 2 | Salamanca, canales cruzados | **27**, no 54 (cada clave estaba contada dos veces). Celaya: 24, no 23. | Una era errónea |
+| 3 | Apaseo el Alto, "ningún peso" | Superado: hay derechos municipales pagados (no son donativo), donación en especie autorizada (Acta CV) y gestionada (Acta CXXV), sin entrega ni alta localizadas. No se localizó donativo en dinero. | Texto viejo |
+| 4 | Expediente 755/2025 | La sentencia testa el municipio; la lista de acuerdos del tribunal lo da como Apaseo el Alto. Ejido: no decidible. | Ambas correctas |
+| 5 | Participación de CFE | 13.01 % vigente; 15 % inicial y máximo previsto; cerca de 35 % de toda la transportadora en 2055; cerca de 49 % es el equivalente sobre el ducto nuevo. **Sin conciliar el calendario:** CFE dijo "a partir de 2026", la empresa "en 2055". | Miden cosas distintas |
+| 6 | Longitud del ramal | **112.861 km de diseño** [OFICIAL, ASEA 1054/2016]. 116.88 es cadenamiento de una prospección arqueológica; 120 km es fuente secundaria; la empresa dio cerca de 110. Longitud construida: no consta. | Miden cosas distintas |
+| 7 | Permiso de transporte | G/19988/TRA/2017 fue el permiso propio del Tula–Villa de Reyes del 31-mar-2017 al 4-may-2018; la RES/956/2018 lo terminó e integró al **G/19897/TRA/2017**, el vigente. | Ambas, en fechas distintas |
+| 8 | El Divisador | El acuerdo de donación publicado dice **217.22 m²** (Periódico Oficial 119, 26-jul-2017, visto en imagen). 120 m² es el mínimo pedido en 2017, repetido en el boletín de 2018. Escritura: no vista. | Miden cosas distintas |
+| 9 | Camión estatal de 2021 | Boletín estatal: 3 millones 050 mil pesos ("tres millones" es su propio redondeo) [OFICIAL]. Empresa: 3.2 millones [EMPRESA, nota del 8-nov-2021]. Valor de factura: **no decidible**. | No decidible |
+| 10 | Villagrán, metros de ducto | Documentado: **3,359.75 m** "según plano" (Acta 065, en imagen). 11 a 13 km es estimación en prensa; no consta qué mide. No afirmar que una sea error. | No decidible la causa |
+| 11 | Asfalto de San José Iturbide | Registros distintos: el Acta 47 recoge la pregunta de una regidora sobre una donación de asfalto de la empresa; el Acta 50 registra asfalto donado por la secretaría estatal de infraestructura. No consta que sean el mismo. | Ambas correctas |
+| 12 | Sitio de Villagrán | Ya revisado (Tarea 48); siguen pendientes las actas 81 a 118. | Texto viejo |
+| 13 | Central de Salamanca | 757 MW y 119 MMPCD: estimación de la evaluación social. 878.83 MW y 137.95 MMPCD: diseño autorizado. 927.10 MW: central construida, en operación comercial desde el 14-feb-2025. Ninguna es gas entregado. | Miden cosas distintas |
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
