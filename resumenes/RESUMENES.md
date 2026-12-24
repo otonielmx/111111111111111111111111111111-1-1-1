@@ -360,33 +360,36 @@ Aparecer en un acto no es señalamiento. La columna "por qué" dice por qué imp
 
 ## Funcionarios de Guanajuato
 
-| Funcionario | Cargo en la fecha | Por qué aparece |
-|---|---|---|
-| Serafín Prieto Álvarez | Presidente municipal de Juventino Rosas | Propuso el plazo de seis meses para los once convenios |
-| Epifanio Hernández Vera | Regidor de Juventino Rosas | Propuso autorizar solo con todos los convenios notariados |
-| Adriana Flores Medina | Desarrollo Urbano de Juventino Rosas | Presentó la solicitud; dijo que estaba desde 2016 |
-| Miguel Ángel Sánchez Escutia | Presidente municipal de Apaseo el Alto | Presentó el punto aprobado 8 a 2 |
-| Santos Jacobo Ramírez Zetina e Iván Ortiz Mandujano | Regidores de Apaseo el Alto | Votaron en contra por expediente incompleto y aviso tardío |
-| Octavio Licea Rojas | Regidor de Apaseo el Grande | Dijo que los contratos no correspondían al dictamen |
-| Antonio Acosta Guerrero | Presidente municipal de Villagrán | Acta 065, sin votación |
-| Genaro Martín Zúñiga Soto | Presidente municipal de San José Iturbide | Autorizado a recibir inversión social, 2018 |
-| Cindy Abril Arvizu Hernández | Presidenta municipal de San José Iturbide | Pidió recibir en 2022 un donativo de la administración anterior |
-| María Emilia Verenice Rico Merlo | Regidora de San José Iturbide | Preguntó si el donativo era por el permiso de paso |
-| Antonio Arredondo Muñoz | Presidente municipal de Salamanca | Donación del terreno de El Divisador |
-| Julio César Ernesto Prieto Gallardo | Presidente municipal de Salamanca | Convenio del camino de 2023, según prensa |
-| Martha Norma Hernández y Gustavo Báez Vega | Regidora y director en Celaya | Declararon sobre la factibilidad y el conflicto de Plancarte |
-| Gustavo Mares y Roberto Carlos Terán Ramos | Director y regidor en San Luis de la Paz | Uno dijo que la empresa cumplía; el otro se disculpó porque el Ayuntamiento no conocía el asunto |
-| Luis Antonio Güereca Pérez y Alvar Cabeza de Vaca Appendini | Protección Civil y Seguridad del Estado | Acto del camión donado |
-| Rafael Rodríguez Rodríguez | Magistrado agrario en Celaya | Sentencias que validan los contratos |
+El periodo de alcaldes y regidores es el trienio municipal en que cae el acto (de octubre a octubre); está inferido del calendario y falta confirmarlo con el instituto electoral. En los demás va la fecha del acto, no el periodo del cargo.
+
+| Funcionario | Cargo | Periodo | Por qué aparece |
+|---|---|---|---|
+| Serafín Prieto Álvarez | Presidente municipal de Juventino Rosas | 2015-2018 | Propuso el plazo de seis meses para los once convenios (30-oct-2017) |
+| Epifanio Hernández Vera | Regidor de Juventino Rosas | 2015-2018 | Propuso autorizar solo con todos los convenios notariados (29-sep-2017) |
+| Adriana Flores Medina | Desarrollo Urbano de Juventino Rosas | Acto de 2017 | Presentó la solicitud; dijo que estaba desde 2016 |
+| Miguel Ángel Sánchez Escutia | Presidente municipal de Apaseo el Alto | 2015-2018 | Presentó el punto aprobado 8 a 2 (31-mar-2017) |
+| Santos Jacobo Ramírez Zetina e Iván Ortiz Mandujano | Regidores de Apaseo el Alto | 2015-2018 | Votaron en contra por expediente incompleto y aviso tardío |
+| Octavio Licea Rojas | Regidor de Apaseo el Grande | 2015-2018 | Dijo que los contratos no correspondían al dictamen (17-may-2017) |
+| Antonio Acosta Guerrero | Presidente municipal de Villagrán | 2015-2018 | Acta 065, sin votación (30-jun-2017) |
+| Antonio Arredondo Muñoz | Presidente municipal de Salamanca | 2015-2018 | Donación del terreno de El Divisador (2017 y 2018) |
+| Martha Norma Hernández | Regidora de Celaya | 2015-2018 | Declaró sobre la factibilidad (sep-2017) |
+| Gustavo Mares y Roberto Carlos Terán Ramos | Director y regidor en San Luis de la Paz | 2015-2018 | Uno dijo que la empresa cumplía; el otro se disculpó porque el Ayuntamiento no conocía el asunto (may-2018) |
+| Genaro Martín Zúñiga Soto | Presidente municipal de San José Iturbide | 2018-2021 | Autorizado a recibir inversión social (13-nov-2018) |
+| Gustavo Báez Vega | Director en Celaya | Actos de 2017 a 2021 | Dijo que la inconformidad de Plancarte "ya fue solventada" |
+| Cindy Abril Arvizu Hernández | Presidenta municipal de San José Iturbide | 2021-2024 | Pidió recibir un donativo de la administración anterior (27-jul-2022) |
+| María Emilia Verenice Rico Merlo | Regidora de San José Iturbide | 2021-2024 | Preguntó si el donativo era por el permiso de paso |
+| Julio César Ernesto Prieto Gallardo | Presidente municipal de Salamanca | 2021-2024 | Convenio del camino a El Divisador (oct-2023), según prensa |
+| Luis Antonio Güereca Pérez y Alvar Cabeza de Vaca Appendini | Protección Civil y Seguridad del Estado | Acto de nov-2021 | Acto del camión donado |
+| Rafael Rodríguez Rodríguez | Magistrado agrario en Celaya | Sentencias de 2025 y 2026 | Validó los contratos |
 
 ## Funcionarios federales
 
-| Funcionario | Cargo | Por qué aparece |
-|---|---|---|
-| José Guadalupe Valdez García y Javier Gutiérrez Becerril | Subdirectores de CFE | Firmaron el contrato |
-| Manuel Bartlett | Director de CFE | Cuestionó los contratos, renegoció y anunció la alianza |
-| Rodolfo Salazar Gil | Impacto social, Secretaría de Energía | Firmó la resolución de impacto social |
-| David Rivera Bello y Ricardo Cruz Cruz | Agencia ambiental del sector | Firmaron la autorización ambiental y los oficios forestales |
+| Funcionario | Cargo | Periodo | Por qué aparece |
+|---|---|---|---|
+| José Guadalupe Valdez García y Javier Gutiérrez Becerril | Subdirectores de CFE | Firma en 2016 | Firmaron el contrato |
+| Manuel Bartlett | Director de CFE | Dic-2018 a sep-2024 | Cuestionó los contratos, renegoció y anunció la alianza |
+| Rodolfo Salazar Gil | Impacto social, Secretaría de Energía | Acto de feb-2017 | Firmó la resolución de impacto social |
+| David Rivera Bello y Ricardo Cruz Cruz | Agencia ambiental del sector | Actos de 2016 a 2018 | Firmaron la autorización ambiental y los oficios forestales |
 
 ## Notarios
 
