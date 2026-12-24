@@ -48,7 +48,7 @@ Fuente principal: ficha de Global Energy Monitor, leída completa, que cita info
 
 ## 4. Panorama global de TC Energy en México
 - **Alianza con la CFE (4-ago-2022):** consolidó los contratos de Tamazunchale, Tula–Villa de Reyes y Tuxpan–Tula en un solo contrato en dólares, de pago fijo aunque no se use la capacidad, con vigencia hasta 2055. [SIN VERIFICAR: resumen de búsqueda del anuncio de TC Energy]
-- La CFE puede tener participación accionaria en TGNH. Se reporta 35 % al final del contrato y hasta 49 % en el proyecto nuevo. Las cifras varían entre fuentes. [SIN VERIFICAR]
+- La CFE puede tener participación accionaria en TGNH. CFE anunció 15 % inicial y "hasta 49 por ciento" desde 2026 (evento relevante, 7-jul-2022); TC Energy precisó cerca de 35 % de TGNH en 2055, equivalente a cerca de 49 % del ducto nuevo y 15 % de los demás (4-ago-2022). Hoy: 13.01 %. **[CORREGIDO por auditoría, 24-dic-2026]**
 - La alianza incluyó el gasoducto marino **Puerta al Sureste** (Southeast Gateway), de 4,500 millones de dólares y 715 km. TC Energy empezó a cobrar tarifas en junio de 2025. [SIN VERIFICAR]
 - Antes de la alianza, la CFE había llevado a TC Energía a arbitrajes internacionales. [SECUNDARIA]
 - Greenpeace y comunidades han pedido evaluaciones externas de los impactos de TC Energy. [SIN VERIFICAR]
@@ -241,7 +241,7 @@ Exfuncionarios que pasaran a la empresa; sanciones de ASEA, COFECE, CNDH, Funci�
 **Contradicciones resueltas**
 - Estados que cruza Tula–Villa de Reyes: el comunicado de la CFE de 2016, citado por El Financiero, dice Hidalgo, Querétaro, **Guanajuato** y San Luis Potosí. Se suma el Estado de México (Jilotepec) según CFEnergía. La ficha de Proyectos México que solo nombra dos estados está incompleta.
 - Monto del contrato: 336.8 millones de dólares es el valor presente de la oferta. Las otras cifras (554 millones y 1,119 millones) corresponden a otros conceptos sin cotejar.
-- Participación de la CFE: lo oficial y vigente es 13.01 %. El "35 %" es la proyección a 2055 y el "49 %" lo dijo Bartlett sobre el ducto nuevo. Corrige la sección 4.
+- Participación de la CFE: lo oficial y vigente es 13.01 %. El "35 %" es la proyección a 2055 y el "49 %" (dicho por Bartlett y en el evento relevante de CFE del 7-jul-2022) es el equivalente en el ducto nuevo. **[CORREGIDO por auditoría, 24-dic-2026]** Corrige la sección 4.
 - Permiso G/160/TRA/2004: es del sistema Tamazunchale, no de estos ductos.
 
 **Contradicciones abiertas**
@@ -1943,7 +1943,7 @@ Informe completo: `evidencia/guanajuato/transcanada_bajio_informe.md`.
 - Hay un tercero en la solicitud: una plataforma externa de recepción de propuestas y un formulario de encuestas, ambos bloqueados. **No prueba que administren o paguen el dinero.**
 - Existe una "TC Energy Foundation" (donativo a una universidad de Houston); nada leído la liga con México. El anexo fiscal de donatarias autorizadas de 2026 no contiene a la empresa.
 - **Guanajuato:** solo 2021 tiene cifras: 100 becas, "más de un millón y medio de pesos" [EMPRESA]. El boletín estatal del 5-nov-2021 solo registra 5 becas entregadas en el acto, encabezado por el coordinador estatal de Protección Civil; la empresa añade a su presidenta Jennifer Pierce.
-- Sin localizar: entregas de 2018-2020 y 2022-2026 en el estado, municipios de los becarios y convenios.
+- Sin localizar: registro estatal de entregas de 2018-2020 y 2022-2026, municipios de los becarios de 2021 y convenios. A nivel municipal, el informe 2019 de Apaseo el Alto registra dos becas. **[CORREGIDO por auditoría, 24-dic-2026]**
 - [EMPRESA] Dato nacional: México 2024, 500 becas por 700,000 dólares canadienses (informe de sostenibilidad 2025, p. 60 del PDF).
 
 ### Punto 04, Apaseo el Alto (agente A, acta leída en imagen; sin cotejar por mí)
@@ -2087,7 +2087,7 @@ Informe completo: `TRATADOS_PERTINENTES.md`. **No afirma ninguna violación;** n
 - **Cinco puntos con más elementos de hecho y el documento que falta en cada uno:** San José Iturbide (contrato de confidencialidad y permiso); El Marqués (depósito y convenio específico); consulta "no procedente" (evaluación de impacto social y localidades); condicionantes ambientales (informes anuales y prórroga); CFE (contrato y anexos sin testar).
 
 ### Tarea 30. ¿Lleva el Gobierno de Guanajuato un registro público de las entregas de becas? (reporte de agente; sin cotejar por mí)
-- **No se localizó registro, padrón ni convenio estatal de las becas, 2018-2026.** Lo único oficial con becas sigue siendo el boletín del 5-nov-2021 (5 becas); no registra las 100 ni el monto.
+- **No se localizó registro, padrón ni convenio estatal de las becas, 2018-2026.** A nivel estatal, lo único oficial con becas es el boletín del 5-nov-2021 (5 becas), que no registra las 100 ni el monto; a nivel municipal está el informe 2019 de Apaseo el Alto (dos becas, $20,000.00 cada una). **[CORREGIDO por auditoría, 24-dic-2026]**
 - **Criterio legal:** una beca pagada directo por la empresa al estudiante no genera por sí sola obligación de registro estatal. Sí la generan un convenio (ley estatal de transparencia art. 57, fr. XXXI), dinero recibido (fr. XLI), bienes donados (fr. XXXII) o un programa propio con padrón (fr. XIV). El agente no leyó la ley estatal de 2016-2026; cotejar.
 - **Lo más firme es el camión:** un boletín dice que el estado lo "recibió" (3,050,000 pesos). Debería constar en inventario y cuenta pública estatales, que no se pudieron abrir.
 - Protección Civil encabezó la entrega de becas porque se hizo en la clausura de su curso de gasoductos. El boletín de 2025 habla de "alianza estratégica" con la Coordinación, sin citar convenio.
@@ -2324,12 +2324,12 @@ Detalle: `evidencia/gto_tareas/48_villagran_sitio_nuevo.md`. Lo descargado no se
 
 ### Tarea 49. Salamanca: central de CFE, ramal y refinería (reporte de agente; sin cotejar por mí; OCR por cotejar antes de publicar)
 Cronología y lista de documentos que solo abren desde los sitios de Salamanca: `evidencia/gto_tareas/49_salamanca_zona.md`. Fuente nueva: la agencia japonesa de seguro de exportación NEXI (proyecto 23-022) publica la MIA, la evaluación social y los resolutivos de la central.
-- **[OFICIAL] SEMARNAT, oficio SGPA/DGIRA/DG/05382 (12-jul-2019):** la central de ciclo combinado Salamanca se abastece desde la estación "del transportista TGNH" ("construida y en operación"); 137.95 MMPCD a plena carga.
+- **[OFICIAL] SEMARNAT, oficio SGPA/DGIRA/DG/05382 (12-jul-2019):** el abastecimiento de la central de ciclo combinado Salamanca (entonces en proyecto) se realizará desde la estación **[CORREGIDO por auditoría, 24-dic-2026]** "del transportista TGNH" ("construida y en operación"); 137.95 MMPCD a plena carga.
 - **[OFICIAL] Evaluación de impacto social de CFE:** suministro por el Ramal Salamanca, 119 MMPCD; estación de hasta 245 MMPCD. Entonces las unidades 3 y 4 recibían gas de "PEMEX (CENAGAS)".
 - 2022: operación dual gas-diésel autorizada y ampliación de 30 meses del plazo de obra.
-- NEXI (29-mar-2024): seguro a un préstamo de aproximadamente 112 millones de dólares para turbinas y generadores.
+- NEXI (29-mar-2024): asegura un préstamo de Citibank (Tokio) para turbinas y generadores; monto asegurado aproximado de 112 millones de dólares para Salamanca, plazo aproximado de 12 años. **[CORREGIDO por auditoría, 24-dic-2026]**
 - Temporada abierta de la transportadora de feb-2017 con Salamanca en la ruta; aviso de tarifas en el DOF (2020) bajo el permiso G/19897/TRA/2017.
-- **Sin avance:** quién pagó y construyó el centro de El Divisador; acta de la 50.ª sesión; permisos municipales del ramal; contrato o entrega de gas del ramal a la refinería (que la refinería se surte del sistema nacional consta solo en un extracto de informes de CENAGAS, sitio bloqueado).
+- **Sin avance:** quién pagó y construyó el centro de El Divisador; acta de la 50.ª sesión; permisos municipales del ramal; contrato o entrega de gas del ramal a la refinería (la reserva de Pemex para la refinería en el sistema nacional consta en CENAGAS: ver Tarea 57) **[CORREGIDO por auditoría, 24-dic-2026]**.
 - Los PDF descargados traen datos personales: no se copian al repositorio.
 
 ### Tarea 51. Ambiental: cumplimiento e inspecciones, tercera pasada (reporte de agente; sin cotejar por mí)
@@ -2341,10 +2341,10 @@ Detalle: `evidencia/gto_tareas/51_ambiental_cumplimiento.md`; párrafos añadido
 
 ### Tarea 53. CFE año por año y competidores, segunda pasada (reporte de agente; sin cotejar por mí)
 Tablas: `evidencia/gto_tareas/53_cfe_y_competidores.md`. Nada de esto indica colusión ni irregularidad.
-- **Pago oficial por ducto:** solo 2016-2020 (auditoría federal), 47,800,674.8 miles de pesos, piso. **Tula–Villa de Reyes: 871,130.0 (2018), 525,954.4 (2019) y 1,026,610.1 (2020) miles de pesos.**
+- **Pago oficial por ducto:** solo 2016-2020 (auditoría federal), 47,800,674.8 miles de pesos, piso, solo por los ductos del grupo TransCanada. **[CORREGIDO por auditoría, 24-dic-2026]** **Tula–Villa de Reyes: 871,130.0 (2018), 525,954.4 (2019) y 1,026,610.1 (2020) miles de pesos.**
 - **[OFICIAL, notas de CFE en la bolsa] Pagos de TODOS sus arrendamientos 2019-2025:** suma 358,220,795 miles de pesos [CÁLCULO]; 52,810,978 en los nueve meses de 2026. **No es solo gas ni pago a TC.**
 - Activo "Gasoductos" de CFE (todos los transportistas, costo bruto): de 315,882,435 (2018) a 903,128,258 (2025) miles de pesos.
-- [EMPRESA] TC publica resultado operativo comparable por ducto de 2015 a los nueve meses de 2026 (dato de empresa, no pago).
+- [EMPRESA] TC publica resultado operativo comparable de 2015 a los nueve meses de 2026 (dato de empresa, no pago); Tula–Villa de Reyes no tiene renglón propio, queda agrupado en "TGNH". **[CORREGIDO por auditoría, 24-dic-2026]**
 - **Licitaciones que el grupo no ganó:** El Encino–La Laguna, Waha–Presidio, Waha–San Elizario, Samalayuca–Sásabe y Villa de Reyes–Aguascalientes–Guadalajara (esta solo por extractos).
 - **Competidores en Guanajuato:** Engie (TAG Sur; Gasoductos del Bajío según el repositorio), CENAGAS y ocho listas de distribuidores del Bajío; dos trazos sin verificar.
 - **Sin localizar:** pago por ducto 2015 y 2021-2026; tarifa contractual; licitantes de Tamazunchale, Topolobampo y Mazatlán.
@@ -2355,9 +2355,9 @@ Tabla por municipio y enlaces a ocho sentencias: `evidencia/gto_tareas/54_derech
 - **38 expedientes más son probables por inferencia** (misma redacción, fechas y numeración consecutiva, sin nombrar empresa), entre ellos de Celaya y Juventino Rosas. [SIN VERIFICAR]: no atribuir.
 - **Litigios:** Apaseo el Grande 582/2019 (sentencia 29-ago-2025; amparo directo 691/2025), 271/2025 y 290/2025; Apaseo el Alto 626/2024 (órgano de representación ejidal contra la empresa; medida precautoria; caducidad).
 - El 755/2025, con municipio testado en la sentencia, figura en la lista de acuerdos como de Apaseo el Alto.
-- **No atribuir:** Juventino Rosas 515 a 536/2025 (seis servidumbres sin empresa nombrada); Apaseo el Alto 408 y 409/2025 (ejido contra parte no visible, CFE como tercera); "Gasoducto de Cortazar" es otra empresa.
+- **No atribuir:** Juventino Rosas 515, 516 y 533 a 536/2025 (seis servidumbres sin empresa visible en la lista; las versiones de 516 y 533-536 describen este ducto con el nombre testado, ver Tarea 58) **[CORREGIDO por auditoría, 24-dic-2026]**; Apaseo el Alto 408 y 409/2025 (ejido contra parte no visible, CFE como tercera); "Gasoducto de Cortazar" es otra empresa.
 - [EMPRESA PÚBLICA, documento de análisis de 2021] 1,666 ha para todo el sistema, no solo Guanajuato.
-- **Sin montos, superficies ni nombres de ejido.** Los PDF de las sentencias están en doctransp.tribunalesagrarios.gob.mx (bloqueado). No obtenidos: texto del permiso G/19897, tabuladores de valor, dictámenes de contraprestación ni boletín del INAH de 2018.
+- **La Tarea 54 no obtuvo montos ni superficies; la Tarea 58 obtuvo después 11 versiones públicas (ver abajo).** No obtenidos: texto **[CORREGIDO por auditoría, 24-dic-2026]** del permiso G/19897, tabuladores de valor, dictámenes de contraprestación ni boletín del INAH de 2018.
 - Los acuerdos descargados pueden traer nombres de particulares: no se copian al repositorio.
 
 ### Tarea 50. Refrendos y permisos en los demás municipios (reporte de agente; sin cotejar por mí)
@@ -2375,11 +2375,11 @@ Detalle: `evidencia/gto_tareas/52_becas_y_notarios.md`. **Sin hallazgo nuevo de 
 
 ### Tarea 57. CENAGAS y CFE en la bolsa: quién surte a la refinería y a las plantas de Salamanca (reporte de agente; sin cotejar por mí)
 Tablas y series: `evidencia/gto_tareas/57_cenagas_energia_cnbv.md`.
-- **[OFICIAL] CENAGAS, reserva de capacidad de 2016:** termoeléctrica de CFE en Salamanca, 67,816 GJ/día; cogeneración, 107,375 GJ/día; ambas inyectadas en el punto V062. **V062 es la interconexión con la transportadora en Pedro Escobedo (sistema El Sauz), no el Ramal Salamanca.**
+- **[OFICIAL] CENAGAS, reserva de capacidad de 2016:** termoeléctrica de CFE en Salamanca, 67,816 GJ/día; cogeneración, 107,375 GJ/día; ambas inyectadas en el punto V062. **V062 es la interconexión con la transportadora en Pedro Escobedo (sistema El Sauz), no el Ramal Salamanca; CENAGAS lo marca como punto de inyección virtual, que "no representa un suministro real de molécula (Bypass Naranjos - Pedro Escobedo)".** **[CORREGIDO por auditoría, 24-dic-2026]**
 - **[OFICIAL] Refinería Ing. Antonio M. Amor:** Pemex, 78,816 GJ/día reservados desde V025 Cactus, por el sistema nacional.
 - Series diarias por punto, oct-2018 a nov-2026 [promedios: CÁLCULO del agente]: cogeneración, de 103,819 (2018) a 88,967 GJ/día (2026); nodo de la refinería, de 33,496 a 47,914; termoeléctrica: última entrega por el sistema nacional el 7-oct-2024.
 - **[OFICIAL] CFE, pasivo por arrendamiento (total, no solo la transportadora), miles de pesos:** 954,913,707 (2024); 880,143,446 (2025); 847,791,018 (30-sep-2026). Inversión en la alianza: 6,845,945.
-- **[OFICIAL] Evento relevante de CFE, 7-jul-2022:** la alianza evita el arbitraje del Tula–Villa de Reyes; CFE entra con 15 % y "hasta 49 por ciento" desde 2026. **Difiere del 35 % que consta en otra parte del expediente: cotejar.**
+- **[OFICIAL] Evento relevante de CFE, 7-jul-2022:** la alianza evita el arbitraje del Tula–Villa de Reyes; CFE entra con 15 % y "hasta 49 por ciento" desde 2026. **Concuerda con TC Energy (4-ago-2022): cerca de 35 % de TGNH al vencer el contrato en 2055, equivalente a cerca de 49 % del valor neto de Puerta al Sureste y 15 % de los demás ductos.** **[CORREGIDO por auditoría, 24-dic-2026]**
 - **No localizado:** acuerdo de interconexión, capacidad o usuarios del Ramal Salamanca con el sistema nacional; con qué se surte la nueva central de ciclo combinado (ver Tarea 49: SEMARNAT dice que desde la estación de la transportadora); documentos de SENER sobre el ramal; el 13.01 % en lo abierto de la bolsa.
 - La CNBV no abrió: no envía su certificado intermedio y el sitio que lo publica está bloqueado. No se desactivó la verificación.
 
@@ -2394,11 +2394,17 @@ Fichas, enlaces y huellas SHA-256: `evidencia/gto_tareas/58_sentencias_agrarias.
   - Fedatarios: convenio ante José Adolfo Ortega Osorio, notaría 37 de Querétaro. El ejido amplió la demanda contra un notario adscrito y el titular de la notaría 2 de San Juan del Río; la sentencia aprueba el convenio y no resuelve por separado sobre ellos.
   - Firman: magistrado Rafael Rodríguez Rodríguez; secretario de acuerdos Víctor Manuel Salas Martínez. Por los acuerdos: amparo directo 691/2025.
 - **[OFICIAL] 755/2025 (Apaseo el Alto según la lista):** validación de servidumbre voluntaria; nombra a la transportadora; 30 años desde el 24-ene-2017; superficie y monto testados. Describe 305 km Tula–Villa de Reyes y ramal de 24 pulgadas, 112 km, Pedro Escobedo–Salamanca.
-- **516 y 533 a 536/2025 (Juventino Rosas según la lista):** su texto describe el gasoducto Tula–Villa de Reyes y el ramal a Salamanca; el nombre de la empresa está testado. 533 a 536: 611.90 m² y franja de 1,751.09 m², 25 años desde el 6-jul-2017; **los cuatro textos visibles son iguales salvo el número: no sumarlos como cuatro parcelas sin cotejar.**
+- **516 y 533 a 536/2025 (Juventino Rosas según la lista):** su texto describe el gasoducto Tula–Villa de Reyes y el ramal a Salamanca; el nombre de la empresa está testado. 533 a 536: servidumbre de 611.90 m² por 25 años desde el 6-jul-2017 y franja temporal de 1,751.09 m² por 2 años desde el 9-abr-2019 (ya concluida); **[CORREGIDO por auditoría, 24-dic-2026]** **los cuatro textos visibles son iguales salvo el número: no sumarlos como cuatro parcelas sin cotejar.**
 - **San José Iturbide (1564/2017, 1565/2017, 20/2018):** poblado Álvaro Obregón visible en dos; notario 3 de San Luis de la Paz, Javier Adolfo López Márquez (escrituras 15,986, 15,988 y 16,130).
 - De los 38 expedientes probables: 0 confirmados, 0 descartados.
 - **[COTEJADO POR MÍ 23-dic-2026, en el texto reconocido de la versión pública, no en imagen]:** superficies 3,478.70 y 8,178.21 m²; $13,750,000.00; $15,950,000.00; $12,944,329.67; $5,800,000.00; $10,150,000.00; pago anterior de 787,368.97 con cheque de $543,013.18; la cláusula de pago dice "TGNH"; cláusula décima cuarta: "los montos, términos y condiciones de la contraprestación pactada mediante el presente instrumento no se considerarán como información confidencial".
 - **La sentencia no dice que el pago de 2017 fuera insuficiente ni irregular;** registra que el ejido demandó la nulidad y que las partes transigieron. No estimar ni extrapolar este monto a otras parcelas.
+
+### Tarea 59B. Auditoría de Salamanca, CFE, ejidos, becas y notarios (reporte de agente)
+Tabla completa con archivo y página: `evidencia/gto_tareas/59B_auditoria_salamanca_cfe_ejidos.md`.
+- De 78 afirmaciones cotejadas contra el documento fuente: 57 confirmadas, 11 confirmadas con matiz, 8 no coincidían y 2 sin fuente en disco. Las correcciones están aplicadas arriba y marcadas "[CORREGIDO por auditoría, 24-dic-2026]".
+- Confirmadas, entre otras: oficio 05382 (137.95 MMPCD); 119 MMPCD y estación de hasta 245; pagos de 2018-2020; suma de arrendamientos 358,220,795; 86.99 % / 13.01 %; reservas de CENAGAS; las 21 causas agrarias por municipio; el boletín de 5 becas; el informe 2019 de Apaseo el Alto ("recurso estatal", en imagen).
+- No auditado: competidores, los 38 expedientes probables y algunas líneas de becas.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
