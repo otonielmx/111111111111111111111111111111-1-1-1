@@ -2416,6 +2416,15 @@ Tabla completa con archivo y página: `evidencia/gto_tareas/59A_auditoria_munici
 - No se hallaron frases que afirmen irregularidad ni que atribuyan a este ducto algo de otro.
 - No cotejado: cuentas 2018-2019 de Apaseo el Alto, referencias del Periódico Oficial página por página, y partes de las Tareas 48 y 50.
 
+### Tarea 56. Localización de los documentos faltantes con Firecrawl (reporte de agente; sin cotejar por mí)
+Tabla de 109 partidas y direcciones para probar desde navegador: `evidencia/gto_tareas/56_localizacion_faltantes.md`.
+- **No se obtuvo ninguno de los documentos prioritarios que faltaban.** De 109 partidas: 52 sin rastro (a menudo buscadas por municipio, no una por una); 38 no buscadas en esta ronda; 7 ya estaban en evidencia; 6 citadas en otro documento; 6 con una dirección sin confirmar para probar desde navegador.
+- **Salamanca:** la gaceta municipal abre, pero solo muestra 2024-2027; faltan el acta de la 50.ª sesión (6-oct-2023) y la de 2017. Pista: https://transparencia.salamanca.gob.mx/ObligacionesEspecificas/IIB.ActasAyuntamiento/ACTAS/ACTAS.htm
+- **Villagrán:** actas 81 a 118 sin rastro. La votación solo consta en prensa (una nota dice 7 a 2 y otra 7 a 3).
+- **Juventino Rosas:** el archivo que se suponía informe de auditoría CMJR/251-2018 es el oficio DU-AH/2020-010; no menciona a la transportadora.
+- **Contrato de CFE:** el enlace de Proyectos México no respondió (504); no está confirmado que el archivo siga existiendo.
+- **Becas:** el sitio de becas de la empresa no se pudo leer (certificado que no corresponde al nombre; no se forzó). [EMPRESA] Folleto de 2021: 500 becas al año, "No existen terceros involucrados", revisión por comités internos de TC Energía: https://www.itcolima.mx/img/relevante/relevante_580_file_20210412_122351.pdf . Página actual: "La convocatoria de becas 2027 abrirá en febrero": https://www.tcenergia.com/inversion-en-la-comunidad/becas/ . En lo leído no hay reglas propias de Guanajuato ni gobiernos como administradores; eso no prueba que no existan.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
