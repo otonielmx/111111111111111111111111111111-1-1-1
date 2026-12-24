@@ -21,3 +21,20 @@ Con este archivo no se puede responder para 2023: cubre de 2016 a 2020. Lo que s
 
 - Los ingresos del organismo en 2023 y 2024 no se han visto. Es un sujeto obligado aparte, con su propio formato de ingresos, convenios y cuenta pública.
 - En el presupuesto municipal existe el fondo 1722912100 "CONVENIO PARAMUNICIP" por $9,068,731.89 (acta 54.ª, p. 9, vista en imagen): dinero que se mueve entre el municipio y sus organismos. No se sabe con cuál.
+
+## Añadido: convenios del organismo de agua, 2015-2018 (formato 29109)
+
+Subido el 24-dic-2026. SHA-256 `7909cef545def3bc8e6942ed06e6c1b83f85451bc9bb709a9a4cfbc08f98997e`. 38 filas, 21 columnas; 14 convenios distintos. Leído completo por mí. No se copia al repositorio: trae columnas con nombres de firmantes.
+
+El formato se llama "convenios de coordinación, de concertación con el sector social o privado", pero **ninguno de los 14 es con una empresa**:
+
+| Contraparte | Convenios | Dinero |
+|---|---|---|
+| Comisión Estatal del Agua | 12 (2015 a 2018) | Federal (ramo 16) y estatal |
+| Municipio de Salamanca | 1 (27-nov-2015), pozo en Palo Blanco | Público |
+| Fideicomiso de financiamiento a la urbanización | 1 (7-sep-2015), redes en el fraccionamiento Palo Blanco | "Recurso municipal" |
+
+- Todas las obras son en la cabecera municipal. Ninguna en El Divisador.
+- Sin mención de la empresa del gasoducto ni de donaciones.
+- El último convenio reportado es del 25-may-2018; la última actualización, del 26-dic-2018. **De 2019 en adelante este formato no trae nada**, así que no cubre 2023.
+- Sí muestra el mecanismo: el organismo puede recibir dinero de terceros por convenio y ejecutar la obra. En lo publicado solo lo hizo con entes públicos.
