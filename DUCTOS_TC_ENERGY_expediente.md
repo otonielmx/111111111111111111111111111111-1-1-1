@@ -2465,6 +2465,15 @@ Copias que subió el usuario; sus huellas SHA-256 son idénticas a las de las co
 - No localizado: si los once convenios se entregaron dentro del plazo (vencía hacia mayo de 2018).
 - Acta 62 (29-sep-2017): es imagen escaneada (8 páginas, huella idéntica a la copia en disco); OCR en curso.
 
+### Contrato SE-DM-TUVR-003-2016 entre CFE y la transportadora: primeras 14 páginas, leídas por mí (24-dic-2026)
+Copia archivada (captura del 19-may-2025) que subió el usuario. **El archivo llegó cortado a 5 MB** (SHA-256 del fragmento `d836f786…81e2f3`); solo se recuperaron 14 páginas escaneadas, leídas por OCR (texto reconocido, no cotejado letra por letra en imagen). El cuerpo del contrato tiene 69 páginas según su pie ("Página 7 de 69"); con anexos, 1,018. Pendiente el archivo completo.
+- **Partes y firmantes:** CFE, representada por José Guadalupe Valdez García (subdirector de Energéticos) y Javier Gutiérrez Becerril (subdirector de Modernización y Nuevas Áreas de Oportunidad); la transportadora, representada por Stephanie Hayes Wilson y Lorena Ann Patterson, representantes legales.
+- **Capacidad contratada:** "hasta por la Cantidad Máxima Diaria de ochocientos ochenta y seis Millones de Pies Cúbicos por Día (886 MMPCD)", para abastecer centrales "en las regiones, Bajío y Occidente del País".
+- **Autorización presupuestal plurianual:** acuerdo OCHENTA Y NUEVE/2013 de la Junta de Gobierno de CFE, del 30-ago-2013.
+- **Constitución de la transportadora:** escritura 104,521 del 16-ago-2004, notario 103 de la Ciudad de México (Armando Gálvez Pérez Aragón), folio mercantil 322,517. **Es el mismo instrumento que queda visible en las sentencias agrarias de Juventino Rosas (516 y 533 a 536/2025):** refuerza esa atribución.
+- **Anexos (17):** 1 Autorizaciones gubernamentales; 2 Cantidad máxima diaria; **3 Tarifa**; **4 Eventos críticos, penas convencionales y deducciones**; 7 Programa de entregas; 10 Carta de crédito de garantía; 13 Proposición técnica; **14 Proposición económica**; 15 Intereses de gastos financieros; 17 Garantía de cumplimiento, entre otros.
+- No leído por estar fuera del fragmento: tarifa, plazo, penas, caso fortuito y todos los anexos.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
