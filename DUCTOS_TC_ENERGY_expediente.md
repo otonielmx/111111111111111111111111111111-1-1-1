@@ -2475,6 +2475,14 @@ Copia archivada (captura del 19-may-2025) que subió el usuario. **El archivo ll
 - **Anexos (17):** 1 Autorizaciones gubernamentales; 2 Cantidad máxima diaria; **3 Tarifa**; **4 Eventos críticos, penas convencionales y deducciones**; 7 Programa de entregas; 10 Carta de crédito de garantía; 13 Proposición técnica; **14 Proposición económica**; 15 Intereses de gastos financieros; 17 Garantía de cumplimiento, entre otros.
 - No leído por estar fuera del fragmento: tarifa, plazo, penas, caso fortuito y todos los anexos.
 
+### Tarea 55. OCR y forense de todo lo descargado, cruzado con los 109 faltantes (reporte de agente; sin cotejar por mí)
+Detalle: `evidencia/gto_tareas/55_faltantes_cruce.md`.
+- De 109 faltantes: 2 ya estaban en mano, 3 en parte, 73 con solo una pista y 31 sin rastro útil. **Provisional:** el OCR nuevo cubrió 5,560 de 60,091 páginas sin texto (9.3 %); quedaron completas las actas y gacetas municipales, y pendientes sobre todo Periódico Oficial, leyes de ingresos, Congreso, bolsa y parte de Juventino Rosas. Terminarlo tomaría cerca de 25 horas [CÁLCULO del agente].
+- Ya en mano: el testimonio del testigo social de la licitación (LPSTGN-003/15, no 004-15) y las listas de tarifas de 2019, 2020, 2023 y 2025. `PENDIENTES_ACCESO.md` los seguía listando como pendientes.
+- En parte: licencias de Apaseo el Alto (falta la original de 2017); bajas 2021 de Juventino Rosas; suspensión del INAH (fecha y conteo de sitios, sin sitios ni municipios).
+- **Aviso:** los archivos de actas 71 a 99 de Juventino Rosas que hay en disco son del periodo 2021-2024, no de 2018. Las de 2018 siguen faltando.
+- El análisis forense (metadatos y rutas internas) no ubicó ningún faltante.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

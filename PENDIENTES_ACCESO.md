@@ -146,3 +146,6 @@ Tomado del expediente y de los apartados de límites y hosts de `evidencia/gto_t
 
 - El sitio vigente de Villagrán ya se revisó (tarea 48): la sección de actas está vacía y no hay menciones en lo descargado.
 - Se resolvieron: sga-tsa (bloqueado en la tarea 12; leído en las 54 y 58), doctransp.tribunalesagrarios (bloqueado en la 54; permitido y leído en la 58), boletin-gestor.cenagas y base.energia (bloqueados en la 49; abiertos en la 57; base.energia no tiene índice).
+
+
+**Nota del 24-dic-2026:** ya están en mano, y no deben contarse como pendientes, el testimonio del testigo social de la licitación LPSTGN-003/15 y las listas de tarifas de 2019, 2020, 2023 y 2025 (Tarea 55). Donde este archivo diga LPSTGN-004-15, léase LPSTGN-003/15.
