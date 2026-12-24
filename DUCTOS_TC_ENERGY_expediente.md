@@ -2631,6 +2631,10 @@ Reporte: `evidencia/gto_tareas/90_salamanca_informes_gobierno_y_licencias.md`. E
 
 Reporte: `evidencia/gto_tareas/91_boletin_recuperado_y_becas_archivo.md`. Copia archivada (captura del 24-abr-2024) del boletín retirado del sitio del municipio. Dice que el presidente municipal firmó un convenio con "TransCanada Energy Corporation", que la empresa "ha aportado un recurso de más de un millón ochocientos mil pesos" y que lo gestionaría la Dirección General de Obra Pública; camino de 600 metros. Contrasta con la plataforma nacional, donde el contrato figura con origen "municipal" y Obra Pública declaró no tener convenios. Falta el convenio y el registro del depósito. Página de becas de 2018: 54 becas para todo México por $1,650,000.00 [CÁLCULO], cierre el 15-abr-2018.
 
+### Fondo privado de Salamanca visto en imagen en tres números del Periódico Oficial; auditoría federal 2023 (24-dic-2026)
+
+Detalle en `evidencia/gto_tareas/84_salamanca_origen_dinero_camino.md`. Fondo 1723913100: $3,666,094.67 (14-nov-2023, p. 82), $3,853,159.67 (4-dic-2023, p. 70) y $4,094,603.17 (30-ene-2024, p. 150), los tres vistos por mí en imagen; ninguno nombra a la empresa. La auditoría federal 1058 de 2023 revisó cuatro contratos de obra pagados con participaciones; el 026-2023 no está entre ellos.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

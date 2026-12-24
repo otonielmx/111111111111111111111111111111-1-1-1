@@ -31,3 +31,35 @@ Pregunta del usuario: localizar en los registros de ingresos del municipio de d�
 | Informe de resultados de la cuenta pública 2023 | Auditoría Superior del Estado | Pantalla de verificación; no se automatiza |
 
 Búsquedas hechas hoy: tres en buscador (sin documento contable indexado); El Sol de Salamanca devolvió 403 y no se insistió; los libros contables que ya teníamos con ese número de fondo son de Apaseo el Alto, no de Salamanca.
+
+## Añadido el 24-dic-2026: cotejo en imagen del fondo privado en el Periódico Oficial y auditoría federal 2023
+
+El navegador del usuario reportó tres páginas; las cotejé yo en la imagen de mis propias copias del Periódico Oficial (ids 16285, 16317 y 16504).
+
+| Modificación | Periódico Oficial | Página | Fondo 1723913100 "TRANSFER SEC PRIV 23" | Estado |
+|---|---|---|---|---|
+| 6.ª | 14-nov-2023 | 82 | $3,666,094.67 | Visto en imagen por mí |
+| 7.ª | 4-dic-2023 | 70 | $3,853,159.67 | Visto en imagen por mí |
+| 8.ª | 30-ene-2024 | 150 | $4,094,603.17 | Visto en imagen por mí |
+| 9.ª | 30-ene-2024 | 160 | $4,094,603.17 | Por mi OCR, sin ver la imagen |
+
+- En las tres páginas los fondos vecinos no cambian: 1722912100 "CONVENIO PARAMUNICIP" $9,068,731.89 y 1722913100 "CONVENIO BENEFICIARI" $835,353.68.
+- Las páginas 70 y 150 traen el acuerdo con la votación de 9 a 6 y los seis nombres en contra, igual que las actas.
+- Ninguna de las tres páginas nombra a la empresa ni explica el origen del dinero.
+- [CÁLCULO] El fondo creció $187,065.00 entre la 6.ª y la 7.ª, y $241,443.50 entre la 7.ª y la 8.ª. La publicación más temprana que tengo con el fondo en $3,666,094.67 es la 6.ª, aprobada el 6-oct-2023; el boletín del convenio es de octubre de 2023 (día no establecido en la copia; la prensa lo fecha el 27-oct-2023 según el navegador).
+
+### Auditoría federal 2023 a Salamanca (leída por mí)
+
+Auditoría Superior de la Federación, n.º 1058, "Participaciones Federales a Municipios", cuenta pública 2023. 16 páginas con texto. SHA-256 `bc9438edf7d93121319162f02d1516879c0c9fa6c5bcb98576cf95b151bf5690`. Copia en `evidencia/asf/`.
+
+- Revisó cuatro contratos de obra por 92,898.6 miles de pesos: DGOP/LP/LE/RM/020-2023 (paso superior de ferrocarril, 90,421.9) y DGOP/AD/LE/RM/076, 079 y 080-2023 (espacios públicos).
+- **El contrato 026-2023 del camino no está en la muestra.** La auditoría solo cubre obra pagada con participaciones federales; un camino pagado con el fondo privado quedaría fuera de su alcance por definición.
+- Observó expedientes incompletos en los cuatro (cotizaciones, constancias fiscales, actas de entrega sin firma de la contraloría).
+- No menciona El Divisador ni a la empresa.
+
+### Reportado por el navegador, sin cotejar por mí
+
+- El Congreso del Estado tendría copias certificadas de siete modificaciones presupuestales de 2023, turnadas a la Auditoría Superior del Estado.
+- El Sol de Salamanca del 27-oct-2023 confirma convenio y monto (no se guardó copia).
+- Entre el 1 y el 31 de octubre de 2023 solo hubo sesiones de Ayuntamiento el 6 y el 20; no se localizó la autorización del convenio.
+- En el Drive de contratos del municipio solo están los contratos 066 a 089 de 2023.
