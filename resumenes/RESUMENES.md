@@ -65,7 +65,7 @@ El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de 
 
 | Sociedad | Papel | Por qué importa |
 |---|---|---|
-| TC Energy Corporation (Canadá) | Cabeza del grupo; antes TransCanada | Es la que reporta en bolsa y responde ante reguladores de Canadá y Estados Unidos |
+| TC Energy Corporation (Canadá) | Cabeza del grupo. Se llamaba TransCanada Corporation hasta mayo de 2019 | Es la que reporta en bolsa y responde ante reguladores de Canadá y Estados Unidos. Los documentos anteriores a mayo de 2019 dicen TransCanada; los posteriores, TC Energy |
 | TransCanada PipeLines Limited | Tenedora intermedia | Dio los poderes para constituir la transportadora en 2004 |
 | TransCanada Mexican Investments Ltd. (Alberta) | Matriz inmediata de TC Energía Mexicana | Eslabón por el que sale el dinero de México |
 | TC Energía Mexicana | Tenedora mexicana | Cara corporativa en México |
@@ -75,11 +75,21 @@ El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de 
 | TCEM Technical Services y EOM Services | Empresas de servicios y parte patronal | Posibles pagadoras de personal, becas y donativos; no confirmado |
 | Infraestructura Marina del Golfo | Empresa conjunta 60 % TC, 40 % IEnova | Vínculo con un competidor |
 | Energía Occidente de México | 100 % TC; venta a filiales de Esentia anunciada en 2026 | Otro ducto del grupo, en venta |
-| TransCanada del Bajío | Según prensa, con Corporación GUTSA como socio de 5 % | Único socio mexicano privado reportado; solo en prensa |
+| TransCanada del Bajío | Ducto Valtierrilla-Aguascalientes, permiso de 1998; según prensa, con Corporación GUTSA como socio de 5 %. Vendida a Gaz de France en 2000; cambió de nombre a Gasoductos del Bajío en 2001 | Primer paso del grupo por Guanajuato y único socio mexicano privado reportado; ya no es del grupo |
 | Tenedoras en Luxemburgo, Hungría y Suiza | Nombradas en una lista de la empresa | Sin vínculo comprobado con una filial mexicana |
 
 - Lo no establecido: la matriz inmediata de la transportadora y qué sociedad paga becas y donativos.
-- La transportadora cambió de régimen a sociedad anónima en 2024, lo que explica las dos formas del nombre.
+## Cambios de nombre
+
+| Fecha | Cambio |
+|---|---|
+| 2001 | TransCanada del Bajío pasa a llamarse Gasoductos del Bajío, ya vendida a Gaz de France |
+| 5-sep-2016 | Transportadora de Gas Natural del Noroeste pasa a Infraestructura Energética Monarca (fecha en que el permiso autoriza el cambio) |
+| May-2019 | TransCanada Corporation pasa a TC Energy Corporation. Las filiales conservan "TransCanada" en su razón social: TransCanada PipeLines Limited y TransCanada Mexican Investments |
+| 9-jul-2021 | La transportadora absorbe a Gasoducto de la Huasteca |
+| 3-may-2024 | La transportadora publica su cambio de sociedad de responsabilidad limitada a sociedad anónima |
+
+El día exacto de mayo de 2019 no está en el repositorio; el dato viene del informe anual de la empresa, según reporte de agente.
 
 # 3. Dinero y su flujo, por año
 
