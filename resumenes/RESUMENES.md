@@ -315,3 +315,84 @@ Ningún expediente tiene ejido atribuido con certeza, salvo dos de San José Itu
 | Celaya | 0 % | sin expediente | Solo prensa |
 | Villagrán | 0 % | sin expediente | Un acta sin votación |
 | San Diego de la Unión | 0 % | sin expediente | Nada localizado |
+
+# 13. Red de empresas, personal y funcionarios
+
+Aparecer en un acto no es señalamiento. La columna "por qué" dice por qué importa para la investigación, no que haya falta.
+
+## Red de empresas
+
+| Sociedad | Papel | Por qué importa |
+|---|---|---|
+| TC Energy Corporation (Canadá) | Cabeza del grupo; antes TransCanada | Es la que reporta en bolsa y responde ante reguladores de Canadá y Estados Unidos |
+| TransCanada PipeLines Limited | Tenedora intermedia | Dio los poderes para constituir la transportadora en 2004 |
+| TransCanada Mexican Investments Ltd. (Alberta) | Matriz inmediata de TC Energía Mexicana | Eslabón por el que sale el dinero de México |
+| TC Energía Mexicana | Tenedora mexicana | Cara corporativa en México |
+| Transportadora de Gas Natural de la Huasteca | Dueña y operadora del ducto; 86.99 % TC Energy y 13.01 % CFE | Firma el contrato con CFE, los convenios con ejidos y los trámites municipales |
+| Gasoducto de la Huasteca (extinguida) | Absorbida por la transportadora en 2021 | Explica contratos y permisos antiguos a otro nombre |
+| TCPL CentrOriente Ltd. | Tenedora que dio poderes en 2004 y notificó ante competencia en 2023 | Posición en la cadena sin establecer |
+| TCEM Technical Services y EOM Services | Empresas de servicios y parte patronal | Posibles pagadoras de personal, becas y donativos; no confirmado |
+| Infraestructura Marina del Golfo | Empresa conjunta 60 % TC, 40 % IEnova | Vínculo con un competidor |
+| Energía Occidente de México | 100 % TC; venta a filiales de Esentia anunciada en 2026 | Otro ducto del grupo, en venta |
+| TransCanada del Bajío | Según prensa, con Corporación GUTSA como socio de 5 % | Único socio mexicano privado reportado; solo en prensa |
+| Tenedoras en Luxemburgo, Hungría y Suiza | Nombradas en una lista de la empresa | Sin vínculo comprobado con una filial mexicana |
+
+- Lo no establecido: la matriz inmediata de la transportadora y qué sociedad paga becas y donativos.
+- La transportadora cambió de régimen a sociedad anónima en 2024, lo que explica las dos formas del nombre.
+
+## Personal de la empresa
+
+| Persona | Cargo | Por qué aparece |
+|---|---|---|
+| Stephanie Hayes Wilson y Lorena Ann Patterson | Representantes legales | Firmaron el contrato con CFE |
+| Robert Edward Jones | Representante legal | Convenio de 2016 con el instituto de educación para adultos |
+| María del Carmen Muñiz García | Apoderada | Estudio ambiental de 2016 y dictamen de Apaseo el Grande de 2017 |
+| Verónica Muñiz García | Representante legal | Solicitud forestal de 2018 en San Luis de la Paz |
+| Héctor Soberano de la Rosa y Ramón Eduardo Abarca Millán | Apoderados | Oficios forestales de 2018 |
+| Dante Bueno, Javier Duarte y Lucía Becerra | Permisos y construcción | Expusieron ante el cabildo de Juventino Rosas el día de la aprobación |
+| Rodolfo Andrés Aragón Sierra y Luis Felipe Núñez Domínguez | Apoderados | Compra del predio en El Marqués, 2021 |
+| Leonardo Robles Castillo | Vicepresidente y apoderado | Avisos de tarifas de 2020 a 2026; vocero |
+| Tomasz Budny y Claudia Fabiola Peto Ramírez | Apoderados | Avisos de tarifas |
+| Juan Carlos Hernández Azuela | Relación con medios | Único contacto en México del programa de becas |
+| Raúl Arias | Relaciones con comunidades | Actos de 2026 |
+| Jennifer Pierce | Al frente de México desde 2021 | Agradeció el respaldo del gobernador de Querétaro |
+| François Poirier, Karl Johannson y Stanley Chapman | Responsables del segmento México en la matriz | Cadena de mando durante la obra y la renegociación |
+
+## Funcionarios de Guanajuato
+
+| Funcionario | Cargo en la fecha | Por qué aparece |
+|---|---|---|
+| Serafín Prieto Álvarez | Presidente municipal de Juventino Rosas | Propuso el plazo de seis meses para los once convenios |
+| Epifanio Hernández Vera | Regidor de Juventino Rosas | Propuso autorizar solo con todos los convenios notariados |
+| Adriana Flores Medina | Desarrollo Urbano de Juventino Rosas | Presentó la solicitud; dijo que estaba desde 2016 |
+| Miguel Ángel Sánchez Escutia | Presidente municipal de Apaseo el Alto | Presentó el punto aprobado 8 a 2 |
+| Santos Jacobo Ramírez Zetina e Iván Ortiz Mandujano | Regidores de Apaseo el Alto | Votaron en contra por expediente incompleto y aviso tardío |
+| Octavio Licea Rojas | Regidor de Apaseo el Grande | Dijo que los contratos no correspondían al dictamen |
+| Antonio Acosta Guerrero | Presidente municipal de Villagrán | Acta 065, sin votación |
+| Genaro Martín Zúñiga Soto | Presidente municipal de San José Iturbide | Autorizado a recibir inversión social, 2018 |
+| Cindy Abril Arvizu Hernández | Presidenta municipal de San José Iturbide | Pidió recibir en 2022 un donativo de la administración anterior |
+| María Emilia Verenice Rico Merlo | Regidora de San José Iturbide | Preguntó si el donativo era por el permiso de paso |
+| Antonio Arredondo Muñoz | Presidente municipal de Salamanca | Donación del terreno de El Divisador |
+| Julio César Ernesto Prieto Gallardo | Presidente municipal de Salamanca | Convenio del camino de 2023, según prensa |
+| Martha Norma Hernández y Gustavo Báez Vega | Regidora y director en Celaya | Declararon sobre la factibilidad y el conflicto de Plancarte |
+| Gustavo Mares y Roberto Carlos Terán Ramos | Director y regidor en San Luis de la Paz | Uno dijo que la empresa cumplía; el otro se disculpó porque el Ayuntamiento no conocía el asunto |
+| Luis Antonio Güereca Pérez y Alvar Cabeza de Vaca Appendini | Protección Civil y Seguridad del Estado | Acto del camión donado |
+| Rafael Rodríguez Rodríguez | Magistrado agrario en Celaya | Sentencias que validan los contratos |
+
+## Funcionarios federales
+
+| Funcionario | Cargo | Por qué aparece |
+|---|---|---|
+| José Guadalupe Valdez García y Javier Gutiérrez Becerril | Subdirectores de CFE | Firmaron el contrato |
+| Manuel Bartlett | Director de CFE | Cuestionó los contratos, renegoció y anunció la alianza |
+| Rodolfo Salazar Gil | Impacto social, Secretaría de Energía | Firmó la resolución de impacto social |
+| David Rivera Bello y Ricardo Cruz Cruz | Agencia ambiental del sector | Firmaron la autorización ambiental y los oficios forestales |
+
+## Notarios
+
+| Notario | Por qué aparece |
+|---|---|
+| José Adolfo Ortega Osorio, notaría 37 de Querétaro | Convenios de cuatro municipios de Guanajuato |
+| Javier Adolfo López Márquez, notario 3 de San Luis de la Paz | Escrituras de San José Iturbide y fes de hechos |
+| Armando Gálvez Pérez Aragón, notario 103 de la Ciudad de México | Constitución de la transportadora |
+| Alfonso Martín León Orantes, notario 238 de la Ciudad de México | Poderes de 2018 |
