@@ -47,3 +47,20 @@ PDF de 152 páginas subido por el usuario el 24-dic-2026; SHA-256 `da17e0917cd7d
 - Búsqueda en las 152 páginas de "Divisador", "TransCanada", "TC Energy", "gasoducto", "026-2023", "Acarreos", "sector privado", "donativo": sin resultados. El acta no desglosa obras por proyecto ni nombra aportantes.
 
 Con esto están leídas las actas de las modificaciones 4.ª, 6.ª, 8.ª y 9.ª. Ninguna explica el fondo: las cuatro remiten a un oficio de Tesorería (TMS-1188, TMS-1431 y TMS-1471 de 2023; el de la 7.ª sería TMS-1360, según el navegador del usuario).
+
+## Añadido el 24-dic-2026: Apaseo el Grande, actas 053, 054 y 061 de 2017
+
+Archivo subido por el usuario: `apaseo-el-grande_actas-051-053-054-061.zip`, SHA-256 `765724c9d47a1243977311f6066d7d2caf7b94f44bdfb739e46d09028063aa12`. Copias obtenidas por el navegador del usuario en el archivo de internet; yo leí los archivos. Los PDF son imagen; OCR propio de todas las páginas.
+
+| Acta | Fecha | Págs. | SHA-256 (inicio) | Resultado |
+|---|---|---|---|---|
+| 051 | 17-may-2017 | 36 | 2526e7c1263a83c4 | La misma ya registrada (misma huella). Factibilidad positiva condicionada a la empresa, 7 a 3 |
+| 053 | 06-jun-2017 | 8 | 08a46761c57f5097 | Sin mención del gasoducto ni de la empresa |
+| 054 | 27-jun-2017 | 6 | 4a610a8534f9f3d7 | Sin mención. Trae un donativo que hace el municipio y convenios de participación económica de programas, ajenos al ducto |
+| 061 | 2017 | 1 | 4a3cec7f45319cb7 | Es una constancia de una hoja, no un acta. Sin mención |
+
+Términos buscados: gasoducto, TransCanada, Huasteca, gas natural, ducto, donación, donativo, servidumbre, uso de suelo, factibilidad, convenio, ejido.
+
+Según la nota de cotejo del navegador (sin verificar por mí): las condiciones de la factibilidad del acta 051 (p. 35) piden documento de posesión de los inmuebles, resolutivo de impacto ambiental y vistos buenos de Protección Civil y del INAH; el apéndice con la lista de servidumbres no está en las 36 páginas; las actas 066 y 071 siguen truncadas en todas las capturas, y la 068 y la 070 no aparecen en el listado.
+
+Siguen sin leerse de 2017: 066, 068, 070 y 071.
