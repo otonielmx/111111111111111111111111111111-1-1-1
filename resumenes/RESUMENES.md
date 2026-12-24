@@ -51,7 +51,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 
 El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de documentación de los 19 puntos por revisar es 48 %. Expedientes de ejidos: 50 de 260 piezas.
 
-Último cambio (24-dic-2026): Juventino Rosas, acta 77 del 28-mar-2018: el Ayuntamiento autorizó recibir de la empresa un vehículo contra incendios (un mes antes de la campaña municipal); los once convenios no aparecen en las actas de 2018. Salamanca: el fondo privado de 2023 tiene 1,008,215.96 identificados como aportaciones de beneficiarios de programas de apoyo; no se localizó el registro que nombre a la empresa. Antes: seis formatos de Salamanca en la plataforma nacional (2023 y 2024) leídos; el convenio con la empresa no aparece en ninguno y la Tesorería no reportó ingresos propios de abril a diciembre de 2024. Localizado el contrato del camino a El Divisador (026-2023, $1,814,716.28, adjudicación directa, recurso declarado "municipal"); el punto 15 sube de 40 % a 55 %. Leídas las actas de la 48.ª y 50.ª sesión de Salamanca: no dicen quién aportó al fondo privado. Antes: tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
+Último cambio (24-dic-2026): El Divisador sube a 60 %: fondo privado confirmado en el acta 54.ª; pago del camino con fuente 1.7 reportado por el navegador, pendiente de cotejo; sin registro de quién depositó. Antes: Juventino Rosas, acta 77 del 28-mar-2018: el Ayuntamiento autorizó recibir de la empresa un vehículo contra incendios (un mes antes de la campaña municipal); los once convenios no aparecen en las actas de 2018. Salamanca: el fondo privado de 2023 tiene 1,008,215.96 identificados como aportaciones de beneficiarios de programas de apoyo; no se localizó el registro que nombre a la empresa. Antes: seis formatos de Salamanca en la plataforma nacional (2023 y 2024) leídos; el convenio con la empresa no aparece en ninguno y la Tesorería no reportó ingresos propios de abril a diciembre de 2024. Localizado el contrato del camino a El Divisador (026-2023, $1,814,716.28, adjudicación directa, recurso declarado "municipal"); el punto 15 sube de 40 % a 55 %. Leídas las actas de la 48.ª y 50.ª sesión de Salamanca: no dicen quién aportó al fondo privado. Antes: tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
 
 # 2. El proyecto y la red de empresas
 
@@ -196,7 +196,7 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 
 - Fuera de Apaseo el Alto, ningún pago de derechos localizado.
 - **Apaseo el Alto:** cabildo autorizó recibir ambulancia, sillas y andaderas (2018); sin alta en inventario.
-- **Juventino Rosas:** camioneta F-450 dada de baja "por donación" en 2021, valor $1,205,400.00; no consta quién la donó al municipio.
+- **Juventino Rosas:** el cabildo autorizó el 28-mar-2018 recibir de la empresa un vehículo contra incendios, sin valor ni inventario en el acta (reporte de agente). Camioneta F-450 dada de baja "por donación" en 2021, valor $1,205,400.00; no consta que sea el mismo vehículo.
 - **San Luis de la Paz:** camión y ambulancia en inventario, sin donante.
 - **Estado:** camión de $3,050,000.00 en registro oficial; 3.2 millones según la empresa.
 
@@ -213,7 +213,10 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 - La refinería no recibe gas de este ducto; la abastece Pemex por el sistema nacional.
 - El ramal abastece a CFE. Última entrega a la termoeléctrica por el sistema nacional: 7 de octubre de 2024.
 - Planta nueva en operación comercial desde el 14 de febrero de 2025.
-- **El Divisador:** terreno del municipio al Estado, 217.22 m²; no consta quién pagó ni construyó.
+- **El Divisador, terreno:** del municipio al Estado, 217.22 m², motivo educativo; no consta quién pagó ni construyó. No se localizó expropiación ni adquisición de tierra por agua (reporte de agente; más de la mitad del Periódico Oficial no tiene texto legible).
+- **El Divisador, camino de 2023:** contrato 026-2023 por $1,814,716.28, declarado en la plataforma nacional con origen "municipal". El presupuesto 2023 tiene un fondo de transferencias del sector privado de $4,094,603.17 (acta 54.ª, p. 9, vista en imagen), del que $1,008,215.96 son aportaciones de beneficiarios de programas (Periódico Oficial, 21-feb-2024, p. 157, vista en imagen). Ningún documento leído nombra a la empresa como depositante.
+- **El Divisador, libros contables (reportado por el navegador del usuario, sin cotejar):** proyecto K0503.0032 con presupuesto inicial $0 y modificado $1,824,853.48; pagado en 2024 con "fuente 1.7"; el rubro del fondo privado solo había recaudado $643,397.00 a dic-2023. Atribuible al fondo privado por importes, no comprobado.
+- **Otro ducto de gas en la zona:** ramal de 747 m de Pemex a la cogeneración de CFE, junto al ejido El Divisador, desde 2010 (reporte de agente).
 
 ## Ambiental
 
@@ -246,7 +249,7 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 
 | # | Punto | Documentado | Qué falta |
 |---|---|---|---|
-| 1 | Juventino Rosas, de negado a aprobado en 31 días | 80 % | Actas de 2018 y apéndice con los once convenios |
+| 1 | Juventino Rosas, de negado a aprobado en 31 días | 80 % | Apéndice con los once convenios (las 29 actas de 2018 ya se leyeron y no los traen) |
 | 2 | Villagrán, aprobación sin acta | 40 % | Acta de aprobación; actas 81 a 118 |
 | 3 | Pagos de derechos solo en un municipio | 15 % | Recibos de siete municipios |
 | 4 | Donativos sin rastro en inventario | 50 % | Convenios, entregas y facturas |
@@ -265,7 +268,7 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 | 12 | Ejido demanda a la empresa y a su asamblea | 20 % | Sentencias de 290/2025 y 626/2024 |
 | 13 | Ejidos cruzados sin expediente | 30 % | Registro Agrario y trazo exacto |
 | 14 | Becas, quién paga | 45 % | Entidad pagadora y padrón |
-| 15 | El Divisador | 55 % | Escritura; póliza de ingreso que diga quién aportó; carpeta del contrato 026-2023 |
+| 15 | El Divisador | 60 % | Escritura; póliza o estado de cuenta que diga quién depositó; convenio; expediente del contrato 026-2023; cotejo de los libros contables |
 | 16 | Camión al Estado, dos cifras | 55 % | Contrato de donación y factura |
 | 17 | Para qué se construyó el ramal | 65 % | Contrato completo y pagos por ducto |
 | 18 | Ambiental sin constancia de cumplimiento | 35 % | Informes anuales y fianza |
@@ -289,6 +292,7 @@ Jornada: 1 de julio de 2018. Fechas de campaña por confirmar con el instituto e
 | 28-nov-2017 | Estado | Centro digital móvil con la empresa, con el gobernador presente | Oficial |
 | 9-mar-2018 | Apaseo el Alto | El alcalde espera que "la empresa nos apoye" con una barda de $80,000.00 | Oficial |
 | 23-mar-2018 | Apaseo el Alto | Cabildo autoriza recibir ambulancia, sillas y andaderas | Oficial |
+| 28-mar-2018 | Juventino Rosas | Cabildo autoriza por unanimidad recibir de la empresa un vehículo contra incendios (acta 77, pp. 4-5) | Oficial, leído por agente |
 | 10-abr-2018 | San Luis de la Paz | Cabildo acepta dos camiones y una ambulancia "como obra social" | Prensa |
 | hacia 25-may-2018 | San Luis de la Paz | Entrega de ambulancia, equipo deportivo y tubería | Prensa |
 | 20-jul-2018 | Juventino Rosas | Camión de bomberos, "un millón y medio de pesos" | Prensa |
@@ -490,8 +494,8 @@ Son 109: 2 en mano, 3 en parte, 73 con pista y 31 sin rastro.
 | Apaseo el Grande (9) | Apéndice del acta 51 con la lista de servidumbres; licencia y recibo; cumplimiento de condiciones; plano de modificaciones; actas 066 y 071 |
 | Celaya (10) | Acta de factibilidad; permiso; recibo; póliza de responsabilidad civil; minuta de Plancarte; demanda y amparo; actas de la 95 en adelante |
 | Villagrán (7) | Acta de aprobación; dictámenes; licencia; lista de los 41 contratos; actas 81 a 118 |
-| Juventino Rosas (8) | Apéndice con los once convenios; constancia de entrega; nueve licencias con montos; actas 71 a 99 de 2018; entrega y donante de la F-450 |
-| Salamanca (9) | Escritura de El Divisador; pago y contrato de obra del centro digital; convenio del camino de 2023; actas de las sesiones 42 y 50.ª; licencia del ramal |
+| Juventino Rosas (8) | Apéndice con los once convenios; constancia de entrega; nueve licencias con montos; valor, serie e inventario del vehículo contra incendios de 2018 |
+| Salamanca (9) | Escritura de El Divisador; pago y contrato de obra del centro digital; convenio del camino de 2023; póliza o estado de cuenta del fondo 1723913100; oficios TMS-1188, 1360 y 1431 de 2023; expediente del contrato 026-2023; licencia del ramal |
 | San José Iturbide (5) | Convenio de inversión social; contrato de confidencialidad; alta de maquinaria y asfalto; detalle del donativo de 2022 |
 | San Luis de la Paz (9) | Acta de aceptación; convenio y facturas del camión y la ambulancia; contrato de reparación ecológica; permiso; cuatro edictos |
 | San Diego de la Unión (1) | Cualquier acta, licencia o convenio |
@@ -525,18 +529,23 @@ Hay 10,055 PDF distintos, con 184,004 páginas.
 
 ## En curso
 
-- OCR a 200 puntos, con Juventino Rosas al frente: unas 4,680 páginas por media hora.
-- Agente del calendario electoral de 2018.
+- OCR general de 30,150 páginas.
+- Cotejo de los libros contables de Salamanca, en cuanto lleguen los cuatro zips.
 
 ## Esperando del usuario
 
 - Enlace de Drive del contrato completo.
 - Resultados del archivo web y del padrón agrario en Brave.
 - Autorización de la escaleta del PDF.
+- Cuatro zips de Salamanca (contabilidad y actas 49, 51, 52, 53 y 15.ª extraordinaria).
+- Actas 066 y 071 de Apaseo el Grande, que llegaron truncadas.
 
 ## Hecho el 24 de diciembre
 
 - Actas 51, 62, 63 y 64 de Juventino Rosas leídas.
+- Siete formatos de la plataforma nacional de Salamanca leídos completos.
+- Tres agentes entregados: actas 48 y 50 de Salamanca, actas de 2018 de Juventino Rosas, tierra y agua en El Divisador. Calendario electoral de 2018 entregado.
+- Actas 44 y 54 de Salamanca y 22 actas de 2017 de Apaseo el Grande leídas (349 páginas).
 - 14 páginas del contrato recuperadas.
 - 49 piezas agrarias verificadas en imagen.
 - Conteo de ejidos de 14 a 50 de 260.
