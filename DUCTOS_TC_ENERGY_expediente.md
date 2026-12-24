@@ -2554,6 +2554,10 @@ Reporte: `evidencia/gto_tareas/80_pnt_salamanca_adjudicaciones_2023.md`. Contrat
 
 Reporte: `evidencia/gto_tareas/74_salamanca_actas_48_50.md`. 50.ª (6-oct-2023): el fondo 1723913100 figura en 3,666,094.67 (p. 18), la misma cifra que el rubro 910501 "CONV CON BENEFICIAR" (p. 23); el acta no explica el aumento ni dice quién aportó; no menciona a la empresa ni El Divisador. Votación 9 a 6; quienes votaron en contra objetaron gasto ya ejercido y datos no entregados, no la aportación privada. 48.ª (14-sep-2023): El Divisador aparece una vez (p. 10), en una lista de comunidades con observaciones de infraestructura y calidad del agua, sin monto, obra ni predio. En ninguna aparecen gasoducto, donación, expropiación ni servidumbre. Sobre la hipótesis del agua: ni la confirman ni la descartan. Siguiente documento: anexo del oficio DGOP/1540/2023 (lista de obras).
 
+### Carpeta de contratos de obra 2023 de Salamanca (reportado por el asistente del navegador del usuario, 24-dic-2026; sin cotejar por mí)
+
+De 53 contratos declarados, 31 no tienen PDF en la carpeta de Drive a la que remite la plataforma; el 026-2023 (camino a El Divisador) es uno de los que faltan. Que no esté el PDF no significa que el contrato no exista. En revisión: los 78 convenios de 2024, por si el convenio con la empresa se reportó tarde.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
