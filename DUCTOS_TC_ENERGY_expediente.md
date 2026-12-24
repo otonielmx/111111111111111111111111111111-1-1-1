@@ -2635,6 +2635,10 @@ Reporte: `evidencia/gto_tareas/91_boletin_recuperado_y_becas_archivo.md`. Copia 
 
 Detalle en `evidencia/gto_tareas/84_salamanca_origen_dinero_camino.md`. Fondo 1723913100: $3,666,094.67 (14-nov-2023, p. 82), $3,853,159.67 (4-dic-2023, p. 70) y $4,094,603.17 (30-ene-2024, p. 150), los tres vistos por mí en imagen; ninguno nombra a la empresa. La auditoría federal 1058 de 2023 revisó cuatro contratos de obra pagados con participaciones; el 026-2023 no está entre ellos.
 
+### Tercer Informe de Gobierno de Salamanca, p. 89 (reportado por el navegador del usuario, sin cotejar por mí; 24-dic-2026)
+
+Según el navegador: el informe (216 páginas, con texto) trae en la p. 89, sección "Obras colaborativas", la rehabilitación del camino de acceso a El Divisador con "Monto aportado por el Sector Privado: $1,814,716.28", "Monto total contratado: $1,814,716.28" y avance de 100 %. De confirmarse en el archivo, es un documento oficial del municipio que atribuye al sector privado el importe exacto del contrato 026-2023, frente a la plataforma nacional, donde el mismo contrato figura con origen "municipal". Pendiente: recibir el PDF, cotejar la página en imagen y ver si nombra a la empresa.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
