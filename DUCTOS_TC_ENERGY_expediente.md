@@ -2516,6 +2516,20 @@ Detalle en `evidencia/gto_tareas/68_phina_175_nucleos.md`. Ya hay ficha de los 4
 - Ejidos: Cerro Gordo a 69 m, Barrio de San Pedro a 524 m, Valtierrilla a 863 m.
 - **No hay en el repositorio** capa de ductos de Pemex, del sistema nacional de gas, de distribución de gas ni de redes de agua para esa zona. La consulta al mapa abierto de ductos no pasó por la red de este servidor.
 
+### Hipótesis de trabajo del usuario sobre El Divisador (24-dic-2026). No es un hecho acreditado
+
+El usuario plantea, por su experiencia, que el municipio pudo usar una obra de agua como motivo para obtener la tierra, que la donación la hizo la empresa y que hoy por ahí pasa gas. Se usa para orientar la búsqueda; no se afirma.
+
+| Lo que la confirmaría | Lo que la descartaría |
+|---|---|
+| Acto de expropiación, afectación o donación de tierra con causa "agua" en El Divisador o ejidos vecinos (Cerro Gordo, Barrio de San Pedro, Valtierrilla) | Contrato de obra de agua con contratista, diámetro y acta de entrega |
+| Que el dinero salga del fondo de aportaciones privadas o de un convenio con la empresa | Que salga de fondo federal o estatal de agua, con expediente técnico |
+| Que la franja coincida con el trazo del ramal o con una servidumbre a favor de la transportadora | Que la tubería siga las calles del poblado y no el trazo |
+| Que no exista asignación de agua ni proyecto en el organismo operador | Título de asignación y proyecto vigentes |
+| Postes de señalamiento de gas en campo sobre esa franja | Registros de agua y tomas domiciliarias en campo |
+
+En el padrón agrario recibido hoy no hay expropiación reciente en los ejidos de Salamanca cruzados; las acciones desde 2016 en Salamanca son cambios de destino y divisiones (La Cal, Las Liebres, San Bernardo, San José Ulapa, Temascatío). Falta revisar expropiaciones municipales o estatales fuera del régimen ejidal.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
