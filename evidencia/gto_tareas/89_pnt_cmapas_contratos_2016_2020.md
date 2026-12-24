@@ -49,3 +49,15 @@ Subido el 24-dic-2026. SHA-256 `d2f8413147eac40983f83dd3c5b2110eef2f713776515fc1
 - **Ninguna fila menciona El Divisador, Cerro Gordo, la empresa del gasoducto, gas natural, servidumbres ni donaciones.**
 - Valtierrilla aparece en tres compras menores de 2016-2017 (material, lonas para un desfile, material para la planta de tratamiento). Muestra que el organismo sí opera en esa comunidad, vecina a la zona de la refinería.
 - Las 265 filas de obra son todas en la cabecera o de gabinete.
+
+## Añadido: adjudicaciones directas del organismo de agua, ejercicio 2023 (formato 47845)
+
+Subido el 24-dic-2026. SHA-256 `c855f6b5c8a2aa03e61cb2eee9def6ae009960f7a572aec2230c175ec9898f4d`. 1,753 filas, 67 columnas, cuatro trimestres de 2023. Leído completo por mí con programa. No se copia al repositorio (nombres de proveedores). **Es el año que faltaba.**
+
+- 1,724 filas son compras; 28 son obra o servicios de obra, que corresponden a 11 obras distintas.
+- **Las 11 obras son en la cabecera municipal** (tanques elevados, drenaje en calles y colonias, red de agua en la colonia León Guzmán, local de agua purificada). Ninguna en El Divisador ni en otra comunidad rural.
+- **Origen del dinero:** "propios / ingresos propios" en todas las filas, salvo tres con PROAGUA (federal) para el alcantarillado de la calle Obregón, $7,397,641.17.
+- **Cero menciones** de El Divisador, la empresa del gasoducto, donación, ejido o comunidad. "Privad" aparece cinco veces y "ducto" seis, todas en compras menores (poliducto de plástico, material); "Pemex" una vez, como nombre de un pozo ("Pozo 25 Pemex").
+- No hay caminos ni pavimentos entre las obras.
+
+**Conclusión acotada:** en las adjudicaciones directas de 2023 el organismo de agua no ejecutó el camino ni obra alguna en El Divisador, y no declaró dinero privado. Este formato es de gasto; los ingresos del organismo de 2023 siguen sin verse. No cubre licitaciones ni invitaciones de 2023 (otro formato).
