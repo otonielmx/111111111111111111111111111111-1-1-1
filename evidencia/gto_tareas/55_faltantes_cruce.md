@@ -160,3 +160,14 @@ Rutas relativas: a /tmp/claude-0/s/835588926057/scratchpad/gto35/ (o a /tmp/clau
 - Se excluyo scratchpad/marq/. Imagenes sueltas: 28 con OCR; mapas, teselas y renders de pagina no.
 - La busqueda es por cadenas: un OCR defectuoso puede ocultar coincidencias.
 - "Sin rastro" no prueba que el documento no exista.
+
+## Cierre de la pasada de OCR (24-dic-2026)
+
+- La pasada terminó: 30,150 de 30,150 páginas sin texto leídas con OCR propio (se había detenido dos veces sin error; se reanudó como tarea vigilada).
+- Cruce repetido sobre las 24,590 páginas nuevas (`cruce2.py ocr 3`).
+- **Cambios de estado en los 109 documentos faltantes: ninguno.** Siguen 2 localizados, 3 parciales, 73 con rastro y 31 sin rastro.
+- Las coincidencias nuevas en los 31 sin rastro son ruido de patrón (nombre de localidad, número de sesión de otro municipio, cuentas contables). Ninguna es el documento buscado.
+- Dos pistas, por OCR y sin ver en imagen [SIN VERIFICAR]:
+  - Apaseo el Alto, acta de la administración 2018-2021 (carpeta 017), p. 37: "pavimentación y bacheo con asfalto donado por Pemex en cabecera municipal". Es otro municipio que el del faltante 20 (Apaseo el Grande).
+  - Apaseo el Grande, actas 142, 146, 157, 163 y 171: obra con "asfalto donado 2023"; otro documento trae "asfalto donado 2018 2da asig.". Ninguna nombra al donante.
+- No aparece no es no existe: el cruce solo cubre lo descargado.
