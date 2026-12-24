@@ -39,3 +39,15 @@ OCR propio de las 30 páginas: sin ninguno de los términos.
 
 - Informe de resultados completo de la cuenta pública 2023 y 2024 (ahí estaría el detalle de cada observación).
 - Informe de infraestructura pública municipal 2023 de Salamanca: no localizado en el listado del Congreso, según el navegador.
+
+## Añadido el 24-dic-2026: lo que la prensa dice de las tres pistas (reportado por el navegador del usuario, sin cotejar por mí) [PRENSA]
+
+El portal de informes de la Auditoría estatal volvió a dar error 502 (23-dic-2026, 23:55 hora de Guanajuato, quinto intento); el navegador no insistió. Siguen sin obtenerse los dos informes completos.
+
+**Condonación de permisos de construcción (2023).** Según La Jornada del 8-jul-2025, que cita el informe completo, los beneficiarios fueron la Semarnat (3 obras) y el organismo municipal de agua, Cmapas (7 obras), por 1 millón 618 mil 878 pesos; la Auditoría señaló falta de sustento jurídico. El dictamen bajó el importe a $1,385,054.05. La empresa del gasoducto no figura entre los beneficiarios que menciona la nota. No se localizó qué obras son ni cuánto toca a cada dependencia. **Esta pista queda sin relación con el gasoducto.**
+
+**Registro contable de anticipos (2023).** Según la misma nota, trata de la contratación de artistas por unos 14 millones de pesos. Sin relación con El Divisador.
+
+**Inmueble para reserva territorial (2024).** La prensa describe una compra que encaja: predio de unas 7.4 hectáreas en la colonia San Antonio Abad, zona sur de la cabecera, para un nuevo mercado municipal; 41 millones 869 mil 350 pesos según El Salmantino, 43 millones según Correo; anunciada el 27-ene-2025. Que sea el predio de las observaciones 002 a 004 es deducción del navegador: el dictamen no lo identifica. Vendedor y fecha de compra no localizados. El dictamen (p. 16) ubica esas observaciones entre los hallazgos con recursos federales. **Está en la cabecera, no en El Divisador ni sobre el trazo; queda sin relación con el gasoducto.**
+
+**Recomendación 005 (fuentes de financiamiento, 2024).** Sin datos nuevos. Es la única de las pistas que sigue abierta, y solo se resuelve con el informe completo.
