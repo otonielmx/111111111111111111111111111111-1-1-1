@@ -2455,6 +2455,16 @@ Informes: `evidencia/gto_tareas/64_A_ejidos.md` a `64_D_ejidos.md`. Carpetas y c
 - San Luis de la Paz: de 20 expedientes del rango, solo 5 nombran a la transportadora; 15 quedan sin atribuir. Un oficio de ASEA (2272/2018) cita una asamblea del ejido San Pedro (San Diego de la Unión) del 5-jun-2017 sobre caminos, acceso al derecho de vía y cambio de uso de suelo; el acta no se obtuvo.
 - Los 38 probables siguen sin atribuir. Ningún expediente pudo ligarse a un ejido con dato utilizable. Ni montos nuevos, ni actas de asamblea, ni constancias de la Procuraduría Agraria.
 
+### Actas 63 y 64 de Juventino Rosas, leídas por mí (24-dic-2026)
+Copias que subió el usuario; sus huellas SHA-256 son idénticas a las de las copias ya descargadas del sitio municipal (acta 63: `0eab9c0bc6641160…`, 7 páginas; acta 64: `493e4d1209a85a2e…`, 16 páginas; ambas con texto nativo). Cotejado en el texto del PDF, no en imagen.
+- **Acta 63 (17-oct-2017), punto 8:** la Comisión de Desarrollo Urbano "somete a aprobación del pleno del Ayuntamiento volver a tratar" el cambio de uso de suelo; "APROBÁNDOSE POR UNANIMIDAD". Solo se aprobó volver a tratarlo.
+- **Acta 64 (30-oct-2017), punto 10:** cambio de uso de suelo de agrícola a industrial; 297 km y 36 pulgadas; ramal a Salamanca de 112 km y 24 pulgadas; 17,164.48 m dentro del municipio. La empresa pidió volver a analizarlo. Expusieron por la empresa Dante Bueno (coordinador de permisos), Javier Duarte (gerente de construcción) y Lucía Becerra (gestora de permisos).
+- **"Once convenios que faltan por pasar ante la fe del notario público":** la empresa lo atribuye a que "el poseedor no cuenta con el documento que acredite la propiedad, sólo tiene la posesión". El presidente municipal, Serafín Prieto Álvarez, propuso "un plazo de seis meses para la entrega de los once convenios restantes", aceptado por los ocho presentes.
+- Reforestación: la empresa se compromete a "reforestar un área equivalente a la deforestada y condicionada a cinco años de sobrevivencia".
+- Votación: "APROBÁNDOSE POR UNANIMIDAD de los ocho integrantes del Ayuntamiento presentes". El punto no menciona donativo ni pago de derechos.
+- No localizado: si los once convenios se entregaron dentro del plazo (vencía hacia mayo de 2018).
+- Acta 62 (29-sep-2017): es imagen escaneada (8 páginas, huella idéntica a la copia en disco); OCR en curso.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
