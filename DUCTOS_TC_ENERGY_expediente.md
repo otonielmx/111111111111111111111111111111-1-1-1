@@ -2562,6 +2562,10 @@ De 53 contratos declarados, 31 no tienen PDF en la carpeta de Drive a la que rem
 
 Reporte: `evidencia/gto_tareas/81_pnt_salamanca_convenios_2024.md`. 78 filas; el convenio con la empresa no se reportó tampoco en 2024. Obras Públicas sí reportó en 2024 un convenio con un aportante privado para una calle ($600,000.00). Pemex donó al municipio 600 toneladas de asfalto el 28-dic-2023, durante la ejecución del camino a El Divisador; sin dato que una las dos cosas.
 
+### Tarea 82. Salamanca en la plataforma nacional: ingresos 2024 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/82_pnt_salamanca_ingresos_2024.md`. 60 filas; ningún ingreso privado. De abril a diciembre de 2024 la Dirección de Ingresos solo reportó fondos entregados por el Estado: no hay impuestos, derechos, productos ni aprovechamientos. Una cifra de 17,094,541,017 en el primer trimestre es un error de captura evidente.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
