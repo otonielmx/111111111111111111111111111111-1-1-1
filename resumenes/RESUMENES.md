@@ -547,6 +547,7 @@ Hay 10,055 PDF distintos, con 184,004 páginas.
 - Tres agentes entregados: actas 48 y 50 de Salamanca, actas de 2018 de Juventino Rosas, tierra y agua en El Divisador. Calendario electoral de 2018 entregado.
 - Contratos 2024 de Salamanca en la plataforma nacional leídos (108 filas): el camino no aparece; sí dos donaciones de combustible de otras empresas.
 - Auditorías 2024 de Salamanca en la plataforma nacional leídas (30 filas): todas las externas son del ejercicio 2022; ninguna de 2023.
+- Organismo de agua de Salamanca en la plataforma nacional: tres formatos leídos (contratos, convenios y 13,042 adjudicaciones directas, 2015-2020). Ninguna obra en El Divisador ni dinero privado; nada publicado de 2021 en adelante.
 - Acta 55 de Salamanca leída (152 páginas): novena modificación, sin mención de la empresa.
 - Actas 44 y 54 de Salamanca y 22 actas de 2017 de Apaseo el Grande leídas (349 páginas).
 - 14 páginas del contrato recuperadas.

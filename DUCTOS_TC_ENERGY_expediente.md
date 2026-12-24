@@ -2621,7 +2621,7 @@ Reporte: `evidencia/gto_tareas/88_pnt_salamanca_donaciones_realizadas_2024.md`. 
 
 ### Tarea 89. Organismo de agua de Salamanca: contratos 2016-2020 en la plataforma nacional (leído por mí, 24-dic-2026)
 
-Reporte: `evidencia/gto_tareas/89_pnt_cmapas_contratos_2016_2020.md`. 87 expedientes, todos en la cabecera; ninguno en El Divisador ni con dinero privado. El expediente 2017-15 es del fraccionamiento Palo Blanco, no de El Divisador (corrige la pista de la tarea 75). Sus convenios 2015-2018 (formato 29109, 14 distintos) son todos con entes públicos; ninguno con empresas. No cubre 2023. Corrección: los "donativos" de $849,276.42 del acta 54.ª, p. 40, son del Sistema DIF.
+Reporte: `evidencia/gto_tareas/89_pnt_cmapas_contratos_2016_2020.md`. 87 expedientes, todos en la cabecera; ninguno en El Divisador ni con dinero privado. El expediente 2017-15 es del fraccionamiento Palo Blanco, no de El Divisador (corrige la pista de la tarea 75). Sus convenios 2015-2018 (formato 29109, 14 distintos) son todos con entes públicos; ninguno con empresas. Sus 13,042 adjudicaciones directas 2015-2020 (formato 29089) tampoco mencionan El Divisador ni dinero privado. No cubre 2023. Corrección: los "donativos" de $849,276.42 del acta 54.ª, p. 40, son del Sistema DIF.
 
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.

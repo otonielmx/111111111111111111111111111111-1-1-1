@@ -38,3 +38,14 @@ El formato se llama "convenios de coordinación, de concertación con el sector 
 - Sin mención de la empresa del gasoducto ni de donaciones.
 - El último convenio reportado es del 25-may-2018; la última actualización, del 26-dic-2018. **De 2019 en adelante este formato no trae nada**, así que no cubre 2023.
 - Sí muestra el mecanismo: el organismo puede recibir dinero de terceros por convenio y ejecutar la obra. En lo publicado solo lo hizo con entes públicos.
+
+## Añadido: adjudicaciones directas del organismo de agua, 2015-2020 (formato 29089)
+
+Subido el 24-dic-2026. SHA-256 `d2f8413147eac40983f83dd3c5b2110eef2f713776515fc11815e0748c41e805`. 13,042 filas, 44 columnas. Leído completo por mí con programa (búsqueda en todas las filas y perfil de todas las columnas). No se copia al repositorio: las subtablas traen nombres de proveedores, algunos personas físicas.
+
+- Por ejercicio: 2015, 4,314 filas; 2016, 3,920; 2017, 3,007; 2018, 1,737; 2019, 45; 2020, 19. **Nada de 2021 en adelante.**
+- 12,571 filas son compras menores (concreto, material pétreo, cemento); 265 son obra o servicios de obra.
+- Origen del dinero: "Municipales / ingresos propios" en 13,018 filas; federales 12; estatales 12. Las tres filas con "financiamientos externos" son un mismo contrato de 2016 con dinero federal (plan de desarrollo del organismo, $341,129.51).
+- **Ninguna fila menciona El Divisador, Cerro Gordo, la empresa del gasoducto, gas natural, servidumbres ni donaciones.**
+- Valtierrilla aparece en tres compras menores de 2016-2017 (material, lonas para un desfile, material para la planta de tratamiento). Muestra que el organismo sí opera en esa comunidad, vecina a la zona de la refinería.
+- Las 265 filas de obra son todas en la cabecera o de gabinete.
