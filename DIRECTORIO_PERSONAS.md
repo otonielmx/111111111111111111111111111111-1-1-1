@@ -271,6 +271,12 @@ Aparecer en un acto no es señalamiento. Los nombres vienen de OCR o texto extra
 | María del Carmen Muñiz García | Apoderada y representante legal de TGNH | 2016; dictamen del 17-may-2017 | MIA y expediente, según evidencia/gto_tareas/39_red_corporativa_cuadre.md (no reabierto) | [OFICIAL] |
 | Ramón Eduardo Abarca Millán | Apoderado legal de TGNH | 2018 (ASEA 2272/2018) | repositorio, según evidencia/gto_tareas/39_red_corporativa_cuadre.md (no reabierto) | [OFICIAL] |
 
+### 4.4 Contactos de la empresa en el comunicado de becas (añadido 24-dic-2026)
+Fuente [EMPRESA], leída por mí en la copia descargada: comunicado "TransCanada expande su programa de becas…", Calgary, 22-ene-2018, https://www.tcenergia.com/noticias/transcanada-expande-su-programa-de-becas-para-ayudar-a-remover-las-barreras-para-continuar-la-educacion/ . Los teléfonos que da el comunicado no se copian aquí. "Aparecer en un acto no es señalamiento".
+- **Juan Carlos Hernández Azuela** — Relación con Medios (línea con clave de Ciudad de México). Único contacto en México que el comunicado da para el programa de becas.
+- **David Moneta y Stuart Kampel** — contacto para inversionistas y analistas financieros (línea de Calgary).
+- El comunicado no nombra a un responsable del programa en México ni a una persona moral mexicana que pague las becas.
+
 ## 5. Hidalgo, Estado de México, San Luis Potosí, Puebla, Veracruz
 
 | Nombre | Cargo en la fecha | Qué hizo (fecha) | Fuente | Tipo |
