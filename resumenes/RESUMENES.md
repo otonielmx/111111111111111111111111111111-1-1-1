@@ -41,7 +41,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 | Frente | Avance |
 |---|---|
 | Guanajuato original | 93 % |
-| Guanajuato ampliado | 74 % |
+| Guanajuato ampliado | 75 % |
 | Contratos y pagos de CFE | 70 % |
 | Red corporativa | 78 % |
 | Competidores | 65 % |
@@ -50,6 +50,8 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 | Global | 77 % |
 
 El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de documentación de los 19 puntos por revisar es 48 %. Expedientes de ejidos: 50 de 260 piezas.
+
+Último cambio (24-dic-2026): Guanajuato ampliado sube de 74 % a 75 % por el padrón agrario de 28 de los 42 ejidos cruzados. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
 
 # 2. El proyecto y la red de empresas
 
