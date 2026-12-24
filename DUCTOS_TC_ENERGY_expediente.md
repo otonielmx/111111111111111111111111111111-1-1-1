@@ -2570,6 +2570,14 @@ Reporte: `evidencia/gto_tareas/82_pnt_salamanca_ingresos_2024.md`. 60 filas; nin
 
 Reporte: `evidencia/gto_tareas/83_pnt_salamanca_licencias_construccion_2023.md`. 189 permisos; ninguno en El Divisador ni a la empresa. Naturgy México tiene dos, urbanos. Para el ramal hacen falta los años 2017 a 2020.
 
+### Tarea 84. Origen del dinero del camino a El Divisador (búsqueda mía, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/84_salamanca_origen_dinero_camino.md`. El registro que nombra al aportante no está en línea. Leído por mí en imagen: Periódico Oficial del 21-feb-2024, p. 157, del fondo 1723913100 pasaron a 2024 1,008,215.96 como "aportación de beneficiarios", todo de Desarrollo Rural y Desarrollo Económico; no hay renglón de Obra Pública ni del camino. [CÁLCULO] 3,086,387.21 del fondo no pasó a 2024. Ningún incremento del fondo coincide con el monto del contrato. Sigue sin acreditarse quién pagó.
+
+### Tarea 76. Actas 71 a 99 de Juventino Rosas, 2018 (reporte de agente, sin cotejar por mí)
+
+Reporte: `evidencia/gto_tareas/76_jr_actas_2018.md`. Acta 77 (28-mar-2018, pp. 4-5): el Ayuntamiento autorizó por unanimidad de diez al presidente municipal Serafín Prieto Álvarez a recibir de Transportadora de Gas Natural de la Huasteca un "vehículo contra incendios de ataque rápido" como inversión social del gasoducto Tula–Villa de Reyes y a firmar los convenios; lo propuso la regidora Verónica Labrada. Sin valor, serie ni inventario. Corrige el dato anterior de "donativos: no localizado". Los once convenios notariados no aparecen en ninguna de las 29 actas. Licencias en campaña: el presidente del 28-abr al 11-jul-2018 (interino Gonzalo Téllez), la síndica del 13-may al 14-jul y una regidora del 22-may al 21-jul. Apoyos de abril a julio con dinero municipal o estatal, ninguno atribuido a la empresa. Límite: el agente vio en imagen las páginas clave, no las 236.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
