@@ -49,3 +49,11 @@ El archivo se llama "captura 2019-12-07", pero su texto pregunta por la inscripc
 Dos versiones (TransCanada y TC Energía), ambas "aprobada 18/04/2018, fecha de vigencia 18/04/2018". Son políticas generales del grupo; no mencionan becas. Dicen que un proveedor externo puede recabar datos a nombre de la empresa. No se copian al repositorio.
 
 Según la nota del navegador, no se localizaron términos y condiciones propios de las becas.
+
+## E. Nota de El Sol de Salamanca [PRENSA] — vista por mí en captura de pantalla del usuario (24-dic-2026)
+
+- URL visible en la captura: `oem.com.mx/elsoldesalamanca/local/habitantes-del-divisador-agradecen-obra-de-pavimentacion-14694506`. Firma: Víctor Razo / El Sol de Salamanca. La captura no muestra la fecha (el navegador del usuario la había fechado el 27-oct-2023).
+- Entrada de la nota, leída en la imagen: "Luego de cuatro años de que no se haya presentado alguna obra de importancia en la comunidad de El Divisador, el Gobierno Municipal firmó un convenio para el desarrollo de un proyecto de infraestructura vial, en colaboración con la empresa TransCanada Energy Corporation, en el que se invertirá un recurso de más de un millón ochocientos mil pesos, gestionado por la dirección Obra Pública."
+- Trae una foto de la firma de un documento y otra del camino con baches. Cita a un habitante de la comunidad, que no se nombra aquí; según la nota, dijo que el camino llevaba años solo raspado o rellenado y pidió que el proyecto alcanzara para luminarias.
+- Coincide con el boletín del municipio en empresa, monto y área gestora. No añade el motivo de la aportación ni menciona el gasoducto.
+- Es una captura parcial de la página; no tengo la nota completa ni copia en PDF.
