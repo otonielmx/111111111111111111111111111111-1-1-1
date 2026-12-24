@@ -51,8 +51,8 @@
 ## Qué cambia entre años
 - **SLP, camión:** mismo código y valor 2021-2026. En 2026 cambia la anotación: [31-mar](https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/2026/05/1.mpioslp-bienes-muebles_1trim_2026-1.xlsx) "en instalaciones del servicio de limpia"; [30-jun](https://www.tesoreriasanluisdelapaz.gob.mx/wp-content/uploads/2026/08/1.mpioslp-bienes-muebles_2trim_2026.xlsx) y 30-sep "de la empresa de recolección de basura". Sin baja.
 - **SLP, ambulancia:** sin cambios 2021-2026, sin baja.
-- **Juventino Rosas:** hay un "CAMION DE BOMBEROS" 411000183, $417,600, Protección Civil, **modelo 1997**, inscrito ya al [30-sep-2017](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/inventarioBienesMuebles3t17.xls), antes del donativo: no es el donado. Aparece hasta el [30-jun-2021](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/inventarioBienesMuebles2t2021.xlsx) y ya no en el [30-sep-2021](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/inventarioBienesMuebles3t2021.xlsx) ni después. No localicé acto de baja (los archivos de bajas de 2021 no se revisaron).
-- **Juventino Rosas, 2018:** los cortes de septiembre y diciembre tienen 1,007 filas, frente a unas 4,000 en junio de 2018 y 2019: parecen truncados.
+- **Juventino Rosas:** hay un "CAMION DE BOMBEROS" 411000183, $417,600, Protección Civil, **modelo 1997**, inscrito ya al [30-sep-2017](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/inventarioBienesMuebles3t17.xls), antes del donativo: no es el donado. Aparece hasta el [30-jun-2021](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/inventarioBienesMuebles2t2021.xlsx) y ya no en el [30-sep-2021](https://juventinorosas.gob.mx/townhall/media/decentralized_fraction_reports/inventarioBienesMuebles3t2021.xlsx) ni después. La baja consta en el inventario de bajas del 3.er trimestre de 2021 (donado al Patronato del Cuerpo de Bomberos, Acta 89; valor 417,600). **[CORREGIDO por auditoría, 24-dic-2026]**
+- **Juventino Rosas, 2018:** los cortes de marzo, septiembre y diciembre de 2018 y de junio y septiembre de 2019 tienen 1,007 filas, frente a unas 4,000 en junio de 2018 y diciembre de 2019: parecen truncados. **[CORREGIDO por auditoría, 24-dic-2026]**
 
 ## No se pudo establecer
 - Si el camión de bomberos se entregó, a quién (municipio, patronato u otro), o bajo comodato.
@@ -88,11 +88,14 @@ Sustituye "sin poder revisar". El sitio que abre es apaseoelaltogto.gob.mx.
 | 2019 (4T) | no aparece | código 5411411000127, $1,159,000 |
 | 2020 a 2022 | no aparece | $1,159,000 |
 | 2023 | no aparece | $424,966.67 |
-| 2024 | no aparece | $193,166.67 |
+| 2024 | no aparece | $193,166.67 (valor en libros; solo 1T y 2T) |
 | 2025 y 2026 | no aparece | $0 |
 
 El informe de gobierno de 2019 llama "adquirida" a la ambulancia de $1,159,000.00. Sillas de ruedas y andaderas: sin alta localizada (pueden haberse entregado a personas). "No aparece" no es "no existe". Enlaces por corte en `evidencia/gto_tareas/42_apaseo_el_alto_sitio.md`.
 
 ## Actualización 23-dic-2026: Juventino Rosas (reporte de agente, sin cotejar)
 Acuerdo del Ayuntamiento (Acta 89, 20-jul-2021; Periódico Oficial 5-ago-2021, pp. 71-74): baja y donación al Patronato del Cuerpo de Bomberos, A.C., de un camión contraincendios Ford F-450 (código 411000192), el camión de 1997 (411000183) y la pipa 411000189. https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoId/14399
-El Acuerdo no dice el origen del F-450: que sea el donado en 2018 es posible, no acreditado. El código 411000192 no aparece en los inventarios publicados de 2017 a 2024.
+El Acuerdo no dice el origen del F-450: que sea el donado en 2018 es posible, no acreditado. El código 411000192 no aparece en las relaciones de bienes de 2017 a 2024; sí en las bajas del 3.er trimestre de 2021 (valor 1,205,400). **[CORREGIDO por auditoría, 24-dic-2026]**
+
+
+**Nota de auditoría, 24-dic-2026:** donde arriba se lee "sitio inaccesible" o "sin poder revisar" para Apaseo el Alto, vale la actualización del 23-dic-2026 de este mismo archivo.
