@@ -14,6 +14,20 @@ Investigación de registros públicos sobre el gasoducto Tula–Villa de Reyes y
 - **Donativos y becas:** hay autorizaciones de cabildo y notas de prensa, pero casi ninguna alta en inventario ni convenio. Varios actos caen en 2018, año electoral. No se ha identificado qué sociedad paga las becas.
 - **Salamanca:** la refinería no recibe gas de este ducto; el ramal abastece a CFE.
 
+## Dinero documentado y dinero que falta, por estado
+
+Hasta hoy está documentado con cifra oficial un flujo de CFE al grupo de $47,833,827,500.00 (cuarenta y siete mil ochocientos treinta y tres millones ochocientos veintisiete mil quinientos pesos) por ocho ductos entre 2014 y 2020, de los que $2,423,694,500.00 (dos mil cuatrocientos veintitrés millones seiscientos noventa y cuatro mil quinientos pesos) son de este ducto. Ese dinero no se puede repartir por estado, porque cada ducto cruza varios. Lo que sí se puede ubicar por estado es lo que la empresa pagó o donó en cada uno: $21,592,641.16 en Guanajuato y $19,999,646.49 en Querétaro con fuente oficial, y unos 6.5 millones en Hidalgo y al menos 58 millones en San Luis Potosí con fuente de empresa o prensa. Falta lo más grande: los pagos de CFE de 2021 a 2026, que ya no se publican por ducto, y los montos de servidumbre de casi todos los ejidos.
+
+| Estado | Documentado | Con qué fuente | Qué falta |
+|---|---|---|---|
+| Guanajuato | $21,592,641.16 (veintiún millones quinientos noventa y dos mil seiscientos cuarenta y un pesos 16/100) | Oficial: un ejido, derechos de Apaseo el Alto, ambulancia, becas y camión | Montos de 25 de 26 expedientes agrarios; derechos en ocho municipios; valor de donativos en San Luis de la Paz, San José Iturbide y Salamanca; monto de becas |
+| Querétaro | $19,999,646.49 (diecinueve millones novecientos noventa y nueve mil seiscientos cuarenta y seis pesos 49/100) | Oficial: donación de $15,500,000.00 y venta de terreno de $1,450,000.00 en El Marqués; $3,049,646.49 en Huimilpan | Comprobar depósito y destino en El Marqués; solo $1,500,000.00 de Huimilpan tiene transferencia a la vista. La empresa declaró "alrededor de 60 millones" en seis municipios: la mayor parte no está localizada |
+| Hidalgo | Unos $6,500,000.00 (seis millones quinientos mil pesos) | Empresa y prensa: donativos de 2021 y becas | Ninguna cifra oficial; servidumbres; la empresa dice haber invertido más de 16,000 millones de pesos |
+| San Luis Potosí | Al menos $58,000,000.00 (cincuenta y ocho millones de pesos) | Prensa: 52 millones de derechos que pagó CFE, no la empresa, y más de 6 millones en obras a un ejido | Ingreso en libros del municipio y obras ejecutadas |
+| Estado de México, Puebla y Veracruz | Sin cifra | | Todo |
+
+Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no dinero comprobado.
+
 ## Cómo leer este documento
 
 - Ninguna irregularidad está acreditada. Hay hechos documentados, ausencias y puntos que piden explicación.
