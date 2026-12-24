@@ -1,0 +1,8 @@
+﻿FUENTES
+boletin | https://web.archive.org/web/20240424222635/https://www.salamanca.gob.mx/firma-cesar-prieto-convenio-para-obra-de-reencarpetamiento-en-el-camino-al-divisador/
+becas-mx | https://web.archive.org/web/20180124031954/https://www.tcscholarships.com/mx/
+pol18 | https://web.archive.org/web/20190826063128/https://www.tcenergia.com/globalassets/pdfs/about/governance/transcanada-politica-de-proteccion-de-la-informacion-personal.pdf
+pol19 | https://web.archive.org/web/20191207051416/https://www.tcenergia.com/siteassets/pdfs/about/governance/tc-politica-de-proteccion-de-la-informacion-personal.pdf
+becas19 | https://web.archive.org/web/20191207051431/https://www.tcenergia.com/becas
+becas24 | https://web.archive.org/web/20240413220228/https://www.tcenergia.com/becas
+No se localizaron terminos y condiciones propios de las becas. La pagina de 2018 remite a /en/legal-notices/ y /en/privacy/ de transcanada.com.

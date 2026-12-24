@@ -51,7 +51,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 
 El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de documentación de los 19 puntos por revisar es 48 %. Expedientes de ejidos: 50 de 260 piezas.
 
-Último cambio (24-dic-2026): El Divisador sube a 60 %: fondo privado confirmado en el acta 54.ª; pago del camino con fuente 1.7 reportado por el navegador, pendiente de cotejo; sin registro de quién depositó. Antes: Juventino Rosas, acta 77 del 28-mar-2018: el Ayuntamiento autorizó recibir de la empresa un vehículo contra incendios (un mes antes de la campaña municipal); los once convenios no aparecen en las actas de 2018. Salamanca: el fondo privado de 2023 tiene 1,008,215.96 identificados como aportaciones de beneficiarios de programas de apoyo; no se localizó el registro que nombre a la empresa. Antes: seis formatos de Salamanca en la plataforma nacional (2023 y 2024) leídos; el convenio con la empresa no aparece en ninguno y la Tesorería no reportó ingresos propios de abril a diciembre de 2024. Localizado el contrato del camino a El Divisador (026-2023, $1,814,716.28, adjudicación directa, recurso declarado "municipal"); el punto 15 sube de 40 % a 55 %. Leídas las actas de la 48.ª y 50.ª sesión de Salamanca: no dicen quién aportó al fondo privado. Antes: tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
+Último cambio (24-dic-2026): El Divisador sube a 65 %: recuperado el boletín del municipio que dice que la empresa aportó más de un millón ochocientos mil pesos. Antes, 60 %: fondo privado confirmado en el acta 54.ª; pago del camino con fuente 1.7 reportado por el navegador, pendiente de cotejo; sin registro de quién depositó. Antes: Juventino Rosas, acta 77 del 28-mar-2018: el Ayuntamiento autorizó recibir de la empresa un vehículo contra incendios (un mes antes de la campaña municipal); los once convenios no aparecen en las actas de 2018. Salamanca: el fondo privado de 2023 tiene 1,008,215.96 identificados como aportaciones de beneficiarios de programas de apoyo; no se localizó el registro que nombre a la empresa. Antes: seis formatos de Salamanca en la plataforma nacional (2023 y 2024) leídos; el convenio con la empresa no aparece en ninguno y la Tesorería no reportó ingresos propios de abril a diciembre de 2024. Localizado el contrato del camino a El Divisador (026-2023, $1,814,716.28, adjudicación directa, recurso declarado "municipal"); el punto 15 sube de 40 % a 55 %. Leídas las actas de la 48.ª y 50.ª sesión de Salamanca: no dicen quién aportó al fondo privado. Antes: tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
 
 # 2. El proyecto y la red de empresas
 
@@ -165,7 +165,7 @@ Solo Apaseo el Alto.
 | 2019 | $40,000.00 | Cuarenta mil pesos | Dos becas de $20,000.00 en Apaseo el Alto, reportadas como "recurso estatal" | Oficial |
 | 2021 | $3,050,000.00 | Tres millones cincuenta mil pesos | Camión donado a Seguridad del Estado; la empresa dice 3.2 millones | Oficial |
 | 2021 | "Más de un millón y medio de pesos" | | 100 becas en México, sin cifra de Guanajuato | Empresa |
-| 2023 | "Más de 1.8 millones de pesos" | | Camino a El Divisador, Salamanca | Prensa |
+| 2023 | "Más de un millón ochocientos mil pesos" | | Aportación de la empresa para el camino a El Divisador, Salamanca, según el boletín del municipio | Oficial (boletín municipal, copia archivada) |
 | 2023 | $1,814,716.28 | Un millón ochocientos catorce mil setecientos dieciséis pesos 28/100 | Contrato 026-2023 del camino a El Divisador, adjudicación directa a Acarreos y Pavimentos del Bajío; el formato declara recurso "municipal" | Oficial (plataforma nacional) |
 
 Valor en libros, no flujo: la camioneta F-450 dada de baja en Juventino Rosas en 2021 valía $1,205,400.00 (un millón doscientos cinco mil cuatrocientos pesos).
@@ -215,6 +215,7 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 - Planta nueva en operación comercial desde el 14 de febrero de 2025.
 - **El Divisador, terreno:** del municipio al Estado, 217.22 m², motivo educativo; no consta quién pagó ni construyó. No se localizó expropiación ni adquisición de tierra por agua (reporte de agente; más de la mitad del Periódico Oficial no tiene texto legible).
 - **El Divisador, camino de 2023:** contrato 026-2023 por $1,814,716.28, declarado en la plataforma nacional con origen "municipal". El presupuesto 2023 tiene un fondo de transferencias del sector privado de $4,094,603.17 (acta 54.ª, p. 9, vista en imagen), del que $1,008,215.96 son aportaciones de beneficiarios de programas (Periódico Oficial, 21-feb-2024, p. 157, vista en imagen). Ningún documento leído nombra a la empresa como depositante.
+- **El Divisador, boletín del municipio (copia archivada, leída por mí):** el municipio publicó en octubre de 2023 que la empresa "ha aportado un recurso de más de un millón ochocientos mil pesos", que gestionaría Obra Pública, para reencarpetar 600 metros del camino. El boletín fue retirado del sitio. En la plataforma nacional el mismo contrato figura con origen "municipal" y Obra Pública declaró no tener convenios. Es declaración del municipio, no el registro del depósito.
 - **El Divisador, libros contables (reportado por el navegador del usuario, sin cotejar):** proyecto K0503.0032 con presupuesto inicial $0 y modificado $1,824,853.48; pagado en 2024 con "fuente 1.7"; el rubro del fondo privado solo había recaudado $643,397.00 a dic-2023. Atribuible al fondo privado por importes, no comprobado.
 - **Otro ducto de gas en la zona:** ramal de 747 m de Pemex a la cogeneración de CFE, junto al ejido El Divisador, desde 2010 (reporte de agente).
 
@@ -268,7 +269,7 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 | 12 | Ejido demanda a la empresa y a su asamblea | 20 % | Sentencias de 290/2025 y 626/2024 |
 | 13 | Ejidos cruzados sin expediente | 30 % | Registro Agrario y trazo exacto |
 | 14 | Becas, quién paga | 45 % | Entidad pagadora y padrón |
-| 15 | El Divisador | 60 % | Escritura; póliza o estado de cuenta que diga quién depositó; convenio; expediente del contrato 026-2023; cotejo de los libros contables |
+| 15 | El Divisador | 65 % | Escritura; póliza o estado de cuenta que diga quién depositó; convenio firmado; expediente del contrato 026-2023; cotejo de los libros contables |
 | 16 | Camión al Estado, dos cifras | 55 % | Contrato de donación y factura |
 | 17 | Para qué se construyó el ramal | 65 % | Contrato completo y pagos por ducto |
 | 18 | Ambiental sin constancia de cumplimiento | 35 % | Informes anuales y fianza |
@@ -391,7 +392,7 @@ El periodo de alcaldes y regidores es el trienio municipal en que cae el acto (d
 | Gustavo Báez Vega | Director en Celaya | Actos de 2017 a 2021 | Dijo que la inconformidad de Plancarte "ya fue solventada" |
 | Cindy Abril Arvizu Hernández | Presidenta municipal de San José Iturbide | 2021-2024 | Pidió recibir un donativo de la administración anterior (27-jul-2022) |
 | María Emilia Verenice Rico Merlo | Regidora de San José Iturbide | 2021-2024 | Preguntó si el donativo era por el permiso de paso |
-| Julio César Ernesto Prieto Gallardo | Presidente municipal de Salamanca | 2021-2024 | Convenio del camino a El Divisador (oct-2023), según prensa |
+| Julio César Ernesto Prieto Gallardo | Presidente municipal de Salamanca | 2021-2024 | Convenio del camino a El Divisador (oct-2023), según el boletín del propio municipio |
 | Luis Antonio Güereca Pérez y Alvar Cabeza de Vaca Appendini | Protección Civil y Seguridad del Estado | Acto de nov-2021 | Acto del camión donado |
 | Rafael Rodríguez Rodríguez | Magistrado agrario en Celaya | Sentencias de 2025 y 2026 | Validó los contratos |
 

@@ -2627,6 +2627,10 @@ Reporte: `evidencia/gto_tareas/89_pnt_cmapas_contratos_2016_2020.md`. 87 expedie
 
 Reporte: `evidencia/gto_tareas/90_salamanca_informes_gobierno_y_licencias.md`. El informe que cubre octubre de 2023 (tercero de 2021-2024, septiembre de 2024) no está en la gaceta municipal, que solo publica 2024-2027. Las tres actas solemnes disponibles no mencionan el camino ni a la empresa; la de 2025 (p. 27) habla de donación de asfalto y combustible de Pemex. El formato de licencias y permisos (611 filas, 2015-2018 y una de 2022) no trae ninguna autorización a la empresa del gasoducto.
 
+### Tarea 91. Boletín municipal recuperado: la empresa "ha aportado" el dinero del camino (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/91_boletin_recuperado_y_becas_archivo.md`. Copia archivada (captura del 24-abr-2024) del boletín retirado del sitio del municipio. Dice que el presidente municipal firmó un convenio con "TransCanada Energy Corporation", que la empresa "ha aportado un recurso de más de un millón ochocientos mil pesos" y que lo gestionaría la Dirección General de Obra Pública; camino de 600 metros. Contrasta con la plataforma nacional, donde el contrato figura con origen "municipal" y Obra Pública declaró no tener convenios. Falta el convenio y el registro del depósito. Página de becas de 2018: 54 becas para todo México por $1,650,000.00 [CÁLCULO], cierre el 15-abr-2018.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
