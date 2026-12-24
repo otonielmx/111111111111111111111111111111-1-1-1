@@ -2530,6 +2530,10 @@ El usuario plantea, por su experiencia, que el municipio pudo usar una obra de a
 
 En el padrón agrario recibido hoy no hay expropiación reciente en los ejidos de Salamanca cruzados; las acciones desde 2016 en Salamanca son cambios de destino y divisiones (La Cal, Las Liebres, San Bernardo, San José Ulapa, Temascatío). Falta revisar expropiaciones municipales o estatales fuera del régimen ejidal.
 
+### Tarea 77. Salamanca en la plataforma nacional: ingresos recibidos 2023 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/77_pnt_salamanca_ingresos_2023.md`. 102 filas; ninguna nombra a la empresa, aportación privada, donativo ni el fondo 1723913100, que sí está en el presupuesto publicado (4,094,603.17). Los ingresos propios figuran a nombre de "CONTRIBUYENTES". 75 de 102 hipervínculos llevan a una página genérica o al trimestre equivocado y 11 están vacíos. El formato no confirma ni descarta el convenio del camino.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
