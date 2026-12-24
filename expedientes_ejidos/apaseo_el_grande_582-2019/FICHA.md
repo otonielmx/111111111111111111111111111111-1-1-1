@@ -1,4 +1,4 @@
-Piezas: 5 de 10 constan (2 parciales, 0 testadas)
+Piezas: 6 de 10 constan (1 parciales, 0 testadas)
 
 # Expediente agrario 582/2019 (Apaseo el Grande)
 
@@ -22,7 +22,7 @@ Piezas: 5 de 10 constan (2 parciales, 0 testadas)
 | 2 | Avalúo o tabulador | CONSTA | Tabulador del año 2020 y reportes valuatorios TR-1120-025 (30-nov-2020) y TR-1120-024 (30-oct-2020) | Tarea 58, p. 9 (pp. 8-10 cotejadas) |
 | 3 | Acta de asamblea ejidal | CONSTA | Acta de asamblea del 13-sep-2021 (citada en la sentencia; el acta misma no se tiene) | Tarea 58, p. 9 (pp. 8-10 cotejadas) |
 | 4 | Constancia de asesoría de la Procuraduría Agraria | NO LOCALIZADO | No localizado en lo revisado | Tareas 54 y 58 |
-| 5 | Contrato ante notario (notario, número, fecha) | CONSTA PARCIAL | Convenio del 27-oct-2021 ante José Adolfo Ortega Osorio, notaría 37 de Querétaro; número de instrumento no consta | Tarea 65, pp. 4-5 (imagen) |
+| 5 | Contrato ante notario (notario, número, fecha) | CONSTA | Convenio del 27-oct-2021 ante José Adolfo Ortega Osorio, notaría 37 de Querétaro; número de instrumento no consta **[Contada como CONSTA por instrucción del usuario, 24-dic-2026: confirmada en imagen, con el faltante indicado]** | Tarea 65, pp. 4-5 (imagen) |
 | 6 | Contraprestación y constancia de pago | CONSTA | $13,750,000.00 más IVA $2,200,000.00 = $15,950,000.00; cheques del 15-sep-2021 ($5,800,000.00) y 21-oct-2021 ($10,150,000.00). Pago previo reconocido: $787,368.97 (26-ene-2017) | Tarea 58, pp. 8-10 (cotejadas) |
 | 7 | Validación o sentencia del tribunal agrario | CONSTA | Sentencia del 29-ago-2025; aprueba el convenio. Amparo directo 691/2025 admitido (lista; sentido no consta) | Tarea 58, pp. 17-18; Tarea 59B, fila 48 |
 | 8 | Publicación del extracto en periódico | CONSTA PARCIAL | La empresa exhibió la publicación del extracto (proveído 29-may-2023); periódico no nombrado; sin verificar en documento | Tarea 58, versión pública p. 4 |

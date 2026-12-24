@@ -1,4 +1,4 @@
-Piezas: 2 de 10 constan (4 parciales, 1 testadas)
+Piezas: 3 de 10 constan (3 parciales, 1 testadas)
 
 # Expediente agrario 755/2025 (Apaseo el Alto)
 
@@ -22,7 +22,7 @@ Piezas: 2 de 10 constan (4 parciales, 1 testadas)
 | 2 | Avalúo o tabulador | CONSTA PARCIAL | Tabuladores de valuadores del padrón del INDAABIN; año y valores no visibles | Tarea 65, p. 10 (imagen) |
 | 3 | Acta de asamblea ejidal | NO LOCALIZADO | La sentencia dice que no se requería autorización de asamblea por ser parcela | Tarea 58, versión pública p. 11 |
 | 4 | Constancia de asesoría de la Procuraduría Agraria | NO LOCALIZADO | No localizado en lo revisado | Tareas 54 y 58 |
-| 5 | Contrato ante notario (notario, número, fecha) | CONSTA PARCIAL | Escritura del 23-oct-2025, notario 37 de Querétaro (José Adolfo Ortega Osorio); número de instrumento testado | Tarea 65, pp. 1, 2, 6 y 15 (imagen) |
+| 5 | Contrato ante notario (notario, número, fecha) | CONSTA | Escritura del 23-oct-2025, notario 37 de Querétaro (José Adolfo Ortega Osorio); número de instrumento testado **[Contada como CONSTA por instrucción del usuario, 24-dic-2026: confirmada en imagen, con el faltante indicado]** | Tarea 65, pp. 1, 2, 6 y 15 (imagen) |
 | 6 | Contraprestación y constancia de pago | TESTADO | Monto testado; la sentencia dice que se pagó con cheques | Tarea 58, p. 11 |
 | 7 | Validación o sentencia del tribunal agrario | CONSTA | Sentencia del 30-ene-2026: se califica de legal, válido y cosa juzgada; nombra a la transportadora | Tarea 65, pp. 1 y 15-16 (imagen) |
 | 8 | Publicación del extracto en periódico | CONSTA PARCIAL | Publicación del extracto exhibida; periódico y fecha no visibles; sin verificar en documento | Tarea 58, p. 2 |

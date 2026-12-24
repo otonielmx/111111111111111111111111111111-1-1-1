@@ -5,8 +5,8 @@ Generado por `python3 -I expedientes_ejidos/contar.py`; no editar a mano. Solo c
 | Municipio | Expediente | N de 10 | Parciales | Testadas | No localizadas (qué falta) |
 |---|---|---|---|---|---|
 | Apaseo el Alto | [626/2024](apaseo_el_alto_626-2024/FICHA.md) | 0 | 0 | 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
-| Apaseo el Alto | [755/2025](apaseo_el_alto_755-2025/FICHA.md) | 2 | 4 | 1 | 3, 4, 9 |
-| Apaseo el Grande | [582/2019](apaseo_el_grande_582-2019/FICHA.md) | 5 | 2 | 0 | 1, 4, 9 |
+| Apaseo el Alto | [755/2025](apaseo_el_alto_755-2025/FICHA.md) | 3 | 3 | 1 | 3, 4, 9 |
+| Apaseo el Grande | [582/2019](apaseo_el_grande_582-2019/FICHA.md) | 6 | 1 | 0 | 1, 4, 9 |
 | Apaseo el Grande | [190/2021](apaseo_el_grande_190-2021/FICHA.md) | 0 | 3 | 0 | 1, 2, 3, 4, 6, 9, 10 |
 | Apaseo el Grande | [200/2021](apaseo_el_grande_200-2021/FICHA.md) | 2 | 3 | 3 | 3, 4 |
 | Apaseo el Grande | [271/2025](apaseo_el_grande_271-2025/FICHA.md) | 0 | 0 | 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
@@ -25,11 +25,11 @@ Generado por `python3 -I expedientes_ejidos/contar.py`; no editar a mano. Solo c
 | San Luis de la Paz | [1573/2016](san_luis_de_la_paz_1573-2016/FICHA.md) | 0 | 1 | 0 | 1, 2, 3, 4, 5, 6, 8, 9, 10 |
 | San Luis de la Paz | [1575/2016](san_luis_de_la_paz_1575-2016/FICHA.md) | 0 | 1 | 0 | 1, 2, 3, 4, 5, 6, 8, 9, 10 |
 | San Luis de la Paz | [1576/2016](san_luis_de_la_paz_1576-2016/FICHA.md) | 0 | 1 | 0 | 1, 2, 3, 4, 5, 6, 8, 9, 10 |
-| Santa Cruz de Juventino Rosas | [516/2025](juventino_rosas_516-2025/FICHA.md) | 2 | 3 | 2 | 3, 4, 9 |
-| Santa Cruz de Juventino Rosas | [533/2025](juventino_rosas_533-2025/FICHA.md) | 2 | 4 | 1 | 3, 4, 9 |
-| Santa Cruz de Juventino Rosas | [534/2025](juventino_rosas_534-2025/FICHA.md) | 2 | 4 | 1 | 3, 4, 9 |
-| Santa Cruz de Juventino Rosas | [535/2025](juventino_rosas_535-2025/FICHA.md) | 2 | 4 | 1 | 3, 4, 9 |
-| Santa Cruz de Juventino Rosas | [536/2025](juventino_rosas_536-2025/FICHA.md) | 2 | 4 | 1 | 3, 4, 9 |
+| Santa Cruz de Juventino Rosas | [516/2025](juventino_rosas_516-2025/FICHA.md) | 3 | 2 | 2 | 3, 4, 9 |
+| Santa Cruz de Juventino Rosas | [533/2025](juventino_rosas_533-2025/FICHA.md) | 4 | 2 | 1 | 3, 4, 9 |
+| Santa Cruz de Juventino Rosas | [534/2025](juventino_rosas_534-2025/FICHA.md) | 4 | 2 | 1 | 3, 4, 9 |
+| Santa Cruz de Juventino Rosas | [535/2025](juventino_rosas_535-2025/FICHA.md) | 4 | 2 | 1 | 3, 4, 9 |
+| Santa Cruz de Juventino Rosas | [536/2025](juventino_rosas_536-2025/FICHA.md) | 4 | 2 | 1 | 3, 4, 9 |
 
 Piezas: 1 = Aviso de inicio de negociación; 2 = Avalúo o tabulador; 3 = Acta de asamblea ejidal; 4 = Constancia de asesoría de la Procuraduría Agraria; 5 = Contrato ante notario (notario, número, fecha); 6 = Contraprestación y constancia de pago; 7 = Validación o sentencia del tribunal agrario; 8 = Publicación del extracto en periódico; 9 = Inscripción en el Registro Agrario Nacional; 10 = Daños, bienes distintos a la tierra y franja temporal.
 
@@ -37,15 +37,15 @@ Piezas: 1 = Aviso de inicio de negociación; 2 = Avalúo o tabulador; 3 = Acta d
 
 | Municipio | Expedientes | Constan | Parciales | Testadas | No localizadas | Posibles |
 |---|---|---|---|---|---|---|
-| Apaseo el Alto | 2 | 2 | 4 | 1 | 13 | 20 |
-| Apaseo el Grande | 5 | 7 | 8 | 3 | 32 | 50 |
+| Apaseo el Alto | 2 | 3 | 3 | 1 | 13 | 20 |
+| Apaseo el Grande | 5 | 8 | 7 | 3 | 32 | 50 |
 | Salamanca | 2 | 4 | 2 | 0 | 14 | 20 |
 | San José Iturbide | 7 | 16 | 15 | 3 | 36 | 70 |
 | San Luis de la Paz | 5 | 0 | 5 | 0 | 45 | 50 |
-| Santa Cruz de Juventino Rosas | 5 | 10 | 19 | 6 | 15 | 50 |
-| **Total** | 26 | 39 | 53 | 13 | 155 | 260 |
+| Santa Cruz de Juventino Rosas | 5 | 19 | 10 | 6 | 15 | 50 |
+| **Total** | 26 | 50 | 42 | 13 | 155 | 260 |
 
-**Total general: 39 de 260 piezas** (26 expedientes).
+**Total general: 50 de 260 piezas** (26 expedientes).
 
 ## Piezas que más faltan
 
@@ -59,7 +59,7 @@ Ordenadas por NO LOCALIZADO; la última columna cuenta todo lo que no es CONSTA.
 | 1. Aviso de inicio de negociación | 16 | 0 | 1 | 17 |
 | 2. Avalúo o tabulador | 15 | 0 | 10 | 25 |
 | 6. Contraprestación y constancia de pago | 15 | 10 | 0 | 25 |
-| 10. Daños, bienes distintos a la tierra y franja temporal | 15 | 2 | 8 | 25 |
-| 5. Contrato ante notario (notario, número, fecha) | 11 | 1 | 11 | 23 |
+| 10. Daños, bienes distintos a la tierra y franja temporal | 15 | 2 | 4 | 21 |
+| 5. Contrato ante notario (notario, número, fecha) | 11 | 1 | 4 | 16 |
 | 8. Publicación del extracto en periódico | 8 | 0 | 15 | 23 |
 | 7. Validación o sentencia del tribunal agrario | 4 | 0 | 8 | 12 |

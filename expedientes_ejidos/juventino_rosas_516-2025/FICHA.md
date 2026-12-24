@@ -1,4 +1,4 @@
-Piezas: 2 de 10 constan (3 parciales, 2 testadas)
+Piezas: 3 de 10 constan (2 parciales, 2 testadas)
 
 # Expediente agrario 516/2025 (Santa Cruz de Juventino Rosas)
 
@@ -22,7 +22,7 @@ Piezas: 2 de 10 constan (3 parciales, 2 testadas)
 | 2 | Avalúo o tabulador | CONSTA PARCIAL | Tabuladores adjuntos; año y valores no visibles; sin verificar en documento | Tarea 58, pp. 8-9 |
 | 3 | Acta de asamblea ejidal | NO LOCALIZADO | La sentencia dice que no se requería autorización de asamblea por ser parcela | Tarea 58, versión pública p. 9 |
 | 4 | Constancia de asesoría de la Procuraduría Agraria | NO LOCALIZADO | No localizado en lo revisado | Tareas 54 y 58 |
-| 5 | Contrato ante notario (notario, número, fecha) | CONSTA PARCIAL | Escritura del 10-jul-2025, notario 37 de Querétaro (José Adolfo Ortega Osorio); número de instrumento testado | Tarea 65, pp. 1, 4, 12 y 13 (imagen) |
+| 5 | Contrato ante notario (notario, número, fecha) | CONSTA | Escritura del 10-jul-2025, notario 37 de Querétaro (José Adolfo Ortega Osorio); número de instrumento testado **[Contada como CONSTA por instrucción del usuario, 24-dic-2026: confirmada en imagen, con el faltante indicado]** | Tarea 65, pp. 1, 4, 12 y 13 (imagen) |
 | 6 | Contraprestación y constancia de pago | TESTADO | Monto testado; la sentencia dice que se pagó con cheques | Tarea 58, p. 9 |
 | 7 | Validación o sentencia del tribunal agrario | CONSTA | Sentencia del 4-dic-2025: válido y cosa juzgada; vigencia 25 años | Tarea 65, pp. 1 y 12-13 (imagen) |
 | 8 | Publicación del extracto en periódico | CONSTA PARCIAL | Publicación del extracto exhibida; periódico y fecha no visibles; sin verificar en documento | Tarea 58, pp. 1-2 |
