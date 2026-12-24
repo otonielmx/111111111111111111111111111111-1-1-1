@@ -1,0 +1,23 @@
+# Tarea 89. Organismo de agua de Salamanca (CMAPAS) en la plataforma nacional: contratos 2016-2020 (formato 29088)
+
+Archivo exportado por el usuario y subido el 24-dic-2026. SHA-256 `dc5f11b5df24d06627754e5932815027e9428105cdda9369ed9effc60cc4159e`. 274 filas, 51 columnas; 87 expedientes distintos por $149,117,312.82 con impuestos [CÁLCULO]. Leído completo por mí. No se copia al repositorio: las subtablas traen nombres de personas.
+
+## Pregunta del usuario: ¿el recurso pudo entrar por el organismo de agua?
+
+Con este archivo no se puede responder para 2023: cubre de 2016 a 2020. Lo que sí muestra:
+
+1. **Ninguna obra del organismo en El Divisador, Cerro Gordo ni Valtierrilla** entre 2016 y 2020. Todas las obras son en la cabecera municipal.
+2. **Ningún contrato declara dinero privado.** Origen: "Municipales" en 264 filas (ingresos propios del organismo), "Estatales" en 8, "Federales" en 2.
+3. **El expediente 2017-15 no es de El Divisador.** Es "Construcción de línea de conducción, tanque elevado y línea de alimentación en el fraccionamiento Palo Blanco, primera etapa", $563,467.68, contrato del 18-oct-2017. El agente de la tarea 75 había visto en un buscador que el dictamen de ese expediente mencionaba "agua potable El Divisador"; el formato oficial dice otra cosa. El dictamen sigue sin abrirse.
+4. Sin mención de la empresa del gasoducto ni de ductos de gas natural ("gas cloro" es de la planta de tratamiento).
+
+## Lo que apunta en contra de esa vía para el camino de 2023
+
+- El proyecto del camino está en el presupuesto del municipio centralizado (K0503.0032, Obra Pública), y el contrato 026-2023 lo firmó la Dirección General de Obra Pública, no el organismo de agua (formato 47845, leído por mí; ficha del proyecto según el navegador del usuario).
+- El drenaje de El Divisador lo contrata el municipio (016-2024; 061-2022), no el organismo de agua.
+- El organismo opera en la cabecera; El Divisador es comunidad rural.
+
+## Lo que no se puede descartar
+
+- Los ingresos del organismo en 2023 y 2024 no se han visto. Es un sujeto obligado aparte, con su propio formato de ingresos, convenios y cuenta pública.
+- En el presupuesto municipal existe el fondo 1722912100 "CONVENIO PARAMUNICIP" por $9,068,731.89 (acta 54.ª, p. 9, vista en imagen): dinero que se mueve entre el municipio y sus organismos. No se sabe con cuál.

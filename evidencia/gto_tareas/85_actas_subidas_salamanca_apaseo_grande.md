@@ -20,7 +20,7 @@ Zip de Apaseo el Grande: SHA-256 `92b39f9f8b941aa69fbc4498947ca5762c88fdc4e5f64d
 - No hubo participaciones. Votación: 9 a favor y 6 en contra (Mayra Edith Gutiérrez Vázquez, Michelle Alcocer Carrillo, Iván Israel Casillas Albéjar, María Guadalupe Arredondo Hernández, Diego Calderón Martínez y Teresa de Jesús Segovia Salmerón) (p. 8, OCR). El texto del acuerdo dice "séptima modificación" aunque el punto es la octava; no cotejado en imagen.
 - **Página 9, vista por mí en imagen:** fondo 1723913100 "TRANSFER SEC PRIV 23": 4,094,603.17. Fondo 1722913100 "CONVENIO BENEFICIARI": 835,353.68. Fondo 1722912100 "CONVENIO PARAMUNICIP": 9,068,731.89.
 - El acta no nombra a la empresa, a El Divisador ni a ningún aportante. Búsqueda de "Divisador", "TransCanada", "gasoducto", "sector privado": sin resultados.
-- Página 40, vista en imagen: renglón 790101 "DONATIVOS" 849,276.42 y 790102 "PATROCINIOS" 1,093,050.00. Pertenecen al presupuesto de un organismo paramunicipal que precede al del Sistema DIF; no al municipio centralizado. Organismo no identificado todavía.
+- Página 40, vista en imagen: renglón 790101 "DONATIVOS" 849,276.42 y 790102 "PATROCINIOS" 1,093,050.00. Corrección del 24-dic-2026: pertenecen al presupuesto de ingresos del Sistema DIF municipal (encabezado en la p. 39), no al municipio centralizado ni al organismo de agua.
 
 Con esto queda fechada la octava modificación, que en `evidencia/puntos_a_revisar/06_A.md` figuraba "fecha no anotada".
 

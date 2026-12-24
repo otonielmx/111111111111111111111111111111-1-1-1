@@ -2619,6 +2619,10 @@ Reporte: `evidencia/gto_tareas/87_pnt_salamanca_auditorias_2024.md`. 30 filas. L
 
 Reporte: `evidencia/gto_tareas/88_pnt_salamanca_donaciones_realizadas_2024.md`. 10 filas. Es lo que el municipio dona, no lo que recibe: dos donaciones en especie de la Tesorería a asociaciones de asistencia; el resto declara no haber donado. No sirve para localizar la aportación de la empresa.
 
+### Tarea 89. Organismo de agua de Salamanca: contratos 2016-2020 en la plataforma nacional (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/89_pnt_cmapas_contratos_2016_2020.md`. 87 expedientes, todos en la cabecera; ninguno en El Divisador ni con dinero privado. El expediente 2017-15 es del fraccionamiento Palo Blanco, no de El Divisador (corrige la pista de la tarea 75). No cubre 2023. Corrección: los "donativos" de $849,276.42 del acta 54.ª, p. 40, son del Sistema DIF.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
