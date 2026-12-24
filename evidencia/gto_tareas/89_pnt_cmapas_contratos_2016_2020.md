@@ -61,3 +61,22 @@ Subido el 24-dic-2026. SHA-256 `c855f6b5c8a2aa03e61cb2eee9def6ae009960f7a572aec2
 - No hay caminos ni pavimentos entre las obras.
 
 **Conclusión acotada:** en las adjudicaciones directas de 2023 el organismo de agua no ejecutó el camino ni obra alguna en El Divisador, y no declaró dinero privado. Este formato es de gasto; los ingresos del organismo de 2023 siguen sin verse. No cubre licitaciones ni invitaciones de 2023 (otro formato).
+
+## Añadido: convenios del organismo de agua, ejercicio 2023 (formato 47865)
+
+Subido el 24-dic-2026. SHA-256 `efc6153510ee51cf6d61c26301ed49f08b47c84e752ba912c9358f43f1dfe36d`. 6 filas, 20 columnas. Leído completo por mí, fila por fila. No se copia al repositorio (subtabla con el nombre de un firmante).
+
+| Trimestre de 2023 | Convenio | Firma | Monto |
+|---|---|---|---|
+| 1.º | Addendum CEAG-O.O. SALAMANCA-PROAGUA LOCALIDADES URBANAS-2022-029-01 (línea de agua del pozo 11) | 07-oct-2022 | $741,914.53 |
+| 2.º | CEAG-CMAPAS-BEYOND WATER-2023-033 (colaboración para un evento) | 27-abr-2023 | $200,000.00 |
+| 2.º | CEAG-O.O. SALAMANCA-PROAGUA URBANO-2023-053 (alcantarillado en dos calles) | 04-may-2023 | $14,166,132.46 |
+| 2.º | CEAG-O.O. SALAMANCA-PROAGUA URBANO-2023-054 (agua entubada, sector D zona centro) | 04-may-2023 | $4,909,302.12 |
+| 3.º | "No se presentó ninguna actividad en el trimestre" | | |
+| 4.º | "No se presentó ninguna actividad en el trimestre" | | |
+
+- Los cuatro convenios son con la Comisión Estatal del Agua (denominación "CEAG"), con dinero estatal o del propio organismo.
+- **En el cuarto trimestre de 2023, cuando el municipio anunció el convenio con la empresa, el organismo de agua declaró no haber firmado ningún convenio.**
+- Sin mención de la empresa del gasoducto, El Divisador ni dinero privado.
+
+**Conclusión acotada sobre la vía del organismo de agua (2023):** sin obra en El Divisador, sin camino, sin convenio con privados y sin dinero privado declarado, en gasto (formato 47845) y en convenios (formato 47865). Lo único no visto son sus ingresos de 2023.
