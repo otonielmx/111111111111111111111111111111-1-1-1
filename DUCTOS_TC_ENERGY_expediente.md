@@ -2623,6 +2623,10 @@ Reporte: `evidencia/gto_tareas/88_pnt_salamanca_donaciones_realizadas_2024.md`. 
 
 Reporte: `evidencia/gto_tareas/89_pnt_cmapas_contratos_2016_2020.md`. 87 expedientes, todos en la cabecera; ninguno en El Divisador ni con dinero privado. El expediente 2017-15 es del fraccionamiento Palo Blanco, no de El Divisador (corrige la pista de la tarea 75). Sus convenios 2015-2018 (formato 29109, 14 distintos) son todos con entes públicos; ninguno con empresas. Sus 13,042 adjudicaciones directas 2015-2020 (formato 29089) tampoco mencionan El Divisador ni dinero privado. No cubre 2023. Corrección: los "donativos" de $849,276.42 del acta 54.ª, p. 40, son del Sistema DIF.
 
+### Tarea 90. Salamanca: informes de gobierno y formato de licencias (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/90_salamanca_informes_gobierno_y_licencias.md`. El informe que cubre octubre de 2023 (tercero de 2021-2024, septiembre de 2024) no está en la gaceta municipal, que solo publica 2024-2027. Las tres actas solemnes disponibles no mencionan el camino ni a la empresa; la de 2025 (p. 27) habla de donación de asfalto y combustible de Pemex. El formato de licencias y permisos (611 filas, 2015-2018 y una de 2022) no trae ninguna autorización a la empresa del gasoducto.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
