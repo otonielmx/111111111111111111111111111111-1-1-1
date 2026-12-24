@@ -2578,6 +2578,10 @@ Reporte: `evidencia/gto_tareas/84_salamanca_origen_dinero_camino.md`. El registr
 
 Reporte: `evidencia/gto_tareas/76_jr_actas_2018.md`. Acta 77 (28-mar-2018, pp. 4-5): el Ayuntamiento autorizó por unanimidad de diez al presidente municipal Serafín Prieto Álvarez a recibir de Transportadora de Gas Natural de la Huasteca un "vehículo contra incendios de ataque rápido" como inversión social del gasoducto Tula–Villa de Reyes y a firmar los convenios; lo propuso la regidora Verónica Labrada. Sin valor, serie ni inventario. Corrige el dato anterior de "donativos: no localizado". Los once convenios notariados no aparecen en ninguna de las 29 actas. Licencias en campaña: el presidente del 28-abr al 11-jul-2018 (interino Gonzalo Téllez), la síndica del 13-may al 14-jul y una regidora del 22-may al 21-jul. Apoyos de abril a julio con dinero municipal o estatal, ninguno atribuido a la empresa. Límite: el agente vio en imagen las páginas clave, no las 236.
 
+### Pago del camino a El Divisador en los egresos de 2024 (reportado por el asistente del navegador del usuario, 24-dic-2026; sin cotejar por mí)
+
+En los egresos de 2024 de Salamanca aparece 1,814,716.28 devengado y pagado con fuente de financiamiento 1.7, y hay ficha del proyecto en el formato 0332. La cifra es idéntica al contrato 026-2023. La fuente 1.7 es la clase a la que pertenece el fondo 1723913100 (transferencias del sector privado) y también el 1722913100 (convenio con beneficiarios); es una clase, no un aportante. Pendiente de recibir el archivo para leerlo: número completo del fondo, fecha de pago y nombre del proyecto. Contraste con el formato de la plataforma nacional, que declaró el origen como "municipal".
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
