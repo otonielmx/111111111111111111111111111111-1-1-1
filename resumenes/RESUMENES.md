@@ -51,7 +51,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 
 El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de documentación de los 19 puntos por revisar es 48 %. Expedientes de ejidos: 50 de 260 piezas.
 
-Último cambio (24-dic-2026): Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
+Último cambio (24-dic-2026): tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
 
 # 2. El proyecto y la red de empresas
 

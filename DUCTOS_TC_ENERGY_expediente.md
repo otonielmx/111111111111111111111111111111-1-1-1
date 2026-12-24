@@ -2534,6 +2534,18 @@ En el padrón agrario recibido hoy no hay expropiación reciente en los ejidos d
 
 Reporte: `evidencia/gto_tareas/77_pnt_salamanca_ingresos_2023.md`. 102 filas; ninguna nombra a la empresa, aportación privada, donativo ni el fondo 1723913100, que sí está en el presupuesto publicado (4,094,603.17). Los ingresos propios figuran a nombre de "CONTRIBUYENTES". 75 de 102 hipervínculos llevan a una página genérica o al trimestre equivocado y 11 están vacíos. El formato no confirma ni descarta el convenio del camino.
 
+### Tarea 78. Salamanca en la plataforma nacional: convenios 2023 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/78_pnt_salamanca_convenios_2023.md`. 42 filas, 32 convenios: 30 con el sector público, 2 con el sector social, ninguno con una empresa. Obras Públicas declara en los cuatro trimestres que no celebró convenios. El convenio del camino a El Divisador, difundido el 26-oct-2023, no aparece; no se afirma que no exista. Con la tarea 77: el dinero privado consta en el presupuesto (fondo 1723913100) y no en los formatos de ingresos ni de convenios.
+
+### Tarea 79. Salamanca en la plataforma nacional: licitaciones 2023 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/79_pnt_salamanca_licitaciones_2023.md`. 16 filas; una sola obra licitada en el año (paso superior del ferrocarril, 149,115,696.60) y cinco compras. Nada en El Divisador, ni camino ni agua. Obras Públicas no tiene fila en el cuarto trimestre. Con las tareas 77 y 78: tres formatos de 2023 sin rastro del convenio del camino. Faltan adjudicaciones directas, donaciones recibidas y el año 2024.
+
+### Tarea 67. Calendario electoral 2018 y apoyos (reporte de agente, sin cotejar por mí)
+
+Reporte: `evidencia/gto_tareas/67_electoral_2018.md`. Precampaña de ayuntamientos del 3-ene al 11-feb-2018; campaña del 29-abr al 27-jun; jornada el 1-jul; toma de posesión el 10-oct-2018 [OFICIAL, Periódico Oficial 154, 13-sep-2017]. Dentro de campaña caen la aceptación de dos camiones y una ambulancia en San Luis de la Paz (10-abr, prensa) y su recepción (hacia 25-may, prensa); en intercampaña, la autorización de Apaseo el Alto para recibir ambulancia (23-mar, oficial). Tres alcaldes buscaron reelegirse: Apaseo el Alto y Salamanca (no ganaron) y Juventino Rosas (ganó). Los permisos de uso de suelo de Apaseo el Alto, Apaseo el Grande y Juventino Rosas son anteriores a las precampañas; Villagrán sin fecha de sesión. Con los textos leídos no se establece que las reglas electorales alcancen a donativos de una empresa a un municipio. Coincidir en el tiempo no prueba intercambio ni uso electoral. Sin verificar: cómputos oficiales, ganador de Apaseo el Grande, fechas reales de entrega.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
