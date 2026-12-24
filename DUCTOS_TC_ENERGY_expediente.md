@@ -2607,6 +2607,10 @@ Redacción que se sostiene: el camino se presupuestó y pagó con la fuente 1.7;
 
 Detalle en `evidencia/gto_tareas/85_actas_subidas_salamanca_apaseo_grande.md`. Novena modificación 2023, oficio TMS-1471/2023, 8 a 5. Rubro 910501 "CONV CON BENEFICIAR" 4,094,603.17 (PDF p. 38, vista en imagen). Sin mención de la empresa, del camino ni del contrato 026-2023 en las 152 páginas. Las actas de las modificaciones 4.ª, 6.ª, 8.ª y 9.ª no explican el fondo; remiten a oficios de Tesorería cuyos anexos no se publican con el acta.
 
+### Tarea 86. Salamanca en la plataforma nacional: contratos de 2024 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/86_pnt_salamanca_contratos_2024.md`. 108 filas. El camino a El Divisador no aparece en 2024 (ni modificatorio ni entrega del 026-2023). Sí aparece el alcantarillado de El Divisador, tercera etapa (016-2024, Firmen, $1,042,936.26, 2-jul-2024). El municipio reportó dos convenios de donación de combustible de empresas (C-RM-004/2024 y C-RM-015/2024); el convenio con la empresa del gasoducto no figura en ningún formato. Ninguna fila declara fuente privada.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
