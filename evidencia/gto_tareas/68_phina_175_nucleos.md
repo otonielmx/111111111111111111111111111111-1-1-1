@@ -59,3 +59,31 @@ Recibido del usuario. Diario Oficial del 5-sep-2016, Primera Sección, pp. 55-58
 - **Reversión:** si en cinco años no se cumple el fin, el fideicomiso del fomento ejidal puede reclamarla (p. 58).
 
 **Lectura:** esta expropiación no es del ducto; es para suelo industrial del Estado. Sirve por una razón distinta: da un valor oficial de la tierra de riego en Apaseo el Grande en agosto de 2016, el mismo municipio y la misma época de los contratos de servidumbre. No se usa para estimar ningún pago. Falta el decreto de La Norita.
+
+## Segundo archivo: Celaya, Villagrán y San Diego de la Unión (24-dic-2026)
+
+Recibido del usuario. `phina_fichas_celaya-villagran-sandiego.zip`, SHA-256 `60421e52ed8afed3bbc0a10a524adfaec4169adc4d39dfd7fd237bfc2e87041c`, 293,783 bytes. 90 fichas (Celaya 42, San Diego de la Unión 36, Villagrán 12) y 387 acciones. Mismo formato de transcripción; revisadas las 90, sin nombres de personas.
+
+- **Cobertura:** con esto hay ficha de los **42 de 42** ejidos que cruza el trazo.
+- **Servidumbres:** tampoco aparece ninguna en estas 387 acciones.
+- **Dominio pleno:** 12 de los 13 ejidos cruzados de Celaya y Villagrán tienen superficie en dominio pleno, es decir, tierra que salió del régimen ejidal y es propiedad privada.
+
+| Ejido cruzado | Municipio | Cruce, m | Hectáreas en dominio pleno |
+|---|---|---|---|
+| San Miguel Octopan y Anexos | Celaya | 2,565 | 93.323762 |
+| Roque | Celaya | 2,559 | 27.905210 |
+| El Caracol | Villagrán | 2,537 | 70.067278 |
+| Colonia 18 de Marzo | Villagrán | 2,387 | 247.503266 |
+| Sarabia | Villagrán | 1,767 | 397.947962 |
+| Plancarte Segregación San Miguel Octopan | Celaya | 1,472 | 111.420000 |
+| Plancarte | Celaya | 1,462 | 67.096053 |
+| Yustis | Celaya | 1,349 | 331.523111 |
+| Molina | Celaya | 1,294 | 18.199720 |
+| Tenería del Santuario | Celaya | 1,098 | 41.956098 |
+| Mexicanos | Villagrán | 736 | 437.850000 |
+| San Isidro de Elguera | Celaya | 674 | 62.289518 |
+| Moralitos | Celaya | 654 | 90.875723 |
+
+- **Lectura:** es una explicación posible de por qué no hay expedientes del tribunal agrario en Celaya ni en Villagrán: si la franja pasa por tierra en dominio pleno, el contrato se hace con un propietario privado y se inscribe en el Registro Público de la Propiedad, no en el tribunal agrario. **No está comprobado:** el padrón no dice qué parcelas son, ni si coinciden con la franja.
+- **San Pedro (San Diego de la Unión, 8,471 m de cruce):** sin dominio pleno y sin acción desde 2012. Sigue siendo ejido completo y sigue sin expediente localizado.
+- Ninguno de los 14 tiene acción inscrita entre 2016 y 2021.

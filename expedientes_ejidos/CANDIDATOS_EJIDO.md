@@ -98,3 +98,5 @@ A menos de 500 m sin cruce: Los Aguilares.
 ## Padrón agrario recibido el 24-dic-2026
 
 Hay ficha del padrón (PHINA) de 28 de los 42 ejidos cruzados; ver `evidencia/gto_tareas/68_phina_175_nucleos.md`. No trae servidumbres, así que no cambia el conteo de piezas. Faltan las fichas de Celaya, Villagrán y San Diego de la Unión.
+
+Actualización: con el segundo archivo hay ficha de los 42 ejidos cruzados. Doce de trece de Celaya y Villagrán tienen dominio pleno; buscar ahí contratos en el Registro Público de la Propiedad, no en el tribunal agrario.

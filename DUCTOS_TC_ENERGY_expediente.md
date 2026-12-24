@@ -2500,6 +2500,14 @@ Detalle en `evidencia/gto_tareas/68_phina_175_nucleos.md`. A favor del Gobierno 
 
 El usuario reporta desde su navegador que la 48.ª sesión menciona agua potable en El Divisador, no el gasoducto. **No se descarta** (instrucción del usuario: puede estar registrada como agua): falta leer quién paga la obra, con qué convenio y si se nombra a un donante. El acta que se buscaba es la 50.ª (6-oct-2023).
 
+### Padrón agrario, segundo archivo: Celaya, Villagrán y San Diego de la Unión (24-dic-2026)
+
+Detalle en `evidencia/gto_tareas/68_phina_175_nucleos.md`. Ya hay ficha de los 42 ejidos cruzados. Doce de los trece de Celaya y Villagrán tienen superficie en dominio pleno (de 18.199720 a 437.850000 hectáreas); puede explicar la falta de expedientes agrarios ahí, sin comprobar. San Pedro, en San Diego de la Unión, sigue como ejido completo y sin expediente.
+
+### El Divisador y el ramal en el mapa (medición mía, 24-dic-2026)
+
+[CÁLCULO] El punto de El Divisador en el mapa abierto (20.5796512, -101.1563315) queda a unos 800 m del último tramo del ramal y a unos 1,490 m del predio donde termina (estación de medición). El trazo ahí es de puntos de diseño unidos con recta, aproximado. Imagen satelital del 30-ene-2026: el ramal pasa por parcelas al sur del poblado y termina junto a la central eléctrica. El mapa prueba cercanía; no prueba qué obra se hizo dentro del poblado.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).

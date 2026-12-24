@@ -41,7 +41,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 | Frente | Avance |
 |---|---|
 | Guanajuato original | 93 % |
-| Guanajuato ampliado | 75 % |
+| Guanajuato ampliado | 76 % |
 | Contratos y pagos de CFE | 70 % |
 | Red corporativa | 78 % |
 | Competidores | 65 % |
@@ -51,7 +51,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 
 El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de documentación de los 19 puntos por revisar es 48 %. Expedientes de ejidos: 50 de 260 piezas.
 
-Último cambio (24-dic-2026): Guanajuato ampliado sube de 74 % a 75 % por el padrón agrario de 28 de los 42 ejidos cruzados. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
+Último cambio (24-dic-2026): Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
 
 # 2. El proyecto y la red de empresas
 
@@ -338,7 +338,8 @@ Jornada: 1 de julio de 2018. Fechas de campaña por confirmar con el instituto e
 
 ## Padrón agrario de 175 núcleos (recibido el 24-dic-2026)
 
-- Hay ficha de 28 de los 42 ejidos que cruza el trazo. Faltan los 14 de Celaya, Villagrán y San Diego de la Unión.
+- Hay ficha de los 42 ejidos que cruza el trazo (265 núcleos en total).
+- Doce de los trece ejidos cruzados de Celaya y Villagrán tienen tierra en dominio pleno, es decir, ya privada. Puede explicar por qué ahí no hay expedientes del tribunal agrario: esos contratos irían al Registro Público de la Propiedad. Sin comprobar.
 - El padrón no registra servidumbres: no confirma ni descarta la inscripción de los contratos, y el conteo de 50 de 260 no cambia.
 - Seis ejidos cruzados parcelaron tierra de uso común con inscripciones de 2017 a 2024. No consta relación con el ducto.
 - Dos expropiaciones en Apaseo el Grande con decreto del 1-sep-2016, de 112.399856 y 4.577796 hectáreas; falta leer a favor de quién.
