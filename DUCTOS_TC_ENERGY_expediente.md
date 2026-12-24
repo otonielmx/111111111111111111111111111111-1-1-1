@@ -2615,6 +2615,10 @@ Reporte: `evidencia/gto_tareas/86_pnt_salamanca_contratos_2024.md`. 108 filas. E
 
 Reporte: `evidencia/gto_tareas/87_pnt_salamanca_auditorias_2024.md`. 30 filas. Las cuatro auditorías externas reportadas en 2024 son del ejercicio 2022 (ASF 963 al FAISM; dos de la Auditoría Superior del Estado; una de la Secretaría de la Honestidad). Ninguna del ejercicio 2023. Obras Públicas declaró en dos trimestres auditorías abiertas que "aún no se pueden publicar". Sin mención de la empresa ni del camino.
 
+### Tarea 88. Salamanca en la plataforma nacional: donaciones realizadas en 2024 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/88_pnt_salamanca_donaciones_realizadas_2024.md`. 10 filas. Es lo que el municipio dona, no lo que recibe: dos donaciones en especie de la Tesorería a asociaciones de asistencia; el resto declara no haber donado. No sirve para localizar la aportación de la empresa.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
