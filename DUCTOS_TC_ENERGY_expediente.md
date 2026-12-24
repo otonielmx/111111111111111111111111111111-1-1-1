@@ -2443,6 +2443,18 @@ Detalle, fuente con página y textos de sustitución: `evidencia/gto_tareas/61_e
 | 12 | Sitio de Villagrán | Ya revisado (Tarea 48); siguen pendientes las actas 81 a 118. | Texto viejo |
 | 13 | Central de Salamanca | 757 MW y 119 MMPCD: estimación de la evaluación social. 878.83 MW y 137.95 MMPCD: diseño autorizado. 927.10 MW: central construida, en operación comercial desde el 14-feb-2025. Ninguna es gas entregado. | Miden cosas distintas |
 
+### Tarea 64. Búsqueda de las piezas de cada expediente agrario (cuatro agentes; sin cotejar por mí)
+Informes: `evidencia/gto_tareas/64_A_ejidos.md` a `64_D_ejidos.md`. Carpetas y conteo: `expedientes_ejidos/`.
+- **No se obtuvo ningún documento agrario nuevo.** Lo que añaden sale de releer, pieza por pieza, las versiones públicas y las listas de acuerdos ya descargadas. El Registro Agrario Nacional (datos y padrón) respondió 403; su sitio y el de INDAABIN cortaron la conexión; SEDATU y Procuraduría Agraria están bloqueados por la red.
+- Según esa relectura (en texto reconocido; pendiente de verificar en imagen): 49 de 260 piezas dicen constar en los 26 expedientes, frente a 14 verificadas.
+- San José Iturbide (1564/2017, 1565/2017, 20/2018): aviso al titular (7-ago-2017, 9-ago-2017, 6-nov-2017); extracto en el diario "Correo" (6-abr-2018) y en la casa ejidal (25-abr-2018); la empresa pidió los tabuladores a SENER el 6-ene-2017 (oficio TVDR-TGNH-SNR-0000-0002), valores no visibles. Los cheques llevan fecha anterior a la escritura (28-ago-2017 para contratos del 8-sep; 23-nov-2017 para el del 1-dic), según el texto de las sentencias; las sentencias no lo califican.
+- Apaseo el Grande: 290/2025 es una demanda contra la transportadora y la asamblea de ejidatarios; la lista remite el 582/2019 a lo acordado en él. 200/2021: inscripción en el Registro Agrario informada el 26-ene-2024. 190/2021: sentencia del 31-oct-2023, sin texto.
+- Apaseo el Alto: 755/2025, aviso al titular del 8-oct-2025 y contrato del 23-oct-2025. 626/2024 terminó por caducidad el 20-ene-2025 tras una minuta de acuerdos del 6-dic-2024; en 2025 se pidió a la empresa informar su cumplimiento.
+- Juventino Rosas (516, 533 a 536/2025): escrito al titular del 27-may-2025 o 2-jun-2025; las cinco versiones dejan visible el instrumento constitutivo 104,521 (notaría 103 de la Ciudad de México), el mismo que el expediente tiene como de la transportadora: segundo dato de atribución por inferencia del agente; el nombre sigue testado.
+- Salamanca (1414/2022 y 613/2023): nombran a la transportadora; sentencias del 7-jul-2023 y 8-abr-2024; inscritas en el Registro Agrario según acuerdos; sin versión pública.
+- San Luis de la Paz: de 20 expedientes del rango, solo 5 nombran a la transportadora; 15 quedan sin atribuir. Un oficio de ASEA (2272/2018) cita una asamblea del ejido San Pedro (San Diego de la Unión) del 5-jun-2017 sobre caminos, acceso al derecho de vía y cambio de uso de suelo; el acta no se obtuvo.
+- Los 38 probables siguen sin atribuir. Ningún expediente pudo ligarse a un ejido con dato utilizable. Ni montos nuevos, ni actas de asamblea, ni constancias de la Procuraduría Agraria.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
