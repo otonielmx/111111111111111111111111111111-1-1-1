@@ -2590,6 +2590,19 @@ Reporte: `evidencia/gto_tareas/75_divisador_tierra_agua.md`. En el texto legible
 
 Reporte: `evidencia/gto_tareas/85_actas_subidas_salamanca_apaseo_grande.md`. Salamanca, acta 54 (15-dic-2023): octava modificación al presupuesto, oficio TMS-1431/2023 de la tesorera Herlinda Castillo Aguado, 9 a 6, sin discusión; p. 9 vista en imagen: fondo 1723913100 "TRANSFER SEC PRIV 23" 4,094,603.17. No nombra a la empresa ni al camino. Apaseo el Grande: acta 51 (17-may-2017, folio 0320, vista en imagen) confirma la factibilidad condicionada 7 a 3 ya asentada; las otras 21 actas legibles de 2017 no mencionan el gasoducto. Actas 066 y 071 llegaron truncadas; 053, 054, 061, 068 y 070 no venían.
 
+### Libros contables de Salamanca 2023-2024 sobre el camino a El Divisador (reportado por el asistente del navegador del usuario, 24-dic-2026; sin cotejar por mí: los archivos aún no llegan a esta sesión)
+
+- Proyecto K0503.0032 "Rehabilitación acceso a El Divisador" (en 2024 abreviado "REHAB ACCESO DIVIS"): aprobado 0; modificado 1,824,853.48 (formato 0332, cuenta pública 2023, p. 5); devengado 1,814,716.28, 99.4 % (0332, 2.º trimestre 2024, p. 9). La ficha no indica fuente.
+- Pago: 550,497.20 al 31-mar-2024 (0355, p. 14) y 1,814,716.28 al 30-jun-2024 (0355, p. 10); dos pagos o más, sin fecha publicada. El registro dice solo "fuente 1.7", sin el fondo de diez dígitos.
+- Acta 52.ª (21-nov-2023), p. 11: fondos 1722912100 (9,068,731.89), 1722913100 (835,353.68) y 1723913100 (3,853,159.67). La p. 10 remite el aumento al oficio TMS-1360/2023. Entre septiembre y diciembre de 2023 solo creció el rubro 910501 (0354, p. 1).
+- La partida de obra subió 2,324,853.48 en ese lapso (0355, 3.er trimestre p. 15; cuenta pública p. 13). [CÁLCULO mío] 2,324,853.48 − 500,000.00 = 1,824,853.48, igual al presupuesto modificado del proyecto.
+- Recaudado en el rubro 910501, fuente 1.7, acumulado (0354, p. 1): sep-2023, 0; dic-2023, 643,397.00; mar-2024, sin registro; jun-2024, 6,917,441.40; dic-2024, 10,187,838.90.
+- "Ingresos por clasificar": 1,137,806.20 a dic-2023 (0351, cuenta pública, p. 7), sin origen indicado. [CÁLCULO mío] 643,397.00 + 1,137,806.20 = 1,781,203.20, menos que el contrato por 33,513.08.
+- Acta 49.ª, p. 12: menciona El Divisador por drenaje, no por el camino.
+- Ningún libro nombra a la empresa, el contrato 026-2023 ni una póliza.
+
+Redacción que se sostiene: el camino se presupuestó y pagó con la fuente 1.7; los registros apuntan al fondo de transferencias del sector privado, mientras que en la plataforma nacional se declaró origen municipal; no se localizó el registro del depósito ni quién lo hizo. Que la obra se pagara con dinero privado es inferencia, no cita.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
