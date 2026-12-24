@@ -51,7 +51,7 @@ Las sumas son cálculos propios. La de Querétaro suma dinero autorizado, no din
 
 El avance mide cuánto de lo que existe en línea ya se revisó. El promedio de documentación de los 19 puntos por revisar es 48 %. Expedientes de ejidos: 50 de 260 piezas.
 
-Último cambio (24-dic-2026): tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
+Último cambio (24-dic-2026): localizado el contrato del camino a El Divisador (026-2023, $1,814,716.28, adjudicación directa, recurso declarado "municipal"); el punto 15 sube de 40 % a 55 %. Leídas las actas de la 48.ª y 50.ª sesión de Salamanca: no dicen quién aportó al fondo privado. Antes: tres formatos de Salamanca en la plataforma nacional (ingresos, convenios y licitaciones de 2023) no registran el convenio del camino a El Divisador ni aportación privada; el dinero privado solo consta en el presupuesto. Entró el calendario electoral de 2018. Los porcentajes no cambian. Cambio anterior: Guanajuato ampliado sube de 74 % a 76 % por el padrón agrario de los 42 ejidos cruzados y el decreto de Caleras de Ameche. El conteo de expedientes sigue en 50 de 260 porque el padrón no registra servidumbres.
 
 # 2. El proyecto y la red de empresas
 
@@ -166,6 +166,7 @@ Solo Apaseo el Alto.
 | 2021 | $3,050,000.00 | Tres millones cincuenta mil pesos | Camión donado a Seguridad del Estado; la empresa dice 3.2 millones | Oficial |
 | 2021 | "Más de un millón y medio de pesos" | | 100 becas en México, sin cifra de Guanajuato | Empresa |
 | 2023 | "Más de 1.8 millones de pesos" | | Camino a El Divisador, Salamanca | Prensa |
+| 2023 | $1,814,716.28 | Un millón ochocientos catorce mil setecientos dieciséis pesos 28/100 | Contrato 026-2023 del camino a El Divisador, adjudicación directa a Acarreos y Pavimentos del Bajío; el formato declara recurso "municipal" | Oficial (plataforma nacional) |
 
 Valor en libros, no flujo: la camioneta F-450 dada de baja en Juventino Rosas en 2021 valía $1,205,400.00 (un millón doscientos cinco mil cuatrocientos pesos).
 
@@ -264,7 +265,7 @@ Las sumas son cálculos propios sobre las cifras de arriba. La de donativos solo
 | 12 | Ejido demanda a la empresa y a su asamblea | 20 % | Sentencias de 290/2025 y 626/2024 |
 | 13 | Ejidos cruzados sin expediente | 30 % | Registro Agrario y trazo exacto |
 | 14 | Becas, quién paga | 45 % | Entidad pagadora y padrón |
-| 15 | El Divisador | 40 % | Escritura, pago y contrato de obra |
+| 15 | El Divisador | 55 % | Escritura; póliza de ingreso que diga quién aportó; carpeta del contrato 026-2023 |
 | 16 | Camión al Estado, dos cifras | 55 % | Contrato de donación y factura |
 | 17 | Para qué se construyó el ramal | 65 % | Contrato completo y pagos por ducto |
 | 18 | Ambiental sin constancia de cumplimiento | 35 % | Informes anuales y fianza |

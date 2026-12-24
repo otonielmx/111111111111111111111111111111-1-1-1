@@ -2546,6 +2546,14 @@ Reporte: `evidencia/gto_tareas/79_pnt_salamanca_licitaciones_2023.md`. 16 filas;
 
 Reporte: `evidencia/gto_tareas/67_electoral_2018.md`. Precampaña de ayuntamientos del 3-ene al 11-feb-2018; campaña del 29-abr al 27-jun; jornada el 1-jul; toma de posesión el 10-oct-2018 [OFICIAL, Periódico Oficial 154, 13-sep-2017]. Dentro de campaña caen la aceptación de dos camiones y una ambulancia en San Luis de la Paz (10-abr, prensa) y su recepción (hacia 25-may, prensa); en intercampaña, la autorización de Apaseo el Alto para recibir ambulancia (23-mar, oficial). Tres alcaldes buscaron reelegirse: Apaseo el Alto y Salamanca (no ganaron) y Juventino Rosas (ganó). Los permisos de uso de suelo de Apaseo el Alto, Apaseo el Grande y Juventino Rosas son anteriores a las precampañas; Villagrán sin fecha de sesión. Con los textos leídos no se establece que las reglas electorales alcancen a donativos de una empresa a un municipio. Coincidir en el tiempo no prueba intercambio ni uso electoral. Sin verificar: cómputos oficiales, ganador de Apaseo el Grande, fechas reales de entrega.
 
+### Tarea 80. Contrato del camino a El Divisador (leído por mí en la exportación de la plataforma, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/80_pnt_salamanca_adjudicaciones_2023.md`. Contrato 026-2023, adjudicación directa, 16-nov-2023, Acarreos y Pavimentos del Bajío, S.A. de C.V., 1,814,716.28 con impuestos, ejecución del 8-dic-2023 al 21-ene-2024. El formato declara origen "municipal" y fuente "ESTATAL"; no nombra a la empresa ni aportación privada. El monto coincide con el anuncio del 26-oct-2023 ("más de un millón ochocientos mil pesos"). No está comprobado quién pagó. Ninguna obra de agua en El Divisador adjudicada en 2023.
+
+### Tarea 74. Actas de la 48.ª y 50.ª sesión de Salamanca, 2023 (reporte de agente, sin cotejar por mí)
+
+Reporte: `evidencia/gto_tareas/74_salamanca_actas_48_50.md`. 50.ª (6-oct-2023): el fondo 1723913100 figura en 3,666,094.67 (p. 18), la misma cifra que el rubro 910501 "CONV CON BENEFICIAR" (p. 23); el acta no explica el aumento ni dice quién aportó; no menciona a la empresa ni El Divisador. Votación 9 a 6; quienes votaron en contra objetaron gasto ya ejercido y datos no entregados, no la aportación privada. 48.ª (14-sep-2023): El Divisador aparece una vez (p. 10), en una lista de comunidades con observaciones de infraestructura y calidad del agua, sin monto, obra ni predio. En ninguna aparecen gasoducto, donación, expropiación ni servidumbre. Sobre la hipótesis del agua: ni la confirman ni la descartan. Siguiente documento: anexo del oficio DGOP/1540/2023 (lista de obras).
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
