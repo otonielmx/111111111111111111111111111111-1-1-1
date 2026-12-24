@@ -2558,6 +2558,10 @@ Reporte: `evidencia/gto_tareas/74_salamanca_actas_48_50.md`. 50.ª (6-oct-2023):
 
 De 53 contratos declarados, 31 no tienen PDF en la carpeta de Drive a la que remite la plataforma; el 026-2023 (camino a El Divisador) es uno de los que faltan. Que no esté el PDF no significa que el contrato no exista. En revisión: los 78 convenios de 2024, por si el convenio con la empresa se reportó tarde.
 
+### Tarea 81. Salamanca en la plataforma nacional: convenios 2024 (leído por mí, 24-dic-2026)
+
+Reporte: `evidencia/gto_tareas/81_pnt_salamanca_convenios_2024.md`. 78 filas; el convenio con la empresa no se reportó tampoco en 2024. Obras Públicas sí reportó en 2024 un convenio con un aportante privado para una calle ($600,000.00). Pemex donó al municipio 600 toneladas de asfalto el 28-dic-2023, durante la ejecución del camino a El Divisador; sin dato que una las dos cosas.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
