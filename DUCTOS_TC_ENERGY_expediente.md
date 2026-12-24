@@ -2508,6 +2508,14 @@ Detalle en `evidencia/gto_tareas/68_phina_175_nucleos.md`. Ya hay ficha de los 4
 
 [CÁLCULO] El punto de El Divisador en el mapa abierto (20.5796512, -101.1563315) queda a unos 800 m del último tramo del ramal y a unos 1,490 m del predio donde termina (estación de medición). El trazo ahí es de puntos de diseño unidos con recta, aproximado. Imagen satelital del 30-ene-2026: el ramal pasa por parcelas al sur del poblado y termina junto a la central eléctrica. El mapa prueba cercanía; no prueba qué obra se hizo dentro del poblado.
 
+### El Divisador: qué ductos hay en los registros que tenemos (medición mía, 24-dic-2026)
+
+[CÁLCULO sobre las capas del repositorio, desde el punto 20.5796512, -101.1563315]
+- Ramal Salamanca, puntos de diseño de la agencia ambiental: 804 m. Capa estatal del atlas de riesgos: 598 m. Base abierta de ductos (Global Energy Monitor): 1,509 m.
+- Cruces oficiales del ramal con canales a menos de 1.5 km: R-353 Arroyo Feo (917 m), R-356 (954 m), R-349 (1,052 m), R-358, R-360, R-366 y R-345.
+- Ejidos: Cerro Gordo a 69 m, Barrio de San Pedro a 524 m, Valtierrilla a 863 m.
+- **No hay en el repositorio** capa de ductos de Pemex, del sistema nacional de gas, de distribución de gas ni de redes de agua para esa zona. La consulta al mapa abierto de ductos no pasó por la red de este servidor.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
