@@ -34,3 +34,16 @@ Con esto queda fechada la octava modificación, que en `evidencia/puntos_a_revis
 - Es el mismo PDF que ya estaba en el expediente (SHA-256 inicia `2526e7c1263a`). Confirma lo asentado; no añade dato nuevo.
 - En las otras 21 actas legibles de 2017 la búsqueda de "gasoducto", "Transportadora", "Huasteca", "Tula", "Villa de Reyes" no da resultados. Sin donativo, convenio ni licencia de construcción de la empresa en ellas.
 - **Sin leer:** actas 066 y 071 (truncadas) y las que no venían en el zip: 053, 054, 061, 068 y 070.
+
+## Añadido: Salamanca, acta 55.ª ordinaria, 26-dic-2023, con oficio TMS/0204/2024 [OFICIAL]
+
+PDF de 152 páginas subido por el usuario el 24-dic-2026; SHA-256 `da17e0917cd7d4076e111dbb20cb62ad86d57af9d7d5edcfb1396de7e6c2809e`. Trae capa de texto incompleta (faltan cifras); leído con OCR propio de las 152 páginas. No se copia al repositorio.
+
+- Oficio TMS/0204/2024 de la tesorera Herlinda Castillo Aguado al Congreso del Estado (febrero de 2024): remite el presupuesto de egresos 2024 y el acta de la 55.ª sesión (p. 1).
+- Punto VII: novena modificación al presupuesto 2023, solicitada con oficio TMS-1471/2023, circulado el 23-dic-2023 (PDF p. 31). Única intervención: un regidor pregunta por semáforos.
+- Votación: 8 a favor y 5 en contra (Mayra Edith Gutiérrez Vázquez, Iván Israel Casillas Albéjar, María Guadalupe Arredondo Hernández, Diego Calderón Martínez y Teresa de Jesús Segovia Salmerón) (PDF p. 32, OCR).
+- **PDF p. 38 (foja 29 de 145), vista por mí en imagen:** rubro 910501 "CONV CON BENEFICIAR" 4,094,603.17; total de ingresos 1,451,801,710.19.
+- Punto VIII: paquete fiscal 2024, aprobado por unanimidad de 13.
+- Búsqueda en las 152 páginas de "Divisador", "TransCanada", "TC Energy", "gasoducto", "026-2023", "Acarreos", "sector privado", "donativo": sin resultados. El acta no desglosa obras por proyecto ni nombra aportantes.
+
+Con esto están leídas las actas de las modificaciones 4.ª, 6.ª, 8.ª y 9.ª. Ninguna explica el fondo: las cuatro remiten a un oficio de Tesorería (TMS-1188, TMS-1431 y TMS-1471 de 2023; el de la 7.ª sería TMS-1360, según el navegador del usuario).

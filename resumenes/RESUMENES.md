@@ -495,7 +495,7 @@ Son 109: 2 en mano, 3 en parte, 73 con pista y 31 sin rastro.
 | Celaya (10) | Acta de factibilidad; permiso; recibo; póliza de responsabilidad civil; minuta de Plancarte; demanda y amparo; actas de la 95 en adelante |
 | Villagrán (7) | Acta de aprobación; dictámenes; licencia; lista de los 41 contratos; actas 81 a 118 |
 | Juventino Rosas (8) | Apéndice con los once convenios; constancia de entrega; nueve licencias con montos; valor, serie e inventario del vehículo contra incendios de 2018 |
-| Salamanca (9) | Escritura de El Divisador; pago y contrato de obra del centro digital; convenio del camino de 2023; póliza o estado de cuenta del fondo 1723913100; oficios TMS-1188, 1360 y 1431 de 2023; expediente del contrato 026-2023; licencia del ramal |
+| Salamanca (9) | Escritura de El Divisador; pago y contrato de obra del centro digital; convenio del camino de 2023; póliza o estado de cuenta del fondo 1723913100; anexos de los oficios TMS-1188, 1360, 1431 y 1471 de 2023; expediente del contrato 026-2023; licencia del ramal |
 | San José Iturbide (5) | Convenio de inversión social; contrato de confidencialidad; alta de maquinaria y asfalto; detalle del donativo de 2022 |
 | San Luis de la Paz (9) | Acta de aceptación; convenio y facturas del camión y la ambulancia; contrato de reparación ecológica; permiso; cuatro edictos |
 | San Diego de la Unión (1) | Cualquier acta, licencia o convenio |
@@ -545,6 +545,7 @@ Hay 10,055 PDF distintos, con 184,004 páginas.
 - Actas 51, 62, 63 y 64 de Juventino Rosas leídas.
 - Siete formatos de la plataforma nacional de Salamanca leídos completos.
 - Tres agentes entregados: actas 48 y 50 de Salamanca, actas de 2018 de Juventino Rosas, tierra y agua en El Divisador. Calendario electoral de 2018 entregado.
+- Acta 55 de Salamanca leída (152 páginas): novena modificación, sin mención de la empresa.
 - Actas 44 y 54 de Salamanca y 22 actas de 2017 de Apaseo el Grande leídas (349 páginas).
 - 14 páginas del contrato recuperadas.
 - 49 piezas agrarias verificadas en imagen.

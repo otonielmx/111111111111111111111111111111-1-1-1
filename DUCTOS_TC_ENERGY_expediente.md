@@ -2603,6 +2603,10 @@ Reporte: `evidencia/gto_tareas/85_actas_subidas_salamanca_apaseo_grande.md`. Sal
 
 Redacción que se sostiene: el camino se presupuestó y pagó con la fuente 1.7; los registros apuntan al fondo de transferencias del sector privado, mientras que en la plataforma nacional se declaró origen municipal; no se localizó el registro del depósito ni quién lo hizo. Que la obra se pagara con dinero privado es inferencia, no cita.
 
+### Salamanca, acta 55.ª (26-dic-2023) con oficio TMS/0204/2024 (leída por mí, 24-dic-2026)
+
+Detalle en `evidencia/gto_tareas/85_actas_subidas_salamanca_apaseo_grande.md`. Novena modificación 2023, oficio TMS-1471/2023, 8 a 5. Rubro 910501 "CONV CON BENEFICIAR" 4,094,603.17 (PDF p. 38, vista en imagen). Sin mención de la empresa, del camino ni del contrato 026-2023 en las 152 páginas. Las actas de las modificaciones 4.ª, 6.ª, 8.ª y 9.ª no explican el fondo; remiten a oficios de Tesorería cuyos anexos no se publican con el acta.
+
 ## 6. Lo que falta
 1. **Municipios de Guanajuato que cruza el Lateral.** Está en la manifestación de impacto ambiental (SEMARNAT/ASEA) y en el permiso de transporte.
 2. **Número y texto del permiso de transporte** de TGNH (antes CRE, hoy Comisión Nacional de Energía).
